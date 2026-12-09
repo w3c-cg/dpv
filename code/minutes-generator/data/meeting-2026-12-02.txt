@@ -1,0 +1,84 @@
+meeting: Meeting 02 DEC 2026
+date: 02 DEC 2026
+scribe: *
+
+Agenda: https://www.w3.org/events/meetings/65197685-0e2b-44a1-b715-280dc3af0582/20261202T133000/
+
+Chair: Harsh
+
+Present:  Harsh, Fabian, Amira, Marlin, Sal, FrankWagner, Julian, Ruhi, Beatriz, Julio, MariaSimosi, Georg
+
+Regrets: Gabriela
+
+Topic: plan for v2.4
+
+\ agreed to finalise changes by DEC-20, release dev version JAN-07, release JAN-31
+
+Beatriz: So by 20th, we can finalise concepts related to EHDS
+
+Beatriz: Concepts that need discussions are concepts in EHDS that refer to other regulations e.g. Data Controller 
+
+Harsh: Data controller is a concept from GDPR, so that concept should be used. We shouldn’t define it again in EHDS
+
+Beatriz: Can we not do a triple in EHDS that says exact match between the two? Because adopters might want to use only the EHDS extension and not reuse the entirety of the GDPR
+
+\ summarised discussion <start>
+
+Harsh: Yes, we can. But that comes with its own challenges. First, those two are not separate concepts. When EHDS references e.g. Data Controller from GDPR, it is saying use that concept. If we redefine, then there are two different concepts in two legal frameworks.
+Harsh: The second problem is that the concept in EHDS has no definition - we will have to say use the one in GDPR.
+Beatriz: The benefit is that people who want to use EHDS can use just that, and don't need to use other extension i.e. they only use the concepts they need.
+Harsh: True. But I feel that it will create different problems down the line due to parrallel concepts.
+Beatriz: We can put a HTML table or reference in EHDS to say use these concepts from other extensions. 
+Harsh: That would be better. We can discuss later how to reference this in RDF.
+
+\ summarised discussion <end>
+
+Harsh: What do we need to finalise for 20th?
+
+Beatriz: We finalise how we refer to other regulations. Most of the new concepts we have in a spreadsheet that we used for discussions in the EHDS meeting. We will move them to the DPVCG spreadsheet. I’ll send an email to the public mailing list.
+
+Harsh: Maybe do a github issue as well. I think everyone who said they wanted to participate have done so. It would be good to get consensus and state that when asking for wider comments.
+
+Topic: Updates
+
+Subtopic: Health sector / EHDS / GDNG extensions
+
+\ no updates
+
+Subtopic: Data Act
+
+Fabian: Okay to go ahead with the current set of concepts as the draft Data Act extension
+
+\ agreed to push to draft extension with concepts
+
+Subtopic: Education sector
+
+Beatriz: We have more purposes already proposed by Amira. These were shared on the mailing list on DEC-01 <https://lists.w3.org/Archives/Public/public-dpvcg/2026Dec/0000.html> 
+
+Sal: The Education concepts here go hand in hand with the child laws e.g. FERPA and COPPA. Is this something that is taken in to account?
+
+Beatriz: We may eventually look at the KIDS Act. Though for this project, which just started, we are only looking at the Education concepts. We can separate out the concepts related to children later when it is clear. For now we are not looking at these laws.
+
+Sal: Thank you. Here there has been a lot of pushback against e.g. Google’s Education suite so checking the relation.
+
+Subtopic: Proposals - open and forthcoming
+
+Fabian: We will have a document that will have the list 
+
+Topic: Mailing List
+
+\ No new updates.
+
+Topic: FYI
+
+Subtopic: Updates on Digital Omnibus
+
+Harsh: Second set of amendments (consent, anonymisation, legitimate interest for AI training etc.) will now be negotiated early next year. 
+
+Subtopic: New ISO group working on notices/consent (future contributions from DPVCG)
+
+Harsh: involves aspects of machine-readable notices, and DPVCG should contribute as it is explicitly mentioned. Will keep group in loop.
+
+Topic: Next Meeting
+
+\ 09 DEC usual time
