@@ -449,7 +449,7 @@ ex:AcmeMarketing rdf:type dpv:Purpose ;
         <tr>
           <td>is subtype of</td>
           </td><td><code>rdfs:subClassOf or skos:broader</code></td>
-          <td><code>owl:subClassOf</code></td>
+          <td><code>rdfs:subClassOf</code></td>
         </tr>
         <tr>
           <td>is instance of</td>
@@ -479,6 +479,18 @@ ex:AcmeMarketing rdf:type dpv:Purpose ;
   <section id="using-dpv-in-use-cases">
     <h3>Extending Concepts for Use-Cases</h3>
     <p>Most of the concepts within DPV are provided as hierarchies of classes representing categories of information, which are intentionally generic or abstract or broad so as to permit their application across a diverse and varied landscape of real-world use-cases. In order to accurately reflect the particulars of an use-case, concepts within DPV would (most likely) need to be extended. The specifics for how this should be done depend on the manner in which DPV is utilised. For example, using the default [[DPV]] specification which contains [[RDFS]] and [[SKOS]] semantics, extending is done by declaring a new concept an instance of the top concept using <code>rdf:type</code> and then using <code>skos:broader</code> to denote where it fits within the hierarchy. In [[DPV-OWL]] which uses [[OWL]] semantics, <code>rdfs:subClassOf</code> relationship is used to create hierarchy of sub-classes. Where an exact concept is not present within the DPV and a broader concept exists for representing the same information - one should subtype or extend that broad concept to define the required information.</p>
+    <aside class="example" id="example-category-membership" title="Category membership and the direct parent">
+      <p><code>pd:BloodType</code> is special-category personal data in both serialisations. The category and the direct parent are different relations.</p>
+      <p>In the RDFS and SKOS file, the concept is an instance of the category, and <code>skos:broader</code> names only the direct parent:</p>
+      <pre class="nohighlight"><code>pd:BloodType a dpv:SpecialCategoryPersonalData ;
+    skos:broader pd:MedicalHealth .</code></pre>
+      <p><code>rdf:type</code> (written <code>a</code>) records the category. One <code>skos:broader</code> step stops at Medical Health and does not reach <code>dpv:SpecialCategoryPersonalData</code>. SKOS does not define <code>skos:broader</code> as transitive, and this file does not use <code>rdfs:subClassOf</code> for Blood Type. To extend a concept, state the top concept with <code>rdf:type</code> and the parent with <code>skos:broader</code>, as in the next example.</p>
+      <p>In DPV-OWL the IRIs are different. The category is again <code>rdf:type</code>. The parent is <code>rdfs:subClassOf</code>, which is transitive, so the chain through Medical Health classifies instances of Blood Type as special-category data:</p>
+      <pre class="nohighlight"><code>pd-owl:BloodType a dpv-owl:SpecialCategoryPersonalData ;
+    rdfs:subClassOf pd-owl:MedicalHealth .
+
+pd-owl:MedicalHealth rdfs:subClassOf dpv-owl:SpecialCategoryPersonalData, pd-owl:External .</code></pre>
+    </aside>
     {{ example_aside('dex:E0002') }}
 
     <p>The mechanism for extending concepts (via both subclasses/subtypes and instances) is useful to align existing concepts or vocabularies with the DPV taxonomies, such as by declaring them as subclasses of a particular concept. This permits the creation of domain or jurisdiction specific <i>extensions</i>, such as [[[EU-GDPR]]] for expressing the legal bases provided by GDPR. Extensions also permit more accurate representations of a use-case by extending from multiple concepts to refine and scope the interpretation. This means each concept can have multiple parents representing the intersection of their respective sets.</p>
