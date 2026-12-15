@@ -160,7 +160,14 @@
   <section id="vocab-special-category">
     <h2>Special Categories</h2>
     <p>Special categories are a 'special' type of sensitive personal data requiring additional considerations or obligations defined in laws (or through other forms) that regulate how they should be used or prohibit their use until specific obligations are met. The special categories are defined based on the broad categories defined in [[GDPR]] Article 9, which are further expanded through the concepts defined in PD extension.</p>
-    <p>For a concept already in this extension, test the relation the serialisation writes. <code>pd:BloodType</code> is special-category data because it is <code>rdf:type dpv:SpecialCategoryPersonalData</code>. Its direct parent is <code>skos:broader pd:MedicalHealth</code>, so one broader step does not reach the category. In DPV-OWL, use the <code>owl</code> IRIs: <code>pd-owl:BloodType</code> is <code>rdf:type dpv-owl:SpecialCategoryPersonalData</code>, and <code>rdfs:subClassOf</code> links it to <code>pd-owl:MedicalHealth</code>, which is a subclass of the category. The <a href="https://w3id.org/dpv/primer/#example-category-membership">primer example</a> shows both snippets.</p>
+    <p>Blood Type shows how to test whether a concept is special-category data.</p>
+    <pre class="nohighlight"><code>pd:BloodType a dpv:SpecialCategoryPersonalData ;
+    skos:broader pd:MedicalHealth .</code></pre>
+    <p>In the RDFS and SKOS file, the category is <code>rdf:type</code>. <code>skos:broader</code> only says the direct parent is Medical Health. To use the hierarchy instead, follow the broader path in the <a href="https://w3id.org/dpv/primer/#example-broader-parents">primer</a>, or use <code>skos:broaderTransitive</code> when SKOS rules are loaded.</p>
+    <pre class="nohighlight"><code>pd-owl:BloodType a dpv-owl:SpecialCategoryPersonalData ;
+    rdfs:subClassOf pd-owl:MedicalHealth .</code></pre>
+    <p>In DPV-OWL the same category is <code>rdf:type</code>, using the <code>owl</code> IRIs. The parent is a subclass link. Subclass is transitive, and Medical Health is already a subclass of Special Category Personal Data, so instances of Blood Type are special-category data as well.</p>
+    <p>A concept you add does not become special-category data from one <code>skos:broader</code> link to Medical Health. State <code>rdf:type dpv:SpecialCategoryPersonalData</code> if that is what you mean. In DPV-OWL, a subclass link to <code>pd-owl:MedicalHealth</code> is enough for a reasoner to classify instances.</p>
     {{ list_hierarchy(vocab, head='dpv:SpecialCategoryPersonalData') }}
   </section>
 
