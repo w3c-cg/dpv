@@ -1,0 +1,1587 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8" />
+  <title>IMPACTO (Impact Assessment Ontology)</title>
+
+  <script src="https://www.w3.org/Tools/respec/respec-w3c" class="remove" defer></script>
+  <script class="remove">
+    var respecConfig = {
+      specStatus: "unofficial",
+      latestVersion: "https://tyttikatariina.github.io/IMPACTO/",
+      shortName: "IMPACTO",
+      title: "IMPACTO (Impact Assessment Ontology)",
+      subtitle: "version 1.0",
+      edDraftURI: "https://tyttikatariina.github.io/IMPACTO/",
+
+      github: {
+        repoURL: "https://github.com/tyttikatariina/IMPACTO",
+        branch: "main"
+      },
+
+      editors: {
+        "name": "Tytti Rintamäki",
+        "company": "ADAPT Centre, Dublin City University",
+      },
+
+      authors: [
+        {
+          "name": "Tytti Rintamäki",
+          "company": "ADAPT Centre, Dublin City University",
+        },
+        {
+          "name": "Edoardo Celeste",
+          "company": "School of Law and Government, Dublin City University",
+        },
+        {
+          "name": "Harshvardhan J. Pandit",
+          "url": "https://harshp.com/",
+          "company": "AI Accountability Lab, Trinity College Dublin",
+        },
+      ],
+
+      otherLinks: [
+        {
+          key: "Sources",
+          data: [
+            {
+              value: "GDPR (Regulation EU 2016/679)",
+              href: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679",
+            },
+            {
+              value: "EU AI Act (Regulation EU 2024/1689)",
+              href: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng",
+            },
+          ],
+        },
+      ],
+    };
+  </script>
+
+  <style type="text/css">
+    table { border-collapse: collapse; }
+    th, td {
+      border: thin solid black;
+      padding: 0.3cm;
+      overflow-wrap: anywhere;
+    }
+    th {
+      background-color: #FDDF95;
+    }
+    figure {
+      margin: 2px;
+      padding: 2px;
+      border: 1px solid black;
+    }
+   
+    .draft { color: #8A5A00; font-weight: bold; cursor: help; }
+    table.reuse td, table.reuse th { padding: 0.15cm 0.3cm; }
+    .legend td { padding: 0.15cm 0.3cm; }
+  </style>
+</head>
+
+<body>
+
+  <!-- ABSTRACT -->
+  <section id="abstract">
+    <p>IMPACTO (Impact Assessment Ontology) is an ontology for representing impact assessment requirements and processes based on the
+      <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679">GDPR</a> and the
+      <a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng">EU AI Act</a>.
+      IMPACTO specifically represents the Data Protection Impact Assessment (DPIA) and the Fundamental Rights Impact Assessment (FRIA),
+      assisting stakeholders in determining when assessments are required, structuring assessment processes, and representing
+      concepts such as processing contexts, risks, impacts, locations, personal data categories, and AI capabilities relevant
+      to impact assessments across EU Member State jurisdictions.</p>
+    <p>The work presented here encompasses both the DPIA and FRIA information requirements. In terms of DPIA conditions, this ontology
+      is the first to gather all the processing activities that require conducting a DPIA and the processing activities that do not require
+      a DPIA as per the Data Protection Authorities of all 30 EU/EEA member states. The full collection of all these conditions
+      (both Required and Not Required) can be found by clicking on the following link: <a href="https://tyttikatariina.github.io/High-Risk-Categorisations-in-GDPR-vs-AI-Act/">High Risk Categorisations in the GDPR and AI Act</a></p>
+  </section>
+
+  <!-- INTRODUCTION -->
+  <section id="introduction">
+    <h2>Introduction</h2>
+    <p>The GDPR (Art. 35) and the EU AI Act (Art. 27) impose obligations on controllers and deployers of high-risk AI systems
+      to conduct impact assessments before beginning processing activities or deploying AI systems that are likely to result in a high risk
+      to the rights and freedoms of natural persons. These obligations require organisations to identify whether their processing activities
+      or AI systems are high-risk and therefore require an assessment, then to document risks and impacts, and implement technical and organisational measures to mitigate identified risks.</p>
+
+
+    <p>IMPACTO proposes an ontology-based approach to represent the concepts and relations required to support both the DPIA
+      and the FRIA processes. It builds on and extends established vocabularies, primarily the
+      <a href="https://w3id.org/dpv">Data Privacy Vocabulary (DPV)</a> and its extensions. IMPACTO reuses existing concepts wherever
+      possible and proposes additions to the DPV core and to its GDPR, EU AI Act and AI extensions to fill gaps identified through analysis of
+      the GDPR and the EU AI Act.</p>\cite{01GJQFWVB7MJ4XWJ78SPWBSH7B, zotero-item-1415, zotero-item-1416} 
+
+    <p><b>IMPACTO</b> is an ontology expressed using semantic web technologies that represents impact assessment information
+      in a formal, machine-readable, and interoperable manner. It assists stakeholders in determining how and when to conduct a DPIA or FRIA, structuring the content and process of these assessments.</p>
+  </section>
+
+  <!-- REQUIREMENTS -->
+  <section id="requirements">
+    <h2>Requirements</h2>
+    <p>The purpose of IMPACTO is to represent the concepts and relations necessary to support impact assessment processes
+      mandated under the GDPR and the EU AI Act. The primary requirements are to enable organisations to:</p>
+    <ul>
+      <li>determine whether a DPIA (GDPR Art. 35) or a FRIA (AI Act Art. 27) is required, including across Member State jurisdictions;</li>
+      <li>structure the process and content of these assessments, including assessing whether the assessment is necessary, processes and outcomes of the assessments;</li>
+      <li>record the outcomes, statuses and notifications associated with each assessment;</li>
+      <li>share assessment information across jurisdictions and systems in a machine-readable and interoperable way.</li>
+    </ul>
+
+    <figure style="text-align:center; border:none;">
+      <img src="https://raw.githubusercontent.com/TyttiKatariina/IMPACTO/ab7222a90df4737557ad78055eef19f20d098aad/IMPACTOFigure1.jpg" alt="IMPACTO concepts" width="500">
+      <figcaption style="font-size: 15px;">Figure 1: concepts required for determining whether impact assessments are required and the process of conducting them</figcaption>
+    </figure>
+  </section>
+
+  <!-- OVERVIEW -->
+  <section id="overview">
+    <h2>Overview</h2>
+
+    <section id="core">
+      <h3>Core Concepts and Relations</h3>
+      <p>IMPACTO's new concepts are organised by the assessment they support: DPIA concepts proposed for the DPV GDPR extension
+        (<code>eu-gdpr</code>) and DPV core; general purpose and affected entity concepts proposed for DPV core; and FRIA
+        concepts proposed for the DPV EU AI Act extension (<code>eu-aiact</code>), covering the necessity, procedure, outcome,
+        risk and notification steps of AI Act Article 27, together with supporting concepts for deployers, fundamental rights,
+        and FRIA templates and tools.</p>
+      <p>Wherever DPV and its extensions already provide a concept, IMPACTO reuses it rather than redefining it.
+        The <a href="#reuse">reuse section</a> lists the reused concepts. Relations such as <code>dpv:hasStatus</code>,
+        <code>dpv:hasAssessment</code>, <code>dpv:hasImpact</code> and <code>dpv:hasPurpose</code> link the concepts together in
+        impact assessment representations.</p>
+    </section>
+
+    <section id="conventions">
+      <h3>Conventions</h3>
+      <p>All new concepts are currently published in the IMPACTO namespace. The prefix in each term names the module to which
+        the concept will be proposed: for example, <code>impacto:eu-aiact-FRIANecessityStatus</code> is intended to become
+        <code>eu-aiact:FRIANecessityStatus</code>. The <i>Proposed for</i> row of each concept states the target module.</p>
+    </section>
+
+    <section id="namespacedeclarations">
+      <h3>Namespace Declarations</h3>
+      <div id="ns" align="center">
+        <table class="def">
+          <caption style="font-size: 15px;">Namespaces used in the document</caption>
+          <tbody>
+            <tr><td><b>impacto</b></td><td>&lt;https://tyttikatariina.github.io/IMPACTO/#&gt;</td></tr>
+            <tr><td><b>dpv</b></td><td>&lt;https://w3id.org/dpv#&gt;</td></tr>
+            <tr><td><b>pd</b></td><td>&lt;https://w3id.org/dpv/pd#&gt;</td></tr>
+            <tr><td><b>risk</b></td><td>&lt;https://w3id.org/dpv/risk#&gt;</td></tr>
+            <tr><td><b>tech</b></td><td>&lt;https://w3id.org/dpv/tech#&gt;</td></tr>
+            <tr><td><b>ai</b></td><td>&lt;https://w3id.org/dpv/ai#&gt;</td></tr>
+            <tr><td><b>legal-eu</b></td><td>&lt;https://w3id.org/dpv/legal/eu#&gt;</td></tr>
+            <tr><td><b>eu-gdpr</b></td><td>&lt;https://w3id.org/dpv/legal/eu/gdpr#&gt;</td></tr>
+            <tr><td><b>eu-aiact</b></td><td>&lt;https://w3id.org/dpv/legal/eu/aiact#&gt;</td></tr>
+            <tr><td><b>eu-rights</b></td><td>&lt;https://w3id.org/dpv/rights/eu#&gt;</td></tr>
+            <tr><td><b>skos</b></td><td>&lt;http://www.w3.org/2004/02/skos/core#&gt;</td></tr>
+            <tr><td><b>dct</b></td><td>&lt;http://purl.org/dc/terms/&gt;</td></tr>
+            <tr><td><b>owl</b></td><td>&lt;http://www.w3.org/2002/07/owl#&gt;</td></tr>
+            <tr><td><b>rdfs</b></td><td>&lt;http://www.w3.org/2000/01/rdf-schema#&gt;</td></tr>
+            <tr><td><b>xsd</b></td><td>&lt;http://www.w3.org/2001/XMLSchema#&gt;</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </section>
+
+  <!-- CONCEPTS -->
+  <section id="concepts">
+    <h2>Concepts</h2>
+<p>IMPACTO defines 126 new concepts and three properties, grouped below by the part of the DPIA or FRIA process they support. The concepts come from two different sources. The 67 concepts in the main sections are drawn from the legal texts: the GDPR (Art. 35) for the DPIA and the EU AI Act (Art. 27) for the FRIA. The 59 concepts in the two template-sourced sections at the end come from templates rather than the legal texts: the draft FRIA template from the AI Office, and the DPIA template from the EDPB. The three properties are listed separately under Properties.</p>
+
+    <!-- ==================== DPIA CONCEPTS ==================== -->
+    <section id="DPIAConcepts">
+      <h3>DPIA Concepts</h3>
+      <p>Concepts supporting the determination of whether a DPIA is required under GDPR Article 35, the content of the DPIA, and its review over time.</p>
+      <p>The systematic description of the envisaged processing operations required by GDPR Article 35(7)(a) is not represented by a
+        new concept. Instead, the processing activities involved are listed and associated with the DPIA using
+        <a href="https://w3id.org/dpv#hasContext"><code>dpv:hasContext</code></a>.</p>
+        <section id="eu-gdpr-DPIAProcess">
+        <h4>DPIA Process</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-gdpr-DPIAProcess</code></td></tr>
+            <tr><td>Term</td><td>eu-gdpr-DPIAProcess</td></tr>
+            <tr><td>Label</td><td>DPIA Process</td></tr>
+            <tr><td>Definition</td><td>The process of conducting a DPIA that has two outcomes, either a DPIA is required and is conducted, or a DPIA is not required and is therefore not conducted.</td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://w3id.org/dpv#Process"><code>dpv:Process</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV GDPR extension (<code>eu-gdpr</code>)</td></tr>
+            <tr><td>Source</td><td><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679">GDPR Art. 35</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="eu-gdpr-DPIARequiredProcess">
+        <h4>DPIA Required Process</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-gdpr-DPIARequiredProcess</code></td></tr>
+            <tr><td>Term</td><td>eu-gdpr-DPIARequiredProcess</td></tr>
+            <tr><td>Label</td><td>DPIA Required Process</td></tr>
+            <tr><td>Definition</td><td>A personal data processing activity that requires a DPIA according to GDPR Article 35.</td></tr>
+            <tr><td>Scope Note</td><td>The requirements for whether a DPIA is required for a specific process can be found in GDPR Art 35 and also in specific lists published by Member State Data Protection Authorities.</td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://tyttikatariina.github.io/IMPACTO/#eu-gdpr-DPIAProcess"><code>impacto:eu-gdpr-DPIAProcess</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV GDPR extension (<code>eu-gdpr</code>)</td></tr>
+            <tr><td>Source</td><td><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679">GDPR Art. 35</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="eu-gdpr-DPIANotRequiredProcess">
+        <h4>DPIA Not Required Process</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-gdpr-DPIANotRequiredProcess</code></td></tr>
+            <tr><td>Term</td><td>eu-gdpr-DPIANotRequiredProcess</td></tr>
+            <tr><td>Label</td><td>DPIA Not Required Process</td></tr>
+            <tr><td>Definition</td><td>A personal data processing activity that does not require a DPIA according to the whitelists of processing activities published by Member State Data Protection Authorities.</td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://tyttikatariina.github.io/IMPACTO/#eu-gdpr-DPIAProcess"><code>impacto:eu-gdpr-DPIAProcess</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV GDPR extension (<code>eu-gdpr</code>)</td></tr>
+            <tr><td>Source</td><td><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679">GDPR Art. 35(5); Member State DPA Not-Required Lists (AT, CZ, FR, HR, IT, LV, NL, ES)</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="eu-gdpr-DPIAExemption">
+        <h4>DPIA Exemption</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-gdpr-DPIAExemption</code></td></tr>
+            <tr><td>Term</td><td>eu-gdpr-DPIAExemption</td></tr>
+            <tr><td>Label</td><td>DPIA Exemption</td></tr>
+            <tr><td>Definition</td><td>The one condition under which specific processing is exempt from the obligation to carry out a DPIA as per GDPR Art. 35(10). </td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://w3id.org/dpv/dpv#DPIA"><code>dpv:DPIA</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV GDPR extension (<code>eu-gdpr</code>)</td></tr>
+            <tr><td>Source</td><td><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679">GDPR Art. 35(10)</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="eu-gdpr-DPIAExempt">
+        <h4>DPIA Exempt</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-gdpr-DPIAExempt</code></td></tr>
+            <tr><td>Term</td><td>eu-gdpr-DPIAExempt</td></tr>
+            <tr><td>Label</td><td>DPIA Exempt</td></tr>
+            <tr><td>Definition</td><td>A DPIA necessity status indicating that a DPIA is not required because an exemption applies under GDPR Article 35.</td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://w3id.org/dpv/legal/eu/gdpr#DPIANecessityStatus"><code>eu-gdpr:DPIANecessityStatus</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV GDPR extension (<code>eu-gdpr</code>)</td></tr>
+            <tr><td>Source</td><td><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679">GDPR Art. 35(1), 35(5)</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="eu-gdpr-DPIANotExempt">
+        <h4>DPIA Not Exempt</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-gdpr-DPIANotExempt</code></td></tr>
+            <tr><td>Term</td><td>eu-gdpr-DPIANotExempt</td></tr>
+            <tr><td>Label</td><td>DPIA Not Exempt</td></tr>
+            <tr><td>Definition</td><td>A DPIA necessity status indicating that no exemption from the DPIA obligation applies under GDPR Article 35.</td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://w3id.org/dpv/legal/eu/gdpr#DPIANecessityStatus"><code>eu-gdpr:DPIANecessityStatus</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV GDPR extension (<code>eu-gdpr</code>)</td></tr>
+            <tr><td>Source</td><td><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679">GDPR Art. 35(1), 35(5)</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="eu-gdpr-DPIAReviewStatus">
+        <h4>DPIA Review Status</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-gdpr-DPIAReviewStatus</code></td></tr>
+            <tr><td>Term</td><td>eu-gdpr-DPIAReviewStatus</td></tr>
+            <tr><td>Label</td><td>DPIA Review Status</td></tr>
+            <tr><td>Definition</td><td>Status reflecting whether a review has been carried out by the controller, where necessary, to assess whether processing is performed in accordance with the DPIA, at least when there is a change in the risk represented by the processing operations. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://w3c-cg.github.io/dpv/2.3/dpv/modules/context#AuditStatus"><code>dpv:AuditStatus</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV GDPR extension (<code>eu-gdpr</code>)</td></tr>
+            <tr><td>Source</td><td><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679">GDPR Art. 35(11)</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+         <section id="eu-gdpr-DPIAReviewPending">
+        <h4>DPIA Review Pending</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-gdpr-DPIAReviewPending</code></td></tr>
+            <tr><td>Term</td><td>eu-gdpr-DPIAReviewPending</td></tr>
+            <tr><td>Label</td><td>DPIA Review Pending</td></tr>
+            <tr><td>Definition</td><td>Status reflecting a review is still pending and waiting to be carried out by the controller, where necessary, to assess whether processing is performed in accordance with the DPIA, at least when there is a change in the risk represented by the processing operations. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://tyttikatariina.github.io/IMPACTO/#eu-gdpr-DPIAReviewStatus"><code>impacto:eu-gdpr-DPIAReviewStatus</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU GDPR  (<code>eu-gdpr</code>)</td></tr>
+            <tr><td>Source</td><td><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679">GDPR Art. 35(11)</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+         <section id="eu-gdpr-DPIAReviewComplete">
+        <h4>DPIA Review Complete</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-gdpr-DPIAReviewComplete</code></td></tr>
+            <tr><td>Term</td><td>eu-gdpr-DPIAReviewComplete</td></tr>
+            <tr><td>Label</td><td>DPIA Review Complete</td></tr>
+            <tr><td>Definition</td><td>Status reflecting a review has been carried out by the controller, where necessary, to assess whether processing is performed in accordance with the DPIA, at least when there is a change in the risk represented by the processing operations. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://tyttikatariina.github.io/IMPACTO/#eu-gdpr-DPIAReviewStatus"><code>impacto:eu-gdpr-DPIAReviewStatus</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU GDPR (<code>eu-gdpr</code>)</td></tr>
+            <tr><td>Source</td><td><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679">GDPR Art. 35(11)</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="eu-gdpr-RiskChangeCategory">
+        <h4>Risk Change Category</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-gdpr-RiskChangeCategory</code></td></tr>
+            <tr><td>Term</td><td>eu-gdpr-RiskChangeCategory</td></tr>
+            <tr><td>Label</td><td>Risk Change Category</td></tr>
+            <tr><td>Definition</td><td>A categorisation of the change of risk associated with processing operations, requiring a DPIA review. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://w3id.org/dpv#Context"><code>dpv:Context</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV GDPR extension (<code>eu-gdpr</code>)</td></tr>
+            <tr><td>Source</td><td><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679">GDPR Art. 35(11)</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="eu-gdpr-PredeterminedRiskChange">
+        <h4>Predetermined Risk Change</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-gdpr-PredeterminedRiskChange</code></td></tr>
+            <tr><td>Term</td><td>eu-gdpr-PredeterminedRiskChange</td></tr>
+            <tr><td>Label</td><td>Predetermined Risk Change</td></tr>
+            <tr><td>Definition</td><td>A change in risk that was anticipated and accounted for in the original DPIA and for which a review was in place/ scheduled for. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://tyttikatariina.github.io/IMPACTO/#eu-gdpr-RiskChangeCategory"><code>impacto:eu-gdpr-RiskChangeCategory</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV GDPR extension (<code>eu-gdpr</code>)</td></tr>
+            <tr><td>Source</td><td><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679">GDPR Art. 35(11)</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="eu-gdpr-NonpredeterminedRiskChange">
+        <h4>Non-Predetermined Risk Change</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-gdpr-NonpredeterminedRiskChange</code></td></tr>
+            <tr><td>Term</td><td>eu-gdpr-NonpredeterminedRiskChange</td></tr>
+            <tr><td>Label</td><td>Non-predetermined Risk Change</td></tr>
+            <tr><td>Definition</td><td>A change in risk that was not anticipated or accounted for and requires an immediate review of the original DPIA. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://tyttikatariina.github.io/IMPACTO/#eu-gdpr-RiskChangeCategory"><code>impacto:eu-gdpr-RiskChangeCategory</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV GDPR extension (<code>eu-gdpr</code>)</td></tr>
+            <tr><td>Source</td><td><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679">GDPR Art. 35(11)</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+    </section>
+
+    <!-- ==================== PURPOSE AND AFFECTED ENTITY CONCEPTS ==================== -->
+    <section id="ProcessingContextPurposeConcepts">
+      <h3>Purpose and Affected Entity Concepts</h3>
+      <p>General concepts proposed for DPV core, describing purposes and affected entities relevant to impact assessments.</p>
+      <section id="dpv-DataSubjectGoodsOffer">
+        <h4>Data Subject Goods Offer</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#dpv-DataSubjectGoodsOffer</code></td></tr>
+            <tr><td>Term</td><td>dpv-DataSubjectGoodsOffer</td></tr>
+            <tr><td>Label</td><td>Data Subject Goods Offer</td></tr>
+            <tr><td>Definition</td><td>Processing related to the offering of goods to data subjects, irrespective of whether a payment is required. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://w3id.org/dpv#Purpose"><code>dpv:Purpose</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV core (<code>dpv</code>)</td></tr>
+            <tr><td>Source</td><td><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679">GDPR Art. 3(2)(a)</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="dpv-DataSubjectServicesOffer">
+        <h4>Data Subject Services Offer</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#dpv-DataSubjectServicesOffer</code></td></tr>
+            <tr><td>Term</td><td>dpv-DataSubjectServicesOffer</td></tr>
+            <tr><td>Label</td><td>Data Subject Services Offer</td></tr>
+            <tr><td>Definition</td><td>Processing related to the offering of services to data subjects, irrespective of whether a payment is required. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://w3id.org/dpv#Purpose"><code>dpv:Purpose</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV core (<code>dpv</code>)</td></tr>
+            <tr><td>Source</td><td><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679">GDPR Art. 3(2)(a)</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="dpv-DataSubjectBehaviourMonitoring">
+        <h4>Data Subject Behaviour Monitoring</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#dpv-DataSubjectBehaviourMonitoring</code></td></tr>
+            <tr><td>Term</td><td>dpv-DataSubjectBehaviourMonitoring</td></tr>
+            <tr><td>Label</td><td>Data Subject Behaviour Monitoring</td></tr>
+            <tr><td>Definition</td><td>Processing related to the monitoring of the behaviour of data subjects, as far as that behaviour takes place within the Union. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://w3id.org/dpv#Purpose"><code>dpv:Purpose</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV core (<code>dpv</code>)</td></tr>
+            <tr><td>Source</td><td><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679">GDPR Art. 3(2)(b)</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="dpv-CommercialBenefit">
+        <h4>Commercial Benefit</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#dpv-CommercialBenefit</code></td></tr>
+            <tr><td>Term</td><td>dpv-CommercialBenefit</td></tr>
+            <tr><td>Label</td><td>Commercial Benefit</td></tr>
+            <tr><td>Definition</td><td>Purposes associated with obtaining or preserving a commercial benefit for an organisation. </td></tr>
+            <tr><td>Scope Note</td><td>Proposed as the parent of dpv:ProtectionOfCommercialInterest.</td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://w3id.org/dpv#Purpose"><code>dpv:Purpose</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV core (<code>dpv</code>)</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="dpv-ProtectionOfCommercialInterest">
+        <h4>Protection Of Commercial Interest</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#dpv-ProtectionOfCommercialInterest</code></td></tr>
+            <tr><td>Term</td><td>dpv-ProtectionOfCommercialInterest</td></tr>
+            <tr><td>Label</td><td>Protection Of Commercial Interest</td></tr>
+            <tr><td>Definition</td><td>Processing carried out to protect the commercial interests of an organisation, such as trade secrets or business confidentiality. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="#dpv-CommercialBenefit"><code>impacto:dpv-CommercialBenefit</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV core (<code>dpv</code>)</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="dpv-ProtectionOfPublicInterest">
+        <h4>Protection Of Public Interest</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#dpv-ProtectionOfPublicInterest</code></td></tr>
+            <tr><td>Term</td><td>dpv-ProtectionOfPublicInterest</td></tr>
+            <tr><td>Label</td><td>Protection Of Public Interest</td></tr>
+            <tr><td>Definition</td><td>Processing carried out to protect an interest of the public at large. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://w3id.org/dpv#PublicBenefit"><code>dpv:PublicBenefit</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV core (<code>dpv</code>)</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="dpv-ProtectionOfOperationalSecurity">
+        <h4>Protection Of Operational Security</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#dpv-ProtectionOfOperationalSecurity</code></td></tr>
+            <tr><td>Term</td><td>dpv-ProtectionOfOperationalSecurity</td></tr>
+            <tr><td>Label</td><td>Protection Of Operational Security</td></tr>
+            <tr><td>Definition</td><td>Processing carried out to protect the security of an organisation&#x27;s operations, systems or premises. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://w3id.org/dpv#Purpose"><code>dpv:Purpose</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV core (<code>dpv</code>)</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="dpv-AffectedEntity">
+        <h4>Affected Entity</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#dpv-AffectedEntity</code></td></tr>
+            <tr><td>Term</td><td>dpv-AffectedEntity</td></tr>
+            <tr><td>Label</td><td>Affected Entity</td></tr>
+            <tr><td>Definition</td><td>An entity, such as a natural person, group or organisation, that is affected by the impacts of processing or of the use of a technology. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://w3id.org/dpv#Entity"><code>dpv:Entity</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV core (<code>dpv</code>)</td></tr>
+          </tbody>
+        </table>
+      </section>
+    </section>
+    <!-- ==================== FRIA PROCESS CONCEPTS ==================== -->
+    <section id="FRIAProcessConcepts">
+      <h3>FRIA Process Concepts</h3>
+      <p>Concepts proposed for the DPV EU AI Act extension representing the Fundamental Rights Impact Assessment (FRIA) under AI Act Article 27 and its steps.</p>
+      <section id="eu-aiact-FRIANecessity">
+        <h4>FRIA Necessity</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-aiact-FRIANecessity</code></td></tr>
+            <tr><td>Term</td><td>eu-aiact-FRIANecessity</td></tr>
+            <tr><td>Label</td><td>FRIA Necessity</td></tr>
+            <tr><td>Definition</td><td>Whether a FRIA is required for a given deployment of an AI system, as determined under AI Act Article 27(1). </td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://w3c-cg.github.io/dpv/2.3/legal/eu/aiact/#FRIA"><code>eu-aiact:FRIA</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU AI Act extension (<code>eu-aiact</code>)</td></tr>
+            <tr><td>Source</td><td><a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng">AI Act Art. 27(1)</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="eu-aiact-FRIANecessityAssessment">
+        <h4>FRIA Necessity Assessment</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-aiact-FRIANecessityAssessment</code></td></tr>
+            <tr><td>Term</td><td>eu-aiact-FRIANecessityAssessment</td></tr>
+            <tr><td>Label</td><td>FRIA Necessity Assessment</td></tr>
+            <tr><td>Definition</td><td>A process extending eu-aiact:FRIA that represents the step in which an organisation assesses whether it is necessary to conduct a FRIA, as required under AI Act Article 27(1). Associated with a FRIA using dpv:hasAssessment.</td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://w3c-cg.github.io/dpv/2.3/legal/eu/aiact/#FRIA"><code>eu-aiact:FRIA</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU AI Act extension (<code>eu-aiact</code>)</td></tr>
+            <tr><td>Source</td><td><a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng">AI Act Art. 27(1)</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="eu-aiact-FRIAProcedure">
+        <h4>FRIA Procedure</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-aiact-FRIAProcedure</code></td></tr>
+            <tr><td>Term</td><td>eu-aiact-FRIAProcedure</td></tr>
+            <tr><td>Label</td><td>FRIA Procedure</td></tr>
+            <tr><td>Definition</td><td>A process extending eu-aiact:FRIA that represents the activity of carrying out the FRIA itself, including collection and documentation of all required inputs as per AI Act Article 27(1). Associated with a FRIA using dpv:hasAssessment.</td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://w3c-cg.github.io/dpv/2.3/legal/eu/aiact/#FRIA"><code>eu-aiact:FRIA</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU AI Act extension (<code>eu-aiact</code>)</td></tr>
+            <tr><td>Source</td><td><a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng">AI Act Art. 27(1)</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="eu-aiact-FRIAOutcome">
+        <h4>FRIA Outcome</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-aiact-FRIAOutcome</code></td></tr>
+            <tr><td>Term</td><td>eu-aiact-FRIAOutcome</td></tr>
+            <tr><td>Label</td><td>FRIA Outcome</td></tr>
+            <tr><td>Definition</td><td>A process extending eu-aiact:FRIA that represents the step of determining the result of the FRIA procedure, specifically whether the use of the AI system produces an impact on fundamental rights, as stated in AI Act Article 27(1). Associated with a FRIA using dpv:hasAssessment.</td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://w3c-cg.github.io/dpv/2.3/legal/eu/aiact/#FRIA"><code>eu-aiact:FRIA</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU AI Act extension (<code>eu-aiact</code>)</td></tr>
+            <tr><td>Source</td><td><a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng">AI Act Art. 27(1)</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="eu-aiact-FRIANotification">
+        <h4>FRIA Notification</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-aiact-FRIANotification</code></td></tr>
+            <tr><td>Term</td><td>eu-aiact-FRIANotification</td></tr>
+            <tr><td>Label</td><td>FRIA Notification</td></tr>
+            <tr><td>Definition</td><td>The step of notifying the market surveillance authority of the results of the FRIA, including the submission of the filled-out template. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://w3c-cg.github.io/dpv/2.3/legal/eu/aiact/#FRIA"><code>eu-aiact:FRIA</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU AI Act extension (<code>eu-aiact</code>)</td></tr>
+            <tr><td>Source</td><td><a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng">AI Act Art. 27(3)</a></td></tr>
+          </tbody>
+        </table>
+      </section>      
+         <section id="eu-aiact-FRIAUpdateStatus">
+        <h4>FRIA Update Status</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-aiact-FRIAUpdateStatus</code></td></tr>
+            <tr><td>Term</td><td>eu-aiact-FRIAUpdateStatus</td></tr>
+            <tr><td>Label</td><td>FRIA Update Status</td></tr>
+            <tr><td>Definition</td><td>Status reflecting the deployers need to update the information in the FRIA if any elements listed in Art. 27(1) have changed or are no longer up to date. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://w3c-cg.github.io/dpv/2.3/legal/eu/aiact/#FRIA"><code>eu-aiact:FRIA</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU AI Act (<code>eu-aiact</code>)</td></tr>
+            <tr><td>Source</td><td><a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng">AI Act Art. 27(2)</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+         <section id="eu-aiact-FRIAUpdatePending">
+        <h4>FRIA Update Pending</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-aiact-FRIAUpdatePending</code></td></tr>
+            <tr><td>Term</td><td>eu-aiact-FRIAUpdatePending</td></tr>
+            <tr><td>Label</td><td>FRIA Update Pending</td></tr>
+            <tr><td>Definition</td><td>Status reflecting a review is still pending and waiting to be carried out by the deployer if any elements listed in Art. 27(1) have changed or are no longer up to date. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://tyttikatariina.github.io/IMPACTO/#eu-aiact-FRIAUpdateStatus"><code>impacto:eu-aiact-FRIAUpdateStatus</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU AI Act (<code>eu-aiact</code>)</td></tr>
+            <tr><td>Source</td><td><a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng">AI Act Art. 27(2)</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+         <section id="eu-aiact-FRIAUpdateComplete">
+        <h4>FRIA Update Complete</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-aiact-FRIAUpdateComplete</code></td></tr>
+            <tr><td>Term</td><td>eu-aiact-FRIAUpdateComplete</td></tr>
+            <tr><td>Label</td><td>FRIA Update Complete</td></tr>
+            <tr><td>Definition</td><td>Status reflecting a review has been carried out by the deployer if any elements listed in Art. 27(1) have changed or are no longer up to date. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://tyttikatariina.github.io/IMPACTO/#eu-aiact-FRIAUpdateStatus"><code>impacto:eu-aiact-FRIAUpdateStatus</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU AI Act (<code>eu-aiact</code>)</td></tr>
+            <tr><td>Source</td><td><a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng">AI Act Art. 27(2)</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="eu-aiact-ImpactAssessmentReuse">
+        <h4>Impact Assessment Reuse</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-aiact-ImpactAssessmentReuse</code></td></tr>
+            <tr><td>Term</td><td>eu-aiact-ImpactAssessmentReuse</td></tr>
+            <tr><td>Label</td><td>Impact Assessment Reuse</td></tr>
+            <tr><td>Definition</td><td>The reuse of an existing and previously conducted impact assessment as input in a FRIA.</td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://w3c-cg.github.io/dpv/2.3/legal/eu/aiact/#FRIA"><code>eu-aiact:FRIA</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU AI Act extension (<code>eu-aiact</code>)</td></tr>
+            <tr><td>Source</td><td><a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng">AI Act Art. 27(2)</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="eu-aiact-ReuseOfExistingFRIA">
+        <h4>Reuse of Existing FRIA</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-aiact-ReuseOfExistingFRIA</code></td></tr>
+            <tr><td>Term</td><td>eu-aiact-ReuseOfExistingFRIA</td></tr>
+            <tr><td>Label</td><td>Reuse of Existing FRIA</td></tr>
+            <tr><td>Definition</td><td>A previously conducted FRIA, or an existing impact assessment carried out by the provider, on which a deployer may rely in similar cases. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://tyttikatariina.github.io/IMPACTO/#eu-aiact-ImpactAssessmentReuse"><code>impacto:eu-aiact-ImpactAssessmentReuse</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU AI Act extension (<code>eu-aiact</code>)</td></tr>
+            <tr><td>Related</td><td><a href="https://w3id.org/dpv#hasReuseCompatibility"><code>dpv:hasReuseCompatibility</code></a></td></tr>
+            <tr><td>Source</td><td><a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng">AI Act Art. 27(2)</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="eu-aiact-ExistingDPIAInput">
+        <h4>Existing DPIA Input</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-aiact-ExistingDPIAInput</code></td></tr>
+            <tr><td>Term</td><td>eu-aiact-ExistingDPIAInput</td></tr>
+            <tr><td>Label</td><td>Existing DPIA Input</td></tr>
+            <tr><td>Definition</td><td>A DPIA conducted under GDPR Article 35 through which some FRIA obligations are already met, and which can be used as input in a FRIA. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://tyttikatariina.github.io/IMPACTO/#eu-aiact-ImpactAssessmentReuse"><code>impacto:eu-aiact-ImpactAssessmentReuse</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU AI Act extension (<code>eu-aiact</code>)</td></tr>
+            <tr><td>Related</td><td><a href="https://w3id.org/dpv#hasReuseCompatibility"><code>dpv:hasReuseCompatibility</code></a></td></tr>
+            <tr><td>Source</td><td><a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng">AI Act Art. 27(4)</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+    </section>
+    <!-- ==================== FRIA NECESSITY CONCEPTS ==================== -->
+    <section id="FRIANecessityConcepts">
+      <h3>FRIA Necessity Concepts</h3>
+      <p>Statuses and determinations used to record whether a FRIA is required, and on what basis.</p>
+      <section id="eu-aiact-FRIANecessityStatus">
+        <h4>FRIA Necessity Status</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-aiact-FRIANecessityStatus</code></td></tr>
+            <tr><td>Term</td><td>eu-aiact-FRIANecessityStatus</td></tr>
+            <tr><td>Label</td><td>FRIA Necessity Status</td></tr>
+            <tr><td>Definition</td><td>A status associated with eu-aiact:FRIANecessityAssessment (via dpv:hasStatus) that represents the specific outcome of the necessity assessment process.</td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://w3id.org/dpv#AuditStatus"><code>dpv:AuditStatus</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU AI Act extension (<code>eu-aiact</code>)</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="eu-aiact-FRIARequired">
+        <h4>FRIA Required</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-aiact-FRIARequired</code></td></tr>
+            <tr><td>Term</td><td>eu-aiact-FRIARequired</td></tr>
+            <tr><td>Label</td><td>FRIA Required</td></tr>
+            <tr><td>Definition</td><td>A FRIA necessity status indicating that the organisation is required to conduct a FRIA.</td></tr>
+            <tr><td>SubClassOf</td><td><a href="#eu-aiact-FRIANecessityStatus"><code>impacto:eu-aiact-FRIANecessityStatus</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU AI Act extension (<code>eu-aiact</code>)</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="eu-aiact-FRIANotRequired">
+        <h4>FRIA Not Required</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-aiact-FRIANotRequired</code></td></tr>
+            <tr><td>Term</td><td>eu-aiact-FRIANotRequired</td></tr>
+            <tr><td>Label</td><td>FRIA Not Required</td></tr>
+            <tr><td>Definition</td><td>A FRIA necessity status indicating that the organisation is not required to conduct a FRIA.</td></tr>
+            <tr><td>SubClassOf</td><td><a href="#eu-aiact-FRIANecessityStatus"><code>impacto:eu-aiact-FRIANecessityStatus</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU AI Act extension (<code>eu-aiact</code>)</td></tr>
+          </tbody>
+        </table>
+      </section>
+            <section id="eu-aiact-FRIANecessityDetermination">
+        <h4>FRIA Necessity Determination</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-aiact-FRIANecessityDetermination</code></td></tr>
+            <tr><td>Term</td><td>eu-aiact-FRIANecessityDetermination</td></tr>
+            <tr><td>Label</td><td>FRIA Necessity Determination</td></tr>
+            <tr><td>Definition</td><td>The basis on which the necessity of a FRIA is determined, such as the risk classification of the AI system or the applicability of an exemption. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="#eu-aiact-FRIANecessityStatus"><code>impacto:eu-aiact-FRIANecessityStatus</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU AI Act extension (<code>eu-aiact</code>)</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="eu-aiact-FRIAExemptions">
+        <h4>FRIA Exemptions</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-aiact-FRIAExemptions</code></td></tr>
+            <tr><td>Term</td><td>eu-aiact-FRIAExemptions</td></tr>
+            <tr><td>Label</td><td>FRIA Exemptions</td></tr>
+            <tr><td>Definition</td><td>A determination of whether an exemption from the FRIA obligation applies to the deployment of the AI system. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="#eu-aiact-FRIANecessityDetermination"><code>impacto:eu-aiact-FRIANecessityDetermination</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU AI Act extension (<code>eu-aiact</code>)</td></tr>
+            <tr><td>Source</td><td><a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng">AI Act Art. 27(1)</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="eu-aiact-FRIAExempt">
+        <h4>AI System Exempt</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-aiact-FRIAExempt</code></td></tr>
+            <tr><td>Term</td><td>eu-aiact-FRIAExempt</td></tr>
+            <tr><td>Label</td><td>FRIA Exempt</td></tr>
+            <tr><td>Definition</td><td>A FRIA determination that the deployment of the AI system is exempt from the FRIA obligation.</td></tr>
+            <tr><td>SubClassOf</td><td><a href="#eu-aiact-FRIAExemptions"><code>impacto:eu-aiact-FRIAExemptions</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU AI Act extension (<code>eu-aiact</code>)</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="eu-aiact-FRIANotExempt">
+        <h4>AI System Not Exempt</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-aiact-FRIANotExempt</code></td></tr>
+            <tr><td>Term</td><td>eu-aiact-FRIANotExempt</td></tr>
+            <tr><td>Label</td><td>FRIA Not Exempt</td></tr>
+            <tr><td>Definition</td><td>A FRIA determination that no exemption from the FRIA obligation applies to the deployment of the AI system.</td></tr>
+            <tr><td>SubClassOf</td><td><a href="#eu-aiact-FRIAExemptions"><code>impacto:eu-aiact-FRIAExemptions</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU AI Act extension (<code>eu-aiact</code>)</td></tr>
+          </tbody>
+        </table>
+      </section>
+    </section>
+    <!-- ==================== FRIA OUTCOME, CONSULTATION AND RISK CONCEPTS ==================== -->
+    <section id="FRIAOutcomeConcepts">
+      <h3>FRIA Outcome, Consultation and Risk Concepts</h3>
+      <p>Statuses recording the result of the FRIA procedure, the consultations it may trigger, and the level of risk it indicates.</p>
+      <section id="eu-aiact-FRIAOutcomeStatus">
+        <h4>FRIA Outcome Status</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-aiact-FRIAOutcomeStatus</code></td></tr>
+            <tr><td>Term</td><td>eu-aiact-FRIAOutcomeStatus</td></tr>
+            <tr><td>Label</td><td>FRIA Outcome Status</td></tr>
+            <tr><td>Definition</td><td>A status associated with eu-aiact:FRIAOutcome (via dpv:hasStatus) that represents the specific result determined at the conclusion of the FRIA procedure.</td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://w3id.org/dpv#AuditStatus"><code>dpv:AuditStatus</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU AI Act extension (<code>eu-aiact</code>)</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="eu-aiact-FRIAPermitsDeployment">
+        <h4>FRIA Permits Deployment</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-aiact-FRIAPermitsDeployment</code></td></tr>
+            <tr><td>Term</td><td>eu-aiact-FRIAPermitsDeployment</td></tr>
+            <tr><td>Label</td><td>FRIA Permits Deployment</td></tr>
+            <tr><td>Definition</td><td>A FRIA outcome status indicating that the deployment of the AI system may proceed. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="#eu-aiact-FRIAOutcomeStatus"><code>impacto:eu-aiact-FRIAOutcomeStatus</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU AI Act extension (<code>eu-aiact</code>)</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="eu-aiact-FRIAProhibitsDeployment">
+        <h4>FRIA Prohibits Deployment</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-aiact-FRIAProhibitsDeployment</code></td></tr>
+            <tr><td>Term</td><td>eu-aiact-FRIAProhibitsDeployment</td></tr>
+            <tr><td>Label</td><td>FRIA Prohibits Deployment</td></tr>
+            <tr><td>Definition</td><td>A FRIA outcome status indicating that the AI system should not be deployed because of the identified impacts on fundamental rights. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="#eu-aiact-FRIAOutcomeStatus"><code>impacto:eu-aiact-FRIAOutcomeStatus</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU AI Act extension (<code>eu-aiact</code>)</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="eu-aiact-FRIARequiresConsultation">
+        <h4>FRIA Requires Consultation</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-aiact-FRIARequiresConsultation</code></td></tr>
+            <tr><td>Term</td><td>eu-aiact-FRIARequiresConsultation</td></tr>
+            <tr><td>Label</td><td>FRIA Requires Consultation</td></tr>
+            <tr><td>Definition</td><td>A FRIA outcome status indicating that consultation is required before a decision on deployment can be taken. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="#eu-aiact-FRIAOutcomeStatus"><code>impacto:eu-aiact-FRIAOutcomeStatus</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU AI Act extension (<code>eu-aiact</code>)</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="eu-aiact-ConsultationWithAffectedEntities">
+        <h4>Consultation with Affected Entities</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-aiact-ConsultationWithAffectedEntities</code></td></tr>
+            <tr><td>Term</td><td>eu-aiact-ConsultationWithAffectedEntities</td></tr>
+            <tr><td>Label</td><td>Consultation with Affected Entities</td></tr>
+            <tr><td>Definition</td><td>Consultation with the natural persons, groups or other entities likely to be affected by the use of the AI system, or with their representatives. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://w3id.org/dpv#Consultation"><code>dpv:Consultation</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU AI Act extension (<code>eu-aiact</code>)</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="eu-aiact-ConsultationWithProvider">
+        <h4>Consultation with Provider</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-aiact-ConsultationWithProvider</code></td></tr>
+            <tr><td>Term</td><td>eu-aiact-ConsultationWithProvider</td></tr>
+            <tr><td>Label</td><td>Consultation with Provider</td></tr>
+            <tr><td>Definition</td><td>Consultation with the provider of the AI system, for example regarding the information provided under Article 13 or existing impact assessments. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://w3id.org/dpv#Consultation"><code>dpv:Consultation</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU AI Act extension (<code>eu-aiact</code>)</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="eu-aiact-ConsultationWithMarketSurveillanceAuthority">
+        <h4>Consultation with Market Surveillance Authority</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-aiact-ConsultationWithMarketSurveillanceAuthority</code></td></tr>
+            <tr><td>Term</td><td>eu-aiact-ConsultationWithMarketSurveillanceAuthority</td></tr>
+            <tr><td>Label</td><td>Consultation with Market Surveillance Authority</td></tr>
+            <tr><td>Definition</td><td>Consultation with the market surveillance authority competent for the AI system. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://w3id.org/dpv#Consultation"><code>dpv:Consultation</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU AI Act extension (<code>eu-aiact</code>)</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="eu-aiact-FRIARiskStatus">
+        <h4>FRIA Risk Status</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-aiact-FRIARiskStatus</code></td></tr>
+            <tr><td>Term</td><td>eu-aiact-FRIARiskStatus</td></tr>
+            <tr><td>Label</td><td>FRIA Risk Status</td></tr>
+            <tr><td>Definition</td><td>A status representing the level of risk to fundamental rights indicated by a FRIA. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://w3id.org/dpv#AuditStatus"><code>dpv:AuditStatus</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU AI Act extension (<code>eu-aiact</code>)</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="eu-aiact-FRIAIndicatesHighRisk">
+        <h4>FRIA Indicates High Risk</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-aiact-FRIAIndicatesHighRisk</code></td></tr>
+            <tr><td>Term</td><td>eu-aiact-FRIAIndicatesHighRisk</td></tr>
+            <tr><td>Label</td><td>FRIA Indicates High Risk</td></tr>
+            <tr><td>Definition</td><td>A FRIA risk status indicating a high risk to fundamental rights. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="#eu-aiact-FRIARiskStatus"><code>impacto:eu-aiact-FRIARiskStatus</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU AI Act extension (<code>eu-aiact</code>)</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="eu-aiact-FRIAIndicatesLowRisk">
+        <h4>FRIA Indicates Low Risk</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-aiact-FRIAIndicatesLowRisk</code></td></tr>
+            <tr><td>Term</td><td>eu-aiact-FRIAIndicatesLowRisk</td></tr>
+            <tr><td>Label</td><td>FRIA Indicates Low Risk</td></tr>
+            <tr><td>Definition</td><td>A FRIA risk status indicating a low risk to fundamental rights. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="#eu-aiact-FRIARiskStatus"><code>impacto:eu-aiact-FRIARiskStatus</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU AI Act extension (<code>eu-aiact</code>)</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="eu-aiact-FRIAIndicatesNoRisk">
+        <h4>FRIA Indicates No Risk</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-aiact-FRIAIndicatesNoRisk</code></td></tr>
+            <tr><td>Term</td><td>eu-aiact-FRIAIndicatesNoRisk</td></tr>
+            <tr><td>Label</td><td>FRIA Indicates No Risk</td></tr>
+            <tr><td>Definition</td><td>A FRIA risk status indicating no identified risk to fundamental rights. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="#eu-aiact-FRIARiskStatus"><code>impacto:eu-aiact-FRIARiskStatus</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU AI Act extension (<code>eu-aiact</code>)</td></tr>
+          </tbody>
+        </table>
+      </section>
+    </section>
+    <!-- ==================== FRIA NOTIFICATION CONCEPTS ==================== -->
+    <section id="FRIANotificationConcepts">
+      <h3>FRIA Notification Concepts</h3>
+      <p>Concepts representing the obligation to notify the market surveillance authority of FRIA results, its fulfilment and its exemptions.</p>
+      <section id="eu-aiact-FRIANotificationStatus">
+        <h4>FRIA Notification Status</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-aiact-FRIANotificationStatus</code></td></tr>
+            <tr><td>Term</td><td>eu-aiact-FRIANotificationStatus</td></tr>
+            <tr><td>Label</td><td>FRIA Notification Status</td></tr>
+            <tr><td>Definition</td><td>A status associated with eu-aiact:FRIANotification (via dpv:hasStatus) that represents the state of the notification obligation and its fulfilment.</td></tr>
+            <tr><td>SubClassOf</td><td><a href="#eu-aiact-FRIANotification"><code>impacto:eu-aiact-FRIANotification</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU AI Act extension (<code>eu-aiact</code>)</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="eu-aiact-FRIANotificationSent">
+        <h4>FRIA Notification Sent</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-aiact-FRIANotificationSent</code></td></tr>
+            <tr><td>Term</td><td>eu-aiact-FRIANotificationSent</td></tr>
+            <tr><td>Label</td><td>FRIA Notification Sent</td></tr>
+            <tr><td>Definition</td><td>A FRIA notification status indicating that the FRIA notification has been sent to the relevant market surveillance authority.</td></tr>
+            <tr><td>SubClassOf</td><td><a href="#eu-aiact-FRIANotificationStatus"><code>impacto:eu-aiact-FRIANotificationStatus</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU AI Act extension (<code>eu-aiact</code>)</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="eu-aiact-FRIANotificationPending">
+        <h4>FRIA Notification Pending</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-aiact-FRIANotificationPending</code></td></tr>
+            <tr><td>Term</td><td>eu-aiact-FRIANotificationPending</td></tr>
+            <tr><td>Label</td><td>FRIA Notification Pending</td></tr>
+            <tr><td>Definition</td><td>A FRIA notification status indicating that a notification has been identified as needed but has not been sent.</td></tr>
+            <tr><td>SubClassOf</td><td><a href="#eu-aiact-FRIANotificationStatus"><code>impacto:eu-aiact-FRIANotificationStatus</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU AI Act extension (<code>eu-aiact</code>)</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="eu-aiact-FRIAMarketSurveillanceAuthorityNotified">
+        <h4>FRIA Market Surveillance Authority Notified</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-aiact-FRIAMarketSurveillanceAuthorityNotified</code></td></tr>
+            <tr><td>Term</td><td>eu-aiact-FRIAMarketSurveillanceAuthorityNotified</td></tr>
+            <tr><td>Label</td><td>FRIA Market Surveillance Authority Notified</td></tr>
+            <tr><td>Definition</td><td>Indication that the market surveillance authority has been notified of the results of the FRIA. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="#eu-aiact-FRIANotification"><code>impacto:eu-aiact-FRIANotification</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU AI Act extension (<code>eu-aiact</code>)</td></tr>
+            <tr><td>Source</td><td><a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng">AI Act Art. 27(3)</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="eu-aiact-FRIAObligationtoNotify">
+        <h4>FRIA Obligation to Notify</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-aiact-FRIAObligationtoNotify</code></td></tr>
+            <tr><td>Term</td><td>eu-aiact-FRIAObligationtoNotify</td></tr>
+            <tr><td>Label</td><td>FRIA Obligation to Notify</td></tr>
+            <tr><td>Definition</td><td>The obligation of the deployer to notify the market surveillance authority of the results of the FRIA once it has been performed. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="#eu-aiact-FRIANotification"><code>impacto:eu-aiact-FRIANotification</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU AI Act extension (<code>eu-aiact</code>)</td></tr>
+            <tr><td>Source</td><td><a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng">AI Act Art. 27(3)</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="eu-aiact-A46-Notification-Exemptions">
+        <h4>Art 46 Notification Exemptions</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-aiact-A46-Notification-Exemptions</code></td></tr>
+            <tr><td>Term</td><td>eu-aiact-A46-Notification-Exemptions</td></tr>
+            <tr><td>Label</td><td>Art 46 Notification Exemptions</td></tr>
+            <tr><td>Definition</td><td>The exemption from the obligation to notify the market surveillance authority that applies in the cases referred to in AI Act Article 46(1). </td></tr>
+            <tr><td>SubClassOf</td><td><a href="#eu-aiact-FRIANotification"><code>impacto:eu-aiact-FRIANotification</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU AI Act extension (<code>eu-aiact</code>)</td></tr>
+            <tr><td>Source</td><td><a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng">AI Act Art. 27(3), Art. 46(1)</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+    </section>
+    <!-- ==================== DEPLOYER AND DEPLOYMENT CONTEXT CONCEPTS ==================== -->
+    <section id="DeploymentContextConcepts">
+      <h3>Deployer and Deployment Context Concepts</h3>
+      <p>Concepts describing who must perform a FRIA and the information the FRIA must contain under AI Act Article 27(1)(a)–(f).</p>
+      <section id="eu-aiact-PublicLawGovernedDeployer">
+        <h4>Public Law Governed Deployer</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-aiact-PublicLawGovernedDeployer</code></td></tr>
+            <tr><td>Term</td><td>eu-aiact-PublicLawGovernedDeployer</td></tr>
+            <tr><td>Label</td><td>Public Law Governed Deployer</td></tr>
+            <tr><td>Definition</td><td>A deployer that is a body governed by public law. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://w3id.org/dpv/legal/eu/aiact#AIDeployer"><code>eu-aiact:AIDeployer</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU AI Act extension (<code>eu-aiact</code>)</td></tr>
+            <tr><td>Source</td><td><a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng">AI Act Art. 27(1)</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="eu-aiact-PublicServiceProvidingPrivateEntityDeployer">
+        <h4>Public Service Providing Private Entity Deployer</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-aiact-PublicServiceProvidingPrivateEntityDeployer</code></td></tr>
+            <tr><td>Term</td><td>eu-aiact-PublicServiceProvidingPrivateEntityDeployer</td></tr>
+            <tr><td>Label</td><td>Public Service Providing Private Entity Deployer</td></tr>
+            <tr><td>Definition</td><td>A deployer that is a private entity providing public services. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://w3id.org/dpv/legal/eu/aiact#AIDeployer"><code>eu-aiact:AIDeployer</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU AI Act extension (<code>eu-aiact</code>)</td></tr>
+            <tr><td>Source</td><td><a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng">AI Act Art. 27(1)</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="eu-aiact-ProcessDescription">
+        <h4>Process Description</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-aiact-ProcessDescription</code></td></tr>
+            <tr><td>Term</td><td>eu-aiact-ProcessDescription</td></tr>
+            <tr><td>Label</td><td>Process Description</td></tr>
+            <tr><td>Definition</td><td>A description of the deployer&#x27;s processes in which the high-risk AI system will be used in line with its intended purpose. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://w3id.org/dpv#Context"><code>dpv:Context</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU AI Act extension (<code>eu-aiact</code>)</td></tr>
+            <tr><td>Source</td><td><a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng">AI Act Art. 27(1)(a)</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="ai-AISubject">
+        <h4>AI Subject</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#ai-AISubject</code></td></tr>
+            <tr><td>Term</td><td>ai-AISubject</td></tr>
+            <tr><td>Label</td><td>AI Subject</td></tr>
+            <tr><td>Definition</td><td>A natural person or group of persons that is subject to, or affected by, the use of an AI system. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://w3id.org/dpv/ai#AI"><code>ai:AI</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV AI extension (<code>ai</code>)</td></tr>
+            <tr><td>Source</td><td><a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng">AI Act Art. 27(1)(c)</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="ai-NaturalPersonCategorySubjects">
+        <h4>Natural Person Category Subjects</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#ai-NaturalPersonCategorySubjects</code></td></tr>
+            <tr><td>Term</td><td>ai-NaturalPersonCategorySubjects</td></tr>
+            <tr><td>Label</td><td>Natural Person Category Subjects</td></tr>
+            <tr><td>Definition</td><td>The categories of natural persons and groups likely to be affected by the use of an AI system in a specific context. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://w3id.org/dpv/ai#AI"><code>ai:AI</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV AI extension (<code>ai</code>)</td></tr>
+            <tr><td>Source</td><td><a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng">AI Act Art. 27(1)(c)</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="eu-aiact-InternalGovernanceMeasures">
+        <h4>Internal Governance Measures</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-aiact-InternalGovernanceMeasures</code></td></tr>
+            <tr><td>Term</td><td>eu-aiact-InternalGovernanceMeasures</td></tr>
+            <tr><td>Label</td><td>Internal Governance Measures</td></tr>
+            <tr><td>Definition</td><td>Arrangements for internal governance to be taken by the deployer in the case of the materialisation of risks to fundamental rights. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://w3id.org/dpv#AIGovernance"><code>dpv:AIGovernance</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU AI Act extension (<code>eu-aiact</code>)</td></tr>
+            <tr><td>Source</td><td><a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng">AI Act Art. 27(1)(f)</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="eu-aiact-ComplaintMechanism">
+        <h4>Complaint Mechanism</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-aiact-ComplaintMechanism</code></td></tr>
+            <tr><td>Term</td><td>eu-aiact-ComplaintMechanism</td></tr>
+            <tr><td>Label</td><td>Complaint Mechanism</td></tr>
+            <tr><td>Definition</td><td>A complaint mechanism to be used by the deployer in the case of the materialisation of risks to fundamental rights. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://w3id.org/dpv#AIGovernance"><code>dpv:AIGovernance</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU AI Act extension (<code>eu-aiact</code>)</td></tr>
+            <tr><td>Source</td><td><a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng">AI Act Art. 27(1)(f)</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+    </section>
+    <!-- ==================== FUNDAMENTAL RIGHTS CONCEPTS ==================== -->
+    <section id="FundamentalRightsConcepts">
+      <h3>Fundamental Rights Concepts</h3>
+      <p>Concepts proposed for the DPV EU Rights extension describing the fundamental rights engaged or affected by the use of an AI system.</p>
+      <section id="eu-rights-FundamentalRightsEngagement">
+        <h4>Fundamental Rights Engagement</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-rights-FundamentalRightsEngagement</code></td></tr>
+            <tr><td>Term</td><td>eu-rights-FundamentalRightsEngagement</td></tr>
+            <tr><td>Label</td><td>Fundamental Rights Engagement</td></tr>
+            <tr><td>Definition</td><td>The rights that the specific use of an AI system engages with. E.g. in terms of impact, promotion, interference or limiting of fundamental rights. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://w3id.org/dpv/rights/eu#EUFundamentalRightsImpact"><code>eu-rights:EUFundamentalRightsImpact</code></a></td></tr>
+            <tr><td>Proposed for</td><td><code>eu-rights</code></td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="eu-rights-AffectedRight">
+        <h4>Affected Right</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-rights-AffectedRight</code></td></tr>
+            <tr><td>Term</td><td>eu-rights-AffectedRight</td></tr>
+            <tr><td>Label</td><td>Affected Right</td></tr>
+            <tr><td>Definition</td><td>A specific identified fundamental right that is affected by the use of an AI system. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://w3id.org/dpv/rights/eu#EUFundamentalRightsImpact"><code>eu-rights:EUFundamentalRightsImpact</code></a></td></tr>
+            <tr><td>Proposed for</td><td><code>eu-rights</code></td></tr>
+          </tbody>
+        </table>
+      </section>
+    </section>
+    <!-- ==================== FRIA TEMPLATES, TOOLS AND BODIES ==================== -->
+    <section id="FRIATemplateConcepts">
+      <h3>FRIA Templates and Tools</h3>
+      <p>Concepts representing the template, questionnaire and automated tool provided under AI Act Article 27(5), and the body responsible for them.</p>
+      <section id="eu-aiact-FRIATemplate">
+        <h4>FRIA Template</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-aiact-FRIATemplate</code></td></tr>
+            <tr><td>Term</td><td>eu-aiact-FRIATemplate</td></tr>
+            <tr><td>Label</td><td>FRIA Template</td></tr>
+            <tr><td>Definition</td><td>The template for a questionnaire developed by the AI Office to facilitate deployers in complying with their FRIA obligations. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://w3c-cg.github.io/dpv/legal/eu/aiact/#FRIA"><code>eu-aiact:FRIA</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU AI Act extension (<code>eu-aiact</code>)</td></tr>
+            <tr><td>Source</td><td><a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng">AI Act Art. 27(5)</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="eu-aiact-RightsQuestionnaire">
+        <h4>Rights Questionnaire</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-aiact-RightsQuestionnaire</code></td></tr>
+            <tr><td>Term</td><td>eu-aiact-RightsQuestionnaire</td></tr>
+            <tr><td>Label</td><td>Rights Questionnaire</td></tr>
+            <tr><td>Definition</td><td>A questionnaire through which a deployer documents its assessment of impacts on fundamental rights, based on the template provided by the AI Office. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://tyttikatariina.github.io/IMPACTO/#eu-aiact-FRIATemplate"><code>impacto:eu-aiact-FRIATemplate</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU AI Act extension (<code>eu-aiact</code>)</td></tr>
+            <tr><td>Source</td><td><a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng">AI Act Art. 27(5)</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="eu-aiact-AutomatedTool">
+        <h4>Automated Tool</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-aiact-AutomatedTool</code></td></tr>
+            <tr><td>Term</td><td>eu-aiact-AutomatedTool</td></tr>
+            <tr><td>Label</td><td>Automated Tool</td></tr>
+            <tr><td>Definition</td><td>An automated tool through which the FRIA questionnaire template may be provided and completed. </td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://tyttikatariina.github.io/IMPACTO/#eu-aiact-FRIATemplate"><code>impacto:eu-aiact-FRIATemplate</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV EU AI Act extension (<code>eu-aiact</code>)</td></tr>
+            <tr><td>Source</td><td><a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng">AI Act Art. 27(5)</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+    </section>
+    <!-- ==================== PROPERTIES ==================== -->
+    <section id="Properties">
+      <h3>Properties</h3>
+      <p>Relations proposed alongside the concepts above.</p>
+      <section id="eu-gdpr-hasRiskChangeCategory">
+        <h4>has risk change category</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-gdpr-hasRiskChangeCategory</code></td></tr>
+            <tr><td>Term</td><td>eu-gdpr-hasRiskChangeCategory</td></tr>
+            <tr><td>Label</td><td>has risk change category</td></tr>
+            <tr><td>Definition</td><td>Indicates the category of change in risk associated with processing or with a DPIA. </td></tr>
+            <tr><td>Type</td><td><code>rdf:Property</code></td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://w3id.org/dpv#hasContext"><code>dpv:hasContext</code></a></td></tr>
+            <tr><td>Range</td><td><a href="#eu-gdpr-RiskChangeCategory"><code>impacto:eu-gdpr-RiskChangeCategory</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV GDPR extension (<code>eu-gdpr</code>)</td></tr>
+            <tr><td>Source</td><td><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679">GDPR Art. 35(11)</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="eu-gdpr-hasChangeDescription">
+        <h4>has change description</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#eu-gdpr-hasChangeDescription</code></td></tr>
+            <tr><td>Term</td><td>eu-gdpr-hasChangeDescription</td></tr>
+            <tr><td>Label</td><td>has change description</td></tr>
+            <tr><td>Definition</td><td>Provides a description of a change in the processing or its risk that is relevant to a DPIA review. </td></tr>
+            <tr><td>Type</td><td><code>rdf:Property</code></td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://w3id.org/dpv#hasContext"><code>dpv:hasContext</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV GDPR extension (<code>eu-gdpr</code>)</td></tr>
+            <tr><td>Source</td><td><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679">GDPR Art. 35(11)</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+<section id="tech-usesDocumentation">
+        <h4>uses documentation</h4>
+        <table>
+          <tbody>
+            <tr><td style="width:20%">IRI</td><td><code>https://tyttikatariina.github.io/IMPACTO/#tech-usesDocumentation</code></td></tr>
+            <tr><td>Term</td><td>tech-usesDocumentation</td></tr>
+            <tr><td>Label</td><td>uses documentation</td></tr>
+            <tr><td>Definition</td><td>Indicates documentation used when carrying out an impact assessment, such as a previous DPIA from the provider or the AI Office FRIA template or tool. </td></tr>
+            <tr><td>Type</td><td><code>rdf:Property</code></td></tr>
+            <tr><td>SubClassOf</td><td><a href="https://w3id.org/dpv#hasContext"><code>dpv:hasContext</code></a></td></tr>
+            <tr><td>Range</td><td><a href="https://w3id.org/dpv/tech#Documentation"><code>tech:Documentation</code></a></td></tr>
+            <tr><td>Related</td><td><a href="https://w3id.org/dpv/tech#hasDocumentation"><code>tech:hasDocumentation</code></a></td></tr>
+            <tr><td>Proposed for</td><td>DPV Technology extension (<code>tech</code>)</td></tr>
+            <tr><td>Source</td><td><a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng">AI Act Art. 26(9)</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+
+
+  <!-- ==================== FRIA TEMPLATE-SOURCED CONCEPTS ==================== -->
+<section id="FRIATemplateSourcedConcepts">
+  <h3>FRIA Template-Sourced Concepts</h3>
+<p><b>Source: <a href="https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act">FRIA template (AI Office, draft)</a>.</b> These concepts come from the draft FRIA template, not from the text of AI Act Art. 27 or GDPR. They are proposed for the DPV modules shown. Where a concept reuses an IMPACTO parent, the parent is linked with its <code>impacto:</code> IRI.</p>  <table>
+    <thead>
+      <tr><th>Term</th><th>Label</th><th>Definition</th><th>SubClassOf</th><th>Proposed for</th><th>Source</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><code>dpv-HumanGroup</code></td><td>Human Group</td><td>A collection of natural persons who share a characteristic. Scope note: copied from <code>dpv:HumanSubject</code>, for groups rather than individuals.</td><td><code>dpv:Entity</code></td><td>DPV core (dpv)</td><td>FRIA template: enabling concept for affected groups</td></tr>
+      <tr><td><code>dpv-Woman</code></td><td>Woman</td><td>A natural person who identifies as a woman.</td><td><code>dpv:NaturalPerson</code></td><td>DPV core (dpv)</td><td>FRIA template: Women</td></tr>
+      <tr><td><code>dpv-Women</code></td><td>Women</td><td>A group of women.</td><td><code>impacto:dpv-HumanGroup</code></td><td>DPV core (dpv)</td><td>FRIA template: Women</td></tr>
+      <tr><td><code>dpv-LGBTIQPlusPersons</code></td><td>LGBTIQ+ Persons</td><td>A group of natural persons who identify as lesbian, gay, bisexual, transgender, intersex, queer or another sexual or gender minority.</td><td><code>impacto:dpv-HumanGroup</code></td><td>DPV core (dpv)</td><td>FRIA template: LGBTIQ+ persons</td></tr>
+      <tr><td><code>dpv-GeneralPublic</code></td><td>General Public</td><td>Persons at large who may be affected by the system without being individually identified.</td><td><code>impacto:dpv-HumanGroup</code></td><td>DPV core (dpv)</td><td>FRIA template: The general public</td></tr>
+      <tr><td><code>dpv-PersonWithDisabilities</code></td><td>Person With Disabilities</td><td>A natural person with a disability.</td><td><code>dpv:VulnerableHuman</code></td><td>DPV core (dpv)</td><td>FRIA template: Persons with disabilities</td></tr>
+      <tr><td><code>dpv-PersonsWithDisabilities</code></td><td>Persons With Disabilities</td><td>A group of natural persons with disabilities.</td><td><code>dpv:VulnerableHuman</code></td><td>DPV core (dpv)</td><td>FRIA template: Persons with disabilities</td></tr>
+      <tr><td><code>dpv-PersonsInVulnerableSocialSituation</code></td><td>Persons in Vulnerable Social Situation</td><td>A group of natural persons in a vulnerable social situation, such as social exclusion or isolation.</td><td><code>dpv:VulnerableHuman</code></td><td>DPV core (dpv)</td><td>FRIA template: Persons in a vulnerable social situation</td></tr>
+      <tr><td><code>dpv-PersonsInVulnerableEconomicSituation</code></td><td>Persons in Vulnerable Economic Situation</td><td>A group of natural persons in a vulnerable economic situation, such as poverty or financial precarity.</td><td><code>dpv:VulnerableHuman</code></td><td>DPV core (dpv)</td><td>FRIA template: Persons in a vulnerable economic situation</td></tr>
+      <tr><td><code>dpv-ThirdCountryNationals</code></td><td>Third Country Nationals</td><td>Persons who are not nationals of an EU Member State.</td><td><code>dpv:VulnerableHuman</code></td><td>DPV core (dpv)</td><td>FRIA template: Third country nationals</td></tr>
+      <tr><td><code>dpv-PersonsOfRacialMinorities</code></td><td>Persons of Racial Minorities</td><td>A group of natural persons who belong to a racial minority.</td><td><code>dpv:VulnerableHuman</code></td><td>DPV core (dpv)</td><td>FRIA template: Persons of racial minorities</td></tr>
+      <tr><td><code>dpv-PersonsOfMinorityEthnicBackground</code></td><td>Persons of Minority Ethnic Background</td><td>A group of natural persons of a minority ethnic background.</td><td><code>dpv:VulnerableHuman</code></td><td>DPV core (dpv)</td><td>FRIA template: Persons of minority ethnic background</td></tr>
+      <tr><td><code>dpv-PersonsOfReligiousGroups</code></td><td>Persons Belonging to Religious Groups</td><td>A group of natural persons who belong to a religious group.</td><td><code>dpv:VulnerableHuman</code></td><td>DPV core (dpv)</td><td>FRIA template: Persons belonging to religious groups</td></tr>
+      <tr><td><code>dpv-PersonsOfBeliefGroups</code></td><td>Persons Belonging to Belief Groups</td><td>A group of natural persons who belong to a belief group.</td><td><code>dpv:VulnerableHuman</code></td><td>DPV core (dpv)</td><td>FRIA template: Persons belonging to belief groups</td></tr>
+      <tr><td><code>dpv-Refugee</code></td><td>Refugee</td><td>A natural person who has been recognised as a refugee.</td><td><code>dpv:VulnerableHuman</code></td><td>DPV core (dpv)</td><td>FRIA template: Refugees</td></tr>
+      <tr><td><code>eu-aiact-FirstUse</code></td><td>First Use</td><td>The notification concerns the first use of the high-risk AI system for its intended purpose.</td><td><code>dpv:Context</code></td><td>DPV EU AI Act extension (eu-aiact)</td><td>FRIA template: First notification for the intended purpose</td></tr>
+      <tr><td><code>risk-DataProtectionHarm</code></td><td>Data Protection Harm</td><td>Harm to the protection of personal data.</td><td><code>risk:Harm</code></td><td>DPV risk module</td><td>FRIA template: Risk of harm to the protection of personal data</td></tr>
+      <tr><td><code>risk-FundamentalRightsHarm</code></td><td>Fundamental Rights Harm</td><td>Harm to fundamental rights.</td><td><code>risk:Harm</code></td><td>DPV risk module</td><td>FRIA template: Risk of harm to fundamental rights</td></tr>
+      <tr><td><code>eu-rights-WorkersRights</code></td><td>Workers' Rights</td><td>The workers' rights in Articles 27 to 32 of the Charter of Fundamental Rights.</td><td><code>eu-rights:T4-Solidarity</code></td><td>DPV EU Rights (eu-rights)</td><td>FRIA template: Workers' rights</td></tr>
+      <tr><td><code>eu-rights-AcademicFreedom</code></td><td>Academic Freedom</td><td>Freedom of academic activity, as part of the freedom of the arts and sciences.</td><td><code>eu-rights:A13-FreedomOfArtsSciences</code></td><td>DPV EU Rights (eu-rights)</td><td>FRIA template: Academic freedom</td></tr>
+      <tr><td><code>eu-aiact-MonitoringMechanism</code></td><td>Monitoring Mechanism</td><td>A mechanism for monitoring the system to detect risks to fundamental rights.</td><td><code>dpv:GovernanceProcedures</code></td><td>DPV EU AI Act extension (eu-aiact)</td><td>FRIA template: Monitoring mechanisms for detecting risks</td></tr>
+      <tr><td><code>eu-aiact-ReportingMechanism</code></td><td>Reporting Mechanism</td><td>A mechanism for reporting detected risks to fundamental rights.</td><td><code>dpv:GovernanceProcedures</code></td><td>DPV EU AI Act extension (eu-aiact)</td><td>FRIA template: Reporting mechanisms for detecting risks</td></tr>
+      <tr><td><code>eu-aiact-EvaluationMechanism</code></td><td>Evaluation Mechanism</td><td>A mechanism for evaluating the system to detect risks to fundamental rights.</td><td><code>dpv:GovernanceProcedures</code></td><td>DPV EU AI Act extension (eu-aiact)</td><td>FRIA template: Evaluation mechanisms for detecting risks</td></tr>
+      <tr><td><code>eu-aiact-ResponseMechanism</code></td><td>Response Mechanism</td><td>A mechanism for responding to risks to fundamental rights that have materialised.</td><td><code>dpv:GovernanceProcedures</code></td><td>DPV EU AI Act extension (eu-aiact)</td><td>FRIA template: Response mechanisms for materialised risks</td></tr>
+      <tr><td><code>eu-aiact-RedressMechanism</code></td><td>Redress Mechanism</td><td>A mechanism through which affected persons can obtain redress.</td><td><code>impacto:eu-aiact-ComplaintMechanism</code></td><td>DPV EU AI Act extension (eu-aiact)</td><td>FRIA template: Redress mechanisms</td></tr>
+      <tr><td><code>eu-aiact-ComplaintReceiving</code></td><td>Complaint Receiving</td><td>The step of receiving complaints about risks to fundamental rights.</td><td><code>impacto:eu-aiact-ComplaintMechanism</code></td><td>DPV EU AI Act extension (eu-aiact)</td><td>FRIA template: Receiving of complaints</td></tr>
+      <tr><td><code>eu-aiact-ComplaintProcessing</code></td><td>Complaint Processing</td><td>The step of processing complaints received.</td><td><code>impacto:eu-aiact-ComplaintMechanism</code></td><td>DPV EU AI Act extension (eu-aiact)</td><td>FRIA template: Processing of complaints</td></tr>
+      <tr><td><code>eu-aiact-ComplaintRedressInformation</code></td><td>Complaint Redress Information</td><td>The step of informing complainants of the redress available to them.</td><td><code>impacto:eu-aiact-ComplaintMechanism</code></td><td>DPV EU AI Act extension (eu-aiact)</td><td>FRIA template: Informing complainants of redress</td></tr>
+      <tr><td><code>eu-aiact-HumanOversightCompetence</code></td><td>Human Oversight Competence</td><td>The competence that human overseers need to oversee the system.</td><td><code>eu-aiact:DeployerHumanOversightMeasure</code></td><td>DPV EU AI Act extension (eu-aiact)</td><td>FRIA template: Human oversight competence (text box)</td></tr>
+      <tr><td><code>eu-aiact-HumanOversightTraining</code></td><td>Human Oversight Training</td><td>Training given to human overseers.</td><td><code>eu-aiact:DeployerHumanOversightMeasure</code></td><td>DPV EU AI Act extension (eu-aiact)</td><td>FRIA template: Human oversight training (text box)</td></tr>
+      <tr><td><code>eu-aiact-HumanOversightAuthority</code></td><td>Human Oversight Authority</td><td>The authority given to human overseers to intervene in or stop the system.</td><td><code>eu-aiact:DeployerHumanOversightMeasure</code></td><td>DPV EU AI Act extension (eu-aiact)</td><td>FRIA template: Human oversight authority (text box)</td></tr>
+      <tr><td><code>eu-aiact-HumanOversightSupport</code></td><td>Human Oversight Support</td><td>Support provided to human overseers.</td><td><code>eu-aiact:DeployerHumanOversightMeasure</code></td><td>DPV EU AI Act extension (eu-aiact)</td><td>FRIA template: Human oversight support (text box)</td></tr>
+      <tr><td><code>eu-aiact-Task</code></td><td>Task</td><td>A task performed by the deployer when using the system, as a sub-step of a process.</td><td><code>dpv:Process</code></td><td>DPV EU AI Act extension (eu-aiact)</td><td>FRIA template: Tasks</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ==================== DPIA TEMPLATE-SOURCED CONCEPTS ==================== -->
+<section id="DPIATemplateSourcedConcepts">
+  <h3>DPIA Template-Sourced Concepts</h3>
+<p><b>Source: <a href="https://www.edpb.europa.eu/public-consultations/template-for-data-protection-impact-assessment_lt">DPIA template (EDPB)</a>.</b> These concepts come from the EDPB DPIA template, not from the text of GDPR Art. 35. They are proposed for the DPV modules shown.</p>  <table>
+    <thead>
+      <tr><th>Term</th><th>Label</th><th>Definition</th><th>SubClassOf</th><th>Proposed for</th><th>Source</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><code>dpv-DPIATeam</code></td><td>DPIA Team</td><td>The people or units who carried out the DPIA.</td><td><code>dpv:OrganisationalUnit</code></td><td>DPV core (dpv)</td><td>DPIA template: Team behind the DPIA</td></tr>
+      <tr><td><code>dpv-ProcessingNature</code></td><td>Processing Nature</td><td>The nature of the processing, such as the operations it involves.</td><td><code>dpv:ProcessingContext</code></td><td>DPV core (dpv)</td><td>DPIA template: Nature of processing</td></tr>
+      <tr><td><code>dpv-BusinessProcess</code></td><td>Business Process</td><td>A business process in which the processing takes place.</td><td><code>dpv:Process</code></td><td>DPV core (dpv)</td><td>DPIA template: Business processes</td></tr>
+      <tr><td><code>dpv-ControllerDataSubjectRelationship</code></td><td>Controller Data Subject Relationship</td><td>The relationship between the controller and the data subjects, such as customer or employee.</td><td><code>dpv:ProcessingContext</code></td><td>DPV core (dpv)</td><td>DPIA template: Status of the controller's relationship with data subjects</td></tr>
+      <tr><td><code>dpv-InternationalTransfer</code></td><td>International Transfer</td><td>A processing context in which personal data is transferred to a third country or international organisation.</td><td><code>dpv:ProcessingContext</code></td><td>DPV core (dpv)</td><td>DPIA template: International transfer</td></tr>
+      <tr><td><code>dpv-ImplementationStatus</code></td><td>Implementation Status</td><td>The implementation state of a measure: planned, partially implemented or implemented.</td><td><code>dpv:Status</code></td><td>DPV core (dpv)</td><td>DPIA template: Measure statuses</td></tr>
+      <tr><td><code>dpv-InformationProvisionMeasure</code></td><td>Information Provision Measure</td><td>A measure for providing information to data subjects.</td><td><code>dpv:TechnicalOrganisationalMeasure</code></td><td>DPV core (dpv)</td><td>DPIA template: Information to be provided to data subjects</td></tr>
+      <tr><td><code>dpv-CybersecurityMeasure</code></td><td>Cybersecurity Measure</td><td>A measure that protects the security of the processing against cyber threats.</td><td><code>dpv:SecurityMethod</code></td><td>DPV core (dpv)</td><td>DPIA template: Cybersecurity</td></tr>
+      <tr><td><code>dpv-ContractualMeasure</code></td><td>Contractual Measure</td><td>A contractual measure in the DPIA action plan.</td><td><code>dpv:LegalMeasure</code></td><td>DPV core (dpv)</td><td>DPIA template: Action plan: contractual measures</td></tr>
+      <tr><td><code>risk-Malfunction</code></td><td>Malfunction</td><td>A failure of a system or component to operate as designed.</td><td><code>risk:TechnicalRiskConcept</code></td><td>DPV risk module</td><td>DPIA template: Malfunctions</td></tr>
+      <tr><td><code>risk-DeviationFromDesign</code></td><td>Deviation From Design</td><td>Processing that departs from its design specification.</td><td><code>risk:TechnicalRiskConcept</code></td><td>DPV risk module</td><td>DPIA template: Deviations from design</td></tr>
+      <tr><td><code>risk-DeviationFromDefault</code></td><td>Deviation From Default</td><td>Processing that departs from its default configuration.</td><td><code>risk:TechnicalRiskConcept</code></td><td>DPV risk module</td><td>DPIA template: Deviations from default</td></tr>
+      <tr><td><code>risk-DataThreat</code></td><td>Data Threat</td><td>A threat to personal data.</td><td><code>risk:Threat</code></td><td>DPV risk module</td><td>DPIA template: Data threat</td></tr>
+      <tr><td><code>risk-DataConfidentialityThreat</code></td><td>Data Confidentiality Threat</td><td>A threat to the confidentiality of data.</td><td><code>impacto:risk-DataThreat</code></td><td>DPV risk module</td><td>DPIA template: Threat to data confidentiality</td></tr>
+      <tr><td><code>risk-DataIntegrityThreat</code></td><td>Data Integrity Threat</td><td>A threat to the integrity of data.</td><td><code>impacto:risk-DataThreat</code></td><td>DPV risk module</td><td>DPIA template: Threat to data integrity</td></tr>
+      <tr><td><code>risk-DataAvailabilityThreat</code></td><td>Data Availability Threat</td><td>A threat to the availability of data.</td><td><code>impacto:risk-DataThreat</code></td><td>DPV risk module</td><td>DPIA template: Threat to data availability</td></tr>
+      <tr><td><code>risk-NonDefaultEvent</code></td><td>Non-Default Event</td><td>An event caused by processing that departs from its default configuration.</td><td><code>risk:Incident</code></td><td>DPV risk module</td><td>DPIA template: Non-default events</td></tr>
+      <tr><td><code>risk-AbnormalEvent</code></td><td>Abnormal Event</td><td>An event that departs from the normal operation of the processing.</td><td><code>risk:Incident</code></td><td>DPV risk module</td><td>DPIA template: Abnormal events</td></tr>
+      <tr><td><code>risk-UnlawfulEvent</code></td><td>Unlawful Event</td><td>An event involving processing that is not lawful.</td><td><code>risk:Incident</code></td><td>DPV risk module</td><td>DPIA template: Unlawful events</td></tr>
+      <tr><td><code>risk-RiskMetric</code></td><td>Risk Metric</td><td>A metric used to measure a risk.</td><td><code>risk:RiskAnalysis</code></td><td>DPV risk module</td><td>DPIA template: Method: risk metrics</td></tr>
+      <tr><td><code>risk-RiskPrioritisation</code></td><td>Risk Prioritisation</td><td>The ranking of risks by priority for action.</td><td><code>risk:RiskEvaluation</code></td><td>DPV risk module</td><td>DPIA template: Method: risk prioritisation</td></tr>
+      <tr><td><code>risk-ModulatingFactor</code></td><td>Modulating Factor</td><td>A factor that increases or decreases the likelihood or severity of a risk.</td><td><code>dpv:RiskConcept</code></td><td>DPV risk module</td><td>DPIA template: Modulating factors</td></tr>
+      <tr><td><code>dpv-ResidualRiskAssessment</code></td><td>Residual Risk Assessment</td><td>The assessment of the risks that remain after measures are applied.</td><td><code>dpv:RiskAssessment</code></td><td>DPV core (dpv)</td><td>DPIA template: Residual risk assessment (also FRIA: level after measures)</td></tr>
+      <tr><td><code>dpv-ProcessingStage</code></td><td>Processing Stage</td><td>A stage of the processing lifecycle, such as collection or storage.</td><td><code>dpv:ProcessingContext</code></td><td>DPV core (dpv)</td><td>DPIA template: Functional sheet, processing stage</td></tr>
+      <tr><td><code>dpv-DataFlowDiagram</code></td><td>Data Flow Diagram</td><td>A diagram showing how data flows through the processing.</td><td><code>tech:Documentation</code></td><td>DPV core (dpv)</td><td>DPIA template: Functional sheet, data flow diagram</td></tr>
+      <tr><td><code>dpv-EDPBGuidance</code></td><td>EDPB Guidance</td><td>Guidance issued by the European Data Protection Board on when a DPIA is required.</td><td><code>dpv:Guideline</code></td><td>DPV core (dpv)</td><td>DPIA template: Reasons for a DPIA (EDPB guidance)</td></tr>
+    </tbody>
+  </table>
+</section>
+
+  
+  <!-- REUSE -->
+  <section id="reuse">
+    <h2>Reuse of Existing Concepts</h2>
+    <p>IMPACTO is designed as an extension of DPV rather than a standalone vocabulary. Before proposing a new concept, the
+      DPV core vocabulary and its extensions were checked for an existing concept with the same meaning; where one exists it is
+      reused through its DPV IRI and is not redefined here. The tables below list the 202 existing concepts and relations (146 concepts and 56 relations) 
+      reused by IMPACTO, grouped by the part of the assessment they support. Four concepts
+      (<code>dpv:ImpactAssessment</code>, <code>dpv:RiskAssessment</code>, <code>dpv:RiskMitigationMeasure</code> and
+      <code>dpv:ComplianceStatus</code>) are used for both the DPIA and the FRIA and therefore appear in two tables.</p>
+
+    <section id="ReuseDPIAProcess">
+      <h3>Reuse of DPIA process, statuses and outcomes</h3>
+      <p>Concepts and relations from DPV and its GDPR extension used to represent the DPIA, its necessity assessment, procedure, outcome, risk level and conformity.</p>
+      <table class="reuse">
+        <thead><tr><th>Reused concept</th><th>Type</th><th>Module</th></tr></thead>
+        <tbody>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/gdpr#DPIANecessityStatus"><code>eu-gdpr:DPIANecessityStatus</code></a></td><td>Concept</td><td>DPV GDPR</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/gdpr#DPIANotRequired"><code>eu-gdpr:DPIANotRequired</code></a></td><td>Concept</td><td>DPV GDPR</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/gdpr#DPIARequired"><code>eu-gdpr:DPIARequired</code></a></td><td>Concept</td><td>DPV GDPR</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/gdpr#DPIAOutcomeStatus"><code>eu-gdpr:DPIAOutcomeStatus</code></a></td><td>Concept</td><td>DPV GDPR</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/gdpr#DPIAOutcomeDPAConsultation"><code>eu-gdpr:DPIAOutcomeDPAConsultation</code></a></td><td>Concept</td><td>DPV GDPR</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/gdpr#DPIAOutcomeHighResidualRisk"><code>eu-gdpr:DPIAOutcomeHighResidualRisk</code></a></td><td>Concept</td><td>DPV GDPR</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/gdpr#DPIAOutcomeRisksAcceptable"><code>eu-gdpr:DPIAOutcomeRisksAcceptable</code></a></td><td>Concept</td><td>DPV GDPR</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/gdpr#DPIAOutcomeRisksMitigated"><code>eu-gdpr:DPIAOutcomeRisksMitigated</code></a></td><td>Concept</td><td>DPV GDPR</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/gdpr#DPIAProcessingRecommendation"><code>eu-gdpr:DPIAProcessingRecommendation</code></a></td><td>Concept</td><td>DPV GDPR</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/gdpr#DPIARecommendsProcessingContinue"><code>eu-gdpr:DPIARecommendsProcessingContinue</code></a></td><td>Concept</td><td>DPV GDPR</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/gdpr#DPIARecommendsProcessingNotContinue"><code>eu-gdpr:DPIARecommendsProcessingNotContinue</code></a></td><td>Concept</td><td>DPV GDPR</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/gdpr#DPIARiskStatus"><code>eu-gdpr:DPIARiskStatus</code></a></td><td>Concept</td><td>DPV GDPR</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/gdpr#DPIAIndicatesHighRisk"><code>eu-gdpr:DPIAIndicatesHighRisk</code></a></td><td>Concept</td><td>DPV GDPR</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/gdpr#DPIAIndicatesLowRisk"><code>eu-gdpr:DPIAIndicatesLowRisk</code></a></td><td>Concept</td><td>DPV GDPR</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/gdpr#DPIAIndicatesNoRisk"><code>eu-gdpr:DPIAIndicatesNoRisk</code></a></td><td>Concept</td><td>DPV GDPR</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/gdpr#DPIAConformity"><code>eu-gdpr:DPIAConformity</code></a></td><td>Concept</td><td>DPV GDPR</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/gdpr#DPIAConformant"><code>eu-gdpr:DPIAConformant</code></a></td><td>Concept</td><td>DPV GDPR</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/gdpr#DPIANonConformant"><code>eu-gdpr:DPIANonConformant</code></a></td><td>Concept</td><td>DPV GDPR</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#DPIA"><code>dpv:DPIA</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/gdpr#DPIANecessityAssessment"><code>eu-gdpr:DPIANecessityAssessment</code></a></td><td>Concept</td><td>DPV GDPR</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/gdpr#DPIAOutcome"><code>eu-gdpr:DPIAOutcome</code></a></td><td>Concept</td><td>DPV GDPR</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/gdpr#DPIAProcedure"><code>eu-gdpr:DPIAProcedure</code></a></td><td>Concept</td><td>DPV GDPR</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#hasAuditStatus"><code>dpv:hasAuditStatus</code></a></td><td>Property</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#hasContext"><code>dpv:hasContext</code></a></td><td>Property</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#hasStatus"><code>dpv:hasStatus</code></a></td><td>Property</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#hasAssessment"><code>dpv:hasAssessment</code></a></td><td>Property</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#hasImpactAssessment"><code>dpv:hasImpactAssessment</code></a></td><td>Property</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#hasRiskAssessment"><code>dpv:hasRiskAssessment</code></a></td><td>Property</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#hasOrganisationalMeasure"><code>dpv:hasOrganisationalMeasure</code></a></td><td>Property</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#hasTechnicalMeasure"><code>dpv:hasTechnicalMeasure</code></a></td><td>Property</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#AuditApproved"><code>dpv:AuditApproved</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#AuditRejected"><code>dpv:AuditRejected</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#AuditConditionallyApproved"><code>dpv:AuditConditionallyApproved</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#Scope"><code>dpv:Scope</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#hasScope"><code>dpv:hasScope</code></a></td><td>Property</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#DataQualityAssessment"><code>dpv:DataQualityAssessment</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="http://purl.org/dc/terms/hasVersion"><code>dct:hasVersion</code></a></td><td>Property</td><td>DCMI</td></tr>
+          <tr><td><a href="http://purl.org/dc/terms/isVersionOf"><code>dct:isVersionOf</code></a></td><td>Property</td><td>DCMI</td></tr>
+          <tr><td><a href="http://purl.org/dc/terms/modified"><code>dct:modified</code></a></td><td>Property</td><td>DCMI</td></tr>
+          <tr><td><a href="http://purl.org/dc/terms/created"><code>dct:created</code></a></td><td>Property</td><td>DCMI</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/gdpr#A6-1-e"><code>eu-gdpr:A6-1-e</code></a></td><td>Concept</td><td>DPV GDPR</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/gdpr#A6-1-f"><code>eu-gdpr:A6-1-f</code></a></td><td>Concept</td><td>DPV GDPR</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section id="ReuseDPIAConditions">
+      <h3>Reuse of DPIA assessment content</h3>
+      <p>Concepts used to express the content and requirement of a DPIA (GDPR Art. 35).</p>
+      <table class="reuse">
+        <thead><tr><th>Reused concept</th><th>Type</th><th>Module</th></tr></thead>
+        <tbody>
+          <tr><td><a href="https://w3id.org/dpv#InnovativeUseOfNewTechnologies"><code>dpv:InnovativeUseOfNewTechnologies</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#DataController"><code>dpv:DataController</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#ImpactAssessment"><code>dpv:ImpactAssessment</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/risk#HighRisk"><code>risk:HighRisk</code></a></td><td>Concept</td><td>DPV RISK</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#RightsImpactAssessment"><code>dpv:RightsImpactAssessment</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#hasImpact"><code>dpv:hasImpact</code></a></td><td>Property</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#ConsultationWithDPO"><code>dpv:ConsultationWithDPO</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#ProcessingContext"><code>dpv:ProcessingContext</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#EvaluationOfIndividuals"><code>dpv:EvaluationOfIndividuals</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#AutomationLevel"><code>dpv:AutomationLevel</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#Profiling"><code>dpv:Profiling</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#DecisionMaking"><code>dpv:DecisionMaking</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#NaturalPerson"><code>dpv:NaturalPerson</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/risk#LegallyRelevantConsequence"><code>risk:LegallyRelevantConsequence</code></a></td><td>Concept</td><td>DPV RISK</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/pd#Personality"><code>pd:Personality</code></a></td><td>Concept</td><td>DPV PD</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#LargeScaleProcessing"><code>dpv:LargeScaleProcessing</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#SpecialCategoryPersonalData"><code>dpv:SpecialCategoryPersonalData</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/pd#CriminalConviction"><code>pd:CriminalConviction</code></a></td><td>Concept</td><td>DPV PD</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/pd#CriminalOffence"><code>pd:CriminalOffence</code></a></td><td>Concept</td><td>DPV PD</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#SystematicMonitoring"><code>dpv:SystematicMonitoring</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#PubliclyAccessibleSpace"><code>dpv:PubliclyAccessibleSpace</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/gdpr#ConcernedSupervisoryAuthority"><code>eu-gdpr:ConcernedSupervisoryAuthority</code></a></td><td>Concept</td><td>DPV GDPR</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/gdpr#LeadSupervisoryAuthority"><code>eu-gdpr:LeadSupervisoryAuthority</code></a></td><td>Concept</td><td>DPV GDPR</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/gdpr#LocalSupervisoryAuthority"><code>eu-gdpr:LocalSupervisoryAuthority</code></a></td><td>Concept</td><td>DPV GDPR</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu#DPA-EDPB"><code>legal-eu:DPA-EDPB</code></a></td><td>Concept</td><td>DPV LEGAL (EU)</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/rights/eu#A45-FreedomOfMovementAndResidenceImpact"><code>eu-rights:A45-FreedomOfMovementAndResidenceImpact</code></a></td><td>Concept</td><td>DPV EU Rights</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#Purpose"><code>dpv:Purpose</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#hasPurpose"><code>dpv:hasPurpose</code></a></td><td>Property</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#LegitimateInterestOfController"><code>dpv:LegitimateInterestOfController</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/gdpr#NecessityAssessment"><code>eu-gdpr:NecessityAssessment</code></a></td><td>Concept</td><td>DPV GDPR</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/gdpr#ProportionalityAssessment"><code>eu-gdpr:ProportionalityAssessment</code></a></td><td>Concept</td><td>DPV GDPR</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#RiskAssessment"><code>dpv:RiskAssessment</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#RiskMitigationMeasure"><code>dpv:RiskMitigationMeasure</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#Safeguard"><code>dpv:Safeguard</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#SecurityMethod"><code>dpv:SecurityMethod</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#SecurityProcedure"><code>dpv:SecurityProcedure</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#LegalComplianceAssessment"><code>dpv:LegalComplianceAssessment</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#ComplianceMonitoring"><code>dpv:ComplianceMonitoring</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#ComplianceStatus"><code>dpv:ComplianceStatus</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#hasComplianceStatus"><code>dpv:hasComplianceStatus</code></a></td><td>Property</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#DataSubjectRight"><code>dpv:DataSubjectRight</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#DataSubjectRightsManagement"><code>dpv:DataSubjectRightsManagement</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#LegitimateInterestOfDataSubject"><code>dpv:LegitimateInterestOfDataSubject</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#DataProcessor"><code>dpv:DataProcessor</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#Impact"><code>dpv:Impact</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#ConsultationWithDataSubject"><code>dpv:ConsultationWithDataSubject</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#ConsultationWithDataSubjectRepresentative"><code>dpv:ConsultationWithDataSubjectRepresentative</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#Intended"><code>dpv:Intended</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#hasIntention"><code>dpv:hasIntention</code></a></td><td>Property</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#LegalBasis"><code>dpv:LegalBasis</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/gdpr#A6-1-a"><code>eu-gdpr:A6-1-a</code></a></td><td>Concept</td><td>DPV GDPR</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/gdpr#A6-1-b"><code>eu-gdpr:A6-1-b</code></a></td><td>Concept</td><td>DPV GDPR</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/gdpr#A6-1-c"><code>eu-gdpr:A6-1-c</code></a></td><td>Concept</td><td>DPV GDPR</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/gdpr#A6-1-d"><code>eu-gdpr:A6-1-d</code></a></td><td>Concept</td><td>DPV GDPR</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section id="ReuseFRIA">
+      <h3>Reuse of FRIA Concepts</h3>
+      <p>Concepts from DPV and its AI, technology, risk and EU AI Act extensions used to represent the FRIA, the deployer, the AI system and the content required by AI Act Article 27.</p>
+      <table class="reuse">
+        <thead><tr><th>Reused concept</th><th>Type</th><th>Module</th></tr></thead>
+        <tbody>
+          <tr><td><a href="https://w3id.org/dpv#FRIA"><code>dpv:FRIA</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/aiact#FRIA"><code>eu-aiact:FRIA</code></a></td><td>Concept</td><td>DPV EU AI Act</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/aiact#AIDeployer"><code>eu-aiact:AIDeployer</code></a></td><td>Concept</td><td>DPV EU AI Act</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/aiact#HighRiskAISystem"><code>eu-aiact:HighRiskAISystem</code></a></td><td>Concept</td><td>DPV EU AI Act</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/aiact#HighRiskAISystem-A6-2"><code>eu-aiact:HighRiskAISystem-A6-2</code></a></td><td>Concept</td><td>DPV EU AI Act</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/tech#hasDeployer"><code>tech:hasDeployer</code></a></td><td>Property</td><td>DPV TECH</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#hasResponsibleEntity"><code>dpv:hasResponsibleEntity</code></a></td><td>Property</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#isDeterminedByEntity"><code>dpv:isDeterminedByEntity</code></a></td><td>Property</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/ai#DeploymentStage"><code>ai:DeploymentStage</code></a></td><td>Concept</td><td>DPV AI</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/ai#UpdateStage"><code>ai:UpdateStage</code></a></td><td>Concept</td><td>DPV AI</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/tech#hasSystem"><code>tech:hasSystem</code></a></td><td>Property</td><td>DPV TECH</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/ai#hasAISystem"><code>ai:hasAISystem</code></a></td><td>Property</td><td>DPV AI</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/ai#hasAI"><code>ai:hasAI</code></a></td><td>Property</td><td>DPV AI</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#isImplementedUsingTechnology"><code>dpv:isImplementedUsingTechnology</code></a></td><td>Property</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#ImpactAssessment"><code>dpv:ImpactAssessment</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#RiskAssessment"><code>dpv:RiskAssessment</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/aiact#IntendedPurpose"><code>eu-aiact:IntendedPurpose</code></a></td><td>Concept</td><td>DPV EU AI Act</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/tech#IntendedUse"><code>tech:IntendedUse</code></a></td><td>Concept</td><td>DPV TECH</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/tech#hasIntendedUse"><code>tech:hasIntendedUse</code></a></td><td>Property</td><td>DPV TECH</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/risk#Harm"><code>risk:Harm</code></a></td><td>Concept</td><td>DPV RISK</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#hasImpactOn"><code>dpv:hasImpactOn</code></a></td><td>Property</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/aiact#DeployerHumanOversightMeasure"><code>eu-aiact:DeployerHumanOversightMeasure</code></a></td><td>Concept</td><td>DPV EU AI Act</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/aiact#InstructionForUse"><code>eu-aiact:InstructionForUse</code></a></td><td>Concept</td><td>DPV EU AI Act</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#RiskMitigationMeasure"><code>dpv:RiskMitigationMeasure</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#ReuseCompatibility"><code>dpv:ReuseCompatibility</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#hasReuseCompatibility"><code>dpv:hasReuseCompatibility</code></a></td><td>Property</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#ComplianceStatus"><code>dpv:ComplianceStatus</code></a></td><td>Concept</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#hasObligation"><code>dpv:hasObligation</code></a></td><td>Property</td><td>DPV</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#Obligation"><code>dpv:Obligation</code></a></td><td>Concept</td><td>DPV</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section id="ReuseEUAIAct">
+      <h3>Reuse of EU AI Act Concepts</h3>
+      <p>The Annex III categories of high-risk AI systems already defined in the DPV EU AI Act extension, used to determine whether an AI system falls within the scope of Article 27.</p>
+      <table class="reuse">
+        <thead><tr><th>Reused concept</th><th>Type</th><th>Module</th></tr></thead>
+        <tbody>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/aiact#HighRiskAISystem-AnnexIII-1-a"><code>eu-aiact:HighRiskAISystem-AnnexIII-1-a</code></a></td><td>Concept</td><td>DPV EU AI Act</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/aiact#HighRiskAISystem-AnnexIII-1-b"><code>eu-aiact:HighRiskAISystem-AnnexIII-1-b</code></a></td><td>Concept</td><td>DPV EU AI Act</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/aiact#HighRiskAISystem-AnnexIII-1-c"><code>eu-aiact:HighRiskAISystem-AnnexIII-1-c</code></a></td><td>Concept</td><td>DPV EU AI Act</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/aiact#HighRiskAISystem-AnnexIII-2"><code>eu-aiact:HighRiskAISystem-AnnexIII-2</code></a></td><td>Concept</td><td>DPV EU AI Act</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/aiact#HighRiskAISystem-AnnexIII-3-a"><code>eu-aiact:HighRiskAISystem-AnnexIII-3-a</code></a></td><td>Concept</td><td>DPV EU AI Act</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/aiact#HighRiskAISystem-AnnexIII-3-b"><code>eu-aiact:HighRiskAISystem-AnnexIII-3-b</code></a></td><td>Concept</td><td>DPV EU AI Act</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/aiact#HighRiskAISystem-AnnexIII-3-c"><code>eu-aiact:HighRiskAISystem-AnnexIII-3-c</code></a></td><td>Concept</td><td>DPV EU AI Act</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/aiact#HighRiskAISystem-AnnexIII-3-d"><code>eu-aiact:HighRiskAISystem-AnnexIII-3-d</code></a></td><td>Concept</td><td>DPV EU AI Act</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/aiact#HighRiskAISystem-AnnexIII-4-a"><code>eu-aiact:HighRiskAISystem-AnnexIII-4-a</code></a></td><td>Concept</td><td>DPV EU AI Act</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/aiact#HighRiskAISystem-AnnexIII-4-b"><code>eu-aiact:HighRiskAISystem-AnnexIII-4-b</code></a></td><td>Concept</td><td>DPV EU AI Act</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/aiact#HighRiskAISystem-AnnexIII-5-a"><code>eu-aiact:HighRiskAISystem-AnnexIII-5-a</code></a></td><td>Concept</td><td>DPV EU AI Act</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/aiact#HighRiskAISystem-AnnexIII-5-b"><code>eu-aiact:HighRiskAISystem-AnnexIII-5-b</code></a></td><td>Concept</td><td>DPV EU AI Act</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/aiact#HighRiskAISystem-AnnexIII-5-c"><code>eu-aiact:HighRiskAISystem-AnnexIII-5-c</code></a></td><td>Concept</td><td>DPV EU AI Act</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/aiact#HighRiskAISystem-AnnexIII-5-d"><code>eu-aiact:HighRiskAISystem-AnnexIII-5-d</code></a></td><td>Concept</td><td>DPV EU AI Act</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/aiact#HighRiskAISystem-AnnexIII-6-a"><code>eu-aiact:HighRiskAISystem-AnnexIII-6-a</code></a></td><td>Concept</td><td>DPV EU AI Act</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/aiact#HighRiskAISystem-AnnexIII-6-b"><code>eu-aiact:HighRiskAISystem-AnnexIII-6-b</code></a></td><td>Concept</td><td>DPV EU AI Act</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/aiact#HighRiskAISystem-AnnexIII-6-c"><code>eu-aiact:HighRiskAISystem-AnnexIII-6-c</code></a></td><td>Concept</td><td>DPV EU AI Act</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/aiact#HighRiskAISystem-AnnexIII-6-d"><code>eu-aiact:HighRiskAISystem-AnnexIII-6-d</code></a></td><td>Concept</td><td>DPV EU AI Act</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/aiact#HighRiskAISystem-AnnexIII-6-e"><code>eu-aiact:HighRiskAISystem-AnnexIII-6-e</code></a></td><td>Concept</td><td>DPV EU AI Act</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/aiact#HighRiskAISystem-AnnexIII-7-a"><code>eu-aiact:HighRiskAISystem-AnnexIII-7-a</code></a></td><td>Concept</td><td>DPV EU AI Act</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/aiact#HighRiskAISystem-AnnexIII-7-b"><code>eu-aiact:HighRiskAISystem-AnnexIII-7-b</code></a></td><td>Concept</td><td>DPV EU AI Act</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/aiact#HighRiskAISystem-AnnexIII-7-c"><code>eu-aiact:HighRiskAISystem-AnnexIII-7-c</code></a></td><td>Concept</td><td>DPV EU AI Act</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/aiact#HighRiskAISystem-AnnexIII-7-d"><code>eu-aiact:HighRiskAISystem-AnnexIII-7-d</code></a></td><td>Concept</td><td>DPV EU AI Act</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/aiact#HighRiskAISystem-AnnexIII-8-a"><code>eu-aiact:HighRiskAISystem-AnnexIII-8-a</code></a></td><td>Concept</td><td>DPV EU AI Act</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/aiact#HighRiskAISystem-AnnexIII-8-b"><code>eu-aiact:HighRiskAISystem-AnnexIII-8-b</code></a></td><td>Concept</td><td>DPV EU AI Act</td></tr>
+        </tbody>
+      </table>
+    </section>
+      <section id="ReuseEURights">
+      <h3>Reuse of EU Fundamental Rights Concepts</h3>
+      <p>Concepts from the DPV EU Rights extension used to represent the fundamental rights, and impacts on them, considered in a FRIA.</p>
+      <table class="reuse">
+        <thead><tr><th>Reused concept</th><th>Type</th><th>Module</th></tr></thead>
+        <tbody>
+          <tr><td><a href="https://w3id.org/dpv/rights/eu#EUFundamentalRights"><code>eu-rights:EUFundamentalRights</code></a></td><td>Concept</td><td>DPV EU Rights</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/rights/eu#EUFundamentalRightsImpact"><code>eu-rights:EUFundamentalRightsImpact</code></a></td><td>Concept</td><td>DPV EU Rights</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/rights/eu#A1-HumanDignity"><code>eu-rights:A1-HumanDignity</code></a></td><td>Concept</td><td>DPV EU Rights</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/rights/eu#A3-RightToIntegrityOfPerson"><code>eu-rights:A3-RightToIntegrityOfPerson</code></a></td><td>Concept</td><td>DPV EU Rights</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/rights/eu#A4-ProhibitionOfTortureDegradationPunishment"><code>eu-rights:A4-ProhibitionOfTortureDegradationPunishment</code></a></td><td>Concept</td><td>DPV EU Rights</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/rights/eu#A6-RightToLibertySecurity"><code>eu-rights:A6-RightToLibertySecurity</code></a></td><td>Concept</td><td>DPV EU Rights</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/rights/eu#A7-RespectPrivateFamilyLife"><code>eu-rights:A7-RespectPrivateFamilyLife</code></a></td><td>Concept</td><td>DPV EU Rights</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/rights/eu#A8-ProtectionOfPersonalData"><code>eu-rights:A8-ProtectionOfPersonalData</code></a></td><td>Concept</td><td>DPV EU Rights</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/rights/eu#A10-FreedomOfThoughtConscienceReligion"><code>eu-rights:A10-FreedomOfThoughtConscienceReligion</code></a></td><td>Concept</td><td>DPV EU Rights</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/rights/eu#A11-FreedomOfExpressionInformation"><code>eu-rights:A11-FreedomOfExpressionInformation</code></a></td><td>Concept</td><td>DPV EU Rights</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/rights/eu#A12-FreedomOfAssemblyAssociation"><code>eu-rights:A12-FreedomOfAssemblyAssociation</code></a></td><td>Concept</td><td>DPV EU Rights</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/rights/eu#A14-RightToEducation"><code>eu-rights:A14-RightToEducation</code></a></td><td>Concept</td><td>DPV EU Rights</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/rights/eu#A15-FreedomToChooseOccupationEngageWork"><code>eu-rights:A15-FreedomToChooseOccupationEngageWork</code></a></td><td>Concept</td><td>DPV EU Rights</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/rights/eu#A18-RightToAsylum"><code>eu-rights:A18-RightToAsylum</code></a></td><td>Concept</td><td>DPV EU Rights</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/rights/eu#A19-ProtectionRemovalExpulsionExtradition"><code>eu-rights:A19-ProtectionRemovalExpulsionExtradition</code></a></td><td>Concept</td><td>DPV EU Rights</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/rights/eu#A20-EqualityBeforeLaw"><code>eu-rights:A20-EqualityBeforeLaw</code></a></td><td>Concept</td><td>DPV EU Rights</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/rights/eu#A21-NonDiscrimination"><code>eu-rights:A21-NonDiscrimination</code></a></td><td>Concept</td><td>DPV EU Rights</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/rights/eu#A24-RightsOfChild"><code>eu-rights:A24-RightsOfChild</code></a></td><td>Concept</td><td>DPV EU Rights</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/rights/eu#A25-RightsOfElderly"><code>eu-rights:A25-RightsOfElderly</code></a></td><td>Concept</td><td>DPV EU Rights</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/rights/eu#A26-IntegrationOfPersonsWithDisabilities"><code>eu-rights:A26-IntegrationOfPersonsWithDisabilities</code></a></td><td>Concept</td><td>DPV EU Rights</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/rights/eu#A34-SocialSecuritySocialAssistance"><code>eu-rights:A34-SocialSecuritySocialAssistance</code></a></td><td>Concept</td><td>DPV EU Rights</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/rights/eu#A35-Healthcare"><code>eu-rights:A35-Healthcare</code></a></td><td>Concept</td><td>DPV EU Rights</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/rights/eu#A39-RightToVoteStandAsCandidateEUParliament"><code>eu-rights:A39-RightToVoteStandAsCandidateEUParliament</code></a></td><td>Concept</td><td>DPV EU Rights</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/rights/eu#A40-RightToVoteStandAsCandidateMunicipalElections"><code>eu-rights:A40-RightToVoteStandAsCandidateMunicipalElections</code></a></td><td>Concept</td><td>DPV EU Rights</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/rights/eu#A41-RightToGoodAdministration"><code>eu-rights:A41-RightToGoodAdministration</code></a></td><td>Concept</td><td>DPV EU Rights</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/rights/eu#A45-FreedomOfMovementAndResidence"><code>eu-rights:A45-FreedomOfMovementAndResidence</code></a></td><td>Concept</td><td>DPV EU Rights</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/rights/eu#A47-RightToEffectiveRemedyFairTrial"><code>eu-rights:A47-RightToEffectiveRemedyFairTrial</code></a></td><td>Concept</td><td>DPV EU Rights</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/rights/eu#A48-PresumptionOfInnocenceRightOfDefence"><code>eu-rights:A48-PresumptionOfInnocenceRightOfDefence</code></a></td><td>Concept</td><td>DPV EU Rights</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section id="ReuseDPVProperties">
+      <h3>Reuse of DPV Properties for FRIA and DPIA</h3>
+      <p>Properties from DPV and its extensions used to link assessments to their steps, statuses, risks, measures, scale, parties and conditions. The other properties in the DPV property list for these assessments were already reused in the tables above. Definitions are still to be checked against the DPV Turtle file.</p>
+      <table class="reuse">
+        <thead><tr><th>Reused property</th><th>Module</th><th>Used for (section)</th></tr></thead>
+        <tbody>
+          <tr><td><a href="https://w3id.org/dpv#hasProcess"><code class="draft">dpv:hasProcess</code></a></td><td>DPV</td><td>Linking an assessment to the processing (Both)</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#hasRisk"><code class="draft">dpv:hasRisk</code></a></td><td>DPV</td><td>Linking an assessment to a risk (Both)</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#hasLikelihood"><code class="draft">dpv:hasLikelihood</code></a></td><td>DPV</td><td>Likelihood, including residual likelihood (Both)</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#hasSeverity"><code class="draft">dpv:hasSeverity</code></a></td><td>DPV</td><td>Severity, including residual severity (Both)</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#hasRiskLevel"><code class="draft">dpv:hasRiskLevel</code></a></td><td>DPV</td><td>Risk level, including the level after measures (Both)</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/legal/eu/aiact#hasRiskLevel"><code class="draft">eu-aiact:hasRiskLevel</code></a></td><td>DPV EU AI Act</td><td>Risk level scoped to the AI system (FRIA)</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#hasResidualRisk"><code class="draft">dpv:hasResidualRisk</code></a></td><td>DPV</td><td>Residual risk after measures (Both)</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#mitigatesRisk"><code class="draft">dpv:mitigatesRisk</code></a></td><td>DPV</td><td>Measures mitigating risks (DPIA)</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#isMitigatedByMeasure"><code class="draft">dpv:isMitigatedByMeasure</code></a></td><td>DPV</td><td>Measures mitigating risks (DPIA)</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#hasLegalMeasure"><code class="draft">dpv:hasLegalMeasure</code></a></td><td>DPV</td><td>Measures and action plan (Both)</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#hasPhysicalMeasure"><code class="draft">dpv:hasPhysicalMeasure</code></a></td><td>DPV</td><td>Measures and action plan (Both)</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#hasTechnicalOrganisationalMeasure"><code class="draft">dpv:hasTechnicalOrganisationalMeasure</code></a></td><td>DPV</td><td>Combined measure link (Both)</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#hasDataSubjectScale"><code class="draft">dpv:hasDataSubjectScale</code></a></td><td>DPV</td><td>Scale and reach (DPIA)</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#hasDataVolume"><code class="draft">dpv:hasDataVolume</code></a></td><td>DPV</td><td>Scale and reach (DPIA)</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#hasGeographicCoverage"><code class="draft">dpv:hasGeographicCoverage</code></a></td><td>DPV</td><td>Scale and reach (DPIA)</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#hasProcessingScale"><code class="draft">dpv:hasProcessingScale</code></a></td><td>DPV</td><td>Scale and reach (DPIA)</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#hasRelationWithDataSubject"><code class="draft">dpv:hasRelationWithDataSubject</code></a></td><td>DPV</td><td>Controller's relationship with data subjects (DPIA)</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#hasDataController"><code class="draft">dpv:hasDataController</code></a></td><td>DPV</td><td>Parties and data subjects (DPIA)</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#hasDataProcessor"><code class="draft">dpv:hasDataProcessor</code></a></td><td>DPV</td><td>Parties and data subjects (DPIA)</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#hasDataSubject"><code class="draft">dpv:hasDataSubject</code></a></td><td>DPV</td><td>Parties and data subjects (DPIA)</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#hasLegalBasis"><code class="draft">dpv:hasLegalBasis</code></a></td><td>DPV</td><td>Purpose, legal basis and reasons (DPIA)</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#hasJustification"><code class="draft">dpv:hasJustification</code></a></td><td>DPV</td><td>Purpose, legal basis and reasons (DPIA)</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#hasDuration"><code class="draft">dpv:hasDuration</code></a></td><td>DPV</td><td>Duration and frequency (Both)</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#hasFrequency"><code class="draft">dpv:hasFrequency</code></a></td><td>DPV</td><td>Duration and frequency (Both)</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#hasProcessingCondition"><code class="draft">dpv:hasProcessingCondition</code></a></td><td>DPV</td><td>Processing and retention conditions (DPIA)</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#hasStorageCondition"><code class="draft">dpv:hasStorageCondition</code></a></td><td>DPV</td><td>Processing and retention conditions (DPIA)</td></tr>
+          <tr><td><a href="https://w3id.org/dpv#hasNotice"><code class="draft">dpv:hasNotice</code></a></td><td>DPV</td><td>Information to data subjects (DPIA)</td></tr>
+          <tr><td><a href="https://w3id.org/dpv/tech#hasDocumentation"><code class="draft">tech:hasDocumentation</code></a></td><td>DPV TECH</td><td>Version log and data flow diagram (Both)</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </section>
+
+  <!-- REFERENCES -->
+  <section id="references">
+    <h2>References</h2>
+    <span class="markdown">
+      1. European Parliament, Council of the European Union. Regulation (EU) 2016/679 of the European Parliament and of the Council on the protection of natural persons with regard to the processing of personal data and on the free movement of such data (General Data Protection Regulation). April 2016. url: <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679">https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679</a>
+      <br>
+      2. European Parliament, Council of the European Union. Regulation (EU) 2024/1689 of the European Parliament and of the Council laying down harmonised rules on artificial intelligence (Artificial Intelligence Act). June 2024. url: <a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng">https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng</a>
+      <br>
+      3. H. J. Pandit, B. Esteves, G. P. Krog, P. Ryan, D. Golpayegani, and J. Flake, ‘Data Privacy Vocabulary (DPV) – Version 2.0’, in The Semantic Web – ISWC 2024, vol. 15233, G. Demartini, K. Hose, M. Acosta, M. Palmonari, G. Cheng, H. Skaf-Molli, N. Ferranti, D. Hernández, and A. Hogan, Eds, in Lecture Notes in Computer Science, vol. 15233. , Cham: Springer Nature Switzerland, 2025, pp. 171–193. doi: 10.1007/978-3-031-77847-6_10.
+    </span>
+  </section>
+
+  <!-- ACKNOWLEDGEMENTS -->
+  <section id="acknowledgments">
+    <h2>Acknowledgments</h2>
+    <p>This work is supported by the ADAPT SFI Research Centre for AI-Driven Digital Content Technology, funded by Science Foundation Ireland through the SFI Research Centres Programme and co-funded under the European Regional Development Fund (ERDF).</p>
+  </section>
+
+</body>
+</html>

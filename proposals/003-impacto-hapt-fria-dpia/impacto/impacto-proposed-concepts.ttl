@@ -1,0 +1,1590 @@
+@prefix impacto:   <https://tyttikatariina.github.io/IMPACTO/#> .
+@prefix dpv:       <https://w3id.org/dpv#> .
+@prefix eu-gdpr:   <https://w3id.org/dpv/legal/eu/gdpr#> .
+@prefix eu-aiact:  <https://w3id.org/dpv/legal/eu/aiact#> .
+@prefix eu-rights: <https://w3id.org/dpv/rights/eu#> .
+@prefix ai:        <https://w3id.org/dpv/ai#> .
+@prefix risk:      <https://w3id.org/dpv/risk#> .
+@prefix tech:      <https://w3id.org/dpv/tech#> .
+@prefix rdf:       <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:      <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos:      <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct:       <http://purl.org/dc/terms/> .
+@prefix dcam:      <http://purl.org/dc/dcam/> .
+@prefix schema:    <https://schema.org/> .
+@prefix sw:        <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix xsd:       <http://www.w3.org/2001/XMLSchema#> .
+@prefix owl:       <http://www.w3.org/2002/07/owl#> .
+
+# =====================================================================================
+# IMPACTO concepts proposed to DPV
+#
+# 133 terms: 130 concepts and 3 properties.
+# Each term records the fields DPV asks for when a new concept is proposed:
+#
+#   Term         skos:notation       unique ID, as in the index; the prefix names the DPV module
+#   Label        skos:prefLabel      human label
+#   Definition   skos:definition     definition or description of the term
+#   Parent term  skos:broader        existing DPV term (properties also use rdfs:subPropertyOf)
+#   Source       dct:source          [ a schema:WebPage ; schema:name "reference" ; schema:url <url> ]
+#   Usage note   skos:scopeNote      considerations when using the term (scope, caution)
+#
+
+<https://tyttikatariina.github.io/IMPACTO/proposed-concepts> a skos:ConceptScheme, owl:Ontology ;
+    dct:title "IMPACTO concepts proposed to DPV"@en ;
+    dct:description "Concepts defined in IMPACTO (Impact Assessment Ontology) and proposed for inclusion in the Data Privacy Vocabulary (DPV) and its extensions."@en ;
+    dct:creator "Tytti Rintamäki" ;
+    dct:contributor "Edoardo Celeste", "Harshvardhan J. Pandit" ;
+    dct:source <https://tyttikatariina.github.io/IMPACTO/> ;
+    dct:modified "2026-12-14"^^xsd:date ;
+    owl:versionInfo "1.0" ;
+    dct:license <http://creativecommons.org/licenses/by/4.0/> .
+
+# -------------------------------------------------------------------------------------
+# DPIA Concepts
+# -------------------------------------------------------------------------------------
+
+# DPIA Process: proposed for DPV GDPR extension (eu-gdpr)
+impacto:eu-gdpr-DPIAProcess a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV GDPR extension (eu-gdpr)"@en ;
+    skos:notation "eu-gdpr-DPIAProcess" ;
+    skos:prefLabel "DPIA Process"@en ;
+    skos:definition "The process of conducting a DPIA that has two outcomes, either a DPIA is required and is conducted, or a DPIA is not required and is therefore not conducted."@en ;
+    skos:broader dpv:Process ;
+    dct:source [ a schema:WebPage ; schema:name "GDPR Art. 35"@en ; schema:url <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# DPIA Required Process: proposed for DPV GDPR extension (eu-gdpr)
+# Parent is a proposed term; nearest existing DPV ancestor: dpv:Process
+impacto:eu-gdpr-DPIARequiredProcess a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV GDPR extension (eu-gdpr)"@en ;
+    skos:notation "eu-gdpr-DPIARequiredProcess" ;
+    skos:prefLabel "DPIA Required Process"@en ;
+    skos:definition "A personal data processing activity that requires a DPIA according to GDPR Article 35."@en ;
+    skos:broader impacto:eu-gdpr-DPIAProcess ;
+    dct:source [ a schema:WebPage ; schema:name "GDPR Art. 35"@en ; schema:url <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679> ] ;
+    skos:scopeNote "The requirements for whether a DPIA is required for a specific process can be found in GDPR Art 35 and also in specific lists published by Member State Data Protection Authorities."@en ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# DPIA Not Required Process: proposed for DPV GDPR extension (eu-gdpr)
+# Parent is a proposed term; nearest existing DPV ancestor: dpv:Process
+impacto:eu-gdpr-DPIANotRequiredProcess a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV GDPR extension (eu-gdpr)"@en ;
+    skos:notation "eu-gdpr-DPIANotRequiredProcess" ;
+    skos:prefLabel "DPIA Not Required Process"@en ;
+    skos:definition "A personal data processing activity that does not require a DPIA according to the whitelists of processing activities published by Member State Data Protection Authorities."@en ;
+    skos:broader impacto:eu-gdpr-DPIAProcess ;
+    dct:source [ a schema:WebPage ; schema:name "GDPR Art. 35(5); Member State DPA Not-Required Lists (AT, CZ, FR, HR, IT, LV, NL, ES)"@en ; schema:url <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# DPIA Exemption: proposed for DPV core (dpv)
+impacto:dpv-DPIAExemption a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV core (dpv)"@en ;
+    skos:notation "dpv-DPIAExemption" ;
+    skos:prefLabel "DPIA Exemption"@en ;
+    skos:definition "The one condition under which specific processing is exempt from the obligation to carry out a DPIA as per GDPR Art. 35(10)."@en ;
+    skos:broader dpv:DPIA ;
+    dct:source [ a schema:WebPage ; schema:name "GDPR Art. 35(10)"@en ; schema:url <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# DPIA Exemption A35: proposed for DPV core (dpv)
+# Parent is a proposed term; nearest existing DPV ancestor: dpv:DPIA
+impacto:dpv-DPIAExemptionA35 a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV core (dpv)"@en ;
+    skos:notation "dpv-DPIAExemptionA35" ;
+    skos:prefLabel "DPIA Exemption A35"@en ;
+    skos:definition "The specific DPIA exemption in Article 35 of the GDPR which states that if processing under Article 6(1)(c) or (e) is goverened by Union or MemberState law and a DPIA was already conducted as part o a general impact assesment, a further DPIA is not required unless the Member State considers one necessary before processing."@en ;
+    skos:broader impacto:dpv-DPIAExemption ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# DPIA Review Status: proposed for DPV GDPR extension (eu-gdpr)
+impacto:eu-gdpr-DPIAReviewStatus a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV GDPR extension (eu-gdpr)"@en ;
+    skos:notation "eu-gdpr-DPIAReviewStatus" ;
+    skos:prefLabel "DPIA Review Status"@en ;
+    skos:definition "Status reflecting whether a review has been carried out by the controller, where necessary, to assess whether processing is performed in accordance with the DPIA, at least when there is a change in the risk represented by the processing operations."@en ;
+    skos:broader dpv:AuditStatus ;
+    dct:source [ a schema:WebPage ; schema:name "GDPR Art. 35(11)"@en ; schema:url <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# DPIA Review Pending: proposed for DPV EU GDPR (eu-gdpr)
+# Parent is a proposed term; nearest existing DPV ancestor: dpv:AuditStatus
+impacto:eu-gdpr-DPIAReviewPending a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU GDPR (eu-gdpr)"@en ;
+    skos:notation "eu-gdpr-DPIAReviewPending" ;
+    skos:prefLabel "DPIA Review Pending"@en ;
+    skos:definition "Status reflecting a review is still pending and waiting to been carried out by the controller, where necessary, to assess whether processing is performed in accordance with the DPIA, at least when there is a change in the risk represented by the processing operations."@en ;
+    skos:broader impacto:eu-gdpr-DPIAReviewStatus ;
+    dct:source [ a schema:WebPage ; schema:name "GDPR Art. 35(11)"@en ; schema:url <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# DPIA Review Complete: proposed for DPV EU GDPR (eu-gdpr)
+# Parent is a proposed term; nearest existing DPV ancestor: dpv:AuditStatus
+impacto:eu-gdpr-DPIAReviewComplete a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU GDPR (eu-gdpr)"@en ;
+    skos:notation "eu-gdpr-DPIAReviewComplete" ;
+    skos:prefLabel "DPIA Review Complete"@en ;
+    skos:definition "Status reflecting a review has been carried out by the controller, where necessary, to assess whether processing is performed in accordance with the DPIA, at least when there is a change in the risk represented by the processing operations."@en ;
+    skos:broader impacto:eu-gdpr-DPIAReviewStatus ;
+    dct:source [ a schema:WebPage ; schema:name "GDPR Art. 35(11)"@en ; schema:url <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Risk Change Category: proposed for DPV GDPR extension (eu-gdpr)
+impacto:eu-gdpr-RiskChangeCategory a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV GDPR extension (eu-gdpr)"@en ;
+    skos:notation "eu-gdpr-RiskChangeCategory" ;
+    skos:prefLabel "Risk Change Category"@en ;
+    skos:definition "A categorisation of the change of risk associated with processing operations, requiring a DPIA review."@en ;
+    skos:broader dpv:Context ;
+    dct:source [ a schema:WebPage ; schema:name "GDPR Art. 35(11)"@en ; schema:url <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Predetermined Risk Change: proposed for DPV GDPR extension (eu-gdpr)
+# Parent is a proposed term; nearest existing DPV ancestor: dpv:Context
+impacto:eu-gdpr-PredeterminedRiskChange a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV GDPR extension (eu-gdpr)"@en ;
+    skos:notation "eu-gdpr-PredeterminedRiskChange" ;
+    skos:prefLabel "Predetermined Risk Change"@en ;
+    skos:definition "A change in risk that was anticipated and accounted for in the original DPIA and for which a review was in place/ scheduled for."@en ;
+    skos:broader impacto:eu-gdpr-RiskChangeCategory ;
+    dct:source [ a schema:WebPage ; schema:name "GDPR Art. 35(11)"@en ; schema:url <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Non-predetermined Risk Change: proposed for DPV GDPR extension (eu-gdpr)
+# Parent is a proposed term; nearest existing DPV ancestor: dpv:Context
+impacto:eu-gdpr-NonpredeterminedRiskChange a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV GDPR extension (eu-gdpr)"@en ;
+    skos:notation "eu-gdpr-NonpredeterminedRiskChange" ;
+    skos:prefLabel "Non-predetermined Risk Change"@en ;
+    skos:definition "A change in risk that was not anticipated or accounted for and requires an immediate review of the original DPIA."@en ;
+    skos:broader impacto:eu-gdpr-RiskChangeCategory ;
+    dct:source [ a schema:WebPage ; schema:name "GDPR Art. 35(11)"@en ; schema:url <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# -------------------------------------------------------------------------------------
+# Purpose and Affected Entity Concepts
+# -------------------------------------------------------------------------------------
+
+# Data Subject Goods Offer: proposed for DPV core (dpv)
+impacto:dpv-DataSubjectGoodsOffer a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV core (dpv)"@en ;
+    skos:notation "dpv-DataSubjectGoodsOffer" ;
+    skos:prefLabel "Data Subject Goods Offer"@en ;
+    skos:definition "Processing related to the offering of goods to data subjects, irrespective of whether a payment is required."@en ;
+    skos:broader dpv:Purpose ;
+    dct:source [ a schema:WebPage ; schema:name "GDPR Art. 3(2)(a)"@en ; schema:url <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Data Subject Services Offer: proposed for DPV core (dpv)
+impacto:dpv-DataSubjectServicesOffer a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV core (dpv)"@en ;
+    skos:notation "dpv-DataSubjectServicesOffer" ;
+    skos:prefLabel "Data Subject Services Offer"@en ;
+    skos:definition "Processing related to the offering of services to data subjects, irrespective of whether a payment is required."@en ;
+    skos:broader dpv:Purpose ;
+    dct:source [ a schema:WebPage ; schema:name "GDPR Art. 3(2)(a)"@en ; schema:url <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Data Subject Behaviour Monitoring: proposed for DPV core (dpv)
+impacto:dpv-DataSubjectBehaviourMonitoring a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV core (dpv)"@en ;
+    skos:notation "dpv-DataSubjectBehaviourMonitoring" ;
+    skos:prefLabel "Data Subject Behaviour Monitoring"@en ;
+    skos:definition "Processing related to the monitoring of the behaviour of data subjects, as far as that behaviour takes place within the Union."@en ;
+    skos:broader dpv:Purpose ;
+    dct:source [ a schema:WebPage ; schema:name "GDPR Art. 3(2)(b)"@en ; schema:url <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Commercial Benefit: proposed for DPV core (dpv)
+impacto:dpv-CommercialBenefit a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV core (dpv)"@en ;
+    skos:notation "dpv-CommercialBenefit" ;
+    skos:prefLabel "Commercial Benefit"@en ;
+    skos:definition "Purposes associated with obtaining or preserving a commercial benefit for an organisation."@en ;
+    skos:broader dpv:Purpose ;
+    skos:scopeNote "Proposed as the parent of dpv:ProtectionOfCommercialInterest."@en ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Protection Of Commercial Interest: proposed for DPV core (dpv)
+# Parent is a proposed term; nearest existing DPV ancestor: dpv:Purpose
+impacto:dpv-ProtectionOfCommercialInterest a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV core (dpv)"@en ;
+    skos:notation "dpv-ProtectionOfCommercialInterest" ;
+    skos:prefLabel "Protection Of Commercial Interest"@en ;
+    skos:definition "Processing carried out to protect the commercial interests of an organisation, such as trade secrets or business confidentiality."@en ;
+    skos:broader impacto:dpv-CommercialBenefit ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Protection Of Public Interest: proposed for DPV core (dpv)
+impacto:dpv-ProtectionOfPublicInterest a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV core (dpv)"@en ;
+    skos:notation "dpv-ProtectionOfPublicInterest" ;
+    skos:prefLabel "Protection Of Public Interest"@en ;
+    skos:definition "Processing carried out to protect an interest of the public at large."@en ;
+    skos:broader dpv:PublicBenefit ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Protection Of Operational Security: proposed for DPV core (dpv)
+impacto:dpv-ProtectionOfOperationalSecurity a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV core (dpv)"@en ;
+    skos:notation "dpv-ProtectionOfOperationalSecurity" ;
+    skos:prefLabel "Protection Of Operational Security"@en ;
+    skos:definition "Processing carried out to protect the security of an organisation's operations, systems or premises."@en ;
+    skos:broader dpv:Purpose ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Affected Entity: proposed for DPV core (dpv)
+impacto:dpv-AffectedEntity a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV core (dpv)"@en ;
+    skos:notation "dpv-AffectedEntity" ;
+    skos:prefLabel "Affected Entity"@en ;
+    skos:definition "An entity, such as a natural person, group or organisation, that is affected by the impacts of processing or of the use of a technology."@en ;
+    skos:broader dpv:Entity ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# -------------------------------------------------------------------------------------
+# FRIA Process Concepts
+# -------------------------------------------------------------------------------------
+
+# FRIA Necessity: proposed for DPV EU AI Act extension (eu-aiact)
+impacto:eu-aiact-FRIANecessity a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-FRIANecessity" ;
+    skos:prefLabel "FRIA Necessity"@en ;
+    skos:definition "Whether a FRIA is required for a given deployment of an AI system, as determined under AI Act Article 27(1)."@en ;
+    skos:broader eu-aiact:FRIA ;
+    dct:source [ a schema:WebPage ; schema:name "AI Act Art. 27(1)"@en ; schema:url <https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# FRIA Necessity Assessment: proposed for DPV EU AI Act extension (eu-aiact)
+impacto:eu-aiact-FRIANecessityAssessment a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-FRIANecessityAssessment" ;
+    skos:prefLabel "FRIA Necessity Assessment"@en ;
+    skos:definition "A process extending eu-aiact:FRIA that represents the step in which an organisation assesses whether it is necessary to conduct a FRIA, as required under AI Act Article 27(1). Associated with a FRIA using dpv:hasAssessment."@en ;
+    skos:broader eu-aiact:FRIA ;
+    dct:source [ a schema:WebPage ; schema:name "AI Act Art. 27(1)"@en ; schema:url <https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# FRIA Procedure: proposed for DPV EU AI Act extension (eu-aiact)
+impacto:eu-aiact-FRIAProcedure a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-FRIAProcedure" ;
+    skos:prefLabel "FRIA Procedure"@en ;
+    skos:definition "A process extending eu-aiact:FRIA that represents the activity of carrying out the FRIA itself, including collection and documentation of all required inputs as per AI Act Article 27(1). Associated with a FRIA using dpv:hasAssessment."@en ;
+    skos:broader eu-aiact:FRIA ;
+    dct:source [ a schema:WebPage ; schema:name "AI Act Art. 27(1)"@en ; schema:url <https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# FRIA Outcome: proposed for DPV EU AI Act extension (eu-aiact)
+impacto:eu-aiact-FRIAOutcome a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-FRIAOutcome" ;
+    skos:prefLabel "FRIA Outcome"@en ;
+    skos:definition "A process extending eu-aiact:FRIA that represents the step of determining the result of the FRIA procedure, specifically whether the use of the AI system produces an impact on fundamental rights, as stated in AI Act Article 27(1). Associated with a FRIA using dpv:hasAssessment."@en ;
+    skos:broader eu-aiact:FRIA ;
+    dct:source [ a schema:WebPage ; schema:name "AI Act Art. 27(1)"@en ; schema:url <https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# FRIA Notification: proposed for DPV EU AI Act extension (eu-aiact)
+impacto:eu-aiact-FRIANotification a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-FRIANotification" ;
+    skos:prefLabel "FRIA Notification"@en ;
+    skos:definition "The step of notifying the market surveillance authority of the results of the FRIA, including the submission of the filled-out template."@en ;
+    skos:broader eu-aiact:FRIA ;
+    dct:source [ a schema:WebPage ; schema:name "AI Act Art. 27(3)"@en ; schema:url <https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# FRIA Update Status: proposed for DPV EU AI Act (eu-aiact)
+impacto:eu-aiact-FRIAUpdateStatus a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act (eu-aiact)"@en ;
+    skos:notation "eu-aiact-FRIAUpdateStatus" ;
+    skos:prefLabel "FRIA Update Status"@en ;
+    skos:definition "Status reflecting the deployers need to update the information in the FRIA if any elements listed in Art. 27(1) have changed or are no longer up to date."@en ;
+    skos:broader eu-aiact:FRIA ;
+    dct:source [ a schema:WebPage ; schema:name "AI Act Art. 27(2)"@en ; schema:url <https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# FRIA Update Pending: proposed for DPV EU AI Act (eu-aiact)
+# Parent is a proposed term; nearest existing DPV ancestor: eu-aiact:FRIA
+impacto:eu-aiact-FRIAUpdatePending a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act (eu-aiact)"@en ;
+    skos:notation "eu-aiact-FRIAUpdatePending" ;
+    skos:prefLabel "FRIA Update Pending"@en ;
+    skos:definition "Status reflecting a review is still pending and waiting to been carried out by the deployer if any elements listed in Art. 27(1) have changed or are no longer up to date."@en ;
+    skos:broader impacto:eu-aiact-FRIAUpdateStatus ;
+    dct:source [ a schema:WebPage ; schema:name "AI Act Art. 27(2)"@en ; schema:url <https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# FRIA Update Complete: proposed for DPV EU AI Act (eu-aiact)
+# Parent is a proposed term; nearest existing DPV ancestor: eu-aiact:FRIA
+impacto:eu-aiact-FRIAUpdateComplete a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act (eu-aiact)"@en ;
+    skos:notation "eu-aiact-FRIAUpdateComplete" ;
+    skos:prefLabel "FRIA Update Complete"@en ;
+    skos:definition "Status reflecting a review has been carried out by the deployer if any elements listed in Art. 27(1) have changed or are no longer up to date."@en ;
+    skos:broader impacto:eu-aiact-FRIAUpdateStatus ;
+    dct:source [ a schema:WebPage ; schema:name "AI Act Art. 27(2)"@en ; schema:url <https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Impact Assessment Reuse: proposed for DPV EU AI Act extension (eu-aiact)
+impacto:eu-aiact-ImpactAssessmentReuse a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-ImpactAssessmentReuse" ;
+    skos:prefLabel "Impact Assessment Reuse"@en ;
+    skos:definition "The reuse of an existing and previously conducted impact assessment as input in a FRIA."@en ;
+    skos:broader eu-aiact:FRIA ;
+    dct:source [ a schema:WebPage ; schema:name "AI Act Art. 27(2)"@en ; schema:url <https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Reuse of Existing FRIA: proposed for DPV EU AI Act extension (eu-aiact)
+# Parent is a proposed term; nearest existing DPV ancestor: eu-aiact:FRIA
+impacto:eu-aiact-ReuseOfExistingFRIA a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-ReuseOfExistingFRIA" ;
+    skos:prefLabel "Reuse of Existing FRIA"@en ;
+    skos:definition "A previously conducted FRIA, or an existing impact assessment carried out by the provider, on which a deployer may rely in similar cases."@en ;
+    skos:broader impacto:eu-aiact-ImpactAssessmentReuse ;
+    skos:related dpv:hasReuseCompatibility ;
+    dct:source [ a schema:WebPage ; schema:name "AI Act Art. 27(2)"@en ; schema:url <https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Existing DPIA Input: proposed for DPV EU AI Act extension (eu-aiact)
+# Parent is a proposed term; nearest existing DPV ancestor: eu-aiact:FRIA
+impacto:eu-aiact-ExistingDPIAInput a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-ExistingDPIAInput" ;
+    skos:prefLabel "Existing DPIA Input"@en ;
+    skos:definition "A DPIA conducted under GDPR Article 35 through which some FRIA obligations are already met, and which can be used as input in a FRIA."@en ;
+    skos:broader impacto:eu-aiact-ImpactAssessmentReuse ;
+    skos:related dpv:hasReuseCompatibility ;
+    dct:source [ a schema:WebPage ; schema:name "AI Act Art. 27(4)"@en ; schema:url <https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# -------------------------------------------------------------------------------------
+# FRIA Necessity Concepts
+# -------------------------------------------------------------------------------------
+
+# FRIA Necessity Status: proposed for DPV EU AI Act extension (eu-aiact)
+impacto:eu-aiact-FRIANecessityStatus a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-FRIANecessityStatus" ;
+    skos:prefLabel "FRIA Necessity Status"@en ;
+    skos:definition "A status associated with eu-aiact:FRIANecessityAssessment (via dpv:hasStatus) that represents the specific outcome of the necessity assessment process."@en ;
+    skos:broader dpv:AuditStatus ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# FRIA Required: proposed for DPV EU AI Act extension (eu-aiact)
+# Parent is a proposed term; nearest existing DPV ancestor: dpv:AuditStatus
+impacto:eu-aiact-FRIARequired a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-FRIARequired" ;
+    skos:prefLabel "FRIA Required"@en ;
+    skos:definition "A FRIA necessity status indicating that the organisation is required to conduct a FRIA."@en ;
+    skos:broader impacto:eu-aiact-FRIANecessityStatus ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# FRIA Not Required: proposed for DPV EU AI Act extension (eu-aiact)
+# Parent is a proposed term; nearest existing DPV ancestor: dpv:AuditStatus
+impacto:eu-aiact-FRIANotRequired a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-FRIANotRequired" ;
+    skos:prefLabel "FRIA Not Required"@en ;
+    skos:definition "A FRIA necessity status indicating that the organisation is not required to conduct a FRIA."@en ;
+    skos:broader impacto:eu-aiact-FRIANecessityStatus ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# FRIA Exempt: proposed for DPV EU AI Act extension (eu-aiact)
+# Parent is a proposed term; nearest existing DPV ancestor: dpv:AuditStatus
+impacto:eu-aiact-FRIAExempt a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-FRIAExempt" ;
+    skos:prefLabel "FRIA Exempt"@en ;
+    skos:definition "A FRIA necessity status indicating that a FRIA is not required because an exemption applies, such as for high-risk AI systems intended to be used in the area listed in point 2 of Annex III."@en ;
+    skos:broader impacto:eu-aiact-FRIANecessityStatus ;
+    dct:source [ a schema:WebPage ; schema:name "AI Act Art. 27(1)"@en ; schema:url <https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# FRIA Necessity Determination: proposed for DPV EU AI Act extension (eu-aiact)
+# Parent is a proposed term; nearest existing DPV ancestor: dpv:AuditStatus
+impacto:eu-aiact-FRIANecessityDetermination a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-FRIANecessityDetermination" ;
+    skos:prefLabel "FRIA Necessity Determination"@en ;
+    skos:definition "The basis on which the necessity of a FRIA is determined, such as the risk classification of the AI system or the applicability of an exemption."@en ;
+    skos:broader impacto:eu-aiact-FRIANecessityStatus ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# FRIA Exemptions: proposed for DPV EU AI Act extension (eu-aiact)
+# Parent is a proposed term; nearest existing DPV ancestor: dpv:AuditStatus
+impacto:eu-aiact-FRIAExemptions a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-FRIAExemptions" ;
+    skos:prefLabel "FRIA Exemptions"@en ;
+    skos:definition "A determination of whether an exemption from the FRIA obligation applies to the deployment of the AI system."@en ;
+    skos:broader impacto:eu-aiact-FRIANecessityDetermination ;
+    dct:source [ a schema:WebPage ; schema:name "AI Act Art. 27(1)"@en ; schema:url <https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# AI System Exempt: proposed for DPV EU AI Act extension (eu-aiact)
+# Parent is a proposed term; nearest existing DPV ancestor: dpv:AuditStatus
+impacto:eu-aiact-Exempt a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-Exempt" ;
+    skos:prefLabel "AI System Exempt"@en ;
+    skos:definition "A determination that the deployment of the AI system is exempt from the FRIA obligation."@en ;
+    skos:broader impacto:eu-aiact-FRIAExemptions ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# AI System Not Exempt: proposed for DPV EU AI Act extension (eu-aiact)
+# Parent is a proposed term; nearest existing DPV ancestor: dpv:AuditStatus
+impacto:eu-aiact-NotExempt a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-NotExempt" ;
+    skos:prefLabel "AI System Not Exempt"@en ;
+    skos:definition "A determination that no exemption from the FRIA obligation applies to the deployment of the AI system."@en ;
+    skos:broader impacto:eu-aiact-FRIAExemptions ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# -------------------------------------------------------------------------------------
+# FRIA Outcome, Consultation and Risk Concepts
+# -------------------------------------------------------------------------------------
+
+# FRIA Outcome Status: proposed for DPV EU AI Act extension (eu-aiact)
+impacto:eu-aiact-FRIAOutcomeStatus a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-FRIAOutcomeStatus" ;
+    skos:prefLabel "FRIA Outcome Status"@en ;
+    skos:definition "A status associated with eu-aiact:FRIAOutcome (via dpv:hasStatus) that represents the specific result determined at the conclusion of the FRIA procedure."@en ;
+    skos:broader dpv:AuditStatus ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# FRIA Permits Deployment: proposed for DPV EU AI Act extension (eu-aiact)
+# Parent is a proposed term; nearest existing DPV ancestor: dpv:AuditStatus
+impacto:eu-aiact-FRIAPermitsDeployment a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-FRIAPermitsDeployment" ;
+    skos:prefLabel "FRIA Permits Deployment"@en ;
+    skos:definition "A FRIA outcome status indicating that the deployment of the AI system may proceed."@en ;
+    skos:broader impacto:eu-aiact-FRIAOutcomeStatus ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# FRIA Prohibits Deployment: proposed for DPV EU AI Act extension (eu-aiact)
+# Parent is a proposed term; nearest existing DPV ancestor: dpv:AuditStatus
+impacto:eu-aiact-FRIAProhibitsDeployment a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-FRIAProhibitsDeployment" ;
+    skos:prefLabel "FRIA Prohibits Deployment"@en ;
+    skos:definition "A FRIA outcome status indicating that the AI system should not be deployed because of the identified impacts on fundamental rights."@en ;
+    skos:broader impacto:eu-aiact-FRIAOutcomeStatus ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# FRIA Requires Consultation: proposed for DPV EU AI Act extension (eu-aiact)
+# Parent is a proposed term; nearest existing DPV ancestor: dpv:AuditStatus
+impacto:eu-aiact-FRIARequiresConsultation a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-FRIARequiresConsultation" ;
+    skos:prefLabel "FRIA Requires Consultation"@en ;
+    skos:definition "A FRIA outcome status indicating that consultation is required before a decision on deployment can be taken."@en ;
+    skos:broader impacto:eu-aiact-FRIAOutcomeStatus ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Consultation with Affected Entities: proposed for DPV EU AI Act extension (eu-aiact)
+impacto:eu-aiact-ConsultationWithAffectedEntities a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-ConsultationWithAffectedEntities" ;
+    skos:prefLabel "Consultation with Affected Entities"@en ;
+    skos:definition "Consultation with the natural persons, groups or other entities likely to be affected by the use of the AI system, or with their representatives."@en ;
+    skos:broader dpv:Consultation ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Consultation with Provider: proposed for DPV EU AI Act extension (eu-aiact)
+impacto:eu-aiact-ConsultationWithProvider a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-ConsultationWithProvider" ;
+    skos:prefLabel "Consultation with Provider"@en ;
+    skos:definition "Consultation with the provider of the AI system, for example regarding the information provided under Article 13 or existing impact assessments."@en ;
+    skos:broader dpv:Consultation ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Consultation with Market Surveillance Authority: proposed for DPV EU AI Act extension (eu-aiact)
+impacto:eu-aiact-ConsultationWithMarketSurveillanceAuthority a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-ConsultationWithMarketSurveillanceAuthority" ;
+    skos:prefLabel "Consultation with Market Surveillance Authority"@en ;
+    skos:definition "Consultation with the market surveillance authority competent for the AI system."@en ;
+    skos:broader dpv:Consultation ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# FRIA Risk Status: proposed for DPV EU AI Act extension (eu-aiact)
+impacto:eu-aiact-FRIARiskStatus a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-FRIARiskStatus" ;
+    skos:prefLabel "FRIA Risk Status"@en ;
+    skos:definition "A status representing the level of risk to fundamental rights indicated by a FRIA."@en ;
+    skos:broader dpv:AuditStatus ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# FRIA Indicates High Risk: proposed for DPV EU AI Act extension (eu-aiact)
+# Parent is a proposed term; nearest existing DPV ancestor: dpv:AuditStatus
+impacto:eu-aiact-FRIAIndicatesHighRisk a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-FRIAIndicatesHighRisk" ;
+    skos:prefLabel "FRIA Indicates High Risk"@en ;
+    skos:definition "A FRIA risk status indicating a high risk to fundamental rights."@en ;
+    skos:broader impacto:eu-aiact-FRIARiskStatus ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# FRIA Indicates Low Risk: proposed for DPV EU AI Act extension (eu-aiact)
+# Parent is a proposed term; nearest existing DPV ancestor: dpv:AuditStatus
+impacto:eu-aiact-FRIAIndicatesLowRisk a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-FRIAIndicatesLowRisk" ;
+    skos:prefLabel "FRIA Indicates Low Risk"@en ;
+    skos:definition "A FRIA risk status indicating a low risk to fundamental rights."@en ;
+    skos:broader impacto:eu-aiact-FRIARiskStatus ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# FRIA Indicates No Risk: proposed for DPV EU AI Act extension (eu-aiact)
+# Parent is a proposed term; nearest existing DPV ancestor: dpv:AuditStatus
+impacto:eu-aiact-FRIAIndicatesNoRisk a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-FRIAIndicatesNoRisk" ;
+    skos:prefLabel "FRIA Indicates No Risk"@en ;
+    skos:definition "A FRIA risk status indicating no identified risk to fundamental rights."@en ;
+    skos:broader impacto:eu-aiact-FRIARiskStatus ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# -------------------------------------------------------------------------------------
+# FRIA Notification Concepts
+# -------------------------------------------------------------------------------------
+
+# FRIA Notification Status: proposed for DPV EU AI Act extension (eu-aiact)
+# Parent is a proposed term; nearest existing DPV ancestor: eu-aiact:FRIA
+impacto:eu-aiact-FRIANotificationStatus a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-FRIANotificationStatus" ;
+    skos:prefLabel "FRIA Notification Status"@en ;
+    skos:definition "A status associated with eu-aiact:FRIANotification (via dpv:hasStatus) that represents the state of the notification obligation and its fulfilment."@en ;
+    skos:broader impacto:eu-aiact-FRIANotification ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# FRIA Notification Sent: proposed for DPV EU AI Act extension (eu-aiact)
+# Parent is a proposed term; nearest existing DPV ancestor: eu-aiact:FRIA
+impacto:eu-aiact-FRIANotificationSent a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-FRIANotificationSent" ;
+    skos:prefLabel "FRIA Notification Sent"@en ;
+    skos:definition "A FRIA notification status indicating that the FRIA notification has been sent to the relevant market surveillance authority."@en ;
+    skos:broader impacto:eu-aiact-FRIANotificationStatus ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# FRIA Notification Pending: proposed for DPV EU AI Act extension (eu-aiact)
+# Parent is a proposed term; nearest existing DPV ancestor: eu-aiact:FRIA
+impacto:eu-aiact-FRIANotificationPending a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-FRIANotificationPending" ;
+    skos:prefLabel "FRIA Notification Pending"@en ;
+    skos:definition "A FRIA notification status indicating that a notification has been identified as needed but has not been sent."@en ;
+    skos:broader impacto:eu-aiact-FRIANotificationStatus ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# FRIA Market Surveillance Authority Notified: proposed for DPV EU AI Act extension (eu-aiact)
+# Parent is a proposed term; nearest existing DPV ancestor: eu-aiact:FRIA
+impacto:eu-aiact-FRIAMarketSurveillanceAuthorityNotified a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-FRIAMarketSurveillanceAuthorityNotified" ;
+    skos:prefLabel "FRIA Market Surveillance Authority Notified"@en ;
+    skos:definition "Indication that the market surveillance authority has been notified of the results of the FRIA."@en ;
+    skos:broader impacto:eu-aiact-FRIANotification ;
+    dct:source [ a schema:WebPage ; schema:name "AI Act Art. 27(3)"@en ; schema:url <https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# FRIA Obligation to Notify: proposed for DPV EU AI Act extension (eu-aiact)
+# Parent is a proposed term; nearest existing DPV ancestor: eu-aiact:FRIA
+impacto:eu-aiact-FRIAObligationtoNotify a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-FRIAObligationtoNotify" ;
+    skos:prefLabel "FRIA Obligation to Notify"@en ;
+    skos:definition "The obligation of the deployer to notify the market surveillance authority of the results of the FRIA once it has been performed."@en ;
+    skos:broader impacto:eu-aiact-FRIANotification ;
+    dct:source [ a schema:WebPage ; schema:name "AI Act Art. 27(3)"@en ; schema:url <https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Art 46 Notification Exemptions: proposed for DPV EU AI Act extension (eu-aiact)
+# Parent is a proposed term; nearest existing DPV ancestor: eu-aiact:FRIA
+impacto:eu-aiact-A46-Notification-Exemptions a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-A46-Notification-Exemptions" ;
+    skos:prefLabel "Art 46 Notification Exemptions"@en ;
+    skos:definition "The exemption from the obligation to notify the market surveillance authority that applies in the cases referred to in AI Act Article 46(1)."@en ;
+    skos:broader impacto:eu-aiact-FRIANotification ;
+    dct:source [ a schema:WebPage ; schema:name "AI Act Art. 27(3), Art. 46(1)"@en ; schema:url <https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# -------------------------------------------------------------------------------------
+# Deployer and Deployment Context Concepts
+# -------------------------------------------------------------------------------------
+
+# Public Law Governed Deployer: proposed for DPV EU AI Act extension (eu-aiact)
+impacto:eu-aiact-PublicLawGovernedDeployer a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-PublicLawGovernedDeployer" ;
+    skos:prefLabel "Public Law Governed Deployer"@en ;
+    skos:definition "A deployer that is a body governed by public law."@en ;
+    skos:broader eu-aiact:AIDeployer ;
+    dct:source [ a schema:WebPage ; schema:name "AI Act Art. 27(1)"@en ; schema:url <https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Public Service Providing Private Entity Deployer: proposed for DPV EU AI Act extension (eu-aiact)
+impacto:eu-aiact-PublicServiceProvidingPrivateEntityDeployer a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-PublicServiceProvidingPrivateEntityDeployer" ;
+    skos:prefLabel "Public Service Providing Private Entity Deployer"@en ;
+    skos:definition "A deployer that is a private entity providing public services."@en ;
+    skos:broader eu-aiact:AIDeployer ;
+    dct:source [ a schema:WebPage ; schema:name "AI Act Art. 27(1)"@en ; schema:url <https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Process Description: proposed for DPV EU AI Act extension (eu-aiact)
+impacto:eu-aiact-ProcessDescription a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-ProcessDescription" ;
+    skos:prefLabel "Process Description"@en ;
+    skos:definition "A description of the deployer's processes in which the high-risk AI system will be used in line with its intended purpose."@en ;
+    skos:broader dpv:Context ;
+    dct:source [ a schema:WebPage ; schema:name "AI Act Art. 27(1)(a)"@en ; schema:url <https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# AI Subject: proposed for DPV AI extension (ai)
+impacto:ai-AISubject a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV AI extension (ai)"@en ;
+    skos:notation "ai-AISubject" ;
+    skos:prefLabel "AI Subject"@en ;
+    skos:definition "A natural person or group of persons that is subject to, or affected by, the use of an AI system."@en ;
+    skos:broader ai:AI ;
+    dct:source [ a schema:WebPage ; schema:name "AI Act Art. 27(1)(c)"@en ; schema:url <https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Natural Person Category Subjects: proposed for DPV AI extension (ai)
+impacto:ai-NaturalPersonCategorySubjects a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV AI extension (ai)"@en ;
+    skos:notation "ai-NaturalPersonCategorySubjects" ;
+    skos:prefLabel "Natural Person Category Subjects"@en ;
+    skos:definition "The categories of natural persons and groups likely to be affected by the use of an AI system in a specific context."@en ;
+    skos:broader ai:AI ;
+    dct:source [ a schema:WebPage ; schema:name "AI Act Art. 27(1)(c)"@en ; schema:url <https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Internal Governance Measures: proposed for DPV EU AI Act extension (eu-aiact)
+impacto:eu-aiact-InternalGovernanceMeasures a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-InternalGovernanceMeasures" ;
+    skos:prefLabel "Internal Governance Measures"@en ;
+    skos:definition "Arrangements for internal governance to be taken by the deployer in the case of the materialisation of risks to fundamental rights."@en ;
+    skos:broader dpv:AIGovernance ;
+    dct:source [ a schema:WebPage ; schema:name "AI Act Art. 27(1)(f)"@en ; schema:url <https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Complaint Mechanism: proposed for DPV EU AI Act extension (eu-aiact)
+impacto:eu-aiact-ComplaintMechanism a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-ComplaintMechanism" ;
+    skos:prefLabel "Complaint Mechanism"@en ;
+    skos:definition "A complaint mechanism to be used by the deployer in the case of the materialisation of risks to fundamental rights."@en ;
+    skos:broader dpv:AIGovernance ;
+    dct:source [ a schema:WebPage ; schema:name "AI Act Art. 27(1)(f)"@en ; schema:url <https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# -------------------------------------------------------------------------------------
+# Fundamental Rights Concepts
+# -------------------------------------------------------------------------------------
+
+# Fundamental Rights Engagement: proposed for eu-rights
+impacto:eu-rights-FundamentalRightsEngagement a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: eu-rights"@en ;
+    skos:notation "eu-rights-FundamentalRightsEngagement" ;
+    skos:prefLabel "Fundamental Rights Engagement"@en ;
+    skos:definition "The rights that the specific use of an AI system engages with. E.g. in terms of impact, promotion, interference or limiting of fundamental rights."@en ;
+    skos:broader eu-rights:EUFundamentalRightsImpact ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Affected Right: proposed for eu-rights
+impacto:eu-rights-AffectedRight a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: eu-rights"@en ;
+    skos:notation "eu-rights-AffectedRight" ;
+    skos:prefLabel "Affected Right"@en ;
+    skos:definition "A specific identified fundamental right that is affected by the use of an AI system."@en ;
+    skos:broader eu-rights:EUFundamentalRightsImpact ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# -------------------------------------------------------------------------------------
+# FRIA Templates and Tools
+# -------------------------------------------------------------------------------------
+
+# FRIA Template: proposed for DPV EU AI Act extension (eu-aiact)
+impacto:eu-aiact-FRIATemplate a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-FRIATemplate" ;
+    skos:prefLabel "FRIA Template"@en ;
+    skos:definition "The template for a questionnaire developed by the AI Office to facilitate deployers in complying with their FRIA obligations."@en ;
+    skos:broader eu-aiact:FRIA ;
+    dct:source [ a schema:WebPage ; schema:name "AI Act Art. 27(5)"@en ; schema:url <https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Rights Questionnaire: proposed for DPV EU AI Act extension (eu-aiact)
+# Parent is a proposed term; nearest existing DPV ancestor: eu-aiact:FRIA
+impacto:eu-aiact-RightsQuestionnaire a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-RightsQuestionnaire" ;
+    skos:prefLabel "Rights Questionnaire"@en ;
+    skos:definition "A questionnaire through which a deployer documents its assessment of impacts on fundamental rights, based on the template provided by the AI Office."@en ;
+    skos:broader impacto:eu-aiact-FRIATemplate ;
+    dct:source [ a schema:WebPage ; schema:name "AI Act Art. 27(5)"@en ; schema:url <https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Automated Tool: proposed for DPV EU AI Act extension (eu-aiact)
+# Parent is a proposed term; nearest existing DPV ancestor: eu-aiact:FRIA
+impacto:eu-aiact-AutomatedTool a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-AutomatedTool" ;
+    skos:prefLabel "Automated Tool"@en ;
+    skos:definition "An automated tool through which the FRIA questionnaire template may be provided and completed."@en ;
+    skos:broader impacto:eu-aiact-FRIATemplate ;
+    dct:source [ a schema:WebPage ; schema:name "AI Act Art. 27(5)"@en ; schema:url <https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# -------------------------------------------------------------------------------------
+# Properties
+# -------------------------------------------------------------------------------------
+
+# has risk change category: proposed for DPV GDPR extension (eu-gdpr)
+impacto:eu-gdpr-hasRiskChangeCategory a rdf:Property, skos:Concept ;
+    skos:note "Proposed for: DPV GDPR extension (eu-gdpr)"@en ;
+    skos:notation "eu-gdpr-hasRiskChangeCategory" ;
+    skos:prefLabel "has risk change category"@en ;
+    skos:definition "Indicates the category of change in risk associated with processing or with a DPIA."@en ;
+    skos:broader dpv:hasContext ;
+    rdfs:subPropertyOf dpv:hasContext ;
+    dcam:rangeIncludes impacto:eu-gdpr-RiskChangeCategory ;
+    dct:source [ a schema:WebPage ; schema:name "GDPR Art. 35(11)"@en ; schema:url <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# has change description: proposed for DPV GDPR extension (eu-gdpr)
+impacto:eu-gdpr-hasChangeDescription a rdf:Property, skos:Concept ;
+    skos:note "Proposed for: DPV GDPR extension (eu-gdpr)"@en ;
+    skos:notation "eu-gdpr-hasChangeDescription" ;
+    skos:prefLabel "has change description"@en ;
+    skos:definition "Provides a description of a change in the processing or its risk that is relevant to a DPIA review."@en ;
+    skos:broader dpv:hasContext ;
+    rdfs:subPropertyOf dpv:hasContext ;
+    dct:source [ a schema:WebPage ; schema:name "GDPR Art. 35(11)"@en ; schema:url <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# uses documentation: proposed for DPV Technology extension (tech)
+impacto:tech-usesDocumentation a rdf:Property, skos:Concept ;
+    skos:note "Proposed for: DPV Technology extension (tech)"@en ;
+    skos:notation "tech-usesDocumentation" ;
+    skos:prefLabel "uses documentation"@en ;
+    skos:definition "Indicates documentation used when carrying out an impact assessment, such as a previous DPIA from the provider or the AI Office FRIA template or tool."@en ;
+    skos:broader dpv:hasContext ;
+    rdfs:subPropertyOf dpv:hasContext ;
+    dcam:rangeIncludes tech:Documentation ;
+    skos:related tech:hasDocumentation ;
+    dct:source [ a schema:WebPage ; schema:name "AI Act Art. 26(9)"@en ; schema:url <https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# -------------------------------------------------------------------------------------
+# FRIA template-sourced concepts (32)
+# Source: FRIA template (AI Office, draft):
+# https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act
+# -------------------------------------------------------------------------------------
+
+# Human Group: proposed for DPV core (dpv)
+impacto:dpv-HumanGroup a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV core (dpv)"@en ;
+    skos:notation "dpv-HumanGroup" ;
+    skos:prefLabel "Human Group"@en ;
+    skos:definition "A collection of natural persons who share a characteristic."@en ;
+    skos:broader dpv:Entity ;
+    skos:scopeNote "Copied from dpv:HumanSubject, for groups rather than individuals."@en ;
+    dct:source [ a schema:WebPage ; schema:name "FRIA template: enabling concept for affected groups"@en ; schema:url <https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Woman: proposed for DPV core (dpv)
+impacto:dpv-Woman a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV core (dpv)"@en ;
+    skos:notation "dpv-Woman" ;
+    skos:prefLabel "Woman"@en ;
+    skos:definition "A natural person who identifies as a woman."@en ;
+    skos:broader dpv:NaturalPerson ;
+    dct:source [ a schema:WebPage ; schema:name "FRIA template: Women"@en ; schema:url <https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Women: proposed for DPV core (dpv)
+# Parent is a proposed term; nearest existing DPV ancestor: dpv:Entity
+impacto:dpv-Women a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV core (dpv)"@en ;
+    skos:notation "dpv-Women" ;
+    skos:prefLabel "Women"@en ;
+    skos:definition "A group of women."@en ;
+    skos:broader impacto:dpv-HumanGroup ;
+    dct:source [ a schema:WebPage ; schema:name "FRIA template: Women"@en ; schema:url <https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# LGBTIQ+ Persons: proposed for DPV core (dpv)
+# Parent is a proposed term; nearest existing DPV ancestor: dpv:Entity
+impacto:dpv-LGBTIQPlusPersons a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV core (dpv)"@en ;
+    skos:notation "dpv-LGBTIQPlusPersons" ;
+    skos:prefLabel "LGBTIQ+ Persons"@en ;
+    skos:definition "A group of natural persons who identify as lesbian, gay, bisexual, transgender, intersex, queer or another sexual or gender minority."@en ;
+    skos:broader impacto:dpv-HumanGroup ;
+    dct:source [ a schema:WebPage ; schema:name "FRIA template: LGBTIQ+ persons"@en ; schema:url <https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# General Public: proposed for DPV core (dpv)
+# Parent is a proposed term; nearest existing DPV ancestor: dpv:Entity
+impacto:dpv-GeneralPublic a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV core (dpv)"@en ;
+    skos:notation "dpv-GeneralPublic" ;
+    skos:prefLabel "General Public"@en ;
+    skos:definition "Persons at large who may be affected by the system without being individually identified."@en ;
+    skos:broader impacto:dpv-HumanGroup ;
+    dct:source [ a schema:WebPage ; schema:name "FRIA template: The general public"@en ; schema:url <https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Person With Disabilities: proposed for DPV core (dpv)
+impacto:dpv-PersonWithDisabilities a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV core (dpv)"@en ;
+    skos:notation "dpv-PersonWithDisabilities" ;
+    skos:prefLabel "Person With Disabilities"@en ;
+    skos:definition "A natural person with a disability."@en ;
+    skos:broader dpv:VulnerableHuman ;
+    dct:source [ a schema:WebPage ; schema:name "FRIA template: Persons with disabilities"@en ; schema:url <https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Persons With Disabilities: proposed for DPV core (dpv)
+impacto:dpv-PersonsWithDisabilities a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV core (dpv)"@en ;
+    skos:notation "dpv-PersonsWithDisabilities" ;
+    skos:prefLabel "Persons With Disabilities"@en ;
+    skos:definition "A group of natural persons with disabilities."@en ;
+    skos:broader dpv:VulnerableHuman ;
+    dct:source [ a schema:WebPage ; schema:name "FRIA template: Persons with disabilities"@en ; schema:url <https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Persons in Vulnerable Social Situation: proposed for DPV core (dpv)
+impacto:dpv-PersonsInVulnerableSocialSituation a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV core (dpv)"@en ;
+    skos:notation "dpv-PersonsInVulnerableSocialSituation" ;
+    skos:prefLabel "Persons in Vulnerable Social Situation"@en ;
+    skos:definition "A group of natural persons in a vulnerable social situation, such as social exclusion or isolation."@en ;
+    skos:broader dpv:VulnerableHuman ;
+    dct:source [ a schema:WebPage ; schema:name "FRIA template: Persons in a vulnerable social situation"@en ; schema:url <https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Persons in Vulnerable Economic Situation: proposed for DPV core (dpv)
+impacto:dpv-PersonsInVulnerableEconomicSituation a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV core (dpv)"@en ;
+    skos:notation "dpv-PersonsInVulnerableEconomicSituation" ;
+    skos:prefLabel "Persons in Vulnerable Economic Situation"@en ;
+    skos:definition "A group of natural persons in a vulnerable economic situation, such as poverty or financial precarity."@en ;
+    skos:broader dpv:VulnerableHuman ;
+    dct:source [ a schema:WebPage ; schema:name "FRIA template: Persons in a vulnerable economic situation"@en ; schema:url <https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Third Country Nationals: proposed for DPV core (dpv)
+impacto:dpv-ThirdCountryNationals a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV core (dpv)"@en ;
+    skos:notation "dpv-ThirdCountryNationals" ;
+    skos:prefLabel "Third Country Nationals"@en ;
+    skos:definition "Persons who are not nationals of an EU Member State."@en ;
+    skos:broader dpv:VulnerableHuman ;
+    dct:source [ a schema:WebPage ; schema:name "FRIA template: Third country nationals"@en ; schema:url <https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Persons of Racial Minorities: proposed for DPV core (dpv)
+impacto:dpv-PersonsOfRacialMinorities a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV core (dpv)"@en ;
+    skos:notation "dpv-PersonsOfRacialMinorities" ;
+    skos:prefLabel "Persons of Racial Minorities"@en ;
+    skos:definition "A group of natural persons who belong to a racial minority."@en ;
+    skos:broader dpv:VulnerableHuman ;
+    dct:source [ a schema:WebPage ; schema:name "FRIA template: Persons of racial minorities"@en ; schema:url <https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Persons of Minority Ethnic Background: proposed for DPV core (dpv)
+impacto:dpv-PersonsOfMinorityEthnicBackground a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV core (dpv)"@en ;
+    skos:notation "dpv-PersonsOfMinorityEthnicBackground" ;
+    skos:prefLabel "Persons of Minority Ethnic Background"@en ;
+    skos:definition "A group of natural persons of a minority ethnic background."@en ;
+    skos:broader dpv:VulnerableHuman ;
+    dct:source [ a schema:WebPage ; schema:name "FRIA template: Persons of minority ethnic background"@en ; schema:url <https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Persons Belonging to Religious Groups: proposed for DPV core (dpv)
+impacto:dpv-PersonsOfReligiousGroups a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV core (dpv)"@en ;
+    skos:notation "dpv-PersonsOfReligiousGroups" ;
+    skos:prefLabel "Persons Belonging to Religious Groups"@en ;
+    skos:definition "A group of natural persons who belong to a religious group."@en ;
+    skos:broader dpv:VulnerableHuman ;
+    dct:source [ a schema:WebPage ; schema:name "FRIA template: Persons belonging to religious groups"@en ; schema:url <https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Persons Belonging to Belief Groups: proposed for DPV core (dpv)
+impacto:dpv-PersonsOfBeliefGroups a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV core (dpv)"@en ;
+    skos:notation "dpv-PersonsOfBeliefGroups" ;
+    skos:prefLabel "Persons Belonging to Belief Groups"@en ;
+    skos:definition "A group of natural persons who belong to a belief group."@en ;
+    skos:broader dpv:VulnerableHuman ;
+    dct:source [ a schema:WebPage ; schema:name "FRIA template: Persons belonging to belief groups"@en ; schema:url <https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# First Use: proposed for DPV EU AI Act extension (eu-aiact)
+impacto:eu-aiact-FirstUse a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-FirstUse" ;
+    skos:prefLabel "First Use"@en ;
+    skos:definition "The notification concerns the first use of the high-risk AI system for its intended purpose."@en ;
+    skos:broader dpv:Context ;
+    dct:source [ a schema:WebPage ; schema:name "FRIA template: First notification for the intended purpose"@en ; schema:url <https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Data Protection Harm: proposed for DPV risk module
+impacto:risk-DataProtectionHarm a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV risk module"@en ;
+    skos:notation "risk-DataProtectionHarm" ;
+    skos:prefLabel "Data Protection Harm"@en ;
+    skos:definition "Harm to the protection of personal data."@en ;
+    skos:broader risk:Harm ;
+    dct:source [ a schema:WebPage ; schema:name "FRIA template: Risk of harm to the protection of personal data"@en ; schema:url <https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Fundamental Rights Harm: proposed for DPV risk module
+impacto:risk-FundamentalRightsHarm a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV risk module"@en ;
+    skos:notation "risk-FundamentalRightsHarm" ;
+    skos:prefLabel "Fundamental Rights Harm"@en ;
+    skos:definition "Harm to fundamental rights."@en ;
+    skos:broader risk:Harm ;
+    dct:source [ a schema:WebPage ; schema:name "FRIA template: Risk of harm to fundamental rights"@en ; schema:url <https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Workers' Rights: proposed for DPV EU Rights (eu-rights)
+impacto:eu-rights-WorkersRights a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU Rights (eu-rights)"@en ;
+    skos:notation "eu-rights-WorkersRights" ;
+    skos:prefLabel "Workers' Rights"@en ;
+    skos:definition "The workers' rights in Articles 27 to 32 of the Charter of Fundamental Rights."@en ;
+    skos:broader eu-rights:T4-Solidarity ;
+    dct:source [ a schema:WebPage ; schema:name "FRIA template: Workers' rights"@en ; schema:url <https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Academic Freedom: proposed for DPV EU Rights (eu-rights)
+impacto:eu-rights-AcademicFreedom a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU Rights (eu-rights)"@en ;
+    skos:notation "eu-rights-AcademicFreedom" ;
+    skos:prefLabel "Academic Freedom"@en ;
+    skos:definition "Freedom of academic activity, as part of the freedom of the arts and sciences."@en ;
+    skos:broader eu-rights:A13-FreedomOfArtsSciences ;
+    dct:source [ a schema:WebPage ; schema:name "FRIA template: Academic freedom"@en ; schema:url <https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Monitoring Mechanism: proposed for DPV EU AI Act extension (eu-aiact)
+impacto:eu-aiact-MonitoringMechanism a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-MonitoringMechanism" ;
+    skos:prefLabel "Monitoring Mechanism"@en ;
+    skos:definition "A mechanism for monitoring the system to detect risks to fundamental rights."@en ;
+    skos:broader dpv:GovernanceProcedures ;
+    dct:source [ a schema:WebPage ; schema:name "FRIA template: Monitoring mechanisms for detecting risks"@en ; schema:url <https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Reporting Mechanism: proposed for DPV EU AI Act extension (eu-aiact)
+impacto:eu-aiact-ReportingMechanism a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-ReportingMechanism" ;
+    skos:prefLabel "Reporting Mechanism"@en ;
+    skos:definition "A mechanism for reporting detected risks to fundamental rights."@en ;
+    skos:broader dpv:GovernanceProcedures ;
+    dct:source [ a schema:WebPage ; schema:name "FRIA template: Reporting mechanisms for detecting risks"@en ; schema:url <https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Evaluation Mechanism: proposed for DPV EU AI Act extension (eu-aiact)
+impacto:eu-aiact-EvaluationMechanism a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-EvaluationMechanism" ;
+    skos:prefLabel "Evaluation Mechanism"@en ;
+    skos:definition "A mechanism for evaluating the system to detect risks to fundamental rights."@en ;
+    skos:broader dpv:GovernanceProcedures ;
+    dct:source [ a schema:WebPage ; schema:name "FRIA template: Evaluation mechanisms for detecting risks"@en ; schema:url <https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Response Mechanism: proposed for DPV EU AI Act extension (eu-aiact)
+impacto:eu-aiact-ResponseMechanism a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-ResponseMechanism" ;
+    skos:prefLabel "Response Mechanism"@en ;
+    skos:definition "A mechanism for responding to risks to fundamental rights that have materialised."@en ;
+    skos:broader dpv:GovernanceProcedures ;
+    dct:source [ a schema:WebPage ; schema:name "FRIA template: Response mechanisms for materialised risks"@en ; schema:url <https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Redress Mechanism: proposed for DPV EU AI Act extension (eu-aiact)
+impacto:eu-aiact-RedressMechanism a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-RedressMechanism" ;
+    skos:prefLabel "Redress Mechanism"@en ;
+    skos:definition "A mechanism through which affected persons can obtain redress."@en ;
+    skos:broader dpv:GovernanceProcedures ;
+    dct:source [ a schema:WebPage ; schema:name "FRIA template: Redress mechanisms"@en ; schema:url <https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Complaint Receiving: proposed for DPV EU AI Act extension (eu-aiact)
+# Parent is a proposed term; nearest existing DPV ancestor: dpv:GovernanceProcedures
+impacto:eu-aiact-ComplaintReceiving a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-ComplaintReceiving" ;
+    skos:prefLabel "Complaint Receiving"@en ;
+    skos:definition "The step of receiving complaints about risks to fundamental rights."@en ;
+    skos:broader impacto:eu-aiact-RedressMechanism ;
+    dct:source [ a schema:WebPage ; schema:name "FRIA template: Receiving of complaints"@en ; schema:url <https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Complaint Processing: proposed for DPV EU AI Act extension (eu-aiact)
+# Parent is a proposed term; nearest existing DPV ancestor: dpv:GovernanceProcedures
+impacto:eu-aiact-ComplaintProcessing a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-ComplaintProcessing" ;
+    skos:prefLabel "Complaint Processing"@en ;
+    skos:definition "The step of processing complaints received."@en ;
+    skos:broader impacto:eu-aiact-RedressMechanism ;
+    dct:source [ a schema:WebPage ; schema:name "FRIA template: Processing of complaints"@en ; schema:url <https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Complaint Redress Information: proposed for DPV EU AI Act extension (eu-aiact)
+# Parent is a proposed term; nearest existing DPV ancestor: dpv:GovernanceProcedures
+impacto:eu-aiact-ComplaintRedressInformation a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-ComplaintRedressInformation" ;
+    skos:prefLabel "Complaint Redress Information"@en ;
+    skos:definition "The step of informing complainants of the redress available to them."@en ;
+    skos:broader impacto:eu-aiact-RedressMechanism ;
+    dct:source [ a schema:WebPage ; schema:name "FRIA template: Informing complainants of redress"@en ; schema:url <https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Human Oversight Competence: proposed for DPV EU AI Act extension (eu-aiact)
+impacto:eu-aiact-HumanOversightCompetence a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-HumanOversightCompetence" ;
+    skos:prefLabel "Human Oversight Competence"@en ;
+    skos:definition "The competence that human overseers need to oversee the system."@en ;
+    skos:broader eu-aiact:DeployerHumanOversightMeasure ;
+    dct:source [ a schema:WebPage ; schema:name "FRIA template: Human oversight competence (text box)"@en ; schema:url <https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Human Oversight Training: proposed for DPV EU AI Act extension (eu-aiact)
+impacto:eu-aiact-HumanOversightTraining a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-HumanOversightTraining" ;
+    skos:prefLabel "Human Oversight Training"@en ;
+    skos:definition "Training given to human overseers."@en ;
+    skos:broader eu-aiact:DeployerHumanOversightMeasure ;
+    dct:source [ a schema:WebPage ; schema:name "FRIA template: Human oversight training (text box)"@en ; schema:url <https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Human Oversight Authority: proposed for DPV EU AI Act extension (eu-aiact)
+impacto:eu-aiact-HumanOversightAuthority a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-HumanOversightAuthority" ;
+    skos:prefLabel "Human Oversight Authority"@en ;
+    skos:definition "The authority given to human overseers to intervene in or stop the system."@en ;
+    skos:broader eu-aiact:DeployerHumanOversightMeasure ;
+    dct:source [ a schema:WebPage ; schema:name "FRIA template: Human oversight authority (text box)"@en ; schema:url <https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Human Oversight Support: proposed for DPV EU AI Act extension (eu-aiact)
+impacto:eu-aiact-HumanOversightSupport a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-HumanOversightSupport" ;
+    skos:prefLabel "Human Oversight Support"@en ;
+    skos:definition "Support provided to human overseers."@en ;
+    skos:broader eu-aiact:DeployerHumanOversightMeasure ;
+    dct:source [ a schema:WebPage ; schema:name "FRIA template: Human oversight support (text box)"@en ; schema:url <https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Task: proposed for DPV EU AI Act extension (eu-aiact)
+impacto:eu-aiact-Task a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV EU AI Act extension (eu-aiact)"@en ;
+    skos:notation "eu-aiact-Task" ;
+    skos:prefLabel "Task"@en ;
+    skos:definition "A task performed by the deployer when using the system, as a sub-step of a process."@en ;
+    skos:broader dpv:Process ;
+    dct:source [ a schema:WebPage ; schema:name "FRIA template: Tasks"@en ; schema:url <https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# -------------------------------------------------------------------------------------
+# DPIA template-sourced concepts (31)
+# Source: DPIA template (EDPB):
+# https://www.edpb.europa.eu/public-consultations/template-for-data-protection-impact-assessment_lt
+# -------------------------------------------------------------------------------------
+
+# DPIA Expiration Condition: proposed for DPV GDPR extension (eu-gdpr)
+impacto:eu-gdpr-DPIAExpirationCondition a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV GDPR extension (eu-gdpr)"@en ;
+    skos:notation "eu-gdpr-DPIAExpirationCondition" ;
+    skos:prefLabel "DPIA Expiration Condition"@en ;
+    skos:definition "A condition under which a DPIA expires or must be reassessed."@en ;
+    skos:broader dpv:Duration ;
+    dct:source [ a schema:WebPage ; schema:name "DPIA template: End date or expiration conditions"@en ; schema:url <https://www.edpb.europa.eu/public-consultations/template-for-data-protection-impact-assessment_lt> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Version Log: proposed for DPV core (dpv)
+impacto:dpv-VersionLog a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV core (dpv)"@en ;
+    skos:notation "dpv-VersionLog" ;
+    skos:prefLabel "Version Log"@en ;
+    skos:definition "A record of the versions of a DPIA and the changes made to each."@en ;
+    skos:broader tech:Documentation ;
+    dct:source [ a schema:WebPage ; schema:name "DPIA template: Version log"@en ; schema:url <https://www.edpb.europa.eu/public-consultations/template-for-data-protection-impact-assessment_lt> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# DPIA Team: proposed for DPV core (dpv)
+impacto:dpv-DPIATeam a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV core (dpv)"@en ;
+    skos:notation "dpv-DPIATeam" ;
+    skos:prefLabel "DPIA Team"@en ;
+    skos:definition "The people or units who carried out the DPIA."@en ;
+    skos:broader dpv:OrganisationalUnit ;
+    dct:source [ a schema:WebPage ; schema:name "DPIA template: Team behind the DPIA"@en ; schema:url <https://www.edpb.europa.eu/public-consultations/template-for-data-protection-impact-assessment_lt> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# DPIA Scope: proposed for DPV GDPR extension (eu-gdpr)
+impacto:eu-gdpr-DPIAScope a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV GDPR extension (eu-gdpr)"@en ;
+    skos:notation "eu-gdpr-DPIAScope" ;
+    skos:prefLabel "DPIA Scope"@en ;
+    skos:definition "The scope of the DPIA: what it covers and what it does not."@en ;
+    skos:broader dpv:Scope ;
+    dct:source [ a schema:WebPage ; schema:name "DPIA template: Scope of the DPIA"@en ; schema:url <https://www.edpb.europa.eu/public-consultations/template-for-data-protection-impact-assessment_lt> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Processing Nature: proposed for DPV core (dpv)
+impacto:dpv-ProcessingNature a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV core (dpv)"@en ;
+    skos:notation "dpv-ProcessingNature" ;
+    skos:prefLabel "Processing Nature"@en ;
+    skos:definition "The nature of the processing, such as the operations it involves."@en ;
+    skos:broader dpv:ProcessingContext ;
+    dct:source [ a schema:WebPage ; schema:name "DPIA template: Nature of processing"@en ; schema:url <https://www.edpb.europa.eu/public-consultations/template-for-data-protection-impact-assessment_lt> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Business Process: proposed for DPV core (dpv)
+impacto:dpv-BusinessProcess a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV core (dpv)"@en ;
+    skos:notation "dpv-BusinessProcess" ;
+    skos:prefLabel "Business Process"@en ;
+    skos:definition "A business process in which the processing takes place."@en ;
+    skos:broader dpv:Process ;
+    dct:source [ a schema:WebPage ; schema:name "DPIA template: Business processes"@en ; schema:url <https://www.edpb.europa.eu/public-consultations/template-for-data-protection-impact-assessment_lt> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Controller Data Subject Relationship: proposed for DPV core (dpv)
+impacto:dpv-ControllerDataSubjectRelationship a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV core (dpv)"@en ;
+    skos:notation "dpv-ControllerDataSubjectRelationship" ;
+    skos:prefLabel "Controller Data Subject Relationship"@en ;
+    skos:definition "The relationship between the controller and the data subjects, such as customer or employee."@en ;
+    skos:broader dpv:ProcessingContext ;
+    dct:source [ a schema:WebPage ; schema:name "DPIA template: Status of the controller's relationship with data subjects"@en ; schema:url <https://www.edpb.europa.eu/public-consultations/template-for-data-protection-impact-assessment_lt> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# International Transfer: proposed for DPV core (dpv)
+impacto:dpv-InternationalTransfer a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV core (dpv)"@en ;
+    skos:notation "dpv-InternationalTransfer" ;
+    skos:prefLabel "International Transfer"@en ;
+    skos:definition "A processing context in which personal data is transferred to a third country or international organisation."@en ;
+    skos:broader dpv:ProcessingContext ;
+    dct:source [ a schema:WebPage ; schema:name "DPIA template: International transfer"@en ; schema:url <https://www.edpb.europa.eu/public-consultations/template-for-data-protection-impact-assessment_lt> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Approved Code of Conduct Compliance: proposed for DPV GDPR extension (eu-gdpr)
+impacto:eu-gdpr-ApprovedCodeOfConductCompliance a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV GDPR extension (eu-gdpr)"@en ;
+    skos:notation "eu-gdpr-ApprovedCodeOfConductCompliance" ;
+    skos:prefLabel "Approved Code of Conduct Compliance"@en ;
+    skos:definition "Compliance with an approved code of conduct, taken into account under GDPR Art. 35(8)."@en ;
+    skos:broader dpv:CodeOfConduct ;
+    dct:source [ a schema:WebPage ; schema:name "DPIA template: Compliance with an approved code of conduct"@en ; schema:url <https://www.edpb.europa.eu/public-consultations/template-for-data-protection-impact-assessment_lt> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Data Quality: proposed for DPV core (dpv)
+impacto:dpv-DataQuality a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV core (dpv)"@en ;
+    skos:notation "dpv-DataQuality" ;
+    skos:prefLabel "Data Quality"@en ;
+    skos:definition "The quality of personal data, such as its accuracy and currency."@en ;
+    skos:broader dpv:Principle ;
+    dct:source [ a schema:WebPage ; schema:name "DPIA template: Data quality"@en ; schema:url <https://www.edpb.europa.eu/public-consultations/template-for-data-protection-impact-assessment_lt> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Implementation Status: proposed for DPV core (dpv)
+impacto:dpv-ImplementationStatus a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV core (dpv)"@en ;
+    skos:notation "dpv-ImplementationStatus" ;
+    skos:prefLabel "Implementation Status"@en ;
+    skos:definition "The implementation state of a measure: planned, partially implemented or implemented."@en ;
+    skos:broader dpv:Status ;
+    dct:source [ a schema:WebPage ; schema:name "DPIA template: Measure statuses"@en ; schema:url <https://www.edpb.europa.eu/public-consultations/template-for-data-protection-impact-assessment_lt> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Information Provision Measure: proposed for DPV core (dpv)
+impacto:dpv-InformationProvisionMeasure a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV core (dpv)"@en ;
+    skos:notation "dpv-InformationProvisionMeasure" ;
+    skos:prefLabel "Information Provision Measure"@en ;
+    skos:definition "A measure for providing information to data subjects."@en ;
+    skos:broader dpv:TechnicalOrganisationalMeasure ;
+    dct:source [ a schema:WebPage ; schema:name "DPIA template: Information to be provided to data subjects"@en ; schema:url <https://www.edpb.europa.eu/public-consultations/template-for-data-protection-impact-assessment_lt> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Cybersecurity Measure: proposed for DPV core (dpv)
+impacto:dpv-CybersecurityMeasure a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV core (dpv)"@en ;
+    skos:notation "dpv-CybersecurityMeasure" ;
+    skos:prefLabel "Cybersecurity Measure"@en ;
+    skos:definition "A measure that protects the security of the processing against cyber threats."@en ;
+    skos:broader dpv:SecurityMethod ;
+    dct:source [ a schema:WebPage ; schema:name "DPIA template: Cybersecurity"@en ; schema:url <https://www.edpb.europa.eu/public-consultations/template-for-data-protection-impact-assessment_lt> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Contractual Measure: proposed for DPV core (dpv)
+impacto:dpv-ContractualMeasure a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV core (dpv)"@en ;
+    skos:notation "dpv-ContractualMeasure" ;
+    skos:prefLabel "Contractual Measure"@en ;
+    skos:definition "A contractual measure in the DPIA action plan."@en ;
+    skos:broader dpv:LegalMeasure ;
+    dct:source [ a schema:WebPage ; schema:name "DPIA template: Action plan: contractual measures"@en ; schema:url <https://www.edpb.europa.eu/public-consultations/template-for-data-protection-impact-assessment_lt> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Malfunction: proposed for DPV risk module
+impacto:risk-Malfunction a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV risk module"@en ;
+    skos:notation "risk-Malfunction" ;
+    skos:prefLabel "Malfunction"@en ;
+    skos:definition "A failure of a system or component to operate as designed."@en ;
+    skos:broader risk:TechnicalRiskConcept ;
+    dct:source [ a schema:WebPage ; schema:name "DPIA template: Malfunctions"@en ; schema:url <https://www.edpb.europa.eu/public-consultations/template-for-data-protection-impact-assessment_lt> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Deviation From Design: proposed for DPV risk module
+impacto:risk-DeviationFromDesign a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV risk module"@en ;
+    skos:notation "risk-DeviationFromDesign" ;
+    skos:prefLabel "Deviation From Design"@en ;
+    skos:definition "Processing that departs from its design specification."@en ;
+    skos:broader risk:TechnicalRiskConcept ;
+    dct:source [ a schema:WebPage ; schema:name "DPIA template: Deviations from design"@en ; schema:url <https://www.edpb.europa.eu/public-consultations/template-for-data-protection-impact-assessment_lt> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Deviation From Default: proposed for DPV risk module
+impacto:risk-DeviationFromDefault a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV risk module"@en ;
+    skos:notation "risk-DeviationFromDefault" ;
+    skos:prefLabel "Deviation From Default"@en ;
+    skos:definition "Processing that departs from its default configuration."@en ;
+    skos:broader risk:TechnicalRiskConcept ;
+    dct:source [ a schema:WebPage ; schema:name "DPIA template: Deviations from default"@en ; schema:url <https://www.edpb.europa.eu/public-consultations/template-for-data-protection-impact-assessment_lt> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Data Threat: proposed for DPV risk module
+impacto:risk-DataThreat a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV risk module"@en ;
+    skos:notation "risk-DataThreat" ;
+    skos:prefLabel "Data Threat"@en ;
+    skos:definition "A threat to personal data."@en ;
+    skos:broader risk:Threat ;
+    dct:source [ a schema:WebPage ; schema:name "DPIA template: Data threat"@en ; schema:url <https://www.edpb.europa.eu/public-consultations/template-for-data-protection-impact-assessment_lt> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Data Confidentiality Threat: proposed for DPV risk module
+# Parent is a proposed term; nearest existing DPV ancestor: risk:Threat
+impacto:risk-DataConfidentialityThreat a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV risk module"@en ;
+    skos:notation "risk-DataConfidentialityThreat" ;
+    skos:prefLabel "Data Confidentiality Threat"@en ;
+    skos:definition "A threat to the confidentiality of data."@en ;
+    skos:broader impacto:risk-DataThreat ;
+    dct:source [ a schema:WebPage ; schema:name "DPIA template: Threat to data confidentiality"@en ; schema:url <https://www.edpb.europa.eu/public-consultations/template-for-data-protection-impact-assessment_lt> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Data Integrity Threat: proposed for DPV risk module
+# Parent is a proposed term; nearest existing DPV ancestor: risk:Threat
+impacto:risk-DataIntegrityThreat a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV risk module"@en ;
+    skos:notation "risk-DataIntegrityThreat" ;
+    skos:prefLabel "Data Integrity Threat"@en ;
+    skos:definition "A threat to the integrity of data."@en ;
+    skos:broader impacto:risk-DataThreat ;
+    dct:source [ a schema:WebPage ; schema:name "DPIA template: Threat to data integrity"@en ; schema:url <https://www.edpb.europa.eu/public-consultations/template-for-data-protection-impact-assessment_lt> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Data Availability Threat: proposed for DPV risk module
+# Parent is a proposed term; nearest existing DPV ancestor: risk:Threat
+impacto:risk-DataAvailabilityThreat a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV risk module"@en ;
+    skos:notation "risk-DataAvailabilityThreat" ;
+    skos:prefLabel "Data Availability Threat"@en ;
+    skos:definition "A threat to the availability of data."@en ;
+    skos:broader impacto:risk-DataThreat ;
+    dct:source [ a schema:WebPage ; schema:name "DPIA template: Threat to data availability"@en ; schema:url <https://www.edpb.europa.eu/public-consultations/template-for-data-protection-impact-assessment_lt> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Non-Default Event: proposed for DPV risk module
+impacto:risk-NonDefaultEvent a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV risk module"@en ;
+    skos:notation "risk-NonDefaultEvent" ;
+    skos:prefLabel "Non-Default Event"@en ;
+    skos:definition "An event caused by processing that departs from its default configuration."@en ;
+    skos:broader risk:Incident ;
+    dct:source [ a schema:WebPage ; schema:name "DPIA template: Non-default events"@en ; schema:url <https://www.edpb.europa.eu/public-consultations/template-for-data-protection-impact-assessment_lt> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Abnormal Event: proposed for DPV risk module
+impacto:risk-AbnormalEvent a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV risk module"@en ;
+    skos:notation "risk-AbnormalEvent" ;
+    skos:prefLabel "Abnormal Event"@en ;
+    skos:definition "An event that departs from the normal operation of the processing."@en ;
+    skos:broader risk:Incident ;
+    dct:source [ a schema:WebPage ; schema:name "DPIA template: Abnormal events"@en ; schema:url <https://www.edpb.europa.eu/public-consultations/template-for-data-protection-impact-assessment_lt> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Unlawful Event: proposed for DPV risk module
+impacto:risk-UnlawfulEvent a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV risk module"@en ;
+    skos:notation "risk-UnlawfulEvent" ;
+    skos:prefLabel "Unlawful Event"@en ;
+    skos:definition "An event involving processing that is not lawful."@en ;
+    skos:broader risk:Incident ;
+    dct:source [ a schema:WebPage ; schema:name "DPIA template: Unlawful events"@en ; schema:url <https://www.edpb.europa.eu/public-consultations/template-for-data-protection-impact-assessment_lt> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Risk Metric: proposed for DPV risk module
+impacto:risk-RiskMetric a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV risk module"@en ;
+    skos:notation "risk-RiskMetric" ;
+    skos:prefLabel "Risk Metric"@en ;
+    skos:definition "A metric used to measure a risk."@en ;
+    skos:broader risk:RiskAnalysis ;
+    dct:source [ a schema:WebPage ; schema:name "DPIA template: Method: risk metrics"@en ; schema:url <https://www.edpb.europa.eu/public-consultations/template-for-data-protection-impact-assessment_lt> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Risk Prioritisation: proposed for DPV risk module
+impacto:risk-RiskPrioritisation a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV risk module"@en ;
+    skos:notation "risk-RiskPrioritisation" ;
+    skos:prefLabel "Risk Prioritisation"@en ;
+    skos:definition "The ranking of risks by priority for action."@en ;
+    skos:broader risk:RiskEvaluation ;
+    dct:source [ a schema:WebPage ; schema:name "DPIA template: Method: risk prioritisation"@en ; schema:url <https://www.edpb.europa.eu/public-consultations/template-for-data-protection-impact-assessment_lt> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Modulating Factor: proposed for DPV risk module
+impacto:risk-ModulatingFactor a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV risk module"@en ;
+    skos:notation "risk-ModulatingFactor" ;
+    skos:prefLabel "Modulating Factor"@en ;
+    skos:definition "A factor that increases or decreases the likelihood or severity of a risk."@en ;
+    skos:broader risk:RiskManagement ;
+    dct:source [ a schema:WebPage ; schema:name "DPIA template: Modulating factors"@en ; schema:url <https://www.edpb.europa.eu/public-consultations/template-for-data-protection-impact-assessment_lt> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Residual Risk Assessment: proposed for DPV core (dpv)
+impacto:dpv-ResidualRiskAssessment a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV core (dpv)"@en ;
+    skos:notation "dpv-ResidualRiskAssessment" ;
+    skos:prefLabel "Residual Risk Assessment"@en ;
+    skos:definition "The assessment of the risks that remain after measures are applied."@en ;
+    skos:broader dpv:RiskAssessment ;
+    dct:source [ a schema:WebPage ; schema:name "DPIA template: Residual risk assessment (also FRIA: level after measures)"@en ; schema:url <https://www.edpb.europa.eu/public-consultations/template-for-data-protection-impact-assessment_lt> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Processing Stage: proposed for DPV core (dpv)
+impacto:dpv-ProcessingStage a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV core (dpv)"@en ;
+    skos:notation "dpv-ProcessingStage" ;
+    skos:prefLabel "Processing Stage"@en ;
+    skos:definition "A stage of the processing lifecycle, such as collection or storage."@en ;
+    skos:broader dpv:ProcessingContext ;
+    dct:source [ a schema:WebPage ; schema:name "DPIA template: Functional sheet, processing stage"@en ; schema:url <https://www.edpb.europa.eu/public-consultations/template-for-data-protection-impact-assessment_lt> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# Data Flow Diagram: proposed for DPV core (dpv)
+impacto:dpv-DataFlowDiagram a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV core (dpv)"@en ;
+    skos:notation "dpv-DataFlowDiagram" ;
+    skos:prefLabel "Data Flow Diagram"@en ;
+    skos:definition "A diagram showing how data flows through the processing."@en ;
+    skos:broader tech:Documentation ;
+    dct:source [ a schema:WebPage ; schema:name "DPIA template: Functional sheet, data flow diagram"@en ; schema:url <https://www.edpb.europa.eu/public-consultations/template-for-data-protection-impact-assessment_lt> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# EDPB Guidance: proposed for DPV core (dpv)
+impacto:dpv-EDPBGuidance a rdfs:Class, skos:Concept ;
+    skos:note "Proposed for: DPV core (dpv)"@en ;
+    skos:notation "dpv-EDPBGuidance" ;
+    skos:prefLabel "EDPB Guidance"@en ;
+    skos:definition "Guidance issued by the European Data Protection Board on when a DPIA is required."@en ;
+    skos:broader dpv:Guideline ;
+    dct:source [ a schema:WebPage ; schema:name "DPIA template: Reasons for a DPIA (EDPB guidance)"@en ; schema:url <https://www.edpb.europa.eu/public-consultations/template-for-data-protection-impact-assessment_lt> ] ;
+    skos:inScheme <https://tyttikatariina.github.io/IMPACTO/proposed-concepts> ;
+    sw:term_status "proposed"@en .
+
+# External terms used in this file. They are declared here so that tools that do not load DPV or
+# schema.org (such as OOPS!, pitfalls P34 "untyped class" and P35 "untyped property") know their type.
+dpv:hasContext a rdf:Property .
+schema:WebPage a rdfs:Class .
+skos:Concept a rdfs:Class .
+skos:ConceptScheme a rdfs:Class .
+schema:name a rdf:Property .
+schema:url a rdf:Property .
