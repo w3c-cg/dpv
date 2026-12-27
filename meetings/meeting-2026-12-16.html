@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang=en>
+<head>
+<meta charset=utf-8>
+<title>Meeting 16 DEC 2026 &ndash; 16 DEC 2026</title>
+<meta name=viewport content="width=device-width">
+<link rel="stylesheet" type="text/css" title="2018" href="https://www.w3.org/StyleSheets/scribe2/public.css">
+<link rel="alternate stylesheet" type="text/css" title="2004" href="https://www.w3.org/StyleSheets/base.css">
+<link rel="alternate stylesheet" type="text/css" title="2004" href="https://www.w3.org/StyleSheets/public.css">
+<link rel="alternate stylesheet" type="text/css" title="2004" href="https://www.w3.org/2004/02/minutes-style.css">
+<link rel="alternate stylesheet" type="text/css" title="Fancy" href="https://www.w3.org/StyleSheets/scribe2/fancy.css">
+<link rel="alternate stylesheet" type="text/css" title="Typewriter" href="https://www.w3.org/StyleSheets/scribe2/tt-member.css">
+</head>
+
+<body>
+<header>
+<p><a href="https://www.w3.org/"><img src="https://www.w3.org/StyleSheets/TR/2016/logos/W3C" alt=W3C border=0 height=48 width=72></a></p>
+
+<h1>Meeting 16 DEC 2026</h1>
+<h2>16 DEC 2026</h2>
+
+<nav id=links>
+<a href="https://www.w3.org/events/meetings/65197685-0e2b-44a1-b715-280dc3af0582/20261216T133000/"><img alt="Agenda." title="Agenda" src="https://www.w3.org/StyleSheets/scribe2/chronometer.png"></a>
+</nav>
+</header>
+
+<div id=prelims>
+<div id=attendees>
+<h2>Attendees</h2>
+<dl class=intro>
+<dt>Present</dt><dd>Amira, Fatima, Georg, Harsh, Julian, Julio, Marlin, Matthias, Ruhi, Stratis, Tytti</dd>
+<dt>Regrets</dt><dd>Beatriz, Gabriela</dd>
+<dt>Chair</dt><dd>Harsh</dd>
+<dt>Scribe</dt><dd>*</dd>
+</dl>
+</div>
+
+<nav id=toc>
+<h2>Contents</h2>
+<ol>
+<li><a href="#t01">v2.4 release</a>
+<ol>
+<li><a href="#t02">Issues needing discussions</a></li>
+<li><a href="#t03">Concepts accepted in principal / broadly</a></li>
+<li><a href="#t04">Issues not needing discussions</a></li>
+<li><a href="#t05">Code changes</a></li>
+</ol>
+</li>
+<li><a href="#t06">v2.5 plan</a></li>
+<li><a href="#t07">AOB</a></li>
+<li><a href="#t08">Next Meeting</a></li>
+</ol>
+</nav>
+</div>
+
+<main id=meeting class=meeting>
+<h2>Meeting minutes</h2>
+<section></section>
+
+<section>
+<h3 id=t01>v2.4 release</h3>
+<p id=x009 class=summary> See &lt;<a href="https://github.com/w3c-cg/dpv/milestone/10">https://<wbr>github.com/<wbr>w3c-cg/<wbr>dpv/<wbr>milestone/<wbr>10</a>&gt;</p>
+<h4 id=t02>Issues needing discussions</h4>
+<p id=x011 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/244">244</a> personal data types (proposed for a while, if anyone champions we will include in v2.4, otherwise v2.5)</p>
+<p id=x012 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/299">299</a> EHDS purpose compatibility statuses (to add to draft EHDS)</p>
+<p id=x013 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/238">238</a> and <a href="https://github.com/w3c-cg/dpv/issues/503">503</a> EHDS concepts (from Beatriz et al) (to add to draft EHDS) and <a href="https://github.com/w3c-cg/dpv/issues/453">453</a> concepts in SECTOR-HEALTH</p>
+<p id=x014 class="phone s01"><cite>Harsh:</cite> Only one proposed concept for core DPV - <code>DataHolder</code>. Question is regarding definition we put in DPV as it also overlaps with Controller/Processor and its not clear how we should model.</p>
+<p id=x015 class="phone s02"><cite>Julian:</cite> We should find a definition that matches / allows this to be extended in both SECTOR-HEALTH and EHDS.</p>
+<p id=x016 class="phone s01"><cite>Harsh:</cite> Found an ISO definition in <strong>ISO/IEC 23751:2022 – Cloud Computing – Data Sharing Agreement Framework</strong> as “party that has legal control to authorize data processing of the data by other parties.”&quot;</p>
+<p id=x017 class="phone s03"><cite>Georg:</cite> So this is the right holder/bearer?</p>
+<p id=x018 class="phone s01"><cite>Harsh:</cite> Seems so.</p>
+<p id=x019 class="phone s02"><cite>Julian:</cite> For DGA and EHDS, there is also the additional requirement to have access control</p>
+<p id=x020 class="phone s03"><cite>Georg:</cite> I think its the entity that “holds” data and thus can control “access”</p>
+<p id=x021 class="phone s01"><cite>Harsh:</cite> Another question is whether this is a TECH concept as it has the other cloud concepts e.g. roles associated with access rather than a legal role like that in GDPR</p>
+<p id=x022 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/438">438</a> IN-DPDP we did not have any concepts, do we put up an empty extension with some concepts as a draft or delay all of it for v2.5</p>
+<p id=x023 class="phone s04"><cite>Matthias:</cite> Not in favour of publishing of an empty extension</p>
+<p id=x024 class="phone s02"><cite>Julian:</cite> Agree. We don’t know when it might be done.</p>
+<p id=x025 class="phone s02"><cite>Julian:</cite> What is the benefit of doing this?</p>
+<p id=x026 class="phone s01"><cite>Harsh:</cite> Nothing. We “agreed” that this extension should be done and now we want to “unagree”</p>
+<p id=x027 class="phone s03"><cite>Georg:</cite> There should be some benefit.</p>
+<p id=x028 class=summary> Nobody in favour of putting up an empty extension. Group agrees to not add this to v2.4 and revisit in v2.5 if there are actual concepts / materials to put in it </p>
+<p id=x029 class="phone s02"><cite>Julian:</cite> we have a concept for the law, so we can place a hint in legal-IN</p>
+<p id=x030 class="phone s01"><cite>Harsh:</cite> Agree.</p>
+<p id=x031 class="phone s02"><cite>Julian:</cite> If the purpose is to make others aware that there is ongoing work, then this can be served by a hint or some other notation</p>
+<p id=x032 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/460">460</a> typo Vehical → Vehicle (breaks IRI)</p>
+<p id=x033 class=summary> agreed</p>
+<p id=x034 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/475">475</a> dpv cannot be loaded in protege (issue cannot be replicated)</p>
+<p id=x035 class="phone s02"><cite>Julian:</cite> Tried in Protege a while ago and it did not succeed but wasn’t sure where the problem was</p>
+<p id=x036 class="phone s04"><cite>Matthias:</cite> checked loading DPV 2.3 from URL and all serialized formats in the folder dpv in &lt;<a href="https://github.com/w3c-cg/dpv/releases/download/dpv-2.3/dpv.zip">https://<wbr>github.com/<wbr>w3c-cg/<wbr>dpv/<wbr>releases/<wbr>download/<wbr>dpv-2.3/<wbr>dpv.zip</a>&gt; . All were loading fine in Protege 5.6.5</p>
+<p id=x037 class=summary> please update the status after checking on the github issue - the more people confirm the issue exists / does not the better</p>
+<p id=x038 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/489">489</a> and <a href="https://github.com/w3c-cg/dpv/issues/484">484</a> transitivity of skos relations - discuss <code>skos:broader</code> present in RDF and <code>skos:broaderTransitive</code> for transitivity</p>
+<p id=x039 class="phone s03"><cite>Georg:</cite> when DPAs reason about purpose and specificity of purposes e.g. whether a purpose has been extended so that its a new purpose, then this is the kind of reasoning we need. They don’t refer to SKOS. But the reasoning is in that dimension. I think people might have also experimented with SKOS reasoning with LLMs and they seem to be able to do it.</p>
+<p id=x040 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/498">498</a> incorrect IRIs / concepts in various extensions (no breaking changes)</p>
+<p id=x041 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/501">501</a> whether personnel performance management should be part of personnel monitoring? (proposer suggests to separate these, current recommendation is: yes, because management involves monitoring)</p>
+<h4 id=t03>Concepts accepted in principal / broadly</h4>
+<p id=x043 class=summary> these concepts have been accepted, either explicitly or in principal, and need to be added to the spreadsheet/HTML and then reviewed</p>
+<p id=x044 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/300">300</a> intended purposes for AI Act</p>
+<p id=x045 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/315">315</a> model openness</p>
+<p id=x046 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/463">463</a> reviewed concepts Fabian's AI documentation proposal</p>
+<p id=x047 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/464">464</a> not reviewed concepts Fabian's AI documentation proposal (add as draft/proposed)</p>
+<p id=x048 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/465">465</a> AI quality proposal</p>
+<p id=x049 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/451">451</a> AI transparency vocabulary</p>
+<p id=x050 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/481">481</a> Data Act extension (new)</p>
+<p id=x051 class=summary> Education concepts (no issue) - Amira will check with Beatiz re. whether these are for v2.4</p>
+<h4 id=t04>Issues not needing discussions</h4>
+<p id=x053 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/186">186</a> mapping GDPR &lt;&gt; DPV</p>
+<p id=x054 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/171">171</a> consolidated list of legal bases and rights for jurisdiction</p>
+<p id=x055 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/440">440</a> template per sector</p>
+<p id=x056 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/428">428</a> legal concepts for KR, TW, VN</p>
+<p id=x057 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/441">441</a> make references of the form <code>[[ref]] Article5(1)</code> in the HTML</p>
+<p id=x058 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/472">472</a> typo in EU</p>
+<p id=x059 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/473">473</a> new example</p>
+<p id=x060 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/484">484</a> describe how to infer relations/hierarchies</p>
+<p id=x061 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/486">486</a> change parent of <code>dpv:RightsFulfilment</code> (accepted)</p>
+<p id=x062 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/489">489</a> errors in locations + inferring hierarchies (related to 484)</p>
+<p id=x063 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/492">492</a> explain how namespaces are used</p>
+<p id=x064 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/494">494</a> errors in locations</p>
+<p id=x065 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/495">495</a> stale reference in <code>dpv:ServiceOptimisation</code> annotation</p>
+<p id=x066 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/497">497</a> broken links in AI Act</p>
+<p id=x067 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/498">498</a> misc. changes</p>
+<p id=x068 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/499">499</a> consistency in labels</p>
+<p id=x069 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/452">452</a> GDNG - for v2.4 add a notice? (@JulianFlake) (same, add notice to GDPR, AI  Act, and other Omnibus affected laws)</p>
+<h4 id=t05>Code changes</h4>
+<p id=x071 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/362">362</a> SHACL shapes</p>
+<p id=x072 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/480">480</a> missing OWL documentation (regression)</p>
+<p id=x073 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/498">498</a> multiple e.g. dates, annotations</p>
+<p id=x074 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/500">498</a> and <a href="https://github.com/w3c-cg/dpv/issues/500">500</a> misc.</p>
+<p id=x075 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/498">498</a> and <a href="https://github.com/w3c-cg/dpv/issues/500">500</a> replace <code>rdfs:Label</code> with <code>rdfs:label</code></p>
+<p id=x076 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/471">471</a> broken link / url</p>
+<p id=x077 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/485">485</a> and <a href="https://github.com/w3c-cg/dpv/issues/494">494</a> replace use of <code>skos:sameAs</code> with <code>skos:exactMatch</code></p>
+<p id=x078 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/361">361</a> better error messages in SHACL outputs</p>
+<p id=x079 class=summary> <a href="https://github.com/w3c-cg/dpv/pull/358">358</a> PR terms without examples</p>
+<p id=x080 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/259">259</a> remove unused CSVs</p>
+<p id=x081 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/360">360</a> add namespace to examples</p>
+<p id=x082 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/467">467</a> explain how the spreadsheets work eg what is ParentTerm</p>
+<p id=x083 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/468">468</a> merge release checklists in the wiki</p>
+<p id=x084 class=summary> <a href="https://github.com/w3c-cg/dpv/issues/474">474</a> include mappings and schema in releases</p>
+<p id=x085 class=summary> <a href="https://github.com/w3c-cg/dpv/pull/358">358</a> list terms without an example</p>
+<p id=x086 class=summary> <a href="https://github.com/w3c-cg/dpv/pull/470">470</a> remove stale CSVs</p>
+<p id=x087 class=summary> <a href="https://github.com/w3c-cg/dpv/pull/478">478</a> link to extensions within the diagram</p>
+</section>
+
+<section>
+<h3 id=t06>v2.5 plan</h3>
+<p id=x089 class=summary> Release dev in May, final release in June.</p>
+<p id=x090 class=summary> See &lt;<a href="https://github.com/w3c-cg/dpv/milestone/13">https://<wbr>github.com/<wbr>w3c-cg/<wbr>dpv/<wbr>milestone/<wbr>13</a>&gt;</p>
+</section>
+
+<section>
+<h3 id=t07>AOB</h3>
+</section>
+
+<section>
+<h3 id=t08>Next Meeting</h3>
+<p id=x093 class=summary> Last meeting for 2026 due to holiday break.</p>
+<p id=x094 class=summary> Restart from 1) JAN-06 or 2) JAN-13 ?</p>
+<p id=x095 class=summary> votes: 06: +++ ; 13: + ; either:  +++++</p>
+<p id=x096 class=summary> We will keep a meeting on 6th to discuss the dev version and then start the regular meeting with decision making etc. on 13th so most people will be there as per today’s preferences.</p>
+</section>
+</main>
+
+
+<address>Minutes manually created (not a transcript), formatted by <a
+href="https://w3c.github.io/scribe2/scribedoc.html"
+>scribe.perl</a> version 217 (Fri Apr  7 17:23:01 2023 UTC).</address>
+
+</body>
+</html>

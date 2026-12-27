@@ -1,0 +1,145 @@
+meeting: Meeting 16 DEC 2026  
+date: 16 DEC 2026  
+scribe: *
+
+Agenda: https://www.w3.org/events/meetings/65197685-0e2b-44a1-b715-280dc3af0582/20261216T133000/
+
+Chair: Harsh
+
+Present: Harsh, Georg, Matthias, Amira, Fatima, Marlin, Tytti, Ruhi, Julian, Stratis, Julio
+
+Regrets: Beatriz, Gabriela
+
+Topic: v2.4 release
+
+\ See <https://github.com/w3c-cg/dpv/milestone/10>
+
+Subtopic: Issues needing discussions
+
+\ [244](https://github.com/w3c-cg/dpv/issues/244) personal data types (proposed for a while, if anyone champions we will include in v2.4, otherwise v2.5)
+\ [299](https://github.com/w3c-cg/dpv/issues/299) EHDS purpose compatibility statuses (to add to draft EHDS)
+\ [238](https://github.com/w3c-cg/dpv/issues/238) and [503](https://github.com/w3c-cg/dpv/issues/503) EHDS concepts (from Beatriz et al) (to add to draft EHDS) and [453](https://github.com/w3c-cg/dpv/issues/453) concepts in SECTOR-HEALTH
+
+Harsh: Only one proposed concept for core DPV - `DataHolder`. Question is regarding definition we put in DPV as it also overlaps with Controller/Processor and its not clear how we should model.
+
+Julian: We should find a definition that matches / allows this to be extended in both SECTOR-HEALTH and EHDS.
+
+Harsh: Found an ISO definition in *ISO/IEC 23751:2022 – Cloud Computing – Data Sharing Agreement Framework* as “party that has legal control to authorize data processing of the data by other parties.”"
+
+Georg: So this is the right holder/bearer?
+
+Harsh: Seems so.
+
+Julian: For DGA and EHDS, there is also the additional requirement to have access control
+
+Georg: I think its the entity that “holds” data and thus can control “access”
+
+Harsh: Another question is whether this is a TECH concept as it has the other cloud concepts e.g. roles associated with access rather than a legal role like that in GDPR
+
+\ [438](https://github.com/w3c-cg/dpv/issues/438) IN-DPDP we did not have any concepts, do we put up an empty extension with some concepts as a draft or delay all of it for v2.5
+
+Matthias: Not in favour of publishing of an empty extension
+
+Julian: Agree. We don’t know when it might be done.
+
+Julian: What is the benefit of doing this?
+
+Harsh: Nothing. We “agreed” that this extension should be done and now we want to “unagree”
+
+Georg: There should be some benefit.
+
+\ Nobody in favour of putting up an empty extension. Group agrees to not add this to v2.4 and revisit in v2.5 if there are actual concepts / materials to put in it 
+
+Julian: we have a concept for the law, so we can place a hint in legal-IN
+
+Harsh: Agree.
+
+Julian: If the purpose is to make others aware that there is ongoing work, then this can be served by a hint or some other notation
+
+\ [460](https://github.com/w3c-cg/dpv/issues/460) typo Vehical -> Vehicle (breaks IRI)
+
+\ agreed
+
+\ [475](https://github.com/w3c-cg/dpv/issues/475) dpv cannot be loaded in protege (issue cannot be replicated)
+
+Julian: Tried in Protege a while ago and it did not succeed but wasn’t sure where the problem was
+
+Matthias: checked loading DPV 2.3 from URL and all serialized formats in the folder dpv in <https://github.com/w3c-cg/dpv/releases/download/dpv-2.3/dpv.zip> . All were loading fine in Protege 5.6.5
+
+\ please update the status after checking on the github issue - the more people confirm the issue exists / does not the better
+
+\ [489](https://github.com/w3c-cg/dpv/issues/489) and [484](https://github.com/w3c-cg/dpv/issues/484) transitivity of skos relations - discuss `skos:broader` present in RDF and `skos:broaderTransitive` for transitivity
+
+Georg: when DPAs reason about purpose and specificity of purposes e.g. whether a purpose has been extended so that its a new purpose, then this is the kind of reasoning we need. They don’t refer to SKOS. But the reasoning is in that dimension. I think people might have also experimented with SKOS reasoning with LLMs and they seem to be able to do it.
+
+\ [498](https://github.com/w3c-cg/dpv/issues/498) incorrect IRIs / concepts in various extensions (no breaking changes)
+
+\ [501](https://github.com/w3c-cg/dpv/issues/501) whether personnel performance management should be part of personnel monitoring? (proposer suggests to separate these, current recommendation is: yes, because management involves monitoring)
+
+Subtopic: Concepts accepted in principal / broadly
+
+\ these concepts have been accepted, either explicitly or in principal, and need to be added to the spreadsheet/HTML and then reviewed
+\ [300](https://github.com/w3c-cg/dpv/issues/300) intended purposes for AI Act
+\ [315](https://github.com/w3c-cg/dpv/issues/315) model openness
+\ [463](https://github.com/w3c-cg/dpv/issues/463) reviewed concepts Fabian's AI documentation proposal
+\ [464](https://github.com/w3c-cg/dpv/issues/464) not reviewed concepts Fabian's AI documentation proposal (add as draft/proposed)
+\ [465](https://github.com/w3c-cg/dpv/issues/465) AI quality proposal
+\ [451](https://github.com/w3c-cg/dpv/issues/451) AI transparency vocabulary
+\ [481](https://github.com/w3c-cg/dpv/issues/481) Data Act extension (new)
+\ Education concepts (no issue) - Amira will check with Beatiz re. whether these are for v2.4
+
+Subtopic: Issues not needing discussions
+
+\ [186](https://github.com/w3c-cg/dpv/issues/186) mapping GDPR <> DPV
+\ [171](https://github.com/w3c-cg/dpv/issues/171) consolidated list of legal bases and rights for jurisdiction
+\ [440](https://github.com/w3c-cg/dpv/issues/440) template per sector
+\ [428](https://github.com/w3c-cg/dpv/issues/428) legal concepts for KR, TW, VN
+\ [441](https://github.com/w3c-cg/dpv/issues/441) make references of the form `[[ref]] Article5(1)` in the HTML
+\ [472](https://github.com/w3c-cg/dpv/issues/472) typo in EU
+\ [473](https://github.com/w3c-cg/dpv/issues/473) new example
+\ [484](https://github.com/w3c-cg/dpv/issues/484) describe how to infer relations/hierarchies
+\ [486](https://github.com/w3c-cg/dpv/issues/486) change parent of `dpv:RightsFulfilment` (accepted)
+\ [489](https://github.com/w3c-cg/dpv/issues/489) errors in locations + inferring hierarchies (related to 484)
+\ [492](https://github.com/w3c-cg/dpv/issues/492) explain how namespaces are used
+\ [494](https://github.com/w3c-cg/dpv/issues/494) errors in locations
+\ [495](https://github.com/w3c-cg/dpv/issues/495) stale reference in `dpv:ServiceOptimisation` annotation
+\ [497](https://github.com/w3c-cg/dpv/issues/497) broken links in AI Act
+\ [498](https://github.com/w3c-cg/dpv/issues/498) misc. changes
+\ [499](https://github.com/w3c-cg/dpv/issues/499) consistency in labels
+\ [452](https://github.com/w3c-cg/dpv/issues/452) GDNG - for v2.4 add a notice? (@JulianFlake) (same, add notice to GDPR, AI  Act, and other Omnibus affected laws)
+
+Subtopic: Code changes
+
+\ [362](https://github.com/w3c-cg/dpv/issues/362) SHACL shapes
+\ [480](https://github.com/w3c-cg/dpv/issues/480) missing OWL documentation (regression)
+\ [498](https://github.com/w3c-cg/dpv/issues/498) multiple e.g. dates, annotations
+\ [498](https://github.com/w3c-cg/dpv/issues/500) and [500](https://github.com/w3c-cg/dpv/issues/500) misc.
+\ [498](https://github.com/w3c-cg/dpv/issues/498) and [500](https://github.com/w3c-cg/dpv/issues/500) replace `rdfs:Label` with `rdfs:label`
+\ [471](https://github.com/w3c-cg/dpv/issues/471) broken link / url
+\ [485](https://github.com/w3c-cg/dpv/issues/485) and [494](https://github.com/w3c-cg/dpv/issues/494) replace use of `skos:sameAs` with `skos:exactMatch`
+\ [361](https://github.com/w3c-cg/dpv/issues/361) better error messages in SHACL outputs
+\ [358](https://github.com/w3c-cg/dpv/pull/358) PR terms without examples
+\ [259](https://github.com/w3c-cg/dpv/issues/259) remove unused CSVs
+\ [360](https://github.com/w3c-cg/dpv/issues/360) add namespace to examples
+\ [467](https://github.com/w3c-cg/dpv/issues/467) explain how the spreadsheets work eg what is ParentTerm
+\ [468](https://github.com/w3c-cg/dpv/issues/468) merge release checklists in the wiki
+\ [474](https://github.com/w3c-cg/dpv/issues/474) include mappings and schema in releases
+\ [358](https://github.com/w3c-cg/dpv/pull/358) list terms without an example
+\ [470](https://github.com/w3c-cg/dpv/pull/470) remove stale CSVs
+\ [478](https://github.com/w3c-cg/dpv/pull/478) link to extensions within the diagram
+
+Topic: v2.5 plan
+
+\ Release dev in May, final release in June.
+\ See <https://github.com/w3c-cg/dpv/milestone/13>
+
+Topic: AOB
+
+Topic: Next Meeting
+
+\ Last meeting for 2026 due to holiday break.
+\ Restart from 1) JAN-06 or 2) JAN-13 ?
+
+\ votes: 06: +++ ; 13: + ; either:  +++++
+
+\ We will keep a meeting on 6th to discuss the dev version and then start the regular meeting with decision making etc. on 13th so most people will be there as per today’s preferences.

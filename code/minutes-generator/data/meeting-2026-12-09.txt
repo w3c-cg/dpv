@@ -1,0 +1,131 @@
+meeting: Meeting 09 DEC 2026
+date: 09 DEC 2026
+scribe: *
+
+Agenda: https://www.w3.org/events/meetings/65197685-0e2b-44a1-b715-280dc3af0582/20261209T133000/
+
+Chair: Harsh
+
+Present: Harsh, Amira, Fabian, Fatima, Tytti, Matthias, Delaram, Ruhi, Tytti, Julian, AndrasJaro, Sal
+
+Regrets: Beatriz, Marlin, Gabriela
+
+\ Beatriz and Marlin are at JURIX
+
+\ New member: Andras Jaro working on a project for sensitive information and governance model and privacy solutions. <https://www.linkedin.com/in/andr%C3%A1s-j%C3%A1r%C3%B3-516b6933/>
+
+\ Attendee (non-member): Miro Simos PhD student
+
+Topic: Discussions
+
+Subtopic: plan for v2.4 (ongoing)
+
+Subtopic: timeline
+
+\ finalise changes by DEC-20, release dev version JAN-07, release JAN-31
+
+\ agreed
+
+Subtopic: GDNG extension
+
+\ no updates, put what we have in v2.4
+
+Matthias: the new law will be finished end of year (not official, what we know). The new law also has consequences for claims and insurance etc. so the research aspects are clear but since others are not so clear it is getting delayed.
+
+Harsh: Is there a draft or this is not published?
+
+Matthias: There is a draft published by the government which is being discussed by the parliament, which is second of the three stages. So there is no official version.
+
+Julian: From the outside it looks like there is no clear law at the moment.
+
+Subtopic: Health sector / EHDS
+
+Julian: Maybe, we would like to introduce new concepts, not sure whether we definitely need them in 2.4. We discussed last time about how to define concepts used in EHDS but which aren’t define in EHDS. We discussed this as the `misc` type extension for future.
+
+Harsh: For the rest, do you have consensus of those concepts?
+
+Julian: Beatriz is leading this task, and doing discussions with other people which we don’t know. Doubtful whether we will have time find consensus until the end of the year.
+
+Harsh: I will check with Beatriz directly about these.
+
+Subtopic: Education sector 
+
+\ (see <https://lists.w3.org/Archives/Public/public-dpvcg/2026Dec/0000.html>)
+
+Amira: We are working on an AI in Education project. We went to schools to identify what their needs are and how they are using AI. The missing concepts are in the spreadsheet. Its just purposes.
+
+Harsh: Do you have any other concepts?
+
+Amira: Yes, but we didn’t put them here as time is short.
+
+Harsh: Good to put all concepts even if proposed as it helps with the discussions e.g. to see big picture concepts or see if any top concepts are needed.
+
+Harsh: These concepts are reviewed/agreed and then proposed by you and Beatriz? (yes)
+
+Amira: We will also be looking at types of data, risks, etc. specifically for education. Will share this in January for the next version.
+
+Harsh: Do you also need concepts like School, etc. because we had a pending discussion on subjective locations.
+
+Amira: Not sure (we can discuss in January)
+
+Sal: Locations are critical to what we’re working on, particularly in the US where we have regulations.
+
+Harsh: So we can discuss education related locations along with the rest of the concepts in Jan.
+
+Sal: As mentioned last time, also there are laws about children/education that can be relevant
+
+Reviewers are: Harsh
+
+Topic: Updates
+
+Subtopic: Data Act 
+
+\ agree on reviewers  (draft extension added to v2.4)
+
+Harsh: We already agreed to put this as a draft extension. Anyone else involved other than Fabian, Sheyla, Meem, and Marlin and Gabriela as reviewers?
+
+Fabian: No. 
+
+Topic: Proposals 
+
+\ (see <https://dev.dpvcg.org/proposals/>) - finalise for v2.4
+
+Subtopic: Proposal 01 AI documentation
+
+Fabian: Sent list to Harsh (email). 
+
+\ Harsh to incorporate Fabian’s changes and publish the revised proposal
+
+Subtopic: Proposal 02 AI Quality Vocab
+
+Tytti: Link to Proposal 02 AI Quality Vocabulary is broken
+
+\ nothing further to do re. proposal itself, Harsh to check and fix issue with the link
+
+Tytti: Will be submitting a proposal regarding DPIA process documentation and conditions under the GDPR, and FRIA process and Annex III cases under the AI Act. Will submit it and we discuss it next week.
+
+Subtopic: list of changes (ongoing from github)
+
+Harsh: We have a number of issues which we had put under v2.4 on github. I’m going through those and moving some to v2.5 etc. Of those that are remaining in v2.4, some require discussion to finalise where they have the proposed concepts and discussion, but we never formally agreed about them in the meeting. So will aim to wrap up those next week if we can, otherwise they go to v2.5. Examples are below. Will share a list of them in the next agenda.
+
+\ model openness status: <https://github.com/w3c-cg/dpv/issues/315>
+
+\ AI intended purposes: <https://github.com/w3c-cg/dpv/issues/300>
+
+\ AI training permission/prohibition: <https://github.com/w3c-cg/dpv/issues/295>
+
+Topic: Mailing List
+
+No new updates.
+
+Topic: FYI
+
+No new updates.
+
+Topic: AOB
+
+\ none
+
+Topic: Next Meeting
+
+\ DEC-16. Agenda will be finalisation of issues/changes for v2.4. Agenda will be shared in advance on Thursday for discussion. This will be the last meeting before Christmas break.
