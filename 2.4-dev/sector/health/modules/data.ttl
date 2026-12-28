@@ -222,11 +222,13 @@ sector-health:HealthAdminData a rdfs:Class,
 
 sector-health:HealthAggregatedData a rdfs:Class,
         skos:Concept,
-        dpv:AggregatedData ;
-    dct:contributor _:person-beatriz-esteves ;
+        dpv:Data ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-harshvardhan-j-pandit ;
     dct:created "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-28"^^xsd:date ;
     rdfs:isDefinedBy sector-health: ;
-    sw:term_status "accepted"@en ;
+    sw:term_status "modified"@en ;
     skos:broader pd:Health ;
     skos:definition "Information about aggregated data related to health and healthcare"@en ;
     skos:inScheme sector-health:data-classes ;
@@ -622,16 +624,11 @@ sector-health:WellnessData a rdfs:Class,
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
-    dct:contributor _:person-beatriz-esteves ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-harshvardhan-j-pandit ;
     dct:created "2024-12-01"@en ;
     dct:creator _:person-beatriz-esteves,
-        [ a dct:Agent,
-                foaf:Person ;
-            scoro:hasORCID "0000-0002-5068-3714" ;
-            org:memberOf [ a foaf:Organization ;
-                    foaf:name "AI Accountability Lab (AIAL), Trinity College Dublin" ] ;
-            foaf:homepage "https://harshp.com/" ;
-            foaf:name "Harshvardhan J. Pandit" ],
+        _:person-harshvardhan-j-pandit,
         [ a dct:Agent,
                 foaf:Person ;
             scoro:hasORCID "0009-0006-4623-1463" ;
@@ -700,8 +697,18 @@ sector-health:serialisation-ttl a profile:ResourceDescriptor ;
 
 sector-health:data-classes a skos:ConceptScheme .
 
+_:org-ai-accountability-lab-aial-trinity-college-dublin a foaf:Organization ;
+    foaf:name "AI Accountability Lab (AIAL), Trinity College Dublin" .
+
 _:org-idlab-imec-ghent-university a foaf:Organization ;
     foaf:name "IDLab, IMEC, Ghent University" .
+
+_:person-harshvardhan-j-pandit a dct:Agent,
+        foaf:Person ;
+    scoro:hasORCID "0000-0002-5068-3714" ;
+    org:memberOf _:org-ai-accountability-lab-aial-trinity-college-dublin ;
+    foaf:homepage "https://harshp.com/" ;
+    foaf:name "Harshvardhan J. Pandit" .
 
 _:person-beatriz-esteves a dct:Agent,
         foaf:Person ;

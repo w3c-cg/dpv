@@ -623,11 +623,13 @@ sector-health:HealthAdminData a rdfs:Class,
 
 sector-health:HealthAggregatedData a rdfs:Class,
         skos:Concept,
-        dpv:AggregatedData ;
-    dct:contributor _:person-beatriz-esteves ;
+        dpv:Data ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-harshvardhan-j-pandit ;
     dct:created "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-28"^^xsd:date ;
     rdfs:isDefinedBy sector-health: ;
-    sw:term_status "accepted"@en ;
+    sw:term_status "modified"@en ;
     skos:broader pd:Health ;
     skos:definition "Information about aggregated data related to health and healthcare"@en ;
     skos:inScheme sector-health:data-classes ;

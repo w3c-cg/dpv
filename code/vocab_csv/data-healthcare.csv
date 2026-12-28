@@ -3,7 +3,7 @@ EHRData,Electronic Health Record (EHR) Data,Information about electronic health 
 SocioeconomicHealthDeterminant,Socioeconomic Health Determinant,Information about socioeconomic data impacting on health,pd:Health,dpv:PersonalData,,,,,,2026-02-04,,accepted,Beatriz Esteves,,,,,,,,,,,,,,,,
 EnvironmentalHealthDeterminant,Environmental Health Determinant,Information about environmental data impacting on health,pd:Health,dpv:PersonalData,,,,,,2026-02-04,,accepted,Beatriz Esteves,,,,,,,,,,,,,,,,
 BehaviouralHealthDeterminant,Behavioural Health Determinant,Information about behavioural data impacting on health,pd:Health,dpv:PersonalData,,,,,,2026-02-04,,accepted,Beatriz Esteves,,,,,,,,,,,,,,,,
-HealthAggregatedData,Health Aggregated Data,Information about aggregated data related to health and healthcare,pd:Health,dpv:AggregatedData,,,,,,2026-02-04,,accepted,Beatriz Esteves,,,,,,,,,,,,,,,,
+HealthAggregatedData,Health Aggregated Data,Information about aggregated data related to health and healthcare,pd:Health,dpv:Data,,,,,,2026-02-04,2026-12-28,modified,"Beatriz Esteves, Harshvardhan J. Pandit",,,,,,,,,,,,,,,,
 PathogenData,Pathogen Data,"Information about relevant pathogen data, impacting on human health",,dpv:NonPersonalData,,,,,,2026-02-04,,accepted,Beatriz Esteves,,,,,,,,,,,,,,,,
 HealthAdminData,Health-related Administrative Data,Information about health-related administrative data,pd:MedicalHealth,dpv:PersonalData,,,,,,2026-02-04,,accepted,Beatriz Esteves,,,,,,,,,,,,,,,,
 ClaimAdminData,Health-related Administrative Data on Claims,Information about health-related administrative data on claims,sector-health:HealthAdminData,dpv:PersonalData,,,,,,2026-02-04,,accepted,Beatriz Esteves,,,,,,,,,,,,,,,,
