@@ -434,17 +434,15 @@ eu-rights:A38-ConsumerProtection a rdfs:Class,
 eu-rights:A39-RightToVoteStandAsCandidateEUParliament a rdfs:Class,
         skos:Concept,
         dpv:Right ;
-    dct:contributor _:person-arthit-suriyawongkul,
-        _:person-harshvardhan-j-pandit ;
+    dct:contributor _:person-harshvardhan-j-pandit ;
     dct:created "2022-08-05"^^xsd:date ;
-    dct:modified "2025-08-06"^^xsd:date ;
     dct:source _:ba96c2028c5fc373bb8fff07e4a99a5b4 ;
     rdfs:isDefinedBy eu-rights: ;
-    sw:term_status "modified"@en ;
+    sw:term_status "accepted"@en ;
     skos:broader eu-rights:T5-CitizensRights ;
-    skos:definition "A39 Right To Vote Stand As Candidate E U Parliament"@en ;
+    skos:definition "A39 Right To Vote Stand As Candidate EU Parliament"@en ;
     skos:inScheme eu-rights:fundamental-classes ;
-    skos:prefLabel "A39 Right To Vote Stand As Candidate E U Parliament"@en .
+    skos:prefLabel "A39 Right To Vote Stand As Candidate EU Parliament"@en .
 
 eu-rights:A4-ProhibitionOfTortureDegradationPunishment a rdfs:Class,
         skos:Concept,
