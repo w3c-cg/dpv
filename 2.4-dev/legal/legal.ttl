@@ -134,7 +134,7 @@ legal-cz:DPA-CZ a rdfs:Class,
 legal-de:DPA-DE a rdfs:Class,
         skos:Concept,
         eu-gdpr:DataProtectionAuthority ;
-    dct:contributor _:n23bc3527310947d3b9192d0462d94ef7b1 ;
+    dct:contributor _:n00357d3d4b4b4690a949e92274a3ac86b1 ;
     dct:created "2022-03-30"^^xsd:date ;
     rdfs:isDefinedBy legal-de: ;
     sw:term_status "accepted"@en ;
@@ -150,8 +150,8 @@ legal-de:DPA-DE a rdfs:Class,
 legal-de:DPA-DE-BB a rdfs:Class,
         skos:Concept,
         eu-gdpr:DataProtectionAuthority ;
-    dct:contributor _:n23bc3527310947d3b9192d0462d94ef7b1,
-        _:n23bc3527310947d3b9192d0462d94ef7b2 ;
+    dct:contributor _:n00357d3d4b4b4690a949e92274a3ac86b1,
+        _:n00357d3d4b4b4690a949e92274a3ac86b2 ;
     dct:created "2022-03-30"^^xsd:date ;
     rdfs:isDefinedBy legal-de: ;
     sw:term_status "accepted"@en ;
@@ -168,8 +168,8 @@ legal-de:DPA-DE-BB a rdfs:Class,
 legal-de:DPA-DE-BE a rdfs:Class,
         skos:Concept,
         eu-gdpr:DataProtectionAuthority ;
-    dct:contributor _:n23bc3527310947d3b9192d0462d94ef7b1,
-        _:n23bc3527310947d3b9192d0462d94ef7b2 ;
+    dct:contributor _:n00357d3d4b4b4690a949e92274a3ac86b1,
+        _:n00357d3d4b4b4690a949e92274a3ac86b2 ;
     dct:created "2022-03-30"^^xsd:date ;
     rdfs:isDefinedBy legal-de: ;
     sw:term_status "accepted"@en ;
@@ -186,8 +186,8 @@ legal-de:DPA-DE-BE a rdfs:Class,
 legal-de:DPA-DE-BY-non-public a rdfs:Class,
         skos:Concept,
         eu-gdpr:DataProtectionAuthority ;
-    dct:contributor _:n23bc3527310947d3b9192d0462d94ef7b1,
-        _:n23bc3527310947d3b9192d0462d94ef7b2 ;
+    dct:contributor _:n00357d3d4b4b4690a949e92274a3ac86b1,
+        _:n00357d3d4b4b4690a949e92274a3ac86b2 ;
     dct:created "2022-03-30"^^xsd:date ;
     rdfs:isDefinedBy legal-de: ;
     sw:term_status "accepted"@en ;
@@ -204,8 +204,8 @@ legal-de:DPA-DE-BY-non-public a rdfs:Class,
 legal-de:DPA-DE-BY-public a rdfs:Class,
         skos:Concept,
         eu-gdpr:DataProtectionAuthority ;
-    dct:contributor _:n23bc3527310947d3b9192d0462d94ef7b1,
-        _:n23bc3527310947d3b9192d0462d94ef7b2 ;
+    dct:contributor _:n00357d3d4b4b4690a949e92274a3ac86b1,
+        _:n00357d3d4b4b4690a949e92274a3ac86b2 ;
     dct:created "2022-03-30"^^xsd:date ;
     rdfs:isDefinedBy legal-de: ;
     sw:term_status "accepted"@en ;
@@ -222,8 +222,8 @@ legal-de:DPA-DE-BY-public a rdfs:Class,
 legal-de:DPA-DE-HB a rdfs:Class,
         skos:Concept,
         eu-gdpr:DataProtectionAuthority ;
-    dct:contributor _:n23bc3527310947d3b9192d0462d94ef7b1,
-        _:n23bc3527310947d3b9192d0462d94ef7b2 ;
+    dct:contributor _:n00357d3d4b4b4690a949e92274a3ac86b1,
+        _:n00357d3d4b4b4690a949e92274a3ac86b2 ;
     dct:created "2022-03-30"^^xsd:date ;
     rdfs:isDefinedBy legal-de: ;
     sw:term_status "accepted"@en ;
@@ -240,8 +240,8 @@ legal-de:DPA-DE-HB a rdfs:Class,
 legal-de:DPA-DE-HE a rdfs:Class,
         skos:Concept,
         eu-gdpr:DataProtectionAuthority ;
-    dct:contributor _:n23bc3527310947d3b9192d0462d94ef7b1,
-        _:n23bc3527310947d3b9192d0462d94ef7b2 ;
+    dct:contributor _:n00357d3d4b4b4690a949e92274a3ac86b1,
+        _:n00357d3d4b4b4690a949e92274a3ac86b2 ;
     dct:created "2022-03-30"^^xsd:date ;
     rdfs:isDefinedBy legal-de: ;
     sw:term_status "accepted"@en ;
@@ -258,8 +258,8 @@ legal-de:DPA-DE-HE a rdfs:Class,
 legal-de:DPA-DE-HH a rdfs:Class,
         skos:Concept,
         eu-gdpr:DataProtectionAuthority ;
-    dct:contributor _:n23bc3527310947d3b9192d0462d94ef7b1,
-        _:n23bc3527310947d3b9192d0462d94ef7b2 ;
+    dct:contributor _:n00357d3d4b4b4690a949e92274a3ac86b1,
+        _:n00357d3d4b4b4690a949e92274a3ac86b2 ;
     dct:created "2022-03-30"^^xsd:date ;
     rdfs:isDefinedBy legal-de: ;
     sw:term_status "accepted"@en ;
@@ -276,8 +276,8 @@ legal-de:DPA-DE-HH a rdfs:Class,
 legal-de:DPA-DE-MV a rdfs:Class,
         skos:Concept,
         eu-gdpr:DataProtectionAuthority ;
-    dct:contributor _:n23bc3527310947d3b9192d0462d94ef7b1,
-        _:n23bc3527310947d3b9192d0462d94ef7b2 ;
+    dct:contributor _:n00357d3d4b4b4690a949e92274a3ac86b1,
+        _:n00357d3d4b4b4690a949e92274a3ac86b2 ;
     dct:created "2022-03-30"^^xsd:date ;
     rdfs:isDefinedBy legal-de: ;
     sw:term_status "accepted"@en ;
@@ -294,8 +294,8 @@ legal-de:DPA-DE-MV a rdfs:Class,
 legal-de:DPA-DE-NI a rdfs:Class,
         skos:Concept,
         eu-gdpr:DataProtectionAuthority ;
-    dct:contributor _:n23bc3527310947d3b9192d0462d94ef7b1,
-        _:n23bc3527310947d3b9192d0462d94ef7b2 ;
+    dct:contributor _:n00357d3d4b4b4690a949e92274a3ac86b1,
+        _:n00357d3d4b4b4690a949e92274a3ac86b2 ;
     dct:created "2022-03-30"^^xsd:date ;
     rdfs:isDefinedBy legal-de: ;
     sw:term_status "accepted"@en ;
@@ -312,8 +312,8 @@ legal-de:DPA-DE-NI a rdfs:Class,
 legal-de:DPA-DE-NW a rdfs:Class,
         skos:Concept,
         eu-gdpr:DataProtectionAuthority ;
-    dct:contributor _:n23bc3527310947d3b9192d0462d94ef7b1,
-        _:n23bc3527310947d3b9192d0462d94ef7b2 ;
+    dct:contributor _:n00357d3d4b4b4690a949e92274a3ac86b1,
+        _:n00357d3d4b4b4690a949e92274a3ac86b2 ;
     dct:created "2022-03-30"^^xsd:date ;
     rdfs:isDefinedBy legal-de: ;
     sw:term_status "accepted"@en ;
@@ -330,7 +330,7 @@ legal-de:DPA-DE-NW a rdfs:Class,
 legal-de:DPA-DE-RP a rdfs:Class,
         skos:Concept,
         eu-gdpr:DataProtectionAuthority ;
-    dct:contributor _:n23bc3527310947d3b9192d0462d94ef7b1 ;
+    dct:contributor _:n00357d3d4b4b4690a949e92274a3ac86b1 ;
     dct:created "2022-03-30"^^xsd:date ;
     rdfs:isDefinedBy legal-de: ;
     sw:term_status "accepted"@en ;
@@ -347,8 +347,8 @@ legal-de:DPA-DE-RP a rdfs:Class,
 legal-de:DPA-DE-SH a rdfs:Class,
         skos:Concept,
         eu-gdpr:DataProtectionAuthority ;
-    dct:contributor _:n23bc3527310947d3b9192d0462d94ef7b1,
-        _:n23bc3527310947d3b9192d0462d94ef7b2 ;
+    dct:contributor _:n00357d3d4b4b4690a949e92274a3ac86b1,
+        _:n00357d3d4b4b4690a949e92274a3ac86b2 ;
     dct:created "2022-03-30"^^xsd:date ;
     rdfs:isDefinedBy legal-de: ;
     sw:term_status "accepted"@en ;
@@ -365,8 +365,8 @@ legal-de:DPA-DE-SH a rdfs:Class,
 legal-de:DPA-DE-SL a rdfs:Class,
         skos:Concept,
         eu-gdpr:DataProtectionAuthority ;
-    dct:contributor _:n23bc3527310947d3b9192d0462d94ef7b1,
-        _:n23bc3527310947d3b9192d0462d94ef7b2 ;
+    dct:contributor _:n00357d3d4b4b4690a949e92274a3ac86b1,
+        _:n00357d3d4b4b4690a949e92274a3ac86b2 ;
     dct:created "2022-03-30"^^xsd:date ;
     rdfs:isDefinedBy legal-de: ;
     sw:term_status "accepted"@en ;
@@ -383,8 +383,8 @@ legal-de:DPA-DE-SL a rdfs:Class,
 legal-de:DPA-DE-SN a rdfs:Class,
         skos:Concept,
         eu-gdpr:DataProtectionAuthority ;
-    dct:contributor _:n23bc3527310947d3b9192d0462d94ef7b1,
-        _:n23bc3527310947d3b9192d0462d94ef7b2 ;
+    dct:contributor _:n00357d3d4b4b4690a949e92274a3ac86b1,
+        _:n00357d3d4b4b4690a949e92274a3ac86b2 ;
     dct:created "2022-03-30"^^xsd:date ;
     rdfs:isDefinedBy legal-de: ;
     sw:term_status "accepted"@en ;
@@ -401,8 +401,8 @@ legal-de:DPA-DE-SN a rdfs:Class,
 legal-de:DPA-DE-ST a rdfs:Class,
         skos:Concept,
         eu-gdpr:DataProtectionAuthority ;
-    dct:contributor _:n23bc3527310947d3b9192d0462d94ef7b1,
-        _:n23bc3527310947d3b9192d0462d94ef7b2 ;
+    dct:contributor _:n00357d3d4b4b4690a949e92274a3ac86b1,
+        _:n00357d3d4b4b4690a949e92274a3ac86b2 ;
     dct:created "2022-03-30"^^xsd:date ;
     rdfs:isDefinedBy legal-de: ;
     sw:term_status "accepted"@en ;
@@ -419,8 +419,8 @@ legal-de:DPA-DE-ST a rdfs:Class,
 legal-de:DPA-DE-TH a rdfs:Class,
         skos:Concept,
         eu-gdpr:DataProtectionAuthority ;
-    dct:contributor _:n23bc3527310947d3b9192d0462d94ef7b1,
-        _:n23bc3527310947d3b9192d0462d94ef7b2 ;
+    dct:contributor _:n00357d3d4b4b4690a949e92274a3ac86b1,
+        _:n00357d3d4b4b4690a949e92274a3ac86b2 ;
     dct:created "2022-03-30"^^xsd:date ;
     rdfs:isDefinedBy legal-de: ;
     sw:term_status "accepted"@en ;
@@ -437,8 +437,8 @@ legal-de:DPA-DE-TH a rdfs:Class,
 legal-de:law-BDSG a rdfs:Class,
         skos:Concept,
         dpv:Law ;
-    dct:contributor _:n23bc3527310947d3b9192d0462d94ef7b1,
-        _:n23bc3527310947d3b9192d0462d94ef7b2 ;
+    dct:contributor _:n00357d3d4b4b4690a949e92274a3ac86b1,
+        _:n00357d3d4b4b4690a949e92274a3ac86b2 ;
     dct:created "2022-03-30"^^xsd:date ;
     dct:temporal [ a time:ProperInterval ;
             time:hasBeginning [ time:inXSDDate "2019-11-20"^^xsd:date ] ] ;
@@ -470,8 +470,8 @@ legal-de:law-BDSG a rdfs:Class,
 legal-de:law-BE-BbgDSG a rdfs:Class,
         skos:Concept,
         dpv:Law ;
-    dct:contributor _:n23bc3527310947d3b9192d0462d94ef7b1,
-        _:n23bc3527310947d3b9192d0462d94ef7b2 ;
+    dct:contributor _:n00357d3d4b4b4690a949e92274a3ac86b1,
+        _:n00357d3d4b4b4690a949e92274a3ac86b2 ;
     dct:created "2022-03-30"^^xsd:date ;
     rdfs:isDefinedBy legal-de: ;
     sw:term_status "accepted"@en ;
@@ -485,8 +485,8 @@ legal-de:law-BE-BbgDSG a rdfs:Class,
 legal-de:law-BE-BlnDSG a rdfs:Class,
         skos:Concept,
         dpv:Law ;
-    dct:contributor _:n23bc3527310947d3b9192d0462d94ef7b1,
-        _:n23bc3527310947d3b9192d0462d94ef7b2 ;
+    dct:contributor _:n00357d3d4b4b4690a949e92274a3ac86b1,
+        _:n00357d3d4b4b4690a949e92274a3ac86b2 ;
     dct:created "2022-03-30"^^xsd:date ;
     rdfs:isDefinedBy legal-de: ;
     sw:term_status "accepted"@en ;
@@ -500,8 +500,8 @@ legal-de:law-BE-BlnDSG a rdfs:Class,
 legal-de:law-BW-LDSG a rdfs:Class,
         skos:Concept,
         dpv:Law ;
-    dct:contributor _:n23bc3527310947d3b9192d0462d94ef7b1,
-        _:n23bc3527310947d3b9192d0462d94ef7b2 ;
+    dct:contributor _:n00357d3d4b4b4690a949e92274a3ac86b1,
+        _:n00357d3d4b4b4690a949e92274a3ac86b2 ;
     dct:created "2022-03-30"^^xsd:date ;
     rdfs:isDefinedBy legal-de: ;
     sw:term_status "accepted"@en ;
@@ -514,8 +514,8 @@ legal-de:law-BW-LDSG a rdfs:Class,
 legal-de:law-BY-BayDSG a rdfs:Class,
         skos:Concept,
         dpv:Law ;
-    dct:contributor _:n23bc3527310947d3b9192d0462d94ef7b1,
-        _:n23bc3527310947d3b9192d0462d94ef7b2 ;
+    dct:contributor _:n00357d3d4b4b4690a949e92274a3ac86b1,
+        _:n00357d3d4b4b4690a949e92274a3ac86b2 ;
     dct:created "2022-03-30"^^xsd:date ;
     rdfs:isDefinedBy legal-de: ;
     sw:term_status "accepted"@en ;
@@ -530,8 +530,8 @@ legal-de:law-BY-BayDSG a rdfs:Class,
 legal-de:law-HB-BremDSGVOAG a rdfs:Class,
         skos:Concept,
         dpv:Law ;
-    dct:contributor _:n23bc3527310947d3b9192d0462d94ef7b1,
-        _:n23bc3527310947d3b9192d0462d94ef7b2 ;
+    dct:contributor _:n00357d3d4b4b4690a949e92274a3ac86b1,
+        _:n00357d3d4b4b4690a949e92274a3ac86b2 ;
     dct:created "2022-03-30"^^xsd:date ;
     rdfs:isDefinedBy legal-de: ;
     sw:term_status "accepted"@en ;
@@ -545,8 +545,8 @@ legal-de:law-HB-BremDSGVOAG a rdfs:Class,
 legal-de:law-HE-HDISG a rdfs:Class,
         skos:Concept,
         dpv:Law ;
-    dct:contributor _:n23bc3527310947d3b9192d0462d94ef7b1,
-        _:n23bc3527310947d3b9192d0462d94ef7b2 ;
+    dct:contributor _:n00357d3d4b4b4690a949e92274a3ac86b1,
+        _:n00357d3d4b4b4690a949e92274a3ac86b2 ;
     dct:created "2022-03-30"^^xsd:date ;
     rdfs:isDefinedBy legal-de: ;
     sw:term_status "accepted"@en ;
@@ -560,8 +560,8 @@ legal-de:law-HE-HDISG a rdfs:Class,
 legal-de:law-HH-HmbDSG a rdfs:Class,
         skos:Concept,
         dpv:Law ;
-    dct:contributor _:n23bc3527310947d3b9192d0462d94ef7b1,
-        _:n23bc3527310947d3b9192d0462d94ef7b2 ;
+    dct:contributor _:n00357d3d4b4b4690a949e92274a3ac86b1,
+        _:n00357d3d4b4b4690a949e92274a3ac86b2 ;
     dct:created "2022-03-30"^^xsd:date ;
     rdfs:isDefinedBy legal-de: ;
     sw:term_status "accepted"@en ;
@@ -575,8 +575,8 @@ legal-de:law-HH-HmbDSG a rdfs:Class,
 legal-de:law-LSA-DSG a rdfs:Class,
         skos:Concept,
         dpv:Law ;
-    dct:contributor _:n23bc3527310947d3b9192d0462d94ef7b1,
-        _:n23bc3527310947d3b9192d0462d94ef7b2 ;
+    dct:contributor _:n00357d3d4b4b4690a949e92274a3ac86b1,
+        _:n00357d3d4b4b4690a949e92274a3ac86b2 ;
     dct:created "2022-03-30"^^xsd:date ;
     rdfs:isDefinedBy legal-de: ;
     sw:term_status "accepted"@en ;
@@ -590,8 +590,8 @@ legal-de:law-LSA-DSG a rdfs:Class,
 legal-de:law-MV-DSG a rdfs:Class,
         skos:Concept,
         dpv:Law ;
-    dct:contributor _:n23bc3527310947d3b9192d0462d94ef7b1,
-        _:n23bc3527310947d3b9192d0462d94ef7b2 ;
+    dct:contributor _:n00357d3d4b4b4690a949e92274a3ac86b1,
+        _:n00357d3d4b4b4690a949e92274a3ac86b2 ;
     dct:created "2022-03-30"^^xsd:date ;
     rdfs:isDefinedBy legal-de: ;
     sw:term_status "accepted"@en ;
@@ -605,8 +605,8 @@ legal-de:law-MV-DSG a rdfs:Class,
 legal-de:law-NI-NDSG a rdfs:Class,
         skos:Concept,
         dpv:Law ;
-    dct:contributor _:n23bc3527310947d3b9192d0462d94ef7b1,
-        _:n23bc3527310947d3b9192d0462d94ef7b2 ;
+    dct:contributor _:n00357d3d4b4b4690a949e92274a3ac86b1,
+        _:n00357d3d4b4b4690a949e92274a3ac86b2 ;
     dct:created "2022-03-30"^^xsd:date ;
     rdfs:isDefinedBy legal-de: ;
     sw:term_status "accepted"@en ;
@@ -620,8 +620,8 @@ legal-de:law-NI-NDSG a rdfs:Class,
 legal-de:law-NW-DSG a rdfs:Class,
         skos:Concept,
         dpv:Law ;
-    dct:contributor _:n23bc3527310947d3b9192d0462d94ef7b1,
-        _:n23bc3527310947d3b9192d0462d94ef7b2 ;
+    dct:contributor _:n00357d3d4b4b4690a949e92274a3ac86b1,
+        _:n00357d3d4b4b4690a949e92274a3ac86b2 ;
     dct:created "2022-03-30"^^xsd:date ;
     rdfs:isDefinedBy legal-de: ;
     sw:term_status "accepted"@en ;
@@ -635,8 +635,8 @@ legal-de:law-NW-DSG a rdfs:Class,
 legal-de:law-RP-LDSG a rdfs:Class,
         skos:Concept,
         dpv:Law ;
-    dct:contributor _:n23bc3527310947d3b9192d0462d94ef7b1,
-        _:n23bc3527310947d3b9192d0462d94ef7b2 ;
+    dct:contributor _:n00357d3d4b4b4690a949e92274a3ac86b1,
+        _:n00357d3d4b4b4690a949e92274a3ac86b2 ;
     dct:created "2022-03-30"^^xsd:date ;
     rdfs:isDefinedBy legal-de: ;
     sw:term_status "accepted"@en ;
@@ -650,8 +650,8 @@ legal-de:law-RP-LDSG a rdfs:Class,
 legal-de:law-SH-LDSG a rdfs:Class,
         skos:Concept,
         dpv:Law ;
-    dct:contributor _:n23bc3527310947d3b9192d0462d94ef7b1,
-        _:n23bc3527310947d3b9192d0462d94ef7b2 ;
+    dct:contributor _:n00357d3d4b4b4690a949e92274a3ac86b1,
+        _:n00357d3d4b4b4690a949e92274a3ac86b2 ;
     dct:created "2022-03-30"^^xsd:date ;
     rdfs:isDefinedBy legal-de: ;
     sw:term_status "accepted"@en ;
@@ -665,8 +665,8 @@ legal-de:law-SH-LDSG a rdfs:Class,
 legal-de:law-SL-SDSG a rdfs:Class,
         skos:Concept,
         dpv:Law ;
-    dct:contributor _:n23bc3527310947d3b9192d0462d94ef7b1,
-        _:n23bc3527310947d3b9192d0462d94ef7b2 ;
+    dct:contributor _:n00357d3d4b4b4690a949e92274a3ac86b1,
+        _:n00357d3d4b4b4690a949e92274a3ac86b2 ;
     dct:created "2022-03-30"^^xsd:date ;
     rdfs:isDefinedBy legal-de: ;
     sw:term_status "accepted"@en ;
@@ -680,8 +680,8 @@ legal-de:law-SL-SDSG a rdfs:Class,
 legal-de:law-SN-SächsDSG a rdfs:Class,
         skos:Concept,
         dpv:Law ;
-    dct:contributor _:n23bc3527310947d3b9192d0462d94ef7b1,
-        _:n23bc3527310947d3b9192d0462d94ef7b2 ;
+    dct:contributor _:n00357d3d4b4b4690a949e92274a3ac86b1,
+        _:n00357d3d4b4b4690a949e92274a3ac86b2 ;
     dct:created "2022-03-30"^^xsd:date ;
     rdfs:isDefinedBy legal-de: ;
     sw:term_status "accepted"@en ;
@@ -695,8 +695,8 @@ legal-de:law-SN-SächsDSG a rdfs:Class,
 legal-de:law-TH-ThürDSG a rdfs:Class,
         skos:Concept,
         dpv:Law ;
-    dct:contributor _:n23bc3527310947d3b9192d0462d94ef7b1,
-        _:n23bc3527310947d3b9192d0462d94ef7b2 ;
+    dct:contributor _:n00357d3d4b4b4690a949e92274a3ac86b1,
+        _:n00357d3d4b4b4690a949e92274a3ac86b2 ;
     dct:created "2022-03-30"^^xsd:date ;
     rdfs:isDefinedBy legal-de: ;
     sw:term_status "accepted"@en ;
@@ -794,7 +794,7 @@ legal-es:DPA-ES-PV a rdfs:Class,
 legal-eu:Adequacy-EU-AD a rdfs:Class,
         skos:Concept,
         eu-gdpr:AdequacyDecision ;
-    dct:contributor _:n6400a042246c4ed2b3496a36da51131bb1 ;
+    dct:contributor _:nece57d9beaea447f9e60a85ad0a7c3f4b1 ;
     dct:created "2022-03-30"^^xsd:date ;
     dct:temporal [ a time:ProperInterval ;
             time:hasBeginning [ time:inXSDDate "2010-10-21"^^xsd:date ] ] ;
@@ -810,7 +810,7 @@ legal-eu:Adequacy-EU-AD a rdfs:Class,
 legal-eu:Adequacy-EU-AR a rdfs:Class,
         skos:Concept,
         eu-gdpr:AdequacyDecision ;
-    dct:contributor _:n6400a042246c4ed2b3496a36da51131bb1 ;
+    dct:contributor _:nece57d9beaea447f9e60a85ad0a7c3f4b1 ;
     dct:created "2022-03-30"^^xsd:date ;
     dct:temporal [ a time:ProperInterval ;
             time:hasBeginning [ time:inXSDDate "2003-07-05"^^xsd:date ] ] ;
@@ -826,7 +826,7 @@ legal-eu:Adequacy-EU-AR a rdfs:Class,
 legal-eu:Adequacy-EU-CA a rdfs:Class,
         skos:Concept,
         eu-gdpr:AdequacyDecision ;
-    dct:contributor _:n6400a042246c4ed2b3496a36da51131bb1 ;
+    dct:contributor _:nece57d9beaea447f9e60a85ad0a7c3f4b1 ;
     dct:created "2022-03-30"^^xsd:date ;
     dct:temporal [ a time:ProperInterval ;
             time:hasBeginning [ time:inXSDDate "2002-01-04"^^xsd:date ] ] ;
@@ -842,7 +842,7 @@ legal-eu:Adequacy-EU-CA a rdfs:Class,
 legal-eu:Adequacy-EU-CH a rdfs:Class,
         skos:Concept,
         eu-gdpr:AdequacyDecision ;
-    dct:contributor _:n6400a042246c4ed2b3496a36da51131bb1 ;
+    dct:contributor _:nece57d9beaea447f9e60a85ad0a7c3f4b1 ;
     dct:created "2022-03-30"^^xsd:date ;
     dct:temporal [ a time:ProperInterval ;
             time:hasBeginning [ time:inXSDDate "2000-08-25"^^xsd:date ] ] ;
@@ -858,7 +858,7 @@ legal-eu:Adequacy-EU-CH a rdfs:Class,
 legal-eu:Adequacy-EU-FO a rdfs:Class,
         skos:Concept,
         eu-gdpr:AdequacyDecision ;
-    dct:contributor _:n6400a042246c4ed2b3496a36da51131bb1 ;
+    dct:contributor _:nece57d9beaea447f9e60a85ad0a7c3f4b1 ;
     dct:created "2022-03-30"^^xsd:date ;
     dct:temporal [ a time:ProperInterval ;
             time:hasBeginning [ time:inXSDDate "2010-03-09"^^xsd:date ] ] ;
@@ -874,7 +874,7 @@ legal-eu:Adequacy-EU-FO a rdfs:Class,
 legal-eu:Adequacy-EU-GB a rdfs:Class,
         skos:Concept,
         eu-gdpr:AdequacyDecision ;
-    dct:contributor _:n6400a042246c4ed2b3496a36da51131bb1 ;
+    dct:contributor _:nece57d9beaea447f9e60a85ad0a7c3f4b1 ;
     dct:created "2022-03-30"^^xsd:date ;
     dct:temporal [ a time:ProperInterval ;
             time:hasBeginning [ time:inXSDDate "2021-06-28"^^xsd:date ] ] ;
@@ -890,7 +890,7 @@ legal-eu:Adequacy-EU-GB a rdfs:Class,
 legal-eu:Adequacy-EU-GG a rdfs:Class,
         skos:Concept,
         eu-gdpr:AdequacyDecision ;
-    dct:contributor _:n6400a042246c4ed2b3496a36da51131bb1 ;
+    dct:contributor _:nece57d9beaea447f9e60a85ad0a7c3f4b1 ;
     dct:created "2022-03-30"^^xsd:date ;
     dct:temporal [ a time:ProperInterval ;
             time:hasBeginning [ time:inXSDDate "2003-11-21"^^xsd:date ] ] ;
@@ -906,7 +906,7 @@ legal-eu:Adequacy-EU-GG a rdfs:Class,
 legal-eu:Adequacy-EU-IL a rdfs:Class,
         skos:Concept,
         eu-gdpr:AdequacyDecision ;
-    dct:contributor _:n6400a042246c4ed2b3496a36da51131bb1 ;
+    dct:contributor _:nece57d9beaea447f9e60a85ad0a7c3f4b1 ;
     dct:created "2022-03-30"^^xsd:date ;
     dct:temporal [ a time:ProperInterval ;
             time:hasBeginning [ time:inXSDDate "2011-02-01"^^xsd:date ] ] ;
@@ -922,7 +922,7 @@ legal-eu:Adequacy-EU-IL a rdfs:Class,
 legal-eu:Adequacy-EU-IM a rdfs:Class,
         skos:Concept,
         eu-gdpr:AdequacyDecision ;
-    dct:contributor _:n6400a042246c4ed2b3496a36da51131bb1 ;
+    dct:contributor _:nece57d9beaea447f9e60a85ad0a7c3f4b1 ;
     dct:created "2022-03-30"^^xsd:date ;
     dct:temporal [ a time:ProperInterval ;
             time:hasBeginning [ time:inXSDDate "2004-04-30"^^xsd:date ] ] ;
@@ -938,7 +938,7 @@ legal-eu:Adequacy-EU-IM a rdfs:Class,
 legal-eu:Adequacy-EU-JE a rdfs:Class,
         skos:Concept,
         eu-gdpr:AdequacyDecision ;
-    dct:contributor _:n6400a042246c4ed2b3496a36da51131bb1 ;
+    dct:contributor _:nece57d9beaea447f9e60a85ad0a7c3f4b1 ;
     dct:created "2022-03-30"^^xsd:date ;
     dct:temporal [ a time:ProperInterval ;
             time:hasBeginning [ time:inXSDDate "2008-05-26"^^xsd:date ] ] ;
@@ -954,7 +954,7 @@ legal-eu:Adequacy-EU-JE a rdfs:Class,
 legal-eu:Adequacy-EU-JP a rdfs:Class,
         skos:Concept,
         eu-gdpr:AdequacyDecision ;
-    dct:contributor _:n6400a042246c4ed2b3496a36da51131bb1 ;
+    dct:contributor _:nece57d9beaea447f9e60a85ad0a7c3f4b1 ;
     dct:created "2022-03-30"^^xsd:date ;
     dct:temporal [ a time:ProperInterval ;
             time:hasBeginning [ time:inXSDDate "2019-01-23"^^xsd:date ] ] ;
@@ -970,7 +970,7 @@ legal-eu:Adequacy-EU-JP a rdfs:Class,
 legal-eu:Adequacy-EU-NZ a rdfs:Class,
         skos:Concept,
         eu-gdpr:AdequacyDecision ;
-    dct:contributor _:n6400a042246c4ed2b3496a36da51131bb1 ;
+    dct:contributor _:nece57d9beaea447f9e60a85ad0a7c3f4b1 ;
     dct:created "2022-03-30"^^xsd:date ;
     dct:temporal [ a time:ProperInterval ;
             time:hasBeginning [ time:inXSDDate "2012-12-20"^^xsd:date ] ] ;
@@ -986,7 +986,7 @@ legal-eu:Adequacy-EU-NZ a rdfs:Class,
 legal-eu:Adequacy-EU-UY a rdfs:Class,
         skos:Concept,
         eu-gdpr:AdequacyDecision ;
-    dct:contributor _:n6400a042246c4ed2b3496a36da51131bb1 ;
+    dct:contributor _:nece57d9beaea447f9e60a85ad0a7c3f4b1 ;
     dct:created "2022-03-30"^^xsd:date ;
     dct:temporal [ a time:ProperInterval ;
             time:hasBeginning [ time:inXSDDate "2012-08-22"^^xsd:date ] ] ;
@@ -1099,7 +1099,7 @@ legal-eu:law-DataAct a rdfs:Class,
 legal-eu:law-GDPR a rdfs:Class,
         skos:Concept,
         dpv:Law ;
-    dct:contributor _:n6400a042246c4ed2b3496a36da51131bb1 ;
+    dct:contributor _:nece57d9beaea447f9e60a85ad0a7c3f4b1 ;
     dct:created "2023-12-04"^^xsd:date ;
     dct:temporal [ a time:ProperInterval ;
             time:hasBeginning [ time:inXSDDate "2018-05-25"^^xsd:date ] ] ;
@@ -1196,7 +1196,7 @@ legal-fr:DPA-FR a rdfs:Class,
 legal-gb:DPA-GB a rdfs:Class,
         skos:Concept,
         eu-gdpr:DataProtectionAuthority ;
-    dct:contributor _:n8aa5465f70e0421c8c4bdd9ebaaf99a5b1 ;
+    dct:contributor _:neb5c6938c2f0403e8a720db8052400ccb1 ;
     dct:created "2022-07-20"^^xsd:date ;
     rdfs:isDefinedBy legal-gb: ;
     sw:term_status "accepted"@en ;
@@ -1212,7 +1212,7 @@ legal-gb:DPA-GB a rdfs:Class,
 legal-gb:law-DPA a rdfs:Class,
         skos:Concept,
         dpv:Law ;
-    dct:contributor _:n8aa5465f70e0421c8c4bdd9ebaaf99a5b1 ;
+    dct:contributor _:neb5c6938c2f0403e8a720db8052400ccb1 ;
     dct:created "2022-07-20"^^xsd:date ;
     dct:modified "2022-10-14"^^xsd:date ;
     dct:temporal [ a time:ProperInterval ;
@@ -1229,7 +1229,7 @@ legal-gb:law-DPA a rdfs:Class,
 legal-gb:law-GDPR a rdfs:Class,
         skos:Concept,
         dpv:Law ;
-    dct:contributor _:n8aa5465f70e0421c8c4bdd9ebaaf99a5b1 ;
+    dct:contributor _:neb5c6938c2f0403e8a720db8052400ccb1 ;
     dct:created "2022-07-20"^^xsd:date ;
     dct:modified "2022-10-14"^^xsd:date ;
     dct:temporal [ a time:ProperInterval ;
@@ -1260,7 +1260,7 @@ legal-gr:DPA-GR a rdfs:Class,
 legal-hk:DPA-HK a rdfs:Class,
         skos:Concept,
         dpv:DataProtectionAuthority ;
-    dct:contributor _:n9ffd5a6b34de4eec872b4c831e62b729b1 ;
+    dct:contributor _:n85f56a941e514adab59104ef11c153abb1 ;
     dct:created "2025-03-19"^^xsd:date ;
     rdfs:isDefinedBy legal-hk: ;
     sw:term_status "accepted"@en ;
@@ -1275,7 +1275,7 @@ legal-hk:DPA-HK a rdfs:Class,
 legal-hk:law-PDPO a rdfs:Class,
         skos:Concept,
         dpv:Law ;
-    dct:contributor _:n9ffd5a6b34de4eec872b4c831e62b729b1 ;
+    dct:contributor _:n85f56a941e514adab59104ef11c153abb1 ;
     dct:created "2025-03-19"^^xsd:date ;
     dct:temporal [ a time:ProperInterval ;
             time:hasBeginning [ time:inXSDDate "1996-12-20"^^xsd:date ] ] ;
@@ -1419,8 +1419,8 @@ legal-it:DPA-IT a rdfs:Class,
 legal-jp:law-APPI a rdfs:Class,
         skos:Concept,
         dpv:Law ;
-    dct:contributor _:n28dcf03d98a64b178e3d013b955296d0b1,
-        _:n28dcf03d98a64b178e3d013b955296d0b2 ;
+    dct:contributor _:n6c871f48eda345c08dd7f95c8999c62cb1,
+        _:n6c871f48eda345c08dd7f95c8999c62cb2 ;
     dct:created "2025-03-19"^^xsd:date ;
     dct:temporal [ a time:ProperInterval ;
             time:hasBeginning [ time:inXSDDate "2005-04-01"^^xsd:date ] ] ;
@@ -1435,7 +1435,7 @@ legal-jp:law-APPI a rdfs:Class,
 legal-kr:DPA-KR a rdfs:Class,
         skos:Concept,
         dpv:DataProtectionAuthority ;
-    dct:contributor _:n6cdf739acc9941fd804dab966ce7c73fb1 ;
+    dct:contributor _:nb0d9629b5e63404faf82fccf48d3081cb1 ;
     dct:created "2025-03-19"^^xsd:date ;
     rdfs:isDefinedBy legal-kr: ;
     sw:term_status "accepted"@en ;
@@ -1451,8 +1451,8 @@ legal-kr:DPA-KR a rdfs:Class,
 legal-kr:law-CIA a rdfs:Class,
         skos:Concept,
         dpv:Law ;
-    dct:contributor _:n6cdf739acc9941fd804dab966ce7c73fb1,
-        _:n6cdf739acc9941fd804dab966ce7c73fb2 ;
+    dct:contributor _:nb0d9629b5e63404faf82fccf48d3081cb1,
+        _:nb0d9629b5e63404faf82fccf48d3081cb2 ;
     dct:created "2025-03-19"^^xsd:date ;
     dct:temporal [ a time:ProperInterval ;
             time:hasBeginning [ time:inXSDDate "1995-07-06"^^xsd:date ] ] ;
@@ -1468,8 +1468,8 @@ legal-kr:law-CIA a rdfs:Class,
 legal-kr:law-LIA a rdfs:Class,
         skos:Concept,
         dpv:Law ;
-    dct:contributor _:n6cdf739acc9941fd804dab966ce7c73fb1,
-        _:n6cdf739acc9941fd804dab966ce7c73fb2 ;
+    dct:contributor _:nb0d9629b5e63404faf82fccf48d3081cb1,
+        _:nb0d9629b5e63404faf82fccf48d3081cb2 ;
     dct:created "2025-03-19"^^xsd:date ;
     dct:temporal [ a time:ProperInterval ;
             time:hasBeginning [ time:inXSDDate "2008-02-29"^^xsd:date ] ] ;
@@ -1484,8 +1484,8 @@ legal-kr:law-LIA a rdfs:Class,
 legal-kr:law-PIPA a rdfs:Class,
         skos:Concept,
         dpv:Law ;
-    dct:contributor _:n6cdf739acc9941fd804dab966ce7c73fb1,
-        _:n6cdf739acc9941fd804dab966ce7c73fb2 ;
+    dct:contributor _:nb0d9629b5e63404faf82fccf48d3081cb1,
+        _:nb0d9629b5e63404faf82fccf48d3081cb2 ;
     dct:created "2025-03-19"^^xsd:date ;
     dct:temporal [ a time:ProperInterval ;
             time:hasBeginning [ time:inXSDDate "2011-09-30"^^xsd:date ] ] ;
@@ -1557,8 +1557,8 @@ legal-lv:DPA-LV a rdfs:Class,
 legal-mo:DPA-MO a rdfs:Class,
         skos:Concept,
         dpv:DataProtectionAuthority ;
-    dct:contributor _:n2470b9a86eeb43f0ad3ad9aff65515aeb1,
-        _:n2470b9a86eeb43f0ad3ad9aff65515aeb2 ;
+    dct:contributor _:n380bb8b939914b6db202c3c7913e52e7b1,
+        _:n380bb8b939914b6db202c3c7913e52e7b2 ;
     dct:created "2025-03-19"^^xsd:date ;
     rdfs:isDefinedBy legal-mo: ;
     sw:term_status "accepted"@en ;
@@ -1573,8 +1573,8 @@ legal-mo:DPA-MO a rdfs:Class,
 legal-mo:law-PDPA a rdfs:Class,
         skos:Concept,
         dpv:Law ;
-    dct:contributor _:n2470b9a86eeb43f0ad3ad9aff65515aeb1,
-        _:n2470b9a86eeb43f0ad3ad9aff65515aeb2 ;
+    dct:contributor _:n380bb8b939914b6db202c3c7913e52e7b1,
+        _:n380bb8b939914b6db202c3c7913e52e7b2 ;
     dct:created "2025-03-19"^^xsd:date ;
     dct:temporal [ a time:ProperInterval ;
             time:hasBeginning [ time:inXSDDate "2006-02-19"^^xsd:date ] ] ;
@@ -1604,7 +1604,7 @@ legal-mt:DPA-MT a rdfs:Class,
 legal-my:DPA-MY a rdfs:Class,
         skos:Concept,
         dpv:DataProtectionAuthority ;
-    dct:contributor _:naa7706b0438a48959793f24811067116b1 ;
+    dct:contributor _:n17d7ab59d16f45ecb2f65ec4585620b5b1 ;
     dct:created "2025-03-19"^^xsd:date ;
     rdfs:isDefinedBy legal-my: ;
     sw:term_status "accepted"@en ;
@@ -1619,7 +1619,7 @@ legal-my:DPA-MY a rdfs:Class,
 legal-my:law-PDPA a rdfs:Class,
         skos:Concept,
         dpv:Law ;
-    dct:contributor _:naa7706b0438a48959793f24811067116b1 ;
+    dct:contributor _:n17d7ab59d16f45ecb2f65ec4585620b5b1 ;
     dct:created "2025-03-19"^^xsd:date ;
     dct:temporal [ a time:ProperInterval ;
             time:hasBeginning [ time:inXSDDate "2013-11-15"^^xsd:date ] ] ;
@@ -1663,7 +1663,7 @@ legal-no:DPA-NO a rdfs:Class,
 legal-ph:DPA-PH a rdfs:Class,
         skos:Concept,
         dpv:DataProtectionAuthority ;
-    dct:contributor _:n4c5ef3422a1a49a7a25da8f451997021b1 ;
+    dct:contributor _:nf11dce24c02742e2a95a27ced8078b47b1 ;
     dct:created "2025-03-19"^^xsd:date ;
     rdfs:isDefinedBy legal-ph: ;
     sw:term_status "accepted"@en ;
@@ -1678,7 +1678,7 @@ legal-ph:DPA-PH a rdfs:Class,
 legal-ph:law-DPA a rdfs:Class,
         skos:Concept,
         dpv:Law ;
-    dct:contributor _:n4c5ef3422a1a49a7a25da8f451997021b1 ;
+    dct:contributor _:nf11dce24c02742e2a95a27ced8078b47b1 ;
     dct:created "2025-03-19"^^xsd:date ;
     dct:temporal [ a time:ProperInterval ;
             time:hasBeginning [ time:inXSDDate "2012-09-08"^^xsd:date ] ] ;
@@ -1750,7 +1750,7 @@ legal-se:DPA-SE a rdfs:Class,
 legal-sg:DPA-SG a rdfs:Class,
         skos:Concept,
         dpv:DataProtectionAuthority ;
-    dct:contributor _:nda0bf450593143a7b1693373e39fe7bab1 ;
+    dct:contributor _:nbd2b683eaff74acbb74db6941d7e7b43b1 ;
     dct:created "2025-03-19"^^xsd:date ;
     rdfs:isDefinedBy legal-sg: ;
     sw:term_status "accepted"@en ;
@@ -1765,7 +1765,7 @@ legal-sg:DPA-SG a rdfs:Class,
 legal-sg:law-PDPA a rdfs:Class,
         skos:Concept,
         dpv:Law ;
-    dct:contributor _:nda0bf450593143a7b1693373e39fe7bab1 ;
+    dct:contributor _:nbd2b683eaff74acbb74db6941d7e7b43b1 ;
     dct:created "2025-03-19"^^xsd:date ;
     dct:temporal [ a time:ProperInterval ;
             time:hasBeginning [ time:inXSDDate "2013-01-02"^^xsd:date ] ] ;
@@ -1809,7 +1809,7 @@ legal-sk:DPA-SK a rdfs:Class,
 legal-th:DPA-TH a rdfs:Class,
         skos:Concept,
         dpv:DataProtectionAuthority ;
-    dct:contributor _:n7a26d1d4cf334295b54587fd1076562ab1 ;
+    dct:contributor _:n5bdcb31fc81c455da0f747bd47a7d088b1 ;
     dct:created "2025-03-19"^^xsd:date ;
     rdfs:isDefinedBy legal-th: ;
     sw:term_status "accepted"@en ;
@@ -1824,7 +1824,7 @@ legal-th:DPA-TH a rdfs:Class,
 legal-th:law-PDPA a rdfs:Class,
         skos:Concept,
         dpv:Law ;
-    dct:contributor _:n7a26d1d4cf334295b54587fd1076562ab1 ;
+    dct:contributor _:n5bdcb31fc81c455da0f747bd47a7d088b1 ;
     dct:created "2025-03-19"^^xsd:date ;
     dct:temporal [ a time:ProperInterval ;
             time:hasBeginning [ time:inXSDDate "2019-05-28"^^xsd:date ] ] ;
@@ -1840,7 +1840,7 @@ legal-th:law-PDPA a rdfs:Class,
 legal-th:law-TDPN a rdfs:Class,
         skos:Concept,
         dpv:Law ;
-    dct:contributor _:n7a26d1d4cf334295b54587fd1076562ab1 ;
+    dct:contributor _:n5bdcb31fc81c455da0f747bd47a7d088b1 ;
     dct:created "2025-03-19"^^xsd:date ;
     dct:temporal [ a time:ProperInterval ;
             time:hasBeginning [ time:inXSDDate "2023-09-05"^^xsd:date ] ] ;
@@ -1855,7 +1855,7 @@ legal-th:law-TDPN a rdfs:Class,
 legal-tw:DPA-TW a rdfs:Class,
         skos:Concept,
         dpv:DataProtectionAuthority ;
-    dct:contributor _:n65b08aee884547ec87b69c0c4faab3abb1 ;
+    dct:contributor _:nc8d21682b7fb42f4bfd6d21846c2093eb1 ;
     dct:created "2025-03-19"^^xsd:date ;
     rdfs:isDefinedBy legal-tw: ;
     sw:term_status "accepted"@en ;
@@ -1870,7 +1870,7 @@ legal-tw:DPA-TW a rdfs:Class,
 legal-tw:law-PDPA a rdfs:Class,
         skos:Concept,
         dpv:Law ;
-    dct:contributor _:n65b08aee884547ec87b69c0c4faab3abb1 ;
+    dct:contributor _:nc8d21682b7fb42f4bfd6d21846c2093eb1 ;
     dct:created "2025-03-19"^^xsd:date ;
     dct:temporal [ a time:ProperInterval ;
             time:hasBeginning [ time:inXSDDate "1995-08-11"^^xsd:date ] ] ;
@@ -1901,7 +1901,7 @@ legal-us:DPA-US-CA a rdfs:Class,
 legal-us:DPA-US-CO a rdfs:Class,
         skos:Concept,
         dpv:DataProtectionAuthority ;
-    dct:contributor _:nf4222143f6f8451bbb25c6c95f200a36b1 ;
+    dct:contributor _:n4e8930e4ad99419ebea56d8fd0571de7b1 ;
     dct:created "2022-11-23"^^xsd:date ;
     rdfs:isDefinedBy legal-us: ;
     sw:term_status "accepted"@en ;
@@ -1916,7 +1916,7 @@ legal-us:DPA-US-CO a rdfs:Class,
 legal-us:DPA-US-CT a rdfs:Class,
         skos:Concept,
         dpv:DataProtectionAuthority ;
-    dct:contributor _:nf4222143f6f8451bbb25c6c95f200a36b1 ;
+    dct:contributor _:n4e8930e4ad99419ebea56d8fd0571de7b1 ;
     dct:created "2022-11-23"^^xsd:date ;
     rdfs:isDefinedBy legal-us: ;
     sw:term_status "accepted"@en ;
@@ -1931,7 +1931,7 @@ legal-us:DPA-US-CT a rdfs:Class,
 legal-us:DPA-US-NV a rdfs:Class,
         skos:Concept,
         dpv:DataProtectionAuthority ;
-    dct:contributor _:nf4222143f6f8451bbb25c6c95f200a36b1 ;
+    dct:contributor _:n4e8930e4ad99419ebea56d8fd0571de7b1 ;
     dct:created "2022-11-23"^^xsd:date ;
     rdfs:isDefinedBy legal-us: ;
     sw:term_status "accepted"@en ;
@@ -1946,7 +1946,7 @@ legal-us:DPA-US-NV a rdfs:Class,
 legal-us:DPA-US-UT a rdfs:Class,
         skos:Concept,
         dpv:DataProtectionAuthority ;
-    dct:contributor _:nf4222143f6f8451bbb25c6c95f200a36b1 ;
+    dct:contributor _:n4e8930e4ad99419ebea56d8fd0571de7b1 ;
     dct:created "2022-11-22"^^xsd:date ;
     rdfs:isDefinedBy legal-us: ;
     sw:term_status "accepted"@en ;
@@ -1961,7 +1961,7 @@ legal-us:DPA-US-UT a rdfs:Class,
 legal-us:DPA-US-VA a rdfs:Class,
         skos:Concept,
         dpv:DataProtectionAuthority ;
-    dct:contributor _:nf4222143f6f8451bbb25c6c95f200a36b1 ;
+    dct:contributor _:n4e8930e4ad99419ebea56d8fd0571de7b1 ;
     dct:created "2022-11-23"^^xsd:date ;
     rdfs:isDefinedBy legal-us: ;
     sw:term_status "accepted"@en ;
@@ -1976,7 +1976,7 @@ legal-us:DPA-US-VA a rdfs:Class,
 legal-us:law-CA-CCPA a rdfs:Class,
         skos:Concept,
         dpv:Law ;
-    dct:contributor _:nf4222143f6f8451bbb25c6c95f200a36b2 ;
+    dct:contributor _:n4e8930e4ad99419ebea56d8fd0571de7b2 ;
     dct:created "2022-03-30"^^xsd:date ;
     dct:temporal [ a time:ProperInterval ;
             time:hasBeginning [ time:inXSDDate "2020-01-01"^^xsd:date ] ] ;
@@ -1992,7 +1992,7 @@ legal-us:law-CA-CCPA a rdfs:Class,
 legal-us:law-CA-CPRA a rdfs:Class,
         skos:Concept,
         dpv:Law ;
-    dct:contributor _:nf4222143f6f8451bbb25c6c95f200a36b2 ;
+    dct:contributor _:n4e8930e4ad99419ebea56d8fd0571de7b2 ;
     dct:created "2022-03-30"^^xsd:date ;
     dct:temporal [ a time:ProperInterval ;
             time:hasBeginning [ time:inXSDDate "2023-01-01"^^xsd:date ] ] ;
@@ -2008,7 +2008,7 @@ legal-us:law-CA-CPRA a rdfs:Class,
 legal-us:law-CO-CPA a rdfs:Class,
         skos:Concept,
         dpv:Law ;
-    dct:contributor _:nf4222143f6f8451bbb25c6c95f200a36b1 ;
+    dct:contributor _:n4e8930e4ad99419ebea56d8fd0571de7b1 ;
     dct:created "2022-11-23"^^xsd:date ;
     dct:temporal [ a time:ProperInterval ;
             time:hasBeginning [ time:inXSDDate "2024-01-07"^^xsd:date ] ] ;
@@ -2024,7 +2024,7 @@ legal-us:law-CO-CPA a rdfs:Class,
 legal-us:law-CT-CTPA a rdfs:Class,
         skos:Concept,
         dpv:Law ;
-    dct:contributor _:nf4222143f6f8451bbb25c6c95f200a36b1 ;
+    dct:contributor _:n4e8930e4ad99419ebea56d8fd0571de7b1 ;
     dct:created "2022-11-23"^^xsd:date ;
     dct:temporal [ a time:ProperInterval ;
             time:hasBeginning [ time:inXSDDate "2023-01-07"^^xsd:date ] ] ;
@@ -2040,7 +2040,7 @@ legal-us:law-CT-CTPA a rdfs:Class,
 legal-us:law-NV-NPICICA a rdfs:Class,
         skos:Concept,
         dpv:Law ;
-    dct:contributor _:nf4222143f6f8451bbb25c6c95f200a36b1 ;
+    dct:contributor _:n4e8930e4ad99419ebea56d8fd0571de7b1 ;
     dct:created "2022-11-23"^^xsd:date ;
     dct:temporal [ a time:ProperInterval ;
             time:hasBeginning [ time:inXSDDate "2021-01-10"^^xsd:date ] ] ;
@@ -2056,7 +2056,7 @@ legal-us:law-NV-NPICICA a rdfs:Class,
 legal-us:law-UT-UCPA a rdfs:Class,
         skos:Concept,
         dpv:Law ;
-    dct:contributor _:nf4222143f6f8451bbb25c6c95f200a36b1 ;
+    dct:contributor _:n4e8930e4ad99419ebea56d8fd0571de7b1 ;
     dct:created "2022-11-22"^^xsd:date ;
     dct:temporal [ a time:ProperInterval ;
             time:hasBeginning [ time:inXSDDate "2023-12-31"^^xsd:date ] ] ;
@@ -2072,7 +2072,7 @@ legal-us:law-UT-UCPA a rdfs:Class,
 legal-us:law-VA-VCDPA a rdfs:Class,
         skos:Concept,
         dpv:Law ;
-    dct:contributor _:nf4222143f6f8451bbb25c6c95f200a36b1 ;
+    dct:contributor _:n4e8930e4ad99419ebea56d8fd0571de7b1 ;
     dct:created "2022-11-23"^^xsd:date ;
     dct:temporal [ a time:ProperInterval ;
             time:hasBeginning [ time:inXSDDate "2023-01-01"^^xsd:date ] ] ;
@@ -2087,27 +2087,28 @@ legal-us:law-VA-VCDPA a rdfs:Class,
 
 <https://w3id.org/dpv/legal> a owl:Ontology,
         profile:Profile ;
+    rdfs:label "LEGAL"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
-    dct:contributor _:n23bc3527310947d3b9192d0462d94ef7b1,
-        _:n23bc3527310947d3b9192d0462d94ef7b2,
-        _:n2470b9a86eeb43f0ad3ad9aff65515aeb1,
-        _:n2470b9a86eeb43f0ad3ad9aff65515aeb2,
-        _:n28dcf03d98a64b178e3d013b955296d0b1,
-        _:n28dcf03d98a64b178e3d013b955296d0b2,
-        _:n4c5ef3422a1a49a7a25da8f451997021b1,
-        _:n6400a042246c4ed2b3496a36da51131bb1,
-        _:n65b08aee884547ec87b69c0c4faab3abb1,
-        _:n6cdf739acc9941fd804dab966ce7c73fb1,
-        _:n6cdf739acc9941fd804dab966ce7c73fb2,
-        _:n7a26d1d4cf334295b54587fd1076562ab1,
-        _:n8aa5465f70e0421c8c4bdd9ebaaf99a5b1,
-        _:n9ffd5a6b34de4eec872b4c831e62b729b1,
-        _:naa7706b0438a48959793f24811067116b1,
-        _:nda0bf450593143a7b1693373e39fe7bab1,
-        _:nf4222143f6f8451bbb25c6c95f200a36b1,
-        _:nf4222143f6f8451bbb25c6c95f200a36b2 ;
+    dct:contributor _:n00357d3d4b4b4690a949e92274a3ac86b1,
+        _:n00357d3d4b4b4690a949e92274a3ac86b2,
+        _:n17d7ab59d16f45ecb2f65ec4585620b5b1,
+        _:n380bb8b939914b6db202c3c7913e52e7b1,
+        _:n380bb8b939914b6db202c3c7913e52e7b2,
+        _:n4e8930e4ad99419ebea56d8fd0571de7b1,
+        _:n4e8930e4ad99419ebea56d8fd0571de7b2,
+        _:n5bdcb31fc81c455da0f747bd47a7d088b1,
+        _:n6c871f48eda345c08dd7f95c8999c62cb1,
+        _:n6c871f48eda345c08dd7f95c8999c62cb2,
+        _:n85f56a941e514adab59104ef11c153abb1,
+        _:nb0d9629b5e63404faf82fccf48d3081cb1,
+        _:nb0d9629b5e63404faf82fccf48d3081cb2,
+        _:nbd2b683eaff74acbb74db6941d7e7b43b1,
+        _:nc8d21682b7fb42f4bfd6d21846c2093eb1,
+        _:neb5c6938c2f0403e8a720db8052400ccb1,
+        _:nece57d9beaea447f9e60a85ad0a7c3f4b1,
+        _:nf11dce24c02742e2a95a27ced8078b47b1 ;
     dct:created "2022-04-02"@en ;
     dct:creator [ a dct:Agent,
                 foaf:Person ;
@@ -2128,7 +2129,6 @@ legal-us:law-VA-VCDPA a rdfs:Class,
     bibo:status "http://purl.org/ontology/bibo/status/published" ;
     vann:preferredNamespacePrefix "legal" ;
     vann:preferredNamespaceUri "https://w3id.org/dpv/legal#" ;
-    rdfs:Label "LEGAL"@en ;
     owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal> ;
     owl:versionInfo "2.4-dev" ;
     profile:hasResource <https://w3id.org/dpv/examples>,
@@ -2144,6 +2144,7 @@ legal-us:law-VA-VCDPA a rdfs:Class,
 
 <https://w3id.org/dpv/legal/at> a owl:Ontology,
         profile:Profile ;
+    rdfs:label "LEGAL-AT"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
@@ -2167,7 +2168,6 @@ legal-us:law-VA-VCDPA a rdfs:Class,
     bibo:status "http://purl.org/ontology/bibo/status/published" ;
     vann:preferredNamespacePrefix "legal-at" ;
     vann:preferredNamespaceUri "https://w3id.org/dpv/legal/at#" ;
-    rdfs:Label "LEGAL-AT"@en ;
     owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/at> ;
     owl:versionInfo "2.4-dev" ;
     profile:hasResource <https://w3id.org/dpv/examples>,
@@ -2183,6 +2183,7 @@ legal-us:law-VA-VCDPA a rdfs:Class,
 
 <https://w3id.org/dpv/legal/be> a owl:Ontology,
         profile:Profile ;
+    rdfs:label "LEGAL-BE"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
@@ -2206,7 +2207,6 @@ legal-us:law-VA-VCDPA a rdfs:Class,
     bibo:status "http://purl.org/ontology/bibo/status/published" ;
     vann:preferredNamespacePrefix "legal-be" ;
     vann:preferredNamespaceUri "https://w3id.org/dpv/legal/be#" ;
-    rdfs:Label "LEGAL-BE"@en ;
     owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/be> ;
     owl:versionInfo "2.4-dev" ;
     profile:hasResource <https://w3id.org/dpv/examples>,
@@ -2222,6 +2222,7 @@ legal-us:law-VA-VCDPA a rdfs:Class,
 
 <https://w3id.org/dpv/legal/bg> a owl:Ontology,
         profile:Profile ;
+    rdfs:label "LEGAL-BG"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
@@ -2245,7 +2246,6 @@ legal-us:law-VA-VCDPA a rdfs:Class,
     bibo:status "http://purl.org/ontology/bibo/status/published" ;
     vann:preferredNamespacePrefix "legal-bg" ;
     vann:preferredNamespaceUri "https://w3id.org/dpv/legal/bg#" ;
-    rdfs:Label "LEGAL-BG"@en ;
     owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/bg> ;
     owl:versionInfo "2.4-dev" ;
     profile:hasResource <https://w3id.org/dpv/examples>,
@@ -2261,6 +2261,7 @@ legal-us:law-VA-VCDPA a rdfs:Class,
 
 <https://w3id.org/dpv/legal/cy> a owl:Ontology,
         profile:Profile ;
+    rdfs:label "LEGAL-CY"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
@@ -2284,7 +2285,6 @@ legal-us:law-VA-VCDPA a rdfs:Class,
     bibo:status "http://purl.org/ontology/bibo/status/published" ;
     vann:preferredNamespacePrefix "legal-cy" ;
     vann:preferredNamespaceUri "https://w3id.org/dpv/legal/cy#" ;
-    rdfs:Label "LEGAL-CY"@en ;
     owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/cy> ;
     owl:versionInfo "2.4-dev" ;
     profile:hasResource <https://w3id.org/dpv/examples>,
@@ -2300,6 +2300,7 @@ legal-us:law-VA-VCDPA a rdfs:Class,
 
 <https://w3id.org/dpv/legal/cz> a owl:Ontology,
         profile:Profile ;
+    rdfs:label "LEGAL-CZ"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
@@ -2323,7 +2324,6 @@ legal-us:law-VA-VCDPA a rdfs:Class,
     bibo:status "http://purl.org/ontology/bibo/status/published" ;
     vann:preferredNamespacePrefix "legal-cz" ;
     vann:preferredNamespaceUri "https://w3id.org/dpv/legal/cz#" ;
-    rdfs:Label "LEGAL-CZ"@en ;
     owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/cz> ;
     owl:versionInfo "2.4-dev" ;
     profile:hasResource <https://w3id.org/dpv/examples>,
@@ -2339,13 +2339,14 @@ legal-us:law-VA-VCDPA a rdfs:Class,
 
 <https://w3id.org/dpv/legal/de> a owl:Ontology,
         profile:Profile ;
+    rdfs:label "LEGAL-DE"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
-    dct:contributor _:n23bc3527310947d3b9192d0462d94ef7b1,
-        _:n23bc3527310947d3b9192d0462d94ef7b2 ;
+    dct:contributor _:n00357d3d4b4b4690a949e92274a3ac86b1,
+        _:n00357d3d4b4b4690a949e92274a3ac86b2 ;
     dct:created "2024-01-01"@en ;
-    dct:creator _:n23bc3527310947d3b9192d0462d94ef7b1 ;
+    dct:creator _:n00357d3d4b4b4690a949e92274a3ac86b1 ;
     dct:description "Extension to the Data Privacy Vocabulary (DPV) providing concepts for representing legal information for Germany as jurisdiction"@en ;
     dct:identifier "https://w3id.org/dpv/legal/de" ;
     dct:issued "2024-01-01"@en ;
@@ -2358,7 +2359,6 @@ legal-us:law-VA-VCDPA a rdfs:Class,
     bibo:status "http://purl.org/ontology/bibo/status/published" ;
     vann:preferredNamespacePrefix "legal-de" ;
     vann:preferredNamespaceUri "https://w3id.org/dpv/legal/de#" ;
-    rdfs:Label "LEGAL-DE"@en ;
     owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/de> ;
     owl:versionInfo "2.4-dev" ;
     profile:hasResource <https://w3id.org/dpv/examples>,
@@ -2374,6 +2374,7 @@ legal-us:law-VA-VCDPA a rdfs:Class,
 
 <https://w3id.org/dpv/legal/dk> a owl:Ontology,
         profile:Profile ;
+    rdfs:label "LEGAL-DK"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
@@ -2397,7 +2398,6 @@ legal-us:law-VA-VCDPA a rdfs:Class,
     bibo:status "http://purl.org/ontology/bibo/status/published" ;
     vann:preferredNamespacePrefix "legal-dk" ;
     vann:preferredNamespaceUri "https://w3id.org/dpv/legal/dk#" ;
-    rdfs:Label "LEGAL-DK"@en ;
     owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/dk> ;
     owl:versionInfo "2.4-dev" ;
     profile:hasResource <https://w3id.org/dpv/examples>,
@@ -2413,6 +2413,7 @@ legal-us:law-VA-VCDPA a rdfs:Class,
 
 <https://w3id.org/dpv/legal/ee> a owl:Ontology,
         profile:Profile ;
+    rdfs:label "LEGAL-EE"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
@@ -2436,7 +2437,6 @@ legal-us:law-VA-VCDPA a rdfs:Class,
     bibo:status "http://purl.org/ontology/bibo/status/published" ;
     vann:preferredNamespacePrefix "legal-ee" ;
     vann:preferredNamespaceUri "https://w3id.org/dpv/legal/ee#" ;
-    rdfs:Label "LEGAL-EE"@en ;
     owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/ee> ;
     owl:versionInfo "2.4-dev" ;
     profile:hasResource <https://w3id.org/dpv/examples>,
@@ -2452,6 +2452,7 @@ legal-us:law-VA-VCDPA a rdfs:Class,
 
 <https://w3id.org/dpv/legal/es> a owl:Ontology,
         profile:Profile ;
+    rdfs:label "LEGAL-ES"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
@@ -2475,7 +2476,6 @@ legal-us:law-VA-VCDPA a rdfs:Class,
     bibo:status "http://purl.org/ontology/bibo/status/published" ;
     vann:preferredNamespacePrefix "legal-es" ;
     vann:preferredNamespaceUri "https://w3id.org/dpv/legal/es#" ;
-    rdfs:Label "LEGAL-ES"@en ;
     owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/es> ;
     owl:versionInfo "2.4-dev" ;
     profile:hasResource <https://w3id.org/dpv/examples>,
@@ -2491,12 +2491,13 @@ legal-us:law-VA-VCDPA a rdfs:Class,
 
 <https://w3id.org/dpv/legal/eu> a owl:Ontology,
         profile:Profile ;
+    rdfs:label "LEGAL-EU"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
-    dct:contributor _:n6400a042246c4ed2b3496a36da51131bb1 ;
+    dct:contributor _:nece57d9beaea447f9e60a85ad0a7c3f4b1 ;
     dct:created "2024-01-01"@en ;
-    dct:creator _:n6400a042246c4ed2b3496a36da51131bb1 ;
+    dct:creator _:nece57d9beaea447f9e60a85ad0a7c3f4b1 ;
     dct:description "Extension to the Data Privacy Vocabulary (DPV) providing concepts for representing legal information for European Union as jurisdiction"@en ;
     dct:identifier "https://w3id.org/dpv/legal/eu" ;
     dct:issued "2024-01-01"@en ;
@@ -2509,7 +2510,6 @@ legal-us:law-VA-VCDPA a rdfs:Class,
     bibo:status "http://purl.org/ontology/bibo/status/published" ;
     vann:preferredNamespacePrefix "legal-eu" ;
     vann:preferredNamespaceUri "https://w3id.org/dpv/legal/eu#" ;
-    rdfs:Label "LEGAL-EU"@en ;
     owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/eu> ;
     owl:versionInfo "2.4-dev" ;
     profile:hasResource <https://w3id.org/dpv/examples>,
@@ -2525,6 +2525,7 @@ legal-us:law-VA-VCDPA a rdfs:Class,
 
 <https://w3id.org/dpv/legal/fi> a owl:Ontology,
         profile:Profile ;
+    rdfs:label "LEGAL-FI"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
@@ -2548,7 +2549,6 @@ legal-us:law-VA-VCDPA a rdfs:Class,
     bibo:status "http://purl.org/ontology/bibo/status/published" ;
     vann:preferredNamespacePrefix "legal-fi" ;
     vann:preferredNamespaceUri "https://w3id.org/dpv/legal/fi#" ;
-    rdfs:Label "LEGAL-FI"@en ;
     owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/fi> ;
     owl:versionInfo "2.4-dev" ;
     profile:hasResource <https://w3id.org/dpv/examples>,
@@ -2564,6 +2564,7 @@ legal-us:law-VA-VCDPA a rdfs:Class,
 
 <https://w3id.org/dpv/legal/fr> a owl:Ontology,
         profile:Profile ;
+    rdfs:label "LEGAL-FR"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
@@ -2587,7 +2588,6 @@ legal-us:law-VA-VCDPA a rdfs:Class,
     bibo:status "http://purl.org/ontology/bibo/status/published" ;
     vann:preferredNamespacePrefix "legal-fr" ;
     vann:preferredNamespaceUri "https://w3id.org/dpv/legal/fr#" ;
-    rdfs:Label "LEGAL-FR"@en ;
     owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/fr> ;
     owl:versionInfo "2.4-dev" ;
     profile:hasResource <https://w3id.org/dpv/examples>,
@@ -2603,12 +2603,13 @@ legal-us:law-VA-VCDPA a rdfs:Class,
 
 <https://w3id.org/dpv/legal/gb> a owl:Ontology,
         profile:Profile ;
+    rdfs:label "LEGAL-GB"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
-    dct:contributor _:n8aa5465f70e0421c8c4bdd9ebaaf99a5b1 ;
+    dct:contributor _:neb5c6938c2f0403e8a720db8052400ccb1 ;
     dct:created "2024-01-01"@en ;
-    dct:creator _:n8aa5465f70e0421c8c4bdd9ebaaf99a5b1 ;
+    dct:creator _:neb5c6938c2f0403e8a720db8052400ccb1 ;
     dct:description "Extension to the Data Privacy Vocabulary (DPV) providing concepts for representing legal information for United Kingdom of Great Britain and Northern Ireland as jurisdiction"@en ;
     dct:identifier "https://w3id.org/dpv/legal/gb" ;
     dct:issued "2024-01-01"@en ;
@@ -2621,7 +2622,6 @@ legal-us:law-VA-VCDPA a rdfs:Class,
     bibo:status "http://purl.org/ontology/bibo/status/published" ;
     vann:preferredNamespacePrefix "legal-gb" ;
     vann:preferredNamespaceUri "https://w3id.org/dpv/legal/gb#" ;
-    rdfs:Label "LEGAL-GB"@en ;
     owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/gb> ;
     owl:versionInfo "2.4-dev" ;
     profile:hasResource <https://w3id.org/dpv/examples>,
@@ -2637,6 +2637,7 @@ legal-us:law-VA-VCDPA a rdfs:Class,
 
 <https://w3id.org/dpv/legal/gr> a owl:Ontology,
         profile:Profile ;
+    rdfs:label "LEGAL-GR"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
@@ -2660,7 +2661,6 @@ legal-us:law-VA-VCDPA a rdfs:Class,
     bibo:status "http://purl.org/ontology/bibo/status/published" ;
     vann:preferredNamespacePrefix "legal-gr" ;
     vann:preferredNamespaceUri "https://w3id.org/dpv/legal/gr#" ;
-    rdfs:Label "LEGAL-GR"@en ;
     owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/gr> ;
     owl:versionInfo "2.4-dev" ;
     profile:hasResource <https://w3id.org/dpv/examples>,
@@ -2676,12 +2676,13 @@ legal-us:law-VA-VCDPA a rdfs:Class,
 
 <https://w3id.org/dpv/legal/hk> a owl:Ontology,
         profile:Profile ;
+    rdfs:label "LEGAL-HK"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
-    dct:contributor _:n9ffd5a6b34de4eec872b4c831e62b729b1 ;
+    dct:contributor _:n85f56a941e514adab59104ef11c153abb1 ;
     dct:created "2025-03-19"@en ;
-    dct:creator _:n9ffd5a6b34de4eec872b4c831e62b729b1 ;
+    dct:creator _:n85f56a941e514adab59104ef11c153abb1 ;
     dct:description "Extension to the Data Privacy Vocabulary (DPV) providing concepts for representing legal information for Hong Kong as jurisdiction"@en ;
     dct:identifier "https://w3id.org/dpv/legal/hk" ;
     dct:issued "2025-03-19"@en ;
@@ -2694,7 +2695,6 @@ legal-us:law-VA-VCDPA a rdfs:Class,
     bibo:status "http://purl.org/ontology/bibo/status/proposed" ;
     vann:preferredNamespacePrefix "legal-hk" ;
     vann:preferredNamespaceUri "https://w3id.org/dpv/legal/hk#" ;
-    rdfs:Label "LEGAL-HK"@en ;
     owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/hk> ;
     owl:versionInfo "2.4-dev" ;
     profile:hasResource <https://w3id.org/dpv/examples>,
@@ -2710,6 +2710,7 @@ legal-us:law-VA-VCDPA a rdfs:Class,
 
 <https://w3id.org/dpv/legal/hr> a owl:Ontology,
         profile:Profile ;
+    rdfs:label "LEGAL-HR"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
@@ -2733,7 +2734,6 @@ legal-us:law-VA-VCDPA a rdfs:Class,
     bibo:status "http://purl.org/ontology/bibo/status/published" ;
     vann:preferredNamespacePrefix "legal-hr" ;
     vann:preferredNamespaceUri "https://w3id.org/dpv/legal/hr#" ;
-    rdfs:Label "LEGAL-HR"@en ;
     owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/hr> ;
     owl:versionInfo "2.4-dev" ;
     profile:hasResource <https://w3id.org/dpv/examples>,
@@ -2749,6 +2749,7 @@ legal-us:law-VA-VCDPA a rdfs:Class,
 
 <https://w3id.org/dpv/legal/hu> a owl:Ontology,
         profile:Profile ;
+    rdfs:label "LEGAL-HU"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
@@ -2772,7 +2773,6 @@ legal-us:law-VA-VCDPA a rdfs:Class,
     bibo:status "http://purl.org/ontology/bibo/status/published" ;
     vann:preferredNamespacePrefix "legal-hu" ;
     vann:preferredNamespaceUri "https://w3id.org/dpv/legal/hu#" ;
-    rdfs:Label "LEGAL-HU"@en ;
     owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/hu> ;
     owl:versionInfo "2.4-dev" ;
     profile:hasResource <https://w3id.org/dpv/examples>,
@@ -2788,6 +2788,7 @@ legal-us:law-VA-VCDPA a rdfs:Class,
 
 <https://w3id.org/dpv/legal/ie> a owl:Ontology,
         profile:Profile ;
+    rdfs:label "LEGAL-IE"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
@@ -2811,7 +2812,6 @@ legal-us:law-VA-VCDPA a rdfs:Class,
     bibo:status "http://purl.org/ontology/bibo/status/published" ;
     vann:preferredNamespacePrefix "legal-ie" ;
     vann:preferredNamespaceUri "https://w3id.org/dpv/legal/ie#" ;
-    rdfs:Label "LEGAL-IE"@en ;
     owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/ie> ;
     owl:versionInfo "2.4-dev" ;
     profile:hasResource <https://w3id.org/dpv/examples>,
@@ -2827,6 +2827,7 @@ legal-us:law-VA-VCDPA a rdfs:Class,
 
 <https://w3id.org/dpv/legal/in> a owl:Ontology,
         profile:Profile ;
+    rdfs:label "LEGAL-IN"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
@@ -2850,7 +2851,6 @@ legal-us:law-VA-VCDPA a rdfs:Class,
     bibo:status "http://purl.org/ontology/bibo/status/published" ;
     vann:preferredNamespacePrefix "legal-in" ;
     vann:preferredNamespaceUri "https://w3id.org/dpv/legal/in#" ;
-    rdfs:Label "LEGAL-IN"@en ;
     owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/in> ;
     owl:versionInfo "2.4-dev" ;
     profile:hasResource <https://w3id.org/dpv/examples>,
@@ -2866,6 +2866,7 @@ legal-us:law-VA-VCDPA a rdfs:Class,
 
 <https://w3id.org/dpv/legal/is> a owl:Ontology,
         profile:Profile ;
+    rdfs:label "LEGAL-IS"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
@@ -2889,7 +2890,6 @@ legal-us:law-VA-VCDPA a rdfs:Class,
     bibo:status "http://purl.org/ontology/bibo/status/published" ;
     vann:preferredNamespacePrefix "legal-is" ;
     vann:preferredNamespaceUri "https://w3id.org/dpv/legal/is#" ;
-    rdfs:Label "LEGAL-IS"@en ;
     owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/is> ;
     owl:versionInfo "2.4-dev" ;
     profile:hasResource <https://w3id.org/dpv/examples>,
@@ -2905,6 +2905,7 @@ legal-us:law-VA-VCDPA a rdfs:Class,
 
 <https://w3id.org/dpv/legal/it> a owl:Ontology,
         profile:Profile ;
+    rdfs:label "LEGAL-IT"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
@@ -2928,7 +2929,6 @@ legal-us:law-VA-VCDPA a rdfs:Class,
     bibo:status "http://purl.org/ontology/bibo/status/published" ;
     vann:preferredNamespacePrefix "legal-it" ;
     vann:preferredNamespaceUri "https://w3id.org/dpv/legal/it#" ;
-    rdfs:Label "LEGAL-IT"@en ;
     owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/it> ;
     owl:versionInfo "2.4-dev" ;
     profile:hasResource <https://w3id.org/dpv/examples>,
@@ -2944,13 +2944,14 @@ legal-us:law-VA-VCDPA a rdfs:Class,
 
 <https://w3id.org/dpv/legal/jp> a owl:Ontology,
         profile:Profile ;
+    rdfs:label "LEGAL-JP"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
-    dct:contributor _:n28dcf03d98a64b178e3d013b955296d0b1,
-        _:n28dcf03d98a64b178e3d013b955296d0b2 ;
+    dct:contributor _:n6c871f48eda345c08dd7f95c8999c62cb1,
+        _:n6c871f48eda345c08dd7f95c8999c62cb2 ;
     dct:created "2025-03-19"@en ;
-    dct:creator _:n28dcf03d98a64b178e3d013b955296d0b1 ;
+    dct:creator _:n6c871f48eda345c08dd7f95c8999c62cb1 ;
     dct:description "Extension to the Data Privacy Vocabulary (DPV) providing concepts for representing legal information for Japan as jurisdiction"@en ;
     dct:identifier "https://w3id.org/dpv/legal/jp" ;
     dct:issued "2025-03-19"@en ;
@@ -2963,7 +2964,6 @@ legal-us:law-VA-VCDPA a rdfs:Class,
     bibo:status "http://purl.org/ontology/bibo/status/proposed" ;
     vann:preferredNamespacePrefix "legal-jp" ;
     vann:preferredNamespaceUri "https://w3id.org/dpv/legal/jp#" ;
-    rdfs:Label "LEGAL-JP"@en ;
     owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/jp> ;
     owl:versionInfo "2.4-dev" ;
     profile:hasResource <https://w3id.org/dpv/examples>,
@@ -2979,13 +2979,14 @@ legal-us:law-VA-VCDPA a rdfs:Class,
 
 <https://w3id.org/dpv/legal/kr> a owl:Ontology,
         profile:Profile ;
+    rdfs:label "LEGAL-KR"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
-    dct:contributor _:n6cdf739acc9941fd804dab966ce7c73fb1,
-        _:n6cdf739acc9941fd804dab966ce7c73fb2 ;
+    dct:contributor _:nb0d9629b5e63404faf82fccf48d3081cb1,
+        _:nb0d9629b5e63404faf82fccf48d3081cb2 ;
     dct:created "2025-03-19"@en ;
-    dct:creator _:n6cdf739acc9941fd804dab966ce7c73fb1 ;
+    dct:creator _:nb0d9629b5e63404faf82fccf48d3081cb1 ;
     dct:description "Extension to the Data Privacy Vocabulary (DPV) providing concepts for representing legal information for South Korea as jurisdiction"@en ;
     dct:identifier "https://w3id.org/dpv/legal/kr" ;
     dct:issued "2025-03-19"@en ;
@@ -2998,7 +2999,6 @@ legal-us:law-VA-VCDPA a rdfs:Class,
     bibo:status "http://purl.org/ontology/bibo/status/proposed" ;
     vann:preferredNamespacePrefix "legal-kr" ;
     vann:preferredNamespaceUri "https://w3id.org/dpv/legal/kr#" ;
-    rdfs:Label "LEGAL-KR"@en ;
     owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/kr> ;
     owl:versionInfo "2.4-dev" ;
     profile:hasResource <https://w3id.org/dpv/examples>,
@@ -3014,6 +3014,7 @@ legal-us:law-VA-VCDPA a rdfs:Class,
 
 <https://w3id.org/dpv/legal/li> a owl:Ontology,
         profile:Profile ;
+    rdfs:label "LEGAL-LI"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
@@ -3037,7 +3038,6 @@ legal-us:law-VA-VCDPA a rdfs:Class,
     bibo:status "http://purl.org/ontology/bibo/status/published" ;
     vann:preferredNamespacePrefix "legal-li" ;
     vann:preferredNamespaceUri "https://w3id.org/dpv/legal/li#" ;
-    rdfs:Label "LEGAL-LI"@en ;
     owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/li> ;
     owl:versionInfo "2.4-dev" ;
     profile:hasResource <https://w3id.org/dpv/examples>,
@@ -3053,6 +3053,7 @@ legal-us:law-VA-VCDPA a rdfs:Class,
 
 <https://w3id.org/dpv/legal/lt> a owl:Ontology,
         profile:Profile ;
+    rdfs:label "LEGAL-LT"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
@@ -3076,7 +3077,6 @@ legal-us:law-VA-VCDPA a rdfs:Class,
     bibo:status "http://purl.org/ontology/bibo/status/published" ;
     vann:preferredNamespacePrefix "legal-lt" ;
     vann:preferredNamespaceUri "https://w3id.org/dpv/legal/lt#" ;
-    rdfs:Label "LEGAL-LT"@en ;
     owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/lt> ;
     owl:versionInfo "2.4-dev" ;
     profile:hasResource <https://w3id.org/dpv/examples>,
@@ -3092,6 +3092,7 @@ legal-us:law-VA-VCDPA a rdfs:Class,
 
 <https://w3id.org/dpv/legal/lu> a owl:Ontology,
         profile:Profile ;
+    rdfs:label "LEGAL-LU"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
@@ -3115,7 +3116,6 @@ legal-us:law-VA-VCDPA a rdfs:Class,
     bibo:status "http://purl.org/ontology/bibo/status/published" ;
     vann:preferredNamespacePrefix "legal-lu" ;
     vann:preferredNamespaceUri "https://w3id.org/dpv/legal/lu#" ;
-    rdfs:Label "LEGAL-LU"@en ;
     owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/lu> ;
     owl:versionInfo "2.4-dev" ;
     profile:hasResource <https://w3id.org/dpv/examples>,
@@ -3131,6 +3131,7 @@ legal-us:law-VA-VCDPA a rdfs:Class,
 
 <https://w3id.org/dpv/legal/lv> a owl:Ontology,
         profile:Profile ;
+    rdfs:label "LEGAL-LV"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
@@ -3154,7 +3155,6 @@ legal-us:law-VA-VCDPA a rdfs:Class,
     bibo:status "http://purl.org/ontology/bibo/status/published" ;
     vann:preferredNamespacePrefix "legal-lv" ;
     vann:preferredNamespaceUri "https://w3id.org/dpv/legal/lv#" ;
-    rdfs:Label "LEGAL-LV"@en ;
     owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/lv> ;
     owl:versionInfo "2.4-dev" ;
     profile:hasResource <https://w3id.org/dpv/examples>,
@@ -3170,13 +3170,14 @@ legal-us:law-VA-VCDPA a rdfs:Class,
 
 <https://w3id.org/dpv/legal/mo> a owl:Ontology,
         profile:Profile ;
+    rdfs:label "LEGAL-MO"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
-    dct:contributor _:n2470b9a86eeb43f0ad3ad9aff65515aeb1,
-        _:n2470b9a86eeb43f0ad3ad9aff65515aeb2 ;
+    dct:contributor _:n380bb8b939914b6db202c3c7913e52e7b1,
+        _:n380bb8b939914b6db202c3c7913e52e7b2 ;
     dct:created "2025-03-19"@en ;
-    dct:creator _:n2470b9a86eeb43f0ad3ad9aff65515aeb1 ;
+    dct:creator _:n380bb8b939914b6db202c3c7913e52e7b1 ;
     dct:description "Extension to the Data Privacy Vocabulary (DPV) providing concepts for representing legal information for Macao as jurisdiction"@en ;
     dct:identifier "https://w3id.org/dpv/legal/mo" ;
     dct:issued "2025-03-19"@en ;
@@ -3189,7 +3190,6 @@ legal-us:law-VA-VCDPA a rdfs:Class,
     bibo:status "http://purl.org/ontology/bibo/status/proposed" ;
     vann:preferredNamespacePrefix "legal-mo" ;
     vann:preferredNamespaceUri "https://w3id.org/dpv/legal/mo#" ;
-    rdfs:Label "LEGAL-MO"@en ;
     owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/mo> ;
     owl:versionInfo "2.4-dev" ;
     profile:hasResource <https://w3id.org/dpv/examples>,
@@ -3205,6 +3205,7 @@ legal-us:law-VA-VCDPA a rdfs:Class,
 
 <https://w3id.org/dpv/legal/mt> a owl:Ontology,
         profile:Profile ;
+    rdfs:label "LEGAL-MT"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
@@ -3228,7 +3229,6 @@ legal-us:law-VA-VCDPA a rdfs:Class,
     bibo:status "http://purl.org/ontology/bibo/status/published" ;
     vann:preferredNamespacePrefix "legal-mt" ;
     vann:preferredNamespaceUri "https://w3id.org/dpv/legal/mt#" ;
-    rdfs:Label "LEGAL-MT"@en ;
     owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/mt> ;
     owl:versionInfo "2.4-dev" ;
     profile:hasResource <https://w3id.org/dpv/examples>,
@@ -3244,12 +3244,13 @@ legal-us:law-VA-VCDPA a rdfs:Class,
 
 <https://w3id.org/dpv/legal/my> a owl:Ontology,
         profile:Profile ;
+    rdfs:label "LEGAL-MY"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
-    dct:contributor _:naa7706b0438a48959793f24811067116b1 ;
+    dct:contributor _:n17d7ab59d16f45ecb2f65ec4585620b5b1 ;
     dct:created "2025-03-19"@en ;
-    dct:creator _:naa7706b0438a48959793f24811067116b1 ;
+    dct:creator _:n17d7ab59d16f45ecb2f65ec4585620b5b1 ;
     dct:description "Extension to the Data Privacy Vocabulary (DPV) providing concepts for representing legal information for Malaysia as jurisdiction"@en ;
     dct:identifier "https://w3id.org/dpv/legal/my" ;
     dct:issued "2025-03-19"@en ;
@@ -3262,7 +3263,6 @@ legal-us:law-VA-VCDPA a rdfs:Class,
     bibo:status "http://purl.org/ontology/bibo/status/proposed" ;
     vann:preferredNamespacePrefix "legal-my" ;
     vann:preferredNamespaceUri "https://w3id.org/dpv/legal/my#" ;
-    rdfs:Label "LEGAL-MY"@en ;
     owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/my> ;
     owl:versionInfo "2.4-dev" ;
     profile:hasResource <https://w3id.org/dpv/examples>,
@@ -3278,6 +3278,7 @@ legal-us:law-VA-VCDPA a rdfs:Class,
 
 <https://w3id.org/dpv/legal/nl> a owl:Ontology,
         profile:Profile ;
+    rdfs:label "LEGAL-NL"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
@@ -3301,7 +3302,6 @@ legal-us:law-VA-VCDPA a rdfs:Class,
     bibo:status "http://purl.org/ontology/bibo/status/published" ;
     vann:preferredNamespacePrefix "legal-nl" ;
     vann:preferredNamespaceUri "https://w3id.org/dpv/legal/nl#" ;
-    rdfs:Label "LEGAL-NL"@en ;
     owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/nl> ;
     owl:versionInfo "2.4-dev" ;
     profile:hasResource <https://w3id.org/dpv/examples>,
@@ -3317,6 +3317,7 @@ legal-us:law-VA-VCDPA a rdfs:Class,
 
 <https://w3id.org/dpv/legal/no> a owl:Ontology,
         profile:Profile ;
+    rdfs:label "LEGAL-NO"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
@@ -3340,7 +3341,6 @@ legal-us:law-VA-VCDPA a rdfs:Class,
     bibo:status "http://purl.org/ontology/bibo/status/published" ;
     vann:preferredNamespacePrefix "legal-no" ;
     vann:preferredNamespaceUri "https://w3id.org/dpv/legal/no#" ;
-    rdfs:Label "LEGAL-NO"@en ;
     owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/no> ;
     owl:versionInfo "2.4-dev" ;
     profile:hasResource <https://w3id.org/dpv/examples>,
@@ -3356,12 +3356,13 @@ legal-us:law-VA-VCDPA a rdfs:Class,
 
 <https://w3id.org/dpv/legal/ph> a owl:Ontology,
         profile:Profile ;
+    rdfs:label "LEGAL-PH"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
-    dct:contributor _:n4c5ef3422a1a49a7a25da8f451997021b1 ;
+    dct:contributor _:nf11dce24c02742e2a95a27ced8078b47b1 ;
     dct:created "2025-03-19"@en ;
-    dct:creator _:n4c5ef3422a1a49a7a25da8f451997021b1 ;
+    dct:creator _:nf11dce24c02742e2a95a27ced8078b47b1 ;
     dct:description "Extension to the Data Privacy Vocabulary (DPV) providing concepts for representing legal information for the Philippines as jurisdiction"@en ;
     dct:identifier "https://w3id.org/dpv/legal/ph" ;
     dct:issued "2025-03-19"@en ;
@@ -3374,7 +3375,6 @@ legal-us:law-VA-VCDPA a rdfs:Class,
     bibo:status "http://purl.org/ontology/bibo/status/proposed" ;
     vann:preferredNamespacePrefix "legal-ph" ;
     vann:preferredNamespaceUri "https://w3id.org/dpv/legal/ph#" ;
-    rdfs:Label "LEGAL-PH"@en ;
     owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/ph> ;
     owl:versionInfo "2.4-dev" ;
     profile:hasResource <https://w3id.org/dpv/examples>,
@@ -3390,6 +3390,7 @@ legal-us:law-VA-VCDPA a rdfs:Class,
 
 <https://w3id.org/dpv/legal/pl> a owl:Ontology,
         profile:Profile ;
+    rdfs:label "LEGAL-PL"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
@@ -3413,7 +3414,6 @@ legal-us:law-VA-VCDPA a rdfs:Class,
     bibo:status "http://purl.org/ontology/bibo/status/published" ;
     vann:preferredNamespacePrefix "legal-pl" ;
     vann:preferredNamespaceUri "https://w3id.org/dpv/legal/pl#" ;
-    rdfs:Label "LEGAL-PL"@en ;
     owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/pl> ;
     owl:versionInfo "2.4-dev" ;
     profile:hasResource <https://w3id.org/dpv/examples>,
@@ -3429,6 +3429,7 @@ legal-us:law-VA-VCDPA a rdfs:Class,
 
 <https://w3id.org/dpv/legal/pt> a owl:Ontology,
         profile:Profile ;
+    rdfs:label "LEGAL-PT"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
@@ -3452,7 +3453,6 @@ legal-us:law-VA-VCDPA a rdfs:Class,
     bibo:status "http://purl.org/ontology/bibo/status/published" ;
     vann:preferredNamespacePrefix "legal-pt" ;
     vann:preferredNamespaceUri "https://w3id.org/dpv/legal/pt#" ;
-    rdfs:Label "LEGAL-PT"@en ;
     owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/pt> ;
     owl:versionInfo "2.4-dev" ;
     profile:hasResource <https://w3id.org/dpv/examples>,
@@ -3468,6 +3468,7 @@ legal-us:law-VA-VCDPA a rdfs:Class,
 
 <https://w3id.org/dpv/legal/ro> a owl:Ontology,
         profile:Profile ;
+    rdfs:label "LEGAL-RO"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
@@ -3491,7 +3492,6 @@ legal-us:law-VA-VCDPA a rdfs:Class,
     bibo:status "http://purl.org/ontology/bibo/status/published" ;
     vann:preferredNamespacePrefix "legal-ro" ;
     vann:preferredNamespaceUri "https://w3id.org/dpv/legal/ro#" ;
-    rdfs:Label "LEGAL-RO"@en ;
     owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/ro> ;
     owl:versionInfo "2.4-dev" ;
     profile:hasResource <https://w3id.org/dpv/examples>,
@@ -3507,6 +3507,7 @@ legal-us:law-VA-VCDPA a rdfs:Class,
 
 <https://w3id.org/dpv/legal/se> a owl:Ontology,
         profile:Profile ;
+    rdfs:label "LEGAL-SE"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
@@ -3530,7 +3531,6 @@ legal-us:law-VA-VCDPA a rdfs:Class,
     bibo:status "http://purl.org/ontology/bibo/status/published" ;
     vann:preferredNamespacePrefix "legal-se" ;
     vann:preferredNamespaceUri "https://w3id.org/dpv/legal/se#" ;
-    rdfs:Label "LEGAL-SE"@en ;
     owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/se> ;
     owl:versionInfo "2.4-dev" ;
     profile:hasResource <https://w3id.org/dpv/examples>,
@@ -3546,12 +3546,13 @@ legal-us:law-VA-VCDPA a rdfs:Class,
 
 <https://w3id.org/dpv/legal/sg> a owl:Ontology,
         profile:Profile ;
+    rdfs:label "LEGAL-SG"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
-    dct:contributor _:nda0bf450593143a7b1693373e39fe7bab1 ;
+    dct:contributor _:nbd2b683eaff74acbb74db6941d7e7b43b1 ;
     dct:created "2025-03-19"@en ;
-    dct:creator _:nda0bf450593143a7b1693373e39fe7bab1 ;
+    dct:creator _:nbd2b683eaff74acbb74db6941d7e7b43b1 ;
     dct:description "Extension to the Data Privacy Vocabulary (DPV) providing concepts for representing legal information for Singapore as jurisdiction"@en ;
     dct:identifier "https://w3id.org/dpv/legal/sg" ;
     dct:issued "2025-03-19"@en ;
@@ -3564,7 +3565,6 @@ legal-us:law-VA-VCDPA a rdfs:Class,
     bibo:status "http://purl.org/ontology/bibo/status/proposed" ;
     vann:preferredNamespacePrefix "legal-sg" ;
     vann:preferredNamespaceUri "https://w3id.org/dpv/legal/sg#" ;
-    rdfs:Label "LEGAL-SG"@en ;
     owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/sg> ;
     owl:versionInfo "2.4-dev" ;
     profile:hasResource <https://w3id.org/dpv/examples>,
@@ -3580,6 +3580,7 @@ legal-us:law-VA-VCDPA a rdfs:Class,
 
 <https://w3id.org/dpv/legal/si> a owl:Ontology,
         profile:Profile ;
+    rdfs:label "LEGAL-SI"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
@@ -3603,7 +3604,6 @@ legal-us:law-VA-VCDPA a rdfs:Class,
     bibo:status "http://purl.org/ontology/bibo/status/published" ;
     vann:preferredNamespacePrefix "legal-si" ;
     vann:preferredNamespaceUri "https://w3id.org/dpv/legal/si#" ;
-    rdfs:Label "LEGAL-SI"@en ;
     owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/si> ;
     owl:versionInfo "2.4-dev" ;
     profile:hasResource <https://w3id.org/dpv/examples>,
@@ -3619,6 +3619,7 @@ legal-us:law-VA-VCDPA a rdfs:Class,
 
 <https://w3id.org/dpv/legal/sk> a owl:Ontology,
         profile:Profile ;
+    rdfs:label "LEGAL-SK"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
@@ -3642,7 +3643,6 @@ legal-us:law-VA-VCDPA a rdfs:Class,
     bibo:status "http://purl.org/ontology/bibo/status/published" ;
     vann:preferredNamespacePrefix "legal-sk" ;
     vann:preferredNamespaceUri "https://w3id.org/dpv/legal/sk#" ;
-    rdfs:Label "LEGAL-SK"@en ;
     owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/sk> ;
     owl:versionInfo "2.4-dev" ;
     profile:hasResource <https://w3id.org/dpv/examples>,
@@ -3658,12 +3658,13 @@ legal-us:law-VA-VCDPA a rdfs:Class,
 
 <https://w3id.org/dpv/legal/th> a owl:Ontology,
         profile:Profile ;
+    rdfs:label "LEGAL-TH"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
-    dct:contributor _:n7a26d1d4cf334295b54587fd1076562ab1 ;
+    dct:contributor _:n5bdcb31fc81c455da0f747bd47a7d088b1 ;
     dct:created "2025-03-19"@en ;
-    dct:creator _:n7a26d1d4cf334295b54587fd1076562ab1 ;
+    dct:creator _:n5bdcb31fc81c455da0f747bd47a7d088b1 ;
     dct:description "Extension to the Data Privacy Vocabulary (DPV) providing concepts for representing legal information for Thailand as jurisdiction"@en ;
     dct:identifier "https://w3id.org/dpv/legal/th" ;
     dct:issued "2025-03-19"@en ;
@@ -3676,7 +3677,6 @@ legal-us:law-VA-VCDPA a rdfs:Class,
     bibo:status "http://purl.org/ontology/bibo/status/proposed" ;
     vann:preferredNamespacePrefix "legal-th" ;
     vann:preferredNamespaceUri "https://w3id.org/dpv/legal/th#" ;
-    rdfs:Label "LEGAL-TH"@en ;
     owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/th> ;
     owl:versionInfo "2.4-dev" ;
     profile:hasResource <https://w3id.org/dpv/examples>,
@@ -3692,12 +3692,13 @@ legal-us:law-VA-VCDPA a rdfs:Class,
 
 <https://w3id.org/dpv/legal/tw> a owl:Ontology,
         profile:Profile ;
+    rdfs:label "LEGAL-TW"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
-    dct:contributor _:n65b08aee884547ec87b69c0c4faab3abb1 ;
+    dct:contributor _:nc8d21682b7fb42f4bfd6d21846c2093eb1 ;
     dct:created "2025-03-19"@en ;
-    dct:creator _:n65b08aee884547ec87b69c0c4faab3abb1 ;
+    dct:creator _:nc8d21682b7fb42f4bfd6d21846c2093eb1 ;
     dct:description "Extension to the Data Privacy Vocabulary (DPV) providing concepts for representing legal information for Taiwan as jurisdiction"@en ;
     dct:identifier "https://w3id.org/dpv/legal/tw" ;
     dct:issued "2025-03-19"@en ;
@@ -3710,7 +3711,6 @@ legal-us:law-VA-VCDPA a rdfs:Class,
     bibo:status "http://purl.org/ontology/bibo/status/proposed" ;
     vann:preferredNamespacePrefix "legal-tw" ;
     vann:preferredNamespaceUri "https://w3id.org/dpv/legal/tw#" ;
-    rdfs:Label "LEGAL-TW"@en ;
     owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/tw> ;
     owl:versionInfo "2.4-dev" ;
     profile:hasResource <https://w3id.org/dpv/examples>,
@@ -3726,13 +3726,14 @@ legal-us:law-VA-VCDPA a rdfs:Class,
 
 <https://w3id.org/dpv/legal/us> a owl:Ontology,
         profile:Profile ;
+    rdfs:label "LEGAL-US"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
         "http://www.w3.org/2004/02/skos/core" ;
-    dct:contributor _:nf4222143f6f8451bbb25c6c95f200a36b1,
-        _:nf4222143f6f8451bbb25c6c95f200a36b2 ;
+    dct:contributor _:n4e8930e4ad99419ebea56d8fd0571de7b1,
+        _:n4e8930e4ad99419ebea56d8fd0571de7b2 ;
     dct:created "2024-01-01"@en ;
-    dct:creator _:nf4222143f6f8451bbb25c6c95f200a36b2 ;
+    dct:creator _:n4e8930e4ad99419ebea56d8fd0571de7b2 ;
     dct:description "Extension to the Data Privacy Vocabulary (DPV) providing concepts for representing legal information for United States of America as jurisdiction"@en ;
     dct:identifier "https://w3id.org/dpv/legal/us" ;
     dct:issued "2024-01-01"@en ;
@@ -3745,7 +3746,6 @@ legal-us:law-VA-VCDPA a rdfs:Class,
     bibo:status "http://purl.org/ontology/bibo/status/published" ;
     vann:preferredNamespacePrefix "legal-us" ;
     vann:preferredNamespaceUri "https://w3id.org/dpv/legal/us#" ;
-    rdfs:Label "LEGAL-US"@en ;
     owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/us> ;
     owl:versionInfo "2.4-dev" ;
     profile:hasResource <https://w3id.org/dpv/examples>,
@@ -4482,166 +4482,166 @@ legal-de:de-classes a skos:ConceptScheme .
     profile:hasArtifact <https://w3id.org/dpv/primer> ;
     profile:hasRole role:guidance .
 
-_:n23bc3527310947d3b9192d0462d94ef7b5 a foaf:Organization ;
+_:n00357d3d4b4b4690a949e92274a3ac86b5 a foaf:Organization ;
     foaf:name "AI Accountability Lab (AIAL), Trinity College Dublin" .
 
-_:n23bc3527310947d3b9192d0462d94ef7b6 a foaf:Organization ;
+_:n00357d3d4b4b4690a949e92274a3ac86b6 a foaf:Organization ;
     foaf:name "University of Koblenz" .
 
-_:n2470b9a86eeb43f0ad3ad9aff65515aeb5 a foaf:Organization ;
+_:n17d7ab59d16f45ecb2f65ec4585620b5b4 a foaf:Organization ;
     foaf:name "ADAPT Centre, Trinity College Dublin" .
 
-_:n2470b9a86eeb43f0ad3ad9aff65515aeb6 a foaf:Organization ;
+_:n380bb8b939914b6db202c3c7913e52e7b5 a foaf:Organization ;
+    foaf:name "ADAPT Centre, Trinity College Dublin" .
+
+_:n380bb8b939914b6db202c3c7913e52e7b6 a foaf:Organization ;
     foaf:name "Macao University of Tourism" .
 
-_:n28dcf03d98a64b178e3d013b955296d0b5 a foaf:Organization ;
-    foaf:name "ADAPT Centre, Trinity College Dublin" .
-
-_:n28dcf03d98a64b178e3d013b955296d0b6 a foaf:Organization ;
-    foaf:name "Thammasat University" .
-
-_:n4c5ef3422a1a49a7a25da8f451997021b4 a foaf:Organization ;
-    foaf:name "ADAPT Centre, Trinity College Dublin" .
-
-_:n6400a042246c4ed2b3496a36da51131bb36 a foaf:Organization ;
+_:n4e8930e4ad99419ebea56d8fd0571de7b17 a foaf:Organization ;
     foaf:name "AI Accountability Lab (AIAL), Trinity College Dublin" .
 
-_:n65b08aee884547ec87b69c0c4faab3abb4 a foaf:Organization ;
-    foaf:name "ADAPT Centre, Trinity College Dublin" .
-
-_:n6cdf739acc9941fd804dab966ce7c73fb10 a foaf:Organization ;
-    foaf:name "Hankuk University of Foreign Studies" .
-
-_:n6cdf739acc9941fd804dab966ce7c73fb9 a foaf:Organization ;
-    foaf:name "ADAPT Centre, Trinity College Dublin" .
-
-_:n7a26d1d4cf334295b54587fd1076562ab6 a foaf:Organization ;
-    foaf:name "ADAPT Centre, Trinity College Dublin" .
-
-_:n8aa5465f70e0421c8c4bdd9ebaaf99a5b6 a foaf:Organization ;
-    foaf:name "AI Accountability Lab (AIAL), Trinity College Dublin" .
-
-_:n9ffd5a6b34de4eec872b4c831e62b729b4 a foaf:Organization ;
-    foaf:name "ADAPT Centre, Trinity College Dublin" .
-
-_:naa7706b0438a48959793f24811067116b4 a foaf:Organization ;
-    foaf:name "ADAPT Centre, Trinity College Dublin" .
-
-_:nda0bf450593143a7b1693373e39fe7bab4 a foaf:Organization ;
-    foaf:name "ADAPT Centre, Trinity College Dublin" .
-
-_:nf4222143f6f8451bbb25c6c95f200a36b17 a foaf:Organization ;
-    foaf:name "AI Accountability Lab (AIAL), Trinity College Dublin" .
-
-_:nf4222143f6f8451bbb25c6c95f200a36b18 a foaf:Organization ;
+_:n4e8930e4ad99419ebea56d8fd0571de7b18 a foaf:Organization ;
     foaf:name "No affiliation provided" .
 
-_:n28dcf03d98a64b178e3d013b955296d0b2 a dct:Agent,
+_:n5bdcb31fc81c455da0f747bd47a7d088b6 a foaf:Organization ;
+    foaf:name "ADAPT Centre, Trinity College Dublin" .
+
+_:n6c871f48eda345c08dd7f95c8999c62cb5 a foaf:Organization ;
+    foaf:name "ADAPT Centre, Trinity College Dublin" .
+
+_:n6c871f48eda345c08dd7f95c8999c62cb6 a foaf:Organization ;
+    foaf:name "Thammasat University" .
+
+_:n85f56a941e514adab59104ef11c153abb4 a foaf:Organization ;
+    foaf:name "ADAPT Centre, Trinity College Dublin" .
+
+_:nb0d9629b5e63404faf82fccf48d3081cb10 a foaf:Organization ;
+    foaf:name "Hankuk University of Foreign Studies" .
+
+_:nb0d9629b5e63404faf82fccf48d3081cb9 a foaf:Organization ;
+    foaf:name "ADAPT Centre, Trinity College Dublin" .
+
+_:nbd2b683eaff74acbb74db6941d7e7b43b4 a foaf:Organization ;
+    foaf:name "ADAPT Centre, Trinity College Dublin" .
+
+_:nc8d21682b7fb42f4bfd6d21846c2093eb4 a foaf:Organization ;
+    foaf:name "ADAPT Centre, Trinity College Dublin" .
+
+_:neb5c6938c2f0403e8a720db8052400ccb6 a foaf:Organization ;
+    foaf:name "AI Accountability Lab (AIAL), Trinity College Dublin" .
+
+_:nece57d9beaea447f9e60a85ad0a7c3f4b36 a foaf:Organization ;
+    foaf:name "AI Accountability Lab (AIAL), Trinity College Dublin" .
+
+_:nf11dce24c02742e2a95a27ced8078b47b4 a foaf:Organization ;
+    foaf:name "ADAPT Centre, Trinity College Dublin" .
+
+_:n6c871f48eda345c08dd7f95c8999c62cb2 a dct:Agent,
         foaf:Person ;
-    org:memberOf _:n28dcf03d98a64b178e3d013b955296d0b6 ;
+    org:memberOf _:n6c871f48eda345c08dd7f95c8999c62cb6 ;
     foaf:name "Thitirat Thipsamritkul" .
 
-_:n2470b9a86eeb43f0ad3ad9aff65515aeb2 a dct:Agent,
+_:n380bb8b939914b6db202c3c7913e52e7b2 a dct:Agent,
         foaf:Person ;
-    org:memberOf _:n2470b9a86eeb43f0ad3ad9aff65515aeb6 ;
+    org:memberOf _:n380bb8b939914b6db202c3c7913e52e7b6 ;
     foaf:name "Ashley Kuong Ka Man" .
 
-_:n28dcf03d98a64b178e3d013b955296d0b1 a dct:Agent,
+_:n6c871f48eda345c08dd7f95c8999c62cb1 a dct:Agent,
         foaf:Person ;
     scoro:hasORCID "0000-0002-9698-1899" ;
-    org:memberOf _:n28dcf03d98a64b178e3d013b955296d0b5 ;
+    org:memberOf _:n6c871f48eda345c08dd7f95c8999c62cb5 ;
     foaf:name "Arthit Suriyawongkul" .
 
-_:n2470b9a86eeb43f0ad3ad9aff65515aeb1 a dct:Agent,
+_:n17d7ab59d16f45ecb2f65ec4585620b5b1 a dct:Agent,
         foaf:Person ;
     scoro:hasORCID "0000-0002-9698-1899" ;
-    org:memberOf _:n2470b9a86eeb43f0ad3ad9aff65515aeb5 ;
+    org:memberOf _:n17d7ab59d16f45ecb2f65ec4585620b5b4 ;
     foaf:name "Arthit Suriyawongkul" .
 
-_:n4c5ef3422a1a49a7a25da8f451997021b1 a dct:Agent,
+_:n380bb8b939914b6db202c3c7913e52e7b1 a dct:Agent,
         foaf:Person ;
     scoro:hasORCID "0000-0002-9698-1899" ;
-    org:memberOf _:n4c5ef3422a1a49a7a25da8f451997021b4 ;
+    org:memberOf _:n380bb8b939914b6db202c3c7913e52e7b5 ;
     foaf:name "Arthit Suriyawongkul" .
 
-_:n65b08aee884547ec87b69c0c4faab3abb1 a dct:Agent,
+_:n4e8930e4ad99419ebea56d8fd0571de7b2 a dct:Agent,
+        foaf:Person ;
+    scoro:hasORCID "0000-0002-5068-3714" ;
+    org:memberOf _:n4e8930e4ad99419ebea56d8fd0571de7b17 ;
+    foaf:homepage "https://harshp.com/" ;
+    foaf:name "Harshvardhan J. Pandit" .
+
+_:n85f56a941e514adab59104ef11c153abb1 a dct:Agent,
         foaf:Person ;
     scoro:hasORCID "0000-0002-9698-1899" ;
-    org:memberOf _:n65b08aee884547ec87b69c0c4faab3abb4 ;
+    org:memberOf _:n85f56a941e514adab59104ef11c153abb4 ;
     foaf:name "Arthit Suriyawongkul" .
 
-_:n6cdf739acc9941fd804dab966ce7c73fb2 a dct:Agent,
+_:nb0d9629b5e63404faf82fccf48d3081cb2 a dct:Agent,
         foaf:Person ;
     scoro:hasORCID "0000-0001-7092-3634" ;
-    org:memberOf _:n6cdf739acc9941fd804dab966ce7c73fb10 ;
+    org:memberOf _:nb0d9629b5e63404faf82fccf48d3081cb10 ;
     foaf:name "Jompon Pitaksantayothin" .
 
-_:n9ffd5a6b34de4eec872b4c831e62b729b1 a dct:Agent,
+_:nbd2b683eaff74acbb74db6941d7e7b43b1 a dct:Agent,
         foaf:Person ;
     scoro:hasORCID "0000-0002-9698-1899" ;
-    org:memberOf _:n9ffd5a6b34de4eec872b4c831e62b729b4 ;
+    org:memberOf _:nbd2b683eaff74acbb74db6941d7e7b43b4 ;
     foaf:name "Arthit Suriyawongkul" .
 
-_:naa7706b0438a48959793f24811067116b1 a dct:Agent,
+_:nc8d21682b7fb42f4bfd6d21846c2093eb1 a dct:Agent,
         foaf:Person ;
     scoro:hasORCID "0000-0002-9698-1899" ;
-    org:memberOf _:naa7706b0438a48959793f24811067116b4 ;
+    org:memberOf _:nc8d21682b7fb42f4bfd6d21846c2093eb4 ;
     foaf:name "Arthit Suriyawongkul" .
 
-_:nda0bf450593143a7b1693373e39fe7bab1 a dct:Agent,
+_:nf11dce24c02742e2a95a27ced8078b47b1 a dct:Agent,
         foaf:Person ;
     scoro:hasORCID "0000-0002-9698-1899" ;
-    org:memberOf _:nda0bf450593143a7b1693373e39fe7bab4 ;
+    org:memberOf _:nf11dce24c02742e2a95a27ced8078b47b4 ;
     foaf:name "Arthit Suriyawongkul" .
 
-_:nf4222143f6f8451bbb25c6c95f200a36b2 a dct:Agent,
+_:n5bdcb31fc81c455da0f747bd47a7d088b1 a dct:Agent,
+        foaf:Person ;
+    scoro:hasORCID "0000-0002-9698-1899" ;
+    org:memberOf _:n5bdcb31fc81c455da0f747bd47a7d088b6 ;
+    foaf:name "Arthit Suriyawongkul" .
+
+_:neb5c6938c2f0403e8a720db8052400ccb1 a dct:Agent,
         foaf:Person ;
     scoro:hasORCID "0000-0002-5068-3714" ;
-    org:memberOf _:nf4222143f6f8451bbb25c6c95f200a36b17 ;
+    org:memberOf _:neb5c6938c2f0403e8a720db8052400ccb6 ;
     foaf:homepage "https://harshp.com/" ;
     foaf:name "Harshvardhan J. Pandit" .
 
-_:n7a26d1d4cf334295b54587fd1076562ab1 a dct:Agent,
+_:nb0d9629b5e63404faf82fccf48d3081cb1 a dct:Agent,
         foaf:Person ;
     scoro:hasORCID "0000-0002-9698-1899" ;
-    org:memberOf _:n7a26d1d4cf334295b54587fd1076562ab6 ;
+    org:memberOf _:nb0d9629b5e63404faf82fccf48d3081cb9 ;
     foaf:name "Arthit Suriyawongkul" .
 
-_:n8aa5465f70e0421c8c4bdd9ebaaf99a5b1 a dct:Agent,
+_:n4e8930e4ad99419ebea56d8fd0571de7b1 a dct:Agent,
         foaf:Person ;
-    scoro:hasORCID "0000-0002-5068-3714" ;
-    org:memberOf _:n8aa5465f70e0421c8c4bdd9ebaaf99a5b6 ;
-    foaf:homepage "https://harshp.com/" ;
-    foaf:name "Harshvardhan J. Pandit" .
-
-_:n6cdf739acc9941fd804dab966ce7c73fb1 a dct:Agent,
-        foaf:Person ;
-    scoro:hasORCID "0000-0002-9698-1899" ;
-    org:memberOf _:n6cdf739acc9941fd804dab966ce7c73fb9 ;
-    foaf:name "Arthit Suriyawongkul" .
-
-_:nf4222143f6f8451bbb25c6c95f200a36b1 a dct:Agent,
-        foaf:Person ;
-    org:memberOf _:nf4222143f6f8451bbb25c6c95f200a36b18 ;
+    org:memberOf _:n4e8930e4ad99419ebea56d8fd0571de7b18 ;
     foaf:name "Jonathan Bowker" .
 
-_:n6400a042246c4ed2b3496a36da51131bb1 a dct:Agent,
+_:nece57d9beaea447f9e60a85ad0a7c3f4b1 a dct:Agent,
         foaf:Person ;
     scoro:hasORCID "0000-0002-5068-3714" ;
-    org:memberOf _:n6400a042246c4ed2b3496a36da51131bb36 ;
+    org:memberOf _:nece57d9beaea447f9e60a85ad0a7c3f4b36 ;
     foaf:homepage "https://harshp.com/" ;
     foaf:name "Harshvardhan J. Pandit" .
 
-_:n23bc3527310947d3b9192d0462d94ef7b2 a dct:Agent,
+_:n00357d3d4b4b4690a949e92274a3ac86b2 a dct:Agent,
         foaf:Person ;
     scoro:hasORCID "0009-0006-4623-1463" ;
-    org:memberOf _:n23bc3527310947d3b9192d0462d94ef7b6 ;
+    org:memberOf _:n00357d3d4b4b4690a949e92274a3ac86b6 ;
     foaf:name "Julian Flake" .
 
-_:n23bc3527310947d3b9192d0462d94ef7b1 a dct:Agent,
+_:n00357d3d4b4b4690a949e92274a3ac86b1 a dct:Agent,
         foaf:Person ;
     scoro:hasORCID "0000-0002-5068-3714" ;
-    org:memberOf _:n23bc3527310947d3b9192d0462d94ef7b5 ;
+    org:memberOf _:n00357d3d4b4b4690a949e92274a3ac86b5 ;
     foaf:homepage "https://harshp.com/" ;
     foaf:name "Harshvardhan J. Pandit" .
 

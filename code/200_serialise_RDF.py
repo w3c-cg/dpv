@@ -248,7 +248,7 @@ def serialize_graph(triples:list, filepath:str, vocab:str, hook:str=None) -> Non
     # https://github.com/oeg-upm/fair_ontologies/issues/108
     # bibo:status needs a literal to not fail FOOPS!
     graph.add((vocab_iri, BIBO.status, Literal(BIBO[f'status/{metadata["bibo:status"]}'])))
-    graph.add((vocab_iri, RDFS.Label, Literal(vocab.upper(), lang='en')))
+    graph.add((vocab_iri, RDFS.label, Literal(vocab.upper(), lang='en')))
     graph.add((vocab_iri, DCTERMS.description, Literal(metadata['dct:description'], lang='en')))
     graph.add((vocab_iri, DCTERMS.created, Literal(metadata['dct:created'], lang='en')))
     graph.add((vocab_iri, DCTERMS.issued, Literal(metadata['dct:created'], lang='en')))

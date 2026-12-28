@@ -48,10 +48,10 @@ ex:VocabShape
         sh:message "Ontology missing vann:preferredNamespacePrefix"@en ;
     ] ;
     sh:property [
-        sh:path rdfs:Label ; 
+        sh:path rdfs:label ; 
         sh:minCount 1 ;
         sh:maxCount 1 ;
-        sh:message "Ontology missing rdfs:Label"@en ;
+        sh:message "Ontology missing rdfs:label"@en ;
     ] ;
     sh:property  ex:VocabTitleShape ;
     sh:property [
