@@ -796,6 +796,10 @@ def get_document_status(vocab_name):
     return status
 
 
+def filter_dpv_concepts(termlist):
+    return [term for term in termlist if term.startswith('https://w3id.org/dpv')]
+
+
 # == HTML Export ==
 
 # === Jinja setup ===
@@ -817,6 +821,7 @@ JINJA2_FILTERS = {
     'ensure_list_unique': ensure_list_unique,
     'filter_type': filter_type,
     'filter_type_dict': filter_type_dict,
+    'filter_dpv_concepts': filter_dpv_concepts,
     'get_prop_with_term_domain': get_prop_with_term_domain,
     'get_prop_with_term_range': get_prop_with_term_range,
     'expand_time_interval': expand_time_interval,

@@ -61,8 +61,8 @@ def construct_sameas(item, data, namespace, header):
         term, t_namespace = _get_term_from_prefix_notation(x, None)
         terms.append((term, t_namespace))
     for term, t_namespace in terms:
-        triples.append((namespace[data['Term']], SKOS.sameAs, t_namespace[term]))
-        triples.append((t_namespace[term], SKOS.sameAs, namespace[data['Term']]))
+        triples.append((namespace[data['Term']], SKOS.exactMatch, t_namespace[term]))
+        triples.append((t_namespace[term], SKOS.exactMatch, namespace[data['Term']]))
     return triples
 
 

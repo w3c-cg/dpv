@@ -631,7 +631,7 @@
   <p>In addition to these, the <a href="vocab-locations">countries table</a> further in the document also contains links to the ISO Online Browsing Platform (OBP) and the <a href="https://op.europa.eu/en/web/eu-vocabularies/">EU Vocabularies</a>.</p>
   <aside class="note" title="IMPORTANT: Notion of Country in ISO 3166">
     <p>ISO 3166-1 and 3166-2 defines <i>country name</i> as "name of a country, dependency, or other area of particular geopolitical interest". The concept `Country` derived from this and used in the DPV and LOC vocabularies allows for a flexible representation where a country may be part of another country's jurisdiction. As such, `dpv:Country` is a distinct concept from <a href="https://en.wikipedia.org/wiki/Sovereign_state">Sovereign States</a>.</p>
-    <p>Where possible, and based on ISO 3166 standards, the LOC extension provides hints and links between countries as a hierarchy. This is done at two levels: (1) ISO 3166 may define the same concept with a country code and a subdivision code, e.g. `TF` and `FR-TF`. The LOC extension links these with a `skos:sameAs` relation; (2) An expressed country may be part of another country's jurisdictional control for the purposes of data transfers and other legal matters. The LOC extension asserts this with a `skos:broader` relation.</p>
+    <p>Where possible, and based on ISO 3166 standards, the LOC extension provides hints and links between countries as a hierarchy. This is done at two levels: (1) ISO 3166 may define the same concept with a country code and a subdivision code, e.g. `TF` and `FR-TF`. The LOC extension links these with a `skos:exactMatch` relation; (2) An expressed country may be part of another country's jurisdictional control for the purposes of data transfers and other legal matters. The LOC extension asserts this with a `skos:broader` relation.</p>
   </aside>
   <h3>Inverse Jurisdictions</h3>
   <p>The [[[LEGAL]]] extensions use the core DPV concepts (see above) to represent jurisdictions, and to associate laws and authorities with their specific geo-political entities. To further support the legal/jurisdictional use of locations, the extension uses the <a href='https://w3id.org/dpv#InverseJurisdiction'><code>dpv:InverseJurisdiction</code></a>
@@ -827,12 +827,10 @@ loc:non-IE a dpv:InverseJurisdiction ;
                 <td><code>ASM</code></td>
                 <td><code>16</code></td>
                 <td><code>16</code></td>
-                <td><code>
-                    <a href="#US-AS"><code>US-AS</code></a></td>
+                <td>                     <a href="#US-AS"><code>US-AS</code></a></td>
                 <td>N/A</td>
                 <td>                    <dfn>non-AS</dfn></td>
-                <td><code>
-<a href="#US"><code>US</code></a> </td>
+                <td><a href="#US"><code>US</code></a> </td>
                 <td>
                   <a href="https://www.iso.org/obp/ui/#iso:code:3166:AS">ISO OBP</a>;
                   <a href="https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/ASM">EU Vocab</a></td>
@@ -874,12 +872,10 @@ loc:non-IE a dpv:InverseJurisdiction ;
                 <td><code>ABW</code></td>
                 <td><code>533</code></td>
                 <td><code>533</code></td>
-                <td><code>
-                    <a href="#NL-AW"><code>NL-AW</code></a></td>
+                <td>                     <a href="#NL-AW"><code>NL-AW</code></a></td>
                 <td>N/A</td>
                 <td>                    <dfn>non-AW</dfn></td>
-                <td><code>
-<a href="#NL"><code>NL</code></a> </td>
+                <td><a href="#NL"><code>NL</code></a> </td>
                 <td>
                   <a href="https://www.iso.org/obp/ui/#iso:code:3166:AW">ISO OBP</a>;
                   <a href="https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/ABW">EU Vocab</a></td>
@@ -891,12 +887,10 @@ loc:non-IE a dpv:InverseJurisdiction ;
                 <td><code>ALA</code></td>
                 <td><code>248</code></td>
                 <td><code>248</code></td>
-                <td><code>
-                    <a href="#FI-01"><code>FI-01</code></a></td>
+                <td>                     <a href="#FI-01"><code>FI-01</code></a></td>
                 <td>N/A</td>
                 <td>                    <dfn>non-AX</dfn></td>
-                <td><code>
-<a href="#FI"><code>FI</code></a> </td>
+                <td><a href="#FI"><code>FI</code></a> </td>
                 <td>
                   <a href="https://www.iso.org/obp/ui/#iso:code:3166:AX">ISO OBP</a>;
                   <a href="https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/ALA">EU Vocab</a></td>
@@ -1058,12 +1052,10 @@ loc:non-IE a dpv:InverseJurisdiction ;
                 <td><code>BLM</code></td>
                 <td><code>652</code></td>
                 <td><code>652</code></td>
-                <td><code>
-                    <a href="#FR-BL"><code>FR-BL</code></a></td>
+                <td>                     <a href="#FR-BL"><code>FR-BL</code></a></td>
                 <td>N/A</td>
                 <td>                    <dfn>non-BL</dfn></td>
-                <td><code>
-<a href="#FR"><code>FR</code></a> </td>
+                <td><a href="#FR"><code>FR</code></a> </td>
                 <td>
                   <a href="https://www.iso.org/obp/ui/#iso:code:3166:BL">ISO OBP</a>;
                   <a href="https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/BLM">EU Vocab</a></td>
@@ -1120,12 +1112,10 @@ loc:non-IE a dpv:InverseJurisdiction ;
                 <td><code>BES</code></td>
                 <td><code>535</code></td>
                 <td><code>535</code></td>
-                <td><code>
-                    <a href="#NL-BQ1"><code>NL-BQ1</code></a>,                     <a href="#NL-BQ2"><code>NL-BQ2</code></a>,                     <a href="#NL-BQ3"><code>NL-BQ3</code></a></td>
+                <td>                     <a href="#NL-BQ1"><code>NL-BQ1</code></a>,                     <a href="#NL-BQ2"><code>NL-BQ2</code></a>,                     <a href="#NL-BQ3"><code>NL-BQ3</code></a></td>
                 <td><a href="#subdivisions-BQ">30 divisions</a></td>
                 <td>                    <dfn>non-BQ</dfn></td>
-                <td><code>
-<a href="#NL"><code>NL</code></a> </td>
+                <td><a href="#NL"><code>NL</code></a> </td>
                 <td>
                   <a href="https://www.iso.org/obp/ui/#iso:code:3166:BQ">ISO OBP</a>;
                   <a href="https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/BES">EU Vocab</a></td>
@@ -1467,12 +1457,10 @@ loc:non-IE a dpv:InverseJurisdiction ;
                 <td><code>CUW</code></td>
                 <td><code>531</code></td>
                 <td><code>531</code></td>
-                <td><code>
-                    <a href="#NL-CW"><code>NL-CW</code></a></td>
+                <td>                     <a href="#NL-CW"><code>NL-CW</code></a></td>
                 <td>N/A</td>
                 <td>                    <dfn>non-CW</dfn></td>
-                <td><code>
-<a href="#NL"><code>NL</code></a> </td>
+                <td><a href="#NL"><code>NL</code></a> </td>
                 <td>
                   <a href="https://www.iso.org/obp/ui/#iso:code:3166:CW">ISO OBP</a>;
                   <a href="https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/CUW">EU Vocab</a></td>
@@ -1874,12 +1862,10 @@ loc:non-IE a dpv:InverseJurisdiction ;
                 <td><code>GUF</code></td>
                 <td><code>254</code></td>
                 <td><code>254</code></td>
-                <td><code>
-                    <a href="#FR-973"><code>FR-973</code></a></td>
+                <td>                     <a href="#FR-973"><code>FR-973</code></a></td>
                 <td>N/A</td>
                 <td>                    <dfn>non-GF</dfn></td>
-                <td><code>
-<a href="#FR"><code>FR</code></a> </td>
+                <td><a href="#FR"><code>FR</code></a> </td>
                 <td>
                   <a href="https://www.iso.org/obp/ui/#iso:code:3166:GF">ISO OBP</a>;
                   <a href="https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/GUF">EU Vocab</a></td>
@@ -1981,12 +1967,10 @@ loc:non-IE a dpv:InverseJurisdiction ;
                 <td><code>GLP</code></td>
                 <td><code>312</code></td>
                 <td><code>312</code></td>
-                <td><code>
-                    <a href="#FR-971"><code>FR-971</code></a></td>
+                <td>                     <a href="#FR-971"><code>FR-971</code></a></td>
                 <td>N/A</td>
                 <td>                    <dfn>non-GP</dfn></td>
-                <td><code>
-<a href="#FR"><code>FR</code></a> </td>
+                <td><a href="#FR"><code>FR</code></a> </td>
                 <td>
                   <a href="https://www.iso.org/obp/ui/#iso:code:3166:GP">ISO OBP</a>;
                   <a href="https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/GLP">EU Vocab</a></td>
@@ -2058,12 +2042,10 @@ loc:non-IE a dpv:InverseJurisdiction ;
                 <td><code>GUM</code></td>
                 <td><code>316</code></td>
                 <td><code>316</code></td>
-                <td><code>
-                    <a href="#US-GU"><code>US-GU</code></a></td>
+                <td>                     <a href="#US-GU"><code>US-GU</code></a></td>
                 <td>N/A</td>
                 <td>                    <dfn>non-GU</dfn></td>
-                <td><code>
-<a href="#US"><code>US</code></a> </td>
+                <td><a href="#US"><code>US</code></a> </td>
                 <td>
                   <a href="https://www.iso.org/obp/ui/#iso:code:3166:GU">ISO OBP</a>;
                   <a href="https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/GUM">EU Vocab</a></td>
@@ -2105,12 +2087,10 @@ loc:non-IE a dpv:InverseJurisdiction ;
                 <td><code>HKG</code></td>
                 <td><code>344</code></td>
                 <td><code>344</code></td>
-                <td><code>
-                    <a href="#CN-HK"><code>CN-HK</code></a></td>
+                <td>                     <a href="#CN-HK"><code>CN-HK</code></a></td>
                 <td>N/A</td>
                 <td>                    <dfn>non-HK</dfn></td>
-                <td><code>
-<a href="#CN"><code>CN</code></a> </td>
+                <td><a href="#CN"><code>CN</code></a> </td>
                 <td>
                   <a href="https://www.iso.org/obp/ui/#iso:code:3166:HK">ISO OBP</a>;
                   <a href="https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/HKG">EU Vocab</a></td>
@@ -2797,12 +2777,10 @@ loc:non-IE a dpv:InverseJurisdiction ;
                 <td><code>MAF</code></td>
                 <td><code>663</code></td>
                 <td><code>663</code></td>
-                <td><code>
-                    <a href="#FR-MF"><code>FR-MF</code></a></td>
+                <td>                     <a href="#FR-MF"><code>FR-MF</code></a></td>
                 <td>N/A</td>
                 <td>                    <dfn>non-MF</dfn></td>
-                <td><code>
-<a href="#FR"><code>FR</code></a> </td>
+                <td><a href="#FR"><code>FR</code></a> </td>
                 <td>
                   <a href="https://www.iso.org/obp/ui/#iso:code:3166:MF">ISO OBP</a>;
                   <a href="https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/MAF">EU Vocab</a></td>
@@ -2904,12 +2882,10 @@ loc:non-IE a dpv:InverseJurisdiction ;
                 <td><code>MAC</code></td>
                 <td><code>446</code></td>
                 <td><code>446</code></td>
-                <td><code>
-                    <a href="#CN-MO"><code>CN-MO</code></a></td>
+                <td>                     <a href="#CN-MO"><code>CN-MO</code></a></td>
                 <td>N/A</td>
                 <td>                    <dfn>non-MO</dfn></td>
-                <td><code>
-<a href="#CN"><code>CN</code></a> </td>
+                <td><a href="#CN"><code>CN</code></a> </td>
                 <td>
                   <a href="https://www.iso.org/obp/ui/#iso:code:3166:MO">ISO OBP</a>;
                   <a href="https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/MAC">EU Vocab</a></td>
@@ -2921,12 +2897,10 @@ loc:non-IE a dpv:InverseJurisdiction ;
                 <td><code>MNP</code></td>
                 <td><code>580</code></td>
                 <td><code>580</code></td>
-                <td><code>
-                    <a href="#US-MP"><code>US-MP</code></a></td>
+                <td>                     <a href="#US-MP"><code>US-MP</code></a></td>
                 <td>N/A</td>
                 <td>                    <dfn>non-MP</dfn></td>
-                <td><code>
-<a href="#US"><code>US</code></a> </td>
+                <td><a href="#US"><code>US</code></a> </td>
                 <td>
                   <a href="https://www.iso.org/obp/ui/#iso:code:3166:MP">ISO OBP</a>;
                   <a href="https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/MNP">EU Vocab</a></td>
@@ -2938,12 +2912,10 @@ loc:non-IE a dpv:InverseJurisdiction ;
                 <td><code>MTQ</code></td>
                 <td><code>474</code></td>
                 <td><code>474</code></td>
-                <td><code>
-                    <a href="#FR-972"><code>FR-972</code></a></td>
+                <td>                     <a href="#FR-972"><code>FR-972</code></a></td>
                 <td>N/A</td>
                 <td>                    <dfn>non-MQ</dfn></td>
-                <td><code>
-<a href="#FR"><code>FR</code></a> </td>
+                <td><a href="#FR"><code>FR</code></a> </td>
                 <td>
                   <a href="https://www.iso.org/obp/ui/#iso:code:3166:MQ">ISO OBP</a>;
                   <a href="https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/MTQ">EU Vocab</a></td>
@@ -3105,12 +3077,10 @@ loc:non-IE a dpv:InverseJurisdiction ;
                 <td><code>NCL</code></td>
                 <td><code>540</code></td>
                 <td><code>540</code></td>
-                <td><code>
-                    <a href="#FR-NC"><code>FR-NC</code></a></td>
+                <td>                     <a href="#FR-NC"><code>FR-NC</code></a></td>
                 <td>N/A</td>
                 <td>                    <dfn>non-NC</dfn></td>
-                <td><code>
-<a href="#FR"><code>FR</code></a> </td>
+                <td><a href="#FR"><code>FR</code></a> </td>
                 <td>
                   <a href="https://www.iso.org/obp/ui/#iso:code:3166:NC">ISO OBP</a>;
                   <a href="https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/NCL">EU Vocab</a></td>
@@ -3317,12 +3287,10 @@ loc:non-IE a dpv:InverseJurisdiction ;
                 <td><code>PYF</code></td>
                 <td><code>258</code></td>
                 <td><code>258</code></td>
-                <td><code>
-                    <a href="#FR-PF"><code>FR-PF</code></a></td>
+                <td>                     <a href="#FR-PF"><code>FR-PF</code></a></td>
                 <td>N/A</td>
                 <td>                    <dfn>non-PF</dfn></td>
-                <td><code>
-<a href="#FR"><code>FR</code></a> </td>
+                <td><a href="#FR"><code>FR</code></a> </td>
                 <td>
                   <a href="https://www.iso.org/obp/ui/#iso:code:3166:PF">ISO OBP</a>;
                   <a href="https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/PYF">EU Vocab</a></td>
@@ -3394,12 +3362,10 @@ loc:non-IE a dpv:InverseJurisdiction ;
                 <td><code>SPM</code></td>
                 <td><code>666</code></td>
                 <td><code>666</code></td>
-                <td><code>
-                    <a href="#FR-PM"><code>FR-PM</code></a></td>
+                <td>                     <a href="#FR-PM"><code>FR-PM</code></a></td>
                 <td>N/A</td>
                 <td>                    <dfn>non-PM</dfn></td>
-                <td><code>
-<a href="#FR"><code>FR</code></a> </td>
+                <td><a href="#FR"><code>FR</code></a> </td>
                 <td>
                   <a href="https://www.iso.org/obp/ui/#iso:code:3166:PM">ISO OBP</a>;
                   <a href="https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/SPM">EU Vocab</a></td>
@@ -3426,12 +3392,10 @@ loc:non-IE a dpv:InverseJurisdiction ;
                 <td><code>PRI</code></td>
                 <td><code>630</code></td>
                 <td><code>630</code></td>
-                <td><code>
-                    <a href="#US-PR"><code>US-PR</code></a></td>
+                <td>                     <a href="#US-PR"><code>US-PR</code></a></td>
                 <td>N/A</td>
                 <td>                    <dfn>non-PR</dfn></td>
-                <td><code>
-<a href="#US"><code>US</code></a> </td>
+                <td><a href="#US"><code>US</code></a> </td>
                 <td>
                   <a href="https://www.iso.org/obp/ui/#iso:code:3166:PR">ISO OBP</a>;
                   <a href="https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/PRI">EU Vocab</a></td>
@@ -3518,12 +3482,10 @@ loc:non-IE a dpv:InverseJurisdiction ;
                 <td><code>REU</code></td>
                 <td><code>638</code></td>
                 <td><code>638</code></td>
-                <td><code>
-                    <a href="#FR-974"><code>FR-974</code></a></td>
+                <td>                     <a href="#FR-974"><code>FR-974</code></a></td>
                 <td>N/A</td>
                 <td>                    <dfn>non-RE</dfn></td>
-                <td><code>
-<a href="#FR"><code>FR</code></a> </td>
+                <td><a href="#FR"><code>FR</code></a> </td>
                 <td>
                   <a href="https://www.iso.org/obp/ui/#iso:code:3166:RE">ISO OBP</a>;
                   <a href="https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/REU">EU Vocab</a></td>
@@ -3715,12 +3677,10 @@ loc:non-IE a dpv:InverseJurisdiction ;
                 <td><code>SJM</code></td>
                 <td><code>744</code></td>
                 <td><code>744</code></td>
-                <td><code>
-                    <a href="#NO-21"><code>NO-21</code></a>,                     <a href="#NO-22"><code>NO-22</code></a></td>
+                <td>                     <a href="#NO-21"><code>NO-21</code></a>,                     <a href="#NO-22"><code>NO-22</code></a></td>
                 <td>N/A</td>
                 <td>                    <dfn>non-SJ</dfn></td>
-                <td><code>
-<a href="#NO"><code>NO</code></a> </td>
+                <td><a href="#NO"><code>NO</code></a> </td>
                 <td>
                   <a href="https://www.iso.org/obp/ui/#iso:code:3166:SJ">ISO OBP</a>;
                   <a href="https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/SJM">EU Vocab</a></td>
@@ -3867,12 +3827,10 @@ loc:non-IE a dpv:InverseJurisdiction ;
                 <td><code>SXM</code></td>
                 <td><code>534</code></td>
                 <td><code>534</code></td>
-                <td><code>
-                    <a href="#NL-SX"><code>NL-SX</code></a></td>
+                <td>                     <a href="#NL-SX"><code>NL-SX</code></a></td>
                 <td>N/A</td>
                 <td>                    <dfn>non-SX</dfn></td>
-                <td><code>
-<a href="#NL"><code>NL</code></a> </td>
+                <td><a href="#NL"><code>NL</code></a> </td>
                 <td>
                   <a href="https://www.iso.org/obp/ui/#iso:code:3166:SX">ISO OBP</a>;
                   <a href="https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/SXM">EU Vocab</a></td>
@@ -3944,12 +3902,10 @@ loc:non-IE a dpv:InverseJurisdiction ;
                 <td><code>ATF</code></td>
                 <td><code>260</code></td>
                 <td><code>260</code></td>
-                <td><code>
-                    <a href="#FR-TF"><code>FR-TF</code></a></td>
+                <td>                     <a href="#FR-TF"><code>FR-TF</code></a></td>
                 <td>N/A</td>
                 <td>                    <dfn>non-TF</dfn></td>
-                <td><code>
-<a href="#FR"><code>FR</code></a> </td>
+                <td><a href="#FR"><code>FR</code></a> </td>
                 <td>
                   <a href="https://www.iso.org/obp/ui/#iso:code:3166:TF">ISO OBP</a>;
                   <a href="https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/ATF">EU Vocab</a></td>
@@ -4126,12 +4082,10 @@ loc:non-IE a dpv:InverseJurisdiction ;
                 <td><code>TWN</code></td>
                 <td><code>158</code></td>
                 <td><code></code></td>
-                <td><code>
-                    <a href="#CN-TW"><code>CN-TW</code></a></td>
+                <td>                     <a href="#CN-TW"><code>CN-TW</code></a></td>
                 <td><a href="#subdivisions-TW">25 divisions</a></td>
                 <td>                    <dfn>non-TW</dfn></td>
-                <td><code>
-</td>
+                <td></td>
                 <td>
                   <a href="https://www.iso.org/obp/ui/#iso:code:3166:TW">ISO OBP</a>;
                   <a href="https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/TWN">EU Vocab</a></td>
@@ -4188,12 +4142,10 @@ loc:non-IE a dpv:InverseJurisdiction ;
                 <td><code>UMI</code></td>
                 <td><code>581</code></td>
                 <td><code>581</code></td>
-                <td><code>
-                    <a href="#US-UM"><code>US-UM</code></a></td>
+                <td>                     <a href="#US-UM"><code>US-UM</code></a></td>
                 <td><a href="#subdivisions-UM">9 divisions</a></td>
                 <td>                    <dfn>non-UM</dfn></td>
-                <td><code>
-<a href="#US"><code>US</code></a> </td>
+                <td><a href="#US"><code>US</code></a> </td>
                 <td>
                   <a href="https://www.iso.org/obp/ui/#iso:code:3166:UM">ISO OBP</a>;
                   <a href="https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/UMI">EU Vocab</a></td>
@@ -4310,12 +4262,10 @@ loc:non-IE a dpv:InverseJurisdiction ;
                 <td><code>VIR</code></td>
                 <td><code>850</code></td>
                 <td><code>850</code></td>
-                <td><code>
-                    <a href="#US-VI"><code>US-VI</code></a></td>
+                <td>                     <a href="#US-VI"><code>US-VI</code></a></td>
                 <td>N/A</td>
                 <td>                    <dfn>non-VI</dfn></td>
-                <td><code>
-<a href="#US"><code>US</code></a> </td>
+                <td><a href="#US"><code>US</code></a> </td>
                 <td>
                   <a href="https://www.iso.org/obp/ui/#iso:code:3166:VI">ISO OBP</a>;
                   <a href="https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/VIR">EU Vocab</a></td>
@@ -4357,12 +4307,10 @@ loc:non-IE a dpv:InverseJurisdiction ;
                 <td><code>WLF</code></td>
                 <td><code>876</code></td>
                 <td><code>876</code></td>
-                <td><code>
-                    <a href="#FR-WF"><code>FR-WF</code></a></td>
+                <td>                     <a href="#FR-WF"><code>FR-WF</code></a></td>
                 <td><a href="#subdivisions-WF">3 divisions</a></td>
                 <td>                    <dfn>non-WF</dfn></td>
-                <td><code>
-<a href="#FR"><code>FR</code></a> </td>
+                <td><a href="#FR"><code>FR</code></a> </td>
                 <td>
                   <a href="https://www.iso.org/obp/ui/#iso:code:3166:WF">ISO OBP</a>;
                   <a href="https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/WLF">EU Vocab</a></td>
@@ -4404,12 +4352,10 @@ loc:non-IE a dpv:InverseJurisdiction ;
                 <td><code>MYT</code></td>
                 <td><code>175</code></td>
                 <td><code>175</code></td>
-                <td><code>
-                    <a href="#FR-976"><code>FR-976</code></a></td>
+                <td>                     <a href="#FR-976"><code>FR-976</code></a></td>
                 <td>N/A</td>
                 <td>                    <dfn>non-YT</dfn></td>
-                <td><code>
-<a href="#FR"><code>FR</code></a> </td>
+                <td><a href="#FR"><code>FR</code></a> </td>
                 <td>
                   <a href="https://www.iso.org/obp/ui/#iso:code:3166:YT">ISO OBP</a>;
                   <a href="https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/MYT">EU Vocab</a></td>

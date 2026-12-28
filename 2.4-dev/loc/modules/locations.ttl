@@ -2308,11 +2308,11 @@ loc:AS a rdfs:Class,
     sw:term_status "modified"@en ;
     skos:broader loc:US ;
     skos:definition "Concept representing Country of American Samoa"@en ;
-    skos:exactMatch "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/ASM"^^xsd:anyURI,
+    skos:exactMatch loc:US-AS,
+        "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/ASM"^^xsd:anyURI,
         "https://www.iso.org/obp/ui/#iso:code:3166:AS"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "American Samoa"@en ;
-    skos:sameAs loc:US-AS ;
     loc:iso_alpha2 "AS" ;
     loc:iso_alpha3 "ASM" ;
     loc:iso_numeric "16" ;
@@ -2620,11 +2620,11 @@ loc:AW a rdfs:Class,
     sw:term_status "modified"@en ;
     skos:broader loc:NL ;
     skos:definition "Concept representing Conutry of Aruba"@en ;
-    skos:exactMatch "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/ABW"^^xsd:anyURI,
+    skos:exactMatch loc:NL-AW,
+        "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/ABW"^^xsd:anyURI,
         "https://www.iso.org/obp/ui/#iso:code:3166:AW"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "Aruba"@en ;
-    skos:sameAs loc:NL-AW ;
     loc:iso_alpha2 "AW" ;
     loc:iso_alpha3 "ABW" ;
     loc:iso_numeric "533" ;
@@ -2641,11 +2641,11 @@ loc:AX a rdfs:Class,
     sw:term_status "modified"@en ;
     skos:broader loc:FI ;
     skos:definition "Concept representing Country of Åland Islands"@en ;
-    skos:exactMatch "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/ALA"^^xsd:anyURI,
+    skos:exactMatch loc:FI-01,
+        "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/ALA"^^xsd:anyURI,
         "https://www.iso.org/obp/ui/#iso:code:3166:AX"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "Åland Islands"@en ;
-    skos:sameAs loc:FI-01 ;
     loc:iso_alpha2 "AX" ;
     loc:iso_alpha3 "ALA" ;
     loc:iso_numeric "248" ;
@@ -7177,11 +7177,11 @@ loc:BL a rdfs:Class,
     sw:term_status "modified"@en ;
     skos:broader loc:FR ;
     skos:definition "Concept representing Country of Saint Barthélemy"@en ;
-    skos:exactMatch "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/BLM"^^xsd:anyURI,
+    skos:exactMatch loc:FR-BL,
+        "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/BLM"^^xsd:anyURI,
         "https://www.iso.org/obp/ui/#iso:code:3166:BL"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "Saint Barthélemy"@en ;
-    skos:sameAs loc:FR-BL ;
     loc:iso_alpha2 "BL" ;
     loc:iso_alpha3 "BLM" ;
     loc:iso_numeric "652" ;
@@ -7447,14 +7447,14 @@ loc:BQ a rdfs:Class,
     sw:term_status "modified"@en ;
     skos:broader loc:NL ;
     skos:definition "Concept representing Country of Bonaire, Sint Eustatius and Saba"@en ;
-    skos:exactMatch "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/BES"^^xsd:anyURI,
+    skos:exactMatch loc:NL-BQ1,
+        loc:NL-BQ2,
+        loc:NL-BQ3,
+        "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/BES"^^xsd:anyURI,
         "https://www.iso.org/obp/ui/#iso:code:3166:BQ"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:narrower loc:BQ-SE ;
     skos:prefLabel "Bonaire, Sint Eustatius and Saba"@en ;
-    skos:sameAs loc:NL-BQ1,
-        loc:NL-BQ2,
-        loc:NL-BQ3 ;
     loc:iso_alpha2 "BQ" ;
     loc:iso_alpha3 "BES" ;
     loc:iso_numeric "535" ;
@@ -10861,10 +10861,10 @@ loc:CN-HK a rdfs:Class,
     sw:term_status "accepted"@en ;
     skos:broader loc:CN ;
     skos:definition "Concept representing region Hong Kong in country China"@en ;
-    skos:exactMatch "https://www.iso.org/obp/ui/#iso:code:3166:CN-HK"^^xsd:anyURI ;
+    skos:exactMatch loc:HK,
+        "https://www.iso.org/obp/ui/#iso:code:3166:CN-HK"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "Hong Kong"@en ;
-    skos:sameAs loc:HK ;
     loc:iso_alpha2 "CN-HK" .
 
 loc:CN-HL a rdfs:Class,
@@ -10960,10 +10960,10 @@ loc:CN-MO a rdfs:Class,
     sw:term_status "accepted"@en ;
     skos:broader loc:CN ;
     skos:definition "Concept representing region Macau in country China"@en ;
-    skos:exactMatch "https://www.iso.org/obp/ui/#iso:code:3166:CN-MO"^^xsd:anyURI ;
+    skos:exactMatch loc:MO,
+        "https://www.iso.org/obp/ui/#iso:code:3166:CN-MO"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "Macau"@en ;
-    skos:sameAs loc:MO ;
     loc:iso_alpha2 "CN-MO" .
 
 loc:CN-NM a rdfs:Class,
@@ -11101,10 +11101,10 @@ loc:CN-TW a rdfs:Class,
     sw:term_status "accepted"@en ;
     skos:broader loc:CN ;
     skos:definition "Concept representing region Taiwan Province, People's Republic of China in country China"@en ;
-    skos:exactMatch "https://www.iso.org/obp/ui/#iso:code:3166:CN-TW"^^xsd:anyURI ;
+    skos:exactMatch loc:TW,
+        "https://www.iso.org/obp/ui/#iso:code:3166:CN-TW"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "Taiwan Province, People's Republic of China"@en ;
-    skos:sameAs loc:TW ;
     loc:iso_alpha2 "CN-TW" .
 
 loc:CN-XJ a rdfs:Class,
@@ -12386,11 +12386,11 @@ loc:CW a rdfs:Class,
     sw:term_status "modified"@en ;
     skos:broader loc:NL ;
     skos:definition "Concept representing Country of Curaçao"@en ;
-    skos:exactMatch "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/CUW"^^xsd:anyURI,
+    skos:exactMatch loc:NL-CW,
+        "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/CUW"^^xsd:anyURI,
         "https://www.iso.org/obp/ui/#iso:code:3166:CW"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "Curaçao"@en ;
-    skos:sameAs loc:NL-CW ;
     loc:iso_alpha2 "CW" ;
     loc:iso_alpha3 "CUW" ;
     loc:iso_numeric "531" ;
@@ -18810,10 +18810,10 @@ loc:FI-01 a rdfs:Class,
     sw:term_status "accepted"@en ;
     skos:broader loc:FI ;
     skos:definition "Concept representing region Åland in country Finland"@en ;
-    skos:exactMatch "https://www.iso.org/obp/ui/#iso:code:3166:FI-01"^^xsd:anyURI ;
+    skos:exactMatch loc:AX,
+        "https://www.iso.org/obp/ui/#iso:code:3166:FI-01"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "Åland"@en ;
-    skos:sameAs loc:AX ;
     loc:iso_alpha2 "FI-01" .
 
 loc:FI-02 a rdfs:Class,
@@ -20819,10 +20819,10 @@ loc:FR-971 a rdfs:Class,
     sw:term_status "accepted"@en ;
     skos:broader loc:FR ;
     skos:definition "Concept representing region Guadeloupe in country France"@en ;
-    skos:exactMatch "https://www.iso.org/obp/ui/#iso:code:3166:FR-971"^^xsd:anyURI ;
+    skos:exactMatch loc:GP,
+        "https://www.iso.org/obp/ui/#iso:code:3166:FR-971"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "Guadeloupe"@en ;
-    skos:sameAs loc:GP ;
     loc:iso_alpha2 "FR-971" .
 
 loc:FR-972 a rdfs:Class,
@@ -20834,10 +20834,10 @@ loc:FR-972 a rdfs:Class,
     sw:term_status "accepted"@en ;
     skos:broader loc:FR ;
     skos:definition "Concept representing region Martinique in country France"@en ;
-    skos:exactMatch "https://www.iso.org/obp/ui/#iso:code:3166:FR-972"^^xsd:anyURI ;
+    skos:exactMatch loc:MQ,
+        "https://www.iso.org/obp/ui/#iso:code:3166:FR-972"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "Martinique"@en ;
-    skos:sameAs loc:MQ ;
     loc:iso_alpha2 "FR-972" .
 
 loc:FR-973 a rdfs:Class,
@@ -20849,10 +20849,10 @@ loc:FR-973 a rdfs:Class,
     sw:term_status "accepted"@en ;
     skos:broader loc:FR ;
     skos:definition "Concept representing region French Guiana in country France"@en ;
-    skos:exactMatch "https://www.iso.org/obp/ui/#iso:code:3166:FR-973"^^xsd:anyURI ;
+    skos:exactMatch loc:GF,
+        "https://www.iso.org/obp/ui/#iso:code:3166:FR-973"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "French Guiana"@en ;
-    skos:sameAs loc:GF ;
     loc:iso_alpha2 "FR-973" .
 
 loc:FR-974 a rdfs:Class,
@@ -20864,10 +20864,10 @@ loc:FR-974 a rdfs:Class,
     sw:term_status "accepted"@en ;
     skos:broader loc:FR ;
     skos:definition "Concept representing region Réunion in country France"@en ;
-    skos:exactMatch "https://www.iso.org/obp/ui/#iso:code:3166:FR-974"^^xsd:anyURI ;
+    skos:exactMatch loc:RE,
+        "https://www.iso.org/obp/ui/#iso:code:3166:FR-974"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "Réunion"@en ;
-    skos:sameAs loc:RE ;
     loc:iso_alpha2 "FR-974" .
 
 loc:FR-976 a rdfs:Class,
@@ -20879,10 +20879,10 @@ loc:FR-976 a rdfs:Class,
     sw:term_status "accepted"@en ;
     skos:broader loc:FR ;
     skos:definition "Concept representing region Wallis Mayotte in country France"@en ;
-    skos:exactMatch "https://www.iso.org/obp/ui/#iso:code:3166:FR-976"^^xsd:anyURI ;
+    skos:exactMatch loc:YT,
+        "https://www.iso.org/obp/ui/#iso:code:3166:FR-976"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "Mayotte"@en ;
-    skos:sameAs loc:YT ;
     loc:iso_alpha2 "FR-976" .
 
 loc:FR-ARA a rdfs:Class,
@@ -20936,10 +20936,10 @@ loc:FR-BL a rdfs:Class,
     sw:term_status "accepted"@en ;
     skos:broader loc:FR ;
     skos:definition "Concept representing region Saint-Barthélemy in country France"@en ;
-    skos:exactMatch "https://www.iso.org/obp/ui/#iso:code:3166:FR-BL"^^xsd:anyURI ;
+    skos:exactMatch loc:BL,
+        "https://www.iso.org/obp/ui/#iso:code:3166:FR-BL"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "Saint-Barthélemy"@en ;
-    skos:sameAs loc:BL ;
     loc:iso_alpha2 "FR-BL" .
 
 loc:FR-BRE a rdfs:Class,
@@ -21119,10 +21119,10 @@ loc:FR-MF a rdfs:Class,
     sw:term_status "accepted"@en ;
     skos:broader loc:FR ;
     skos:definition "Concept representing region Saint-Martin (France) in country France"@en ;
-    skos:exactMatch "https://www.iso.org/obp/ui/#iso:code:3166:FR-MF"^^xsd:anyURI ;
+    skos:exactMatch loc:MF,
+        "https://www.iso.org/obp/ui/#iso:code:3166:FR-MF"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "Saint-Martin (France)"@en ;
-    skos:sameAs loc:MF ;
     loc:iso_alpha2 "FR-MF" .
 
 loc:FR-N a rdfs:Class,
@@ -21162,10 +21162,10 @@ loc:FR-NC a rdfs:Class,
     sw:term_status "accepted"@en ;
     skos:broader loc:FR ;
     skos:definition "Concept representing region New Caledonia in country France"@en ;
-    skos:exactMatch "https://www.iso.org/obp/ui/#iso:code:3166:FR-NC"^^xsd:anyURI ;
+    skos:exactMatch loc:NC,
+        "https://www.iso.org/obp/ui/#iso:code:3166:FR-NC"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "New Caledonia"@en ;
-    skos:sameAs loc:NC ;
     loc:iso_alpha2 "FR-NC" .
 
 loc:FR-NOR a rdfs:Class,
@@ -21261,10 +21261,10 @@ loc:FR-PF a rdfs:Class,
     sw:term_status "accepted"@en ;
     skos:broader loc:FR ;
     skos:definition "Concept representing region French Polynesia in country France"@en ;
-    skos:exactMatch "https://www.iso.org/obp/ui/#iso:code:3166:FR-PF"^^xsd:anyURI ;
+    skos:exactMatch loc:PF,
+        "https://www.iso.org/obp/ui/#iso:code:3166:FR-PF"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "French Polynesia"@en ;
-    skos:sameAs loc:PF ;
     loc:iso_alpha2 "FR-PF" .
 
 loc:FR-PM a rdfs:Class,
@@ -21276,10 +21276,10 @@ loc:FR-PM a rdfs:Class,
     sw:term_status "accepted"@en ;
     skos:broader loc:FR ;
     skos:definition "Concept representing region Saint-Pierre and Miquelon in country France"@en ;
-    skos:exactMatch "https://www.iso.org/obp/ui/#iso:code:3166:FR-PM"^^xsd:anyURI ;
+    skos:exactMatch loc:PM,
+        "https://www.iso.org/obp/ui/#iso:code:3166:FR-PM"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "Saint-Pierre and Miquelon"@en ;
-    skos:sameAs loc:PM ;
     loc:iso_alpha2 "FR-PM" .
 
 loc:FR-Q a rdfs:Class,
@@ -21333,10 +21333,10 @@ loc:FR-TF a rdfs:Class,
     sw:term_status "accepted"@en ;
     skos:broader loc:FR ;
     skos:definition "Concept representing region French Southern and Antarctic Lands in country France"@en ;
-    skos:exactMatch "https://www.iso.org/obp/ui/#iso:code:3166:FR-TF"^^xsd:anyURI ;
+    skos:exactMatch loc:TF,
+        "https://www.iso.org/obp/ui/#iso:code:3166:FR-TF"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "French Southern and Antarctic Lands"@en ;
-    skos:sameAs loc:TF ;
     loc:iso_alpha2 "FR-TF" .
 
 loc:FR-V a rdfs:Class,
@@ -21362,10 +21362,10 @@ loc:FR-WF a rdfs:Class,
     sw:term_status "accepted"@en ;
     skos:broader loc:FR ;
     skos:definition "Concept representing region Wallis and Futuna in country France"@en ;
-    skos:exactMatch "https://www.iso.org/obp/ui/#iso:code:3166:FR-WF"^^xsd:anyURI ;
+    skos:exactMatch loc:WF,
+        "https://www.iso.org/obp/ui/#iso:code:3166:FR-WF"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "Wallis and Futuna"@en ;
-    skos:sameAs loc:WF ;
     loc:iso_alpha2 "FR-WF" .
 
 loc:GA a rdfs:Class,
@@ -25591,11 +25591,11 @@ loc:GF a rdfs:Class,
     sw:term_status "modified"@en ;
     skos:broader loc:FR ;
     skos:definition "Concept representing Country of French Guiana"@en ;
-    skos:exactMatch "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/GUF"^^xsd:anyURI,
+    skos:exactMatch loc:FR-973,
+        "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/GUF"^^xsd:anyURI,
         "https://www.iso.org/obp/ui/#iso:code:3166:GF"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "French Guiana"@en ;
-    skos:sameAs loc:FR-973 ;
     loc:iso_alpha2 "GF" ;
     loc:iso_alpha3 "GUF" ;
     loc:iso_numeric "254" ;
@@ -26185,11 +26185,11 @@ loc:GP a rdfs:Class,
     sw:term_status "modified"@en ;
     skos:broader loc:FR ;
     skos:definition "Concept representing Country of Guadeloupe"@en ;
-    skos:exactMatch "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/GLP"^^xsd:anyURI,
+    skos:exactMatch loc:FR-971,
+        "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/GLP"^^xsd:anyURI,
         "https://www.iso.org/obp/ui/#iso:code:3166:GP"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "Guadeloupe"@en ;
-    skos:sameAs loc:FR-971 ;
     loc:iso_alpha2 "GP" ;
     loc:iso_alpha3 "GLP" ;
     loc:iso_numeric "312" ;
@@ -27658,11 +27658,11 @@ loc:GU a rdfs:Class,
     sw:term_status "modified"@en ;
     skos:broader loc:US ;
     skos:definition "Concept representing Country of Guam"@en ;
-    skos:exactMatch "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/GUM"^^xsd:anyURI,
+    skos:exactMatch loc:US-GU,
+        "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/GUM"^^xsd:anyURI,
         "https://www.iso.org/obp/ui/#iso:code:3166:GU"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "Guam"@en ;
-    skos:sameAs loc:US-GU ;
     loc:iso_alpha2 "GU" ;
     loc:iso_alpha3 "GUM" ;
     loc:iso_numeric "316" ;
@@ -28030,11 +28030,11 @@ loc:HK a rdfs:Class,
     sw:term_status "modified"@en ;
     skos:broader loc:CN ;
     skos:definition "Concept representing Country of Hong Kong"@en ;
-    skos:exactMatch "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/HKG"^^xsd:anyURI,
+    skos:exactMatch loc:CN-HK,
+        "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/HKG"^^xsd:anyURI,
         "https://www.iso.org/obp/ui/#iso:code:3166:HK"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "China, Hong Kong Special Administrative Region"@en ;
-    skos:sameAs loc:CN-HK ;
     loc:iso_alpha2 "HK" ;
     loc:iso_alpha3 "HKG" ;
     loc:iso_numeric "344" ;
@@ -45586,11 +45586,11 @@ loc:MF a rdfs:Class,
     sw:term_status "modified"@en ;
     skos:broader loc:FR ;
     skos:definition "Concept representing Country of Saint Martin (French Part)"@en ;
-    skos:exactMatch "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/MAF"^^xsd:anyURI,
+    skos:exactMatch loc:FR-MF,
+        "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/MAF"^^xsd:anyURI,
         "https://www.iso.org/obp/ui/#iso:code:3166:MF"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "Saint Martin (French Part)"@en ;
-    skos:sameAs loc:FR-MF ;
     loc:iso_alpha2 "MF" ;
     loc:iso_alpha3 "MAF" ;
     loc:iso_numeric "663" ;
@@ -47980,11 +47980,11 @@ loc:MO a rdfs:Class,
     sw:term_status "modified"@en ;
     skos:broader loc:CN ;
     skos:definition "Concept representing Country of Macao"@en ;
-    skos:exactMatch "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/MAC"^^xsd:anyURI,
+    skos:exactMatch loc:CN-MO,
+        "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/MAC"^^xsd:anyURI,
         "https://www.iso.org/obp/ui/#iso:code:3166:MO"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "China, Macao Special Administrative Region"@en ;
-    skos:sameAs loc:CN-MO ;
     loc:iso_alpha2 "MO" ;
     loc:iso_alpha3 "MAC" ;
     loc:iso_numeric "446" ;
@@ -48001,11 +48001,11 @@ loc:MP a rdfs:Class,
     sw:term_status "modified"@en ;
     skos:broader loc:US ;
     skos:definition "Concept representing Country of Northern Mariana Islands"@en ;
-    skos:exactMatch "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/MNP"^^xsd:anyURI,
+    skos:exactMatch loc:US-MP,
+        "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/MNP"^^xsd:anyURI,
         "https://www.iso.org/obp/ui/#iso:code:3166:MP"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "Northern Mariana Islands"@en ;
-    skos:sameAs loc:US-MP ;
     loc:iso_alpha2 "MP" ;
     loc:iso_alpha3 "MNP" ;
     loc:iso_numeric "580" ;
@@ -48022,11 +48022,11 @@ loc:MQ a rdfs:Class,
     sw:term_status "modified"@en ;
     skos:broader loc:FR ;
     skos:definition "Concept representing Country of Martinique"@en ;
-    skos:exactMatch "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/MTQ"^^xsd:anyURI,
+    skos:exactMatch loc:FR-972,
+        "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/MTQ"^^xsd:anyURI,
         "https://www.iso.org/obp/ui/#iso:code:3166:MQ"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "Martinique"@en ;
-    skos:sameAs loc:FR-972 ;
     loc:iso_alpha2 "MQ" ;
     loc:iso_alpha3 "MTQ" ;
     loc:iso_numeric "474" ;
@@ -50968,11 +50968,11 @@ loc:NC a rdfs:Class,
     sw:term_status "modified"@en ;
     skos:broader loc:FR ;
     skos:definition "Concept representing Country of New Caledonia"@en ;
-    skos:exactMatch "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/NCL"^^xsd:anyURI,
+    skos:exactMatch loc:FR-NC,
+        "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/NCL"^^xsd:anyURI,
         "https://www.iso.org/obp/ui/#iso:code:3166:NC"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "New Caledonia"@en ;
-    skos:sameAs loc:FR-NC ;
     loc:iso_alpha2 "NC" ;
     loc:iso_alpha3 "NCL" ;
     loc:iso_numeric "540" ;
@@ -51954,10 +51954,10 @@ loc:NL-AW a rdfs:Class,
     sw:term_status "accepted"@en ;
     skos:broader loc:NL ;
     skos:definition "Concept representing region Aruba in country Netherlands"@en ;
-    skos:exactMatch "https://www.iso.org/obp/ui/#iso:code:3166:NL-AW"^^xsd:anyURI ;
+    skos:exactMatch loc:AW,
+        "https://www.iso.org/obp/ui/#iso:code:3166:NL-AW"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "Aruba"@en ;
-    skos:sameAs loc:AW ;
     loc:iso_alpha2 "NL-AW" .
 
 loc:NL-BQ1 a rdfs:Class,
@@ -51969,10 +51969,10 @@ loc:NL-BQ1 a rdfs:Class,
     sw:term_status "accepted"@en ;
     skos:broader loc:NL ;
     skos:definition "Concept representing region Bonaire in country Netherlands"@en ;
-    skos:exactMatch "https://www.iso.org/obp/ui/#iso:code:3166:NL-BQ1"^^xsd:anyURI ;
+    skos:exactMatch loc:BQ,
+        "https://www.iso.org/obp/ui/#iso:code:3166:NL-BQ1"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "Bonaire"@en ;
-    skos:sameAs loc:BQ ;
     loc:iso_alpha2 "NL-BQ1" .
 
 loc:NL-BQ2 a rdfs:Class,
@@ -51984,10 +51984,10 @@ loc:NL-BQ2 a rdfs:Class,
     sw:term_status "accepted"@en ;
     skos:broader loc:NL ;
     skos:definition "Concept representing region Saba in country Netherlands"@en ;
-    skos:exactMatch "https://www.iso.org/obp/ui/#iso:code:3166:NL-BQ2"^^xsd:anyURI ;
+    skos:exactMatch loc:BQ,
+        "https://www.iso.org/obp/ui/#iso:code:3166:NL-BQ2"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "Saba"@en ;
-    skos:sameAs loc:BQ ;
     loc:iso_alpha2 "NL-BQ2" .
 
 loc:NL-BQ3 a rdfs:Class,
@@ -51999,10 +51999,10 @@ loc:NL-BQ3 a rdfs:Class,
     sw:term_status "accepted"@en ;
     skos:broader loc:NL ;
     skos:definition "Concept representing region Sint Eustatius in country Netherlands"@en ;
-    skos:exactMatch "https://www.iso.org/obp/ui/#iso:code:3166:NL-BQ3"^^xsd:anyURI ;
+    skos:exactMatch loc:BQ,
+        "https://www.iso.org/obp/ui/#iso:code:3166:NL-BQ3"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "Sint Eustatius"@en ;
-    skos:sameAs loc:BQ ;
     loc:iso_alpha2 "NL-BQ3" .
 
 loc:NL-CW a rdfs:Class,
@@ -52014,10 +52014,10 @@ loc:NL-CW a rdfs:Class,
     sw:term_status "accepted"@en ;
     skos:broader loc:NL ;
     skos:definition "Concept representing region Curaçao in country Netherlands"@en ;
-    skos:exactMatch "https://www.iso.org/obp/ui/#iso:code:3166:NL-CW"^^xsd:anyURI ;
+    skos:exactMatch loc:CW,
+        "https://www.iso.org/obp/ui/#iso:code:3166:NL-CW"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "Curaçao"@en ;
-    skos:sameAs loc:CW ;
     loc:iso_alpha2 "NL-CW" .
 
 loc:NL-DR a rdfs:Class,
@@ -52155,10 +52155,10 @@ loc:NL-SX a rdfs:Class,
     sw:term_status "accepted"@en ;
     skos:broader loc:NL ;
     skos:definition "Concept representing region Sint Maarten, Dutch Caribbean in country Netherlands"@en ;
-    skos:exactMatch "https://www.iso.org/obp/ui/#iso:code:3166:NL-SX"^^xsd:anyURI ;
+    skos:exactMatch loc:SX,
+        "https://www.iso.org/obp/ui/#iso:code:3166:NL-SX"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "Sint Maarten, Dutch Caribbean"@en ;
-    skos:sameAs loc:SX ;
     loc:iso_alpha2 "NL-SX" .
 
 loc:NL-UT a rdfs:Class,
@@ -52428,10 +52428,10 @@ loc:NO-21 a rdfs:Class,
     sw:term_status "accepted"@en ;
     skos:broader loc:NO ;
     skos:definition "Concept representing region Svalbard in country Norway"@en ;
-    skos:exactMatch "https://www.iso.org/obp/ui/#iso:code:3166:NO-21"^^xsd:anyURI ;
+    skos:exactMatch loc:SJ,
+        "https://www.iso.org/obp/ui/#iso:code:3166:NO-21"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "Svalbard"@en ;
-    skos:sameAs loc:SJ ;
     loc:iso_alpha2 "NO-21" .
 
 loc:NO-22 a rdfs:Class,
@@ -52443,10 +52443,10 @@ loc:NO-22 a rdfs:Class,
     sw:term_status "accepted"@en ;
     skos:broader loc:NO ;
     skos:definition "Concept representing region Jan Mayen in country Norway"@en ;
-    skos:exactMatch "https://www.iso.org/obp/ui/#iso:code:3166:NO-22"^^xsd:anyURI ;
+    skos:exactMatch loc:SJ,
+        "https://www.iso.org/obp/ui/#iso:code:3166:NO-22"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "Jan Mayen"@en ;
-    skos:sameAs loc:SJ ;
     loc:iso_alpha2 "NO-22" .
 
 loc:NO-30 a rdfs:Class,
@@ -54356,11 +54356,11 @@ loc:PF a rdfs:Class,
     sw:term_status "modified"@en ;
     skos:broader loc:FR ;
     skos:definition "Concept representing Country of French Polynesia"@en ;
-    skos:exactMatch "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/PYF"^^xsd:anyURI,
+    skos:exactMatch loc:FR-PF,
+        "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/PYF"^^xsd:anyURI,
         "https://www.iso.org/obp/ui/#iso:code:3166:PF"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "French Polynesia"@en ;
-    skos:sameAs loc:FR-PF ;
     loc:iso_alpha2 "PF" ;
     loc:iso_alpha3 "PYF" ;
     loc:iso_numeric "258" ;
@@ -56579,11 +56579,11 @@ loc:PM a rdfs:Class,
     sw:term_status "modified"@en ;
     skos:broader loc:FR ;
     skos:definition "Concept representing Country of Saint Pierre and Miquelon"@en ;
-    skos:exactMatch "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/SPM"^^xsd:anyURI,
+    skos:exactMatch loc:FR-PM,
+        "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/SPM"^^xsd:anyURI,
         "https://www.iso.org/obp/ui/#iso:code:3166:PM"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "Saint Pierre and Miquelon"@en ;
-    skos:sameAs loc:FR-PM ;
     loc:iso_alpha2 "PM" ;
     loc:iso_alpha3 "SPM" ;
     loc:iso_numeric "666" ;
@@ -56618,11 +56618,11 @@ loc:PR a rdfs:Class,
     sw:term_status "modified"@en ;
     skos:broader loc:US ;
     skos:definition "Concept representing Country of Puerto Rico"@en ;
-    skos:exactMatch "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/PRI"^^xsd:anyURI,
+    skos:exactMatch loc:US-PR,
+        "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/PRI"^^xsd:anyURI,
         "https://www.iso.org/obp/ui/#iso:code:3166:PR"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "Puerto Rico"@en ;
-    skos:sameAs loc:US-PR ;
     loc:iso_alpha2 "PR" ;
     loc:iso_alpha3 "PRI" ;
     loc:iso_numeric "630" ;
@@ -57839,11 +57839,11 @@ loc:RE a rdfs:Class,
     sw:term_status "modified"@en ;
     skos:broader loc:FR ;
     skos:definition "Concept representing Country of Réunion"@en ;
-    skos:exactMatch "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/REU"^^xsd:anyURI,
+    skos:exactMatch loc:FR-974,
+        "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/REU"^^xsd:anyURI,
         "https://www.iso.org/obp/ui/#iso:code:3166:RE"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "Réunion"@en ;
-    skos:sameAs loc:FR-974 ;
     loc:iso_alpha2 "RE" ;
     loc:iso_alpha3 "REU" ;
     loc:iso_numeric "638" ;
@@ -64436,12 +64436,12 @@ loc:SJ a rdfs:Class,
     sw:term_status "modified"@en ;
     skos:broader loc:NO ;
     skos:definition "Concept representing Country of Svalbard and Jan Mayen Islands"@en ;
-    skos:exactMatch "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/SJM"^^xsd:anyURI,
+    skos:exactMatch loc:NO-21,
+        loc:NO-22,
+        "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/SJM"^^xsd:anyURI,
         "https://www.iso.org/obp/ui/#iso:code:3166:SJ"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "Svalbard and Jan Mayen Islands"@en ;
-    skos:sameAs loc:NO-21,
-        loc:NO-22 ;
     loc:iso_alpha2 "SJ" ;
     loc:iso_alpha3 "SJM" ;
     loc:iso_numeric "744" ;
@@ -65850,11 +65850,11 @@ loc:SX a rdfs:Class,
     sw:term_status "modified"@en ;
     skos:broader loc:NL ;
     skos:definition "Concept representing Country of Sint Maarten (Dutch part)"@en ;
-    skos:exactMatch "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/SXM"^^xsd:anyURI,
+    skos:exactMatch loc:NL-SX,
+        "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/SXM"^^xsd:anyURI,
         "https://www.iso.org/obp/ui/#iso:code:3166:SX"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "Sint Maarten (Dutch part)"@en ;
-    skos:sameAs loc:NL-SX ;
     loc:iso_alpha2 "SX" ;
     loc:iso_alpha3 "SXM" ;
     loc:iso_numeric "534" ;
@@ -66468,11 +66468,11 @@ loc:TF a rdfs:Class,
     sw:term_status "modified"@en ;
     skos:broader loc:FR ;
     skos:definition "Concept representing Country of French Southern Territories"@en ;
-    skos:exactMatch "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/ATF"^^xsd:anyURI,
+    skos:exactMatch loc:FR-TF,
+        "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/ATF"^^xsd:anyURI,
         "https://www.iso.org/obp/ui/#iso:code:3166:TF"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "French Southern Territories"@en ;
-    skos:sameAs loc:FR-TF ;
     loc:iso_alpha2 "TF" ;
     loc:iso_alpha3 "ATF" ;
     loc:iso_numeric "260" ;
@@ -70182,7 +70182,8 @@ loc:TW a rdfs:Class,
     sw:term_status "modified"@en ;
     skos:broader dpv:Country ;
     skos:definition "Concept representing Country of Taiwan (Province of China)"@en ;
-    skos:exactMatch "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/TWN"^^xsd:anyURI,
+    skos:exactMatch loc:CN-TW,
+        "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/TWN"^^xsd:anyURI,
         "https://www.iso.org/obp/ui/#iso:code:3166:TW"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:narrower loc:TW-CHA,
@@ -70211,7 +70212,6 @@ loc:TW a rdfs:Class,
         loc:TW-TXQ,
         loc:TW-YUN ;
     skos:prefLabel "Taiwan (Province of China)"@en ;
-    skos:sameAs loc:CN-TW ;
     loc:iso_alpha2 "TW" ;
     loc:iso_alpha3 "TWN" ;
     loc:iso_numeric "158" .
@@ -72011,7 +72011,8 @@ loc:UM a rdfs:Class,
     sw:term_status "modified"@en ;
     skos:broader loc:US ;
     skos:definition "Concept representing Country of United States Minor Outlying Islands"@en ;
-    skos:exactMatch "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/UMI"^^xsd:anyURI,
+    skos:exactMatch loc:US-UM,
+        "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/UMI"^^xsd:anyURI,
         "https://www.iso.org/obp/ui/#iso:code:3166:UM"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:narrower loc:UM-67,
@@ -72024,7 +72025,6 @@ loc:UM a rdfs:Class,
         loc:UM-89,
         loc:UM-95 ;
     skos:prefLabel "United States Minor Outlying Islands"@en ;
-    skos:sameAs loc:US-UM ;
     loc:iso_alpha2 "UM" ;
     loc:iso_alpha3 "UMI" ;
     loc:iso_numeric "581" ;
@@ -72288,10 +72288,10 @@ loc:US-AS a rdfs:Class,
     sw:term_status "accepted"@en ;
     skos:broader loc:US ;
     skos:definition "Concept representing region American Samoa in country United States of America"@en ;
-    skos:exactMatch "https://www.iso.org/obp/ui/#iso:code:3166:US-AS"^^xsd:anyURI ;
+    skos:exactMatch loc:AS,
+        "https://www.iso.org/obp/ui/#iso:code:3166:US-AS"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "American Samoa"@en ;
-    skos:sameAs loc:AS ;
     loc:iso_alpha2 "US-AS" .
 
 loc:US-AZ a rdfs:Class,
@@ -72415,10 +72415,10 @@ loc:US-GU a rdfs:Class,
     sw:term_status "accepted"@en ;
     skos:broader loc:US ;
     skos:definition "Concept representing region Guam in country United States of America"@en ;
-    skos:exactMatch "https://www.iso.org/obp/ui/#iso:code:3166:US-GU"^^xsd:anyURI ;
+    skos:exactMatch loc:GU,
+        "https://www.iso.org/obp/ui/#iso:code:3166:US-GU"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "Guam"@en ;
-    skos:sameAs loc:GU ;
     loc:iso_alpha2 "US-GU" .
 
 loc:US-HI a rdfs:Class,
@@ -72626,10 +72626,10 @@ loc:US-MP a rdfs:Class,
     sw:term_status "accepted"@en ;
     skos:broader loc:US ;
     skos:definition "Concept representing region Northern Mariana Islands in country United States of America"@en ;
-    skos:exactMatch "https://www.iso.org/obp/ui/#iso:code:3166:US-MP"^^xsd:anyURI ;
+    skos:exactMatch loc:MP,
+        "https://www.iso.org/obp/ui/#iso:code:3166:US-MP"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "Northern Mariana Islands"@en ;
-    skos:sameAs loc:MP ;
     loc:iso_alpha2 "US-MP" .
 
 loc:US-MS a rdfs:Class,
@@ -72837,10 +72837,10 @@ loc:US-PR a rdfs:Class,
     sw:term_status "accepted"@en ;
     skos:broader loc:US ;
     skos:definition "Concept representing region Puerto Rico in country United States of America"@en ;
-    skos:exactMatch "https://www.iso.org/obp/ui/#iso:code:3166:US-PR"^^xsd:anyURI ;
+    skos:exactMatch loc:PR,
+        "https://www.iso.org/obp/ui/#iso:code:3166:US-PR"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "Puerto Rico"@en ;
-    skos:sameAs loc:PR ;
     loc:iso_alpha2 "US-PR" .
 
 loc:US-RI a rdfs:Class,
@@ -72922,10 +72922,10 @@ loc:US-UM a rdfs:Class,
     sw:term_status "accepted"@en ;
     skos:broader loc:US ;
     skos:definition "Concept representing region United States Minor Outlying Islands in country United States of America"@en ;
-    skos:exactMatch "https://www.iso.org/obp/ui/#iso:code:3166:US-UM"^^xsd:anyURI ;
+    skos:exactMatch loc:UM,
+        "https://www.iso.org/obp/ui/#iso:code:3166:US-UM"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "United States Minor Outlying Islands"@en ;
-    skos:sameAs loc:UM ;
     loc:iso_alpha2 "US-UM" .
 
 loc:US-UT a rdfs:Class,
@@ -72965,10 +72965,10 @@ loc:US-VI a rdfs:Class,
     sw:term_status "accepted"@en ;
     skos:broader loc:US ;
     skos:definition "Concept representing Region U.S. Virgin Islands in Country USA"@en ;
-    skos:exactMatch "https://www.iso.org/obp/ui/#iso:code:3166:US-VI"^^xsd:anyURI ;
+    skos:exactMatch loc:VI,
+        "https://www.iso.org/obp/ui/#iso:code:3166:US-VI"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "U.S. Virgin Islands"@en ;
-    skos:sameAs loc:VI ;
     loc:iso_alpha2 "US-VI" .
 
 loc:US-VT a rdfs:Class,
@@ -74105,11 +74105,11 @@ loc:VI a rdfs:Class,
     sw:term_status "modified"@en ;
     skos:broader loc:US ;
     skos:definition "Concept representing Country of United States Virgin Islands"@en ;
-    skos:exactMatch "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/VIR"^^xsd:anyURI,
+    skos:exactMatch loc:US-VI,
+        "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/VIR"^^xsd:anyURI,
         "https://www.iso.org/obp/ui/#iso:code:3166:VI"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "United States Virgin Islands"@en ;
-    skos:sameAs loc:US-VI ;
     loc:iso_alpha2 "VI" ;
     loc:iso_alpha3 "VIR" ;
     loc:iso_numeric "850" ;
@@ -75182,14 +75182,14 @@ loc:WF a rdfs:Class,
     sw:term_status "modified"@en ;
     skos:broader loc:FR ;
     skos:definition "Concept representing Country of Wallis and Futuna Islands"@en ;
-    skos:exactMatch "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/WLF"^^xsd:anyURI,
+    skos:exactMatch loc:FR-WF,
+        "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/WLF"^^xsd:anyURI,
         "https://www.iso.org/obp/ui/#iso:code:3166:WF"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:narrower loc:WF-AL,
         loc:WF-SG,
         loc:WF-UV ;
     skos:prefLabel "Wallis and Futuna Islands"@en ;
-    skos:sameAs loc:FR-WF ;
     loc:iso_alpha2 "WF" ;
     loc:iso_alpha3 "WLF" ;
     loc:iso_numeric "876" ;
@@ -75584,11 +75584,11 @@ loc:YT a rdfs:Class,
     sw:term_status "modified"@en ;
     skos:broader loc:FR ;
     skos:definition "Concept representing Country of Mayotte"@en ;
-    skos:exactMatch "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/MYT"^^xsd:anyURI,
+    skos:exactMatch loc:FR-976,
+        "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/MYT"^^xsd:anyURI,
         "https://www.iso.org/obp/ui/#iso:code:3166:YT"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "Mayotte"@en ;
-    skos:sameAs loc:FR-976 ;
     loc:iso_alpha2 "YT" ;
     loc:iso_alpha3 "MYT" ;
     loc:iso_numeric "175" ;
