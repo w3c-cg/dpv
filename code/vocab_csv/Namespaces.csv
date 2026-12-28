@@ -10,7 +10,7 @@ pd,https://w3id.org/dpv/pd#,Personal Data concepts extended DPV,2024-06-12,appro
 tech,https://w3id.org/dpv/tech#,Technology concepts extended DPV,2024-06-12,approved,,,
 legal,https://w3id.org/dpv/legal#,Legal concepts extended DPV,2024-06-12,approved,,,
 risk,https://w3id.org/dpv/risk#,Risk Management concepts extended DPV,2024-06-12,approved,,,
-eu-rights,https://w3id.org/dpv/rights/eu#,EU-Rights concepts extended DPV,2024-06-12,approved,,,
+eu-rights,https://w3id.org/dpv/legal/eu/rights#,EU-Rights concepts extended DPV,2024-06-12,approved,,,
 eu-dga,https://w3id.org/dpv/legal/eu/dga#,EU-DGA concepts extended DPV,2024-06-12,approved,,,
 eu-aiact,https://w3id.org/dpv/legal/eu/aiact#,EU-AI Act concepts extended DPV,2024-06-12,approved,,,
 eu-nis2,https://w3id.org/dpv/legal/eu/nis2#,EU-NIS2 concepts extended DPV,2024-06-12,approved,,,
