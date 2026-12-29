@@ -902,11 +902,10 @@ sector-health:InsuranceManagement a rdfs:Class,
         skos:Concept,
         dpv:Purpose ;
     dct:created "2024-12-01"^^xsd:date ;
-    dct:modified "2025-10-28"^^xsd:date ;
+    dct:modified "2026-12-29"^^xsd:date ;
     rdfs:isDefinedBy sector-health: ;
     sw:term_status "modified"@en ;
-    skos:broader dpv:InsuranceManagement,
-        sector-health:HealthcareManagement ;
+    skos:broader sector-health:HealthcareManagement ;
     skos:definition "Purposes associated with management of insurance as part of providing healthcare services"@en ;
     skos:inScheme sector-health:purposes-classes ;
     skos:prefLabel "Insurance Management"@en .
@@ -953,7 +952,7 @@ sector-health:LipidomicData a rdfs:Class,
     dct:created "2026-02-04"^^xsd:date ;
     rdfs:isDefinedBy sector-health: ;
     sw:term_status "accepted"@en ;
-    skos:broader pd:Molecular ;
+    skos:broader pd:Health ;
     skos:definition "Information about lipidomic data"@en ;
     skos:inScheme sector-health:data-classes ;
     skos:prefLabel "Lipidomic Data"@en .
@@ -1178,7 +1177,7 @@ sector-health:MetabolomicData a rdfs:Class,
     dct:created "2026-02-04"^^xsd:date ;
     rdfs:isDefinedBy sector-health: ;
     sw:term_status "accepted"@en ;
-    skos:broader pd:Molecular ;
+    skos:broader pd:Health ;
     skos:definition "Information about metabolomic data"@en ;
     skos:inScheme sector-health:data-classes ;
     skos:prefLabel "Metabolomic Data"@en .
@@ -1532,7 +1531,7 @@ sector-health:ProteomicData a rdfs:Class,
     dct:created "2026-02-04"^^xsd:date ;
     rdfs:isDefinedBy sector-health: ;
     sw:term_status "accepted"@en ;
-    skos:broader pd:Molecular ;
+    skos:broader pd:Health ;
     skos:definition "Information about proteomic data"@en ;
     skos:inScheme sector-health:data-classes ;
     skos:prefLabel "Proteomic Data"@en .
@@ -1899,7 +1898,7 @@ sector-health:TranscriptomicData a rdfs:Class,
     dct:created "2026-02-04"^^xsd:date ;
     rdfs:isDefinedBy sector-health: ;
     sw:term_status "accepted"@en ;
-    skos:broader pd:Molecular ;
+    skos:broader pd:Health ;
     skos:definition "Information about transcriptomic data"@en ;
     skos:inScheme sector-health:data-classes ;
     skos:prefLabel "Transcriptomic Data"@en .

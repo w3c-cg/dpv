@@ -313,7 +313,7 @@ sector-health:LipidomicData a rdfs:Class,
     dct:created "2026-02-04"^^xsd:date ;
     rdfs:isDefinedBy sector-health: ;
     sw:term_status "accepted"@en ;
-    skos:broader pd:Molecular ;
+    skos:broader pd:Health ;
     skos:definition "Information about lipidomic data"@en ;
     skos:inScheme sector-health:data-classes ;
     skos:prefLabel "Lipidomic Data"@en .
@@ -397,7 +397,7 @@ sector-health:MetabolomicData a rdfs:Class,
     dct:created "2026-02-04"^^xsd:date ;
     rdfs:isDefinedBy sector-health: ;
     sw:term_status "accepted"@en ;
-    skos:broader pd:Molecular ;
+    skos:broader pd:Health ;
     skos:definition "Information about metabolomic data"@en ;
     skos:inScheme sector-health:data-classes ;
     skos:prefLabel "Metabolomic Data"@en .
@@ -529,7 +529,7 @@ sector-health:ProteomicData a rdfs:Class,
     dct:created "2026-02-04"^^xsd:date ;
     rdfs:isDefinedBy sector-health: ;
     sw:term_status "accepted"@en ;
-    skos:broader pd:Molecular ;
+    skos:broader pd:Health ;
     skos:definition "Information about proteomic data"@en ;
     skos:inScheme sector-health:data-classes ;
     skos:prefLabel "Proteomic Data"@en .
@@ -601,7 +601,7 @@ sector-health:TranscriptomicData a rdfs:Class,
     dct:created "2026-02-04"^^xsd:date ;
     rdfs:isDefinedBy sector-health: ;
     sw:term_status "accepted"@en ;
-    skos:broader pd:Molecular ;
+    skos:broader pd:Health ;
     skos:definition "Information about transcriptomic data"@en ;
     skos:inScheme sector-health:data-classes ;
     skos:prefLabel "Transcriptomic Data"@en .

@@ -440,11 +440,10 @@ sector-health:InsuranceManagement a rdfs:Class,
         skos:Concept,
         dpv:Purpose ;
     dct:created "2024-12-01"^^xsd:date ;
-    dct:modified "2025-10-28"^^xsd:date ;
+    dct:modified "2026-12-29"^^xsd:date ;
     rdfs:isDefinedBy sector-health: ;
     sw:term_status "modified"@en ;
-    skos:broader dpv:InsuranceManagement,
-        sector-health:HealthcareManagement ;
+    skos:broader sector-health:HealthcareManagement ;
     skos:definition "Purposes associated with management of insurance as part of providing healthcare services"@en ;
     skos:inScheme sector-health:purposes-classes ;
     skos:prefLabel "Insurance Management"@en .
