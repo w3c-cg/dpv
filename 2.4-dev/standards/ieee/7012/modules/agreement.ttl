@@ -162,8 +162,7 @@ ieee-7012:SD-BASE-ATP a rdfs:Class,
     dpv:hasObligation ieee-7012:ServiceDeliveryRequired ;
     dpv:hasPermission ieee-7012:Analytics2PAllowed,
         ieee-7012:Profiling2PAllowed,
-        <https://w3id.org/dpv/standards/ieee/7012#Tracking2PAllowed
-> ;
+        ieee-7012:Tracking2PAllowed ;
     dpv:hasProhibition ieee-7012:Analytics3PDisallowed,
         ieee-7012:Profiling3PDisallowed,
         ieee-7012:SharingDataDisallowed,
@@ -184,8 +183,7 @@ ieee-7012:SD-BASE-ATP-DP a rdfs:Class,
         ieee-7012:ServiceDeliveryRequired ;
     dpv:hasPermission ieee-7012:Analytics2PAllowed,
         ieee-7012:Profiling2PAllowed,
-        <https://w3id.org/dpv/standards/ieee/7012#Tracking2PAllowed
-> ;
+        ieee-7012:Tracking2PAllowed ;
     dpv:hasProhibition ieee-7012:Analytics3PDisallowed,
         ieee-7012:Profiling3PDisallowed,
         ieee-7012:SharingDataDisallowed,
@@ -205,8 +203,7 @@ ieee-7012:SD-BASE-ATP-S3P a rdfs:Class,
     dpv:hasPermission ieee-7012:Analytics2PAllowed,
         ieee-7012:Profiling2PAllowed,
         ieee-7012:SharingDataAnonymised3PAllowed,
-        <https://w3id.org/dpv/standards/ieee/7012#Tracking2PAllowed
-> ;
+        ieee-7012:Tracking2PAllowed ;
     dpv:hasProhibition ieee-7012:Analytics3PDisallowed,
         ieee-7012:Profiling3PDisallowed,
         ieee-7012:SharingDataNonAnonymised3PDisallowed,
@@ -228,8 +225,7 @@ ieee-7012:SD-BASE-ATP-S3P-DP a rdfs:Class,
     dpv:hasPermission ieee-7012:Analytics2PAllowed,
         ieee-7012:Profiling2PAllowed,
         ieee-7012:SharingDataAnonymised3PAllowed,
-        <https://w3id.org/dpv/standards/ieee/7012#Tracking2PAllowed
-> ;
+        ieee-7012:Tracking2PAllowed ;
     dpv:hasProhibition ieee-7012:Analytics3PDisallowed,
         ieee-7012:Profiling3PDisallowed,
         ieee-7012:SharingDataNonAnonymised3PDisallowed,
