@@ -1,6 +1,5 @@
 @prefix bibo: <http://purl.org/ontology/bibo/> .
 @prefix dcam: <http://purl.org/dc/dcam/> .
-@prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dct: <http://purl.org/dc/terms/> .
 @prefix dex: <https://w3id.org/dpv/examples#> .
 @prefix dpv: <https://w3id.org/dpv#> .
@@ -21,14 +20,6 @@
 @prefix sw: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
 @prefix vann: <http://purl.org/vocab/vann/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
-
-dcat:Resource a rdfs:Class,
-        skos:Concept ;
-    dct:created "2022-11-02"^^xsd:date ;
-    rdfs:isDefinedBy dpv: ;
-    skos:inScheme dpv:rights-classes ;
-    skos:prefLabel "dcat:Resource"@en ;
-    skos:scopeNote "A dataset, data service, or any other resource associated with Right Exercise - such as for providing a copy of data"@en .
 
 dpv:AIGovernance a rdfs:Class,
         skos:Concept,
@@ -13431,58 +13422,6 @@ dpv:ZeroKnowledgeAuthentication a rdfs:Class,
     skos:inScheme dpv:technical-measures-classes ;
     skos:prefLabel "Zero Knowledge Authentication"@en .
 
-dct:accessRights a rdf:Property,
-        skos:Concept ;
-    rdfs:isDefinedBy dpv: ;
-    skos:inScheme dpv:rights-properties ;
-    skos:prefLabel "dct:accessRights"@en ;
-    skos:scopeNote "Also used for specifying constraints on access associated with Rights Exercising (e.g. User must log in) or access to provided data (e.g. access via link)"@en .
-
-dct:format a rdf:Property,
-        skos:Concept ;
-    rdfs:isDefinedBy dpv: ;
-    skos:inScheme dpv:rights-properties ;
-    skos:prefLabel "dct:format"@en ;
-    skos:scopeNote "Also used for specifying the format of provided information, for example a CSV dataset"@en .
-
-dct:hasPart a rdf:Property,
-        skos:Concept ;
-    dcam:domainIncludes dpv:RightExerciseRecord ;
-    dcam:rangeIncludes dpv:RightExerciseActivity ;
-    rdfs:isDefinedBy dpv: ;
-    skos:inScheme dpv:rights-properties ;
-    skos:prefLabel "dct:hasPart"@en ;
-    skos:scopeNote "Also used for specifying a RightExerciseRecord has RightExerciseActivity as part of its records"@en ;
-    schema:domainIncludes dpv:RightExerciseRecord ;
-    schema:rangeIncludes dpv:RightExerciseActivity .
-
-dct:isPartOf a rdf:Property,
-        skos:Concept ;
-    dcam:domainIncludes dpv:RightExerciseActivity ;
-    dcam:rangeIncludes dpv:RightExerciseRecord ;
-    rdfs:isDefinedBy dpv: ;
-    skos:inScheme dpv:rights-properties ;
-    skos:prefLabel "dct:isPartOf"@en ;
-    skos:scopeNote "Also used for specifying a RightExerciseActivity is part of a RightExerciseRecord"@en ;
-    schema:domainIncludes dpv:RightExerciseActivity ;
-    schema:rangeIncludes dpv:RightExerciseRecord .
-
-dct:valid a rdf:Property,
-        skos:Concept ;
-    rdfs:isDefinedBy dpv: ;
-    skos:inScheme dpv:rights-properties ;
-    skos:prefLabel "dct:valid"@en ;
-    skos:scopeNote "Also used for specifying the temporal validity of an activity associated with Right Exercise. For example, limits on duration for providing or accessing provided information"@en .
-
-foaf:page a rdf:Property,
-        skos:Concept ;
-    dcam:domainIncludes dpv:RightExerciseActivity ;
-    rdfs:isDefinedBy dpv: ;
-    skos:inScheme dpv:rights-properties ;
-    skos:prefLabel "foaf:page"@en ;
-    skos:scopeNote "Also used to indicate a web page or document providing information or functionality associated with a Right Exercise"@en ;
-    schema:domainIncludes dpv:RightExerciseActivity .
-
 <https://w3id.org/dpv> a owl:Ontology,
         profile:Profile ;
     rdfs:label "DPV"@en ;
@@ -14245,7 +14184,6 @@ dpv:hasJurisdiction a rdf:Property,
 
 dpv:hasJustification a rdf:Property,
         skos:Concept ;
-    dcam:domainIncludes dpv:RightExerciseActivity ;
     dcam:rangeIncludes dpv:Justification ;
     dct:contributor _:person-harshvardhan-j-pandit ;
     dct:created "2022-06-15"^^xsd:date ;
@@ -14258,11 +14196,8 @@ dpv:hasJustification a rdf:Property,
     rdfs:isDefinedBy dpv: ;
     sw:term_status "accepted"@en ;
     skos:definition "Indicates a justification for specified concept or context"@en ;
-    skos:inScheme dpv:context-properties,
-        dpv:rights-properties ;
+    skos:inScheme dpv:context-properties ;
     skos:prefLabel "has justification"@en ;
-    skos:scopeNote "Also used for specifying a justification for non-fulfilment of Right Exercise"@en ;
-    schema:domainIncludes dpv:RightExerciseActivity ;
     schema:rangeIncludes dpv:Justification .
 
 dpv:hasLawfulness a rdf:Property,
@@ -15108,8 +15043,6 @@ dpv:hasUnstructuredData a rdf:Property,
 
 dpv:isAfter a rdf:Property,
         skos:Concept ;
-    dcam:domainIncludes dpv:RightExerciseActivity ;
-    dcam:rangeIncludes dpv:RightExerciseActivity ;
     dct:contributor _:person-georg-p-krog,
         _:person-harshvardhan-j-pandit,
         _:person-julian-flake ;
@@ -15117,12 +15050,8 @@ dpv:isAfter a rdf:Property,
     rdfs:isDefinedBy dpv: ;
     sw:term_status "accepted"@en ;
     skos:definition "Indicates the specified concepts is 'after' this concept in some context"@en ;
-    skos:inScheme dpv:context-properties,
-        dpv:rights-properties ;
-    skos:prefLabel "is after"@en ;
-    skos:scopeNote "Also used for specifying a RightExerciseActivity occurs before another RightExerciseActivity"@en ;
-    schema:domainIncludes dpv:RightExerciseActivity ;
-    schema:rangeIncludes dpv:RightExerciseActivity .
+    skos:inScheme dpv:context-properties ;
+    skos:prefLabel "is after"@en .
 
 dpv:isApplicableFor a rdf:Property,
         skos:Concept ;
@@ -15154,8 +15083,6 @@ dpv:isAuthorityFor a rdf:Property,
 
 dpv:isBefore a rdf:Property,
         skos:Concept ;
-    dcam:domainIncludes dpv:RightExerciseActivity ;
-    dcam:rangeIncludes dpv:RightExerciseActivity ;
     dct:contributor _:person-georg-p-krog,
         _:person-harshvardhan-j-pandit,
         _:person-julian-flake ;
@@ -15163,12 +15090,8 @@ dpv:isBefore a rdf:Property,
     rdfs:isDefinedBy dpv: ;
     sw:term_status "accepted"@en ;
     skos:definition "Indicates the specified concepts is 'before' this concept in some context"@en ;
-    skos:inScheme dpv:context-properties,
-        dpv:rights-properties ;
-    skos:prefLabel "is before"@en ;
-    skos:scopeNote "Also used for specifying a RightExerciseActivity occurs before another RightExerciseActivity"@en ;
-    schema:domainIncludes dpv:RightExerciseActivity ;
-    schema:rangeIncludes dpv:RightExerciseActivity .
+    skos:inScheme dpv:context-properties ;
+    skos:prefLabel "is before"@en .
 
 dpv:isDeterminedByEntity a rdf:Property,
         skos:Concept ;
@@ -15210,7 +15133,6 @@ dpv:isExercisedAt a rdf:Property,
 
 dpv:isImplementedByEntity a rdf:Property,
         skos:Concept ;
-    dcam:domainIncludes dpv:RightExerciseActivity ;
     dcam:rangeIncludes dpv:Entity ;
     dct:contributor _:person-axel-polleres,
         _:person-beatriz-esteves,
@@ -15224,12 +15146,9 @@ dpv:isImplementedByEntity a rdf:Property,
     rdfs:isDefinedBy dpv: ;
     sw:term_status "accepted"@en ;
     skos:definition "Indicates implementation details such as entities or agents"@en ;
-    skos:inScheme dpv:processing-context-properties,
-        dpv:rights-properties ;
+    skos:inScheme dpv:processing-context-properties ;
     skos:prefLabel "is implemented by entity"@en ;
-    skos:scopeNote "Also used to indicate the Entity that implements or performs a Right Exercise Activity"@en,
-        "The use of 'entity' is inclusive of entities (e.g. Data Processor) as well as 'agent' (e.g. DPO). For indicating technological implementation, the property isImplementedByTechnology should be used."@en ;
-    schema:domainIncludes dpv:RightExerciseActivity ;
+    skos:scopeNote "The use of 'entity' is inclusive of entities (e.g. Data Processor) as well as 'agent' (e.g. DPO). For indicating technological implementation, the property isImplementedByTechnology should be used."@en ;
     schema:rangeIncludes dpv:Entity .
 
 dpv:isImplementedUsingTechnology a rdf:Property,
@@ -15602,6 +15521,8 @@ dpv:hasRepresentative a rdf:Property,
 
 dpv:purposes-properties a skos:ConceptScheme .
 
+dpv:rights-properties a skos:ConceptScheme .
+
 <https://w3id.org/dpv/examples> a profile:ResourceDescriptor ;
     dct:conformsTo <https://www.w3.org/TR/html/> ;
     dct:format <https://www.iana.org/assignments/media-types/text/html> ;
@@ -15714,7 +15635,6 @@ dpv:hasOrganisationalMeasure a rdf:Property,
 
 dpv:hasRecipient a rdf:Property,
         skos:Concept ;
-    dcam:domainIncludes dpv:RightExerciseActivity ;
     dcam:rangeIncludes dpv:Recipient ;
     dct:contributor _:person-axel-polleres,
         _:person-bud-bruegger,
@@ -15729,11 +15649,8 @@ dpv:hasRecipient a rdf:Property,
     sw:term_status "accepted"@en ;
     skos:broader dpv:hasEntity ;
     skos:definition "Indicates Recipient of Data"@en ;
-    skos:inScheme dpv:entities-legalrole-properties,
-        dpv:rights-properties ;
+    skos:inScheme dpv:entities-legalrole-properties ;
     skos:prefLabel "has recipient"@en ;
-    skos:scopeNote "Also used to indicate the Recipient of a Right Exercise Activity"@en ;
-    schema:domainIncludes dpv:RightExerciseActivity ;
     schema:rangeIncludes dpv:Recipient .
 
 dpv:hasScale a rdf:Property,
@@ -15767,6 +15684,8 @@ dpv:hasRule a rdf:Property,
     schema:domainIncludes dpv:Context ;
     schema:rangeIncludes dpv:Rule .
 
+dpv:rights-classes a skos:ConceptScheme .
+
 dpv:TOM-properties a skos:ConceptScheme .
 
 dpv:entities-legalrole-classes a skos:ConceptScheme .
@@ -15774,8 +15693,6 @@ dpv:entities-legalrole-classes a skos:ConceptScheme .
 dpv:entities-properties a skos:ConceptScheme .
 
 dpv:physical-measures-classes a skos:ConceptScheme .
-
-dpv:rights-classes a skos:ConceptScheme .
 
 dpv:entities-legalrole-properties a skos:ConceptScheme .
 
@@ -15804,8 +15721,6 @@ dpv:status-properties a skos:ConceptScheme .
 
 dpv:contract-clause-classes a skos:ConceptScheme .
 
-dpv:rights-properties a skos:ConceptScheme .
-
 dpv:risk-properties a skos:ConceptScheme .
 
 dpv:context-properties a skos:ConceptScheme .
@@ -15814,7 +15729,6 @@ dpv:legal-basis-classes a skos:ConceptScheme .
 
 dpv:hasStatus a rdf:Property,
         skos:Concept ;
-    dcam:domainIncludes dpv:RightExerciseActivity ;
     dcam:rangeIncludes dpv:Status ;
     dct:contributor _:person-harshvardhan-j-pandit ;
     dct:created "2022-05-18"^^xsd:date ;
@@ -15822,11 +15736,8 @@ dpv:hasStatus a rdf:Property,
     rdfs:isDefinedBy dpv: ;
     sw:term_status "accepted"@en ;
     skos:definition "Indicates the status of specified concept"@en ;
-    skos:inScheme dpv:rights-properties,
-        dpv:status-properties ;
+    skos:inScheme dpv:status-properties ;
     skos:prefLabel "has status"@en ;
-    skos:scopeNote "Also used to Indicate the status of a Right Exercise Activity"@en ;
-    schema:domainIncludes dpv:RightExerciseActivity ;
     schema:rangeIncludes dpv:Status .
 
 dpv:legal-basis-status-classes a skos:ConceptScheme .

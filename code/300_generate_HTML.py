@@ -703,14 +703,15 @@ def make_anchor_link(concept:str|dict) -> str:
     Generates an HTML anchor link using the given concept.
     Can be passed a string (prefixed term) or a dict
     """
-    if type(concept) == str:
+    assert type(concept) == str
+    if concept in DATA.concepts: # external concept
         concept = DATA.concepts[concept]
+        iri = concept['iri']
+        term = concept['term']
+        prefix = concept['prefix']
     else:
-        DEBUG(f'{concept=}')
-        DEBUG(type(concept))
-    iri = concept['iri']
-    term = concept['term']
-    prefix = concept['prefix']
+        prefix, term = concept.split(':')
+        iri = NAMESPACES[prefix][term]
     return f"<a href='{iri}'><code>{prefix}:{term}</code></a>"
 
 

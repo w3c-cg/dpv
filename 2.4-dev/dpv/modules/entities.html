@@ -797,18 +797,18 @@
         <p>To indicate an entity acting as the representative of the controller, the concept [=Representative=] and relation [=hasRepresentative=] are provided. Representatives can be present to maintain presence in multiple jurisdictions without the controller having to open new units in those divisions. The location or jurisdiction of representatives can be expressed by using the DPV concepts e.g. `hasLocation` and `hasJurisdiction`.</p>
           <aside class="example" title="Indicating Controller identity and details of representative">
 <p>This example describes a controller with details for name, address, and contact, and its representatives for EU and US jurisdictions    <div class="source" style="background: #f8f8f8"><pre class='nohighlight'style="line-height: 125%;"><span></span><span style="color: #00F; font-weight: bold">ex</span>:<span style="color: #008000; font-weight: bold">Alpha</span> <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">DataController</span> ;
-    <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasName</span> <span style="color: #BA2121">&quot;Alpha&quot;</span> ;
-    <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasAddress</span> <span style="color: #BA2121">&quot;Somewhere, somewhere, somewhere&quot;</span> ;
-    <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasContact</span> <span style="color: #BA2121">&quot;email@example.com&quot;</span> ;
+    <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasName</span> <span style="color: #BA2121">"Alpha"</span> ;
+    <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasAddress</span> <span style="color: #BA2121">"Somewhere, somewhere, somewhere"</span> ;
+    <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasContact</span> <span style="color: #BA2121">"email@example.com"</span> ;
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasRepresentative</span> <span style="color: #00F; font-weight: bold">ex</span>:<span style="color: #008000; font-weight: bold">RepA</span>, <span style="color: #00F; font-weight: bold">ex</span>:<span style="color: #008000; font-weight: bold">RepB</span> .
 
 <span style="color: #00F; font-weight: bold">ex</span>:<span style="color: #008000; font-weight: bold">RepA</span> <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">Representative</span>, <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">Organisation</span> ;
-    <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasName</span> <span style="color: #BA2121">&quot;CompanyA Inc.&quot;</span> ;
+    <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasName</span> <span style="color: #BA2121">"CompanyA Inc."</span> ;
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">isRepresentativeFor</span> <span style="color: #00F; font-weight: bold">ex</span>:<span style="color: #008000; font-weight: bold">Alpha</span> ;
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasJurisdiction</span> <span style="color: #00F; font-weight: bold">loc</span>:<span style="color: #008000; font-weight: bold">EU</span> .
 
 <span style="color: #00F; font-weight: bold">ex</span>:<span style="color: #008000; font-weight: bold">RepB</span> <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">Representative</span>, <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">Organisation</span> ;
-    <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasName</span> <span style="color: #BA2121">&quot;CompanyB Inc.&quot;</span> ;
+    <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasName</span> <span style="color: #BA2121">"CompanyB Inc."</span> ;
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">isRepresentativeFor</span> <span style="color: #00F; font-weight: bold">ex</span>:<span style="color: #008000; font-weight: bold">Alpha</span> ;
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasJurisdiction</span> <span style="color: #00F; font-weight: bold">loc</span>:<span style="color: #008000; font-weight: bold">US</span> .
 
@@ -841,14 +841,14 @@ link: <a href="https://w3id.org/dpv/examples/E0032.ttl">source file</a>;      co
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasProcess</span> <span style="color: #00F; font-weight: bold">ex</span>:<span style="color: #008000; font-weight: bold">BetaProvision</span> .
 
 <span style="color: #00F; font-weight: bold">ex</span>:<span style="color: #008000; font-weight: bold">AcmeProvision</span> <span style="color: #00F; font-weight: bold">rdf</span>:<span style="color: #008000; font-weight: bold">type</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">Process</span> ;
-    <span style="color: #00F; font-weight: bold">skos</span>:<span style="color: #008000; font-weight: bold">note</span> <span style="color: #BA2121">&quot;Acme transfers call logs to Beta&quot;</span><span style="color: #666">@</span><span style="font-style: italic">en</span> ;
+    <span style="color: #00F; font-weight: bold">skos</span>:<span style="color: #008000; font-weight: bold">note</span> <span style="color: #BA2121">"Acme transfers call logs to Beta"</span><span style="color: #666">@</span><span style="font-style: italic">en</span> ;
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasPersonalData</span> <span style="color: #00F; font-weight: bold">ex</span>:<span style="color: #008000; font-weight: bold">CallLogs</span> ;
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasProcessing</span> <span style="color: #00F; font-weight: bold">ex</span>:<span style="color: #008000; font-weight: bold">TransferCallLogs</span> ;
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasDataController</span> <span style="color: #00F; font-weight: bold">ex</span>:<span style="color: #008000; font-weight: bold">Acme</span> ;
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasDataProcessor</span> <span style="color: #00F; font-weight: bold">ex</span>:<span style="color: #008000; font-weight: bold">BetaInc</span> .
 
 <span style="color: #00F; font-weight: bold">ex</span>:<span style="color: #008000; font-weight: bold">BetaProvision</span> <span style="color: #00F; font-weight: bold">rdf</span>:<span style="color: #008000; font-weight: bold">type</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">Process</span> ;
-    <span style="color: #00F; font-weight: bold">skos</span>:<span style="color: #008000; font-weight: bold">note</span> <span style="color: #BA2121">&quot;Beta analyses and transfers call statistics to Acme&quot;</span><span style="color: #666">@</span><span style="font-style: italic">en</span> ;
+    <span style="color: #00F; font-weight: bold">skos</span>:<span style="color: #008000; font-weight: bold">note</span> <span style="color: #BA2121">"Beta analyses and transfers call statistics to Acme"</span><span style="color: #666">@</span><span style="font-style: italic">en</span> ;
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasPersonalData</span> <span style="color: #00F; font-weight: bold">ex</span>:<span style="color: #008000; font-weight: bold">CallStatistics</span> ;
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasProcessing</span> <span style="color: #00F; font-weight: bold">ex</span>:<span style="color: #008000; font-weight: bold">AnalyseCalls</span>, <span style="color: #00F; font-weight: bold">ex</span>:<span style="color: #008000; font-weight: bold">TransferStatistics</span> ;
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasDataProcessor</span> <span style="color: #00F; font-weight: bold">ex</span>:<span style="color: #008000; font-weight: bold">BetaInc</span> ;
@@ -1014,13 +1014,13 @@ link: <a href="https://w3id.org/dpv/examples/E0035.ttl">source file</a>;      co
 
 <span style="color: #3D7B7B; font-style: italic"># in LEGAL-IE extension:</span>
 <span style="color: #00F; font-weight: bold">legal-ie</span>:<span style="color: #008000; font-weight: bold">DPA-IE</span> <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">DataProtectionAuthority</span> ;
-	<span style="color: #00F; font-weight: bold">skos</span>:<span style="color: #008000; font-weight: bold">prefLabel</span> <span style="color: #BA2121">&quot;Data Protection Commission (DPC)&quot;</span><span style="color: #666">@</span><span style="font-style: italic">en</span> ;
-    <span style="color: #00F; font-weight: bold">foaf</span>:<span style="color: #008000; font-weight: bold">homepage</span> <span style="color: #BA2121">&quot;https://www.dataprotection.ie/&quot;</span>^^<span style="color: #00F; font-weight: bold">xsd</span>:<span style="color: #008000; font-weight: bold">anyURI</span> ;
+	<span style="color: #00F; font-weight: bold">skos</span>:<span style="color: #008000; font-weight: bold">prefLabel</span> <span style="color: #BA2121">"Data Protection Commission (DPC)"</span><span style="color: #666">@</span><span style="font-style: italic">en</span> ;
+    <span style="color: #00F; font-weight: bold">foaf</span>:<span style="color: #008000; font-weight: bold">homepage</span> <span style="color: #BA2121">"https://www.dataprotection.ie/"</span>^^<span style="color: #00F; font-weight: bold">xsd</span>:<span style="color: #008000; font-weight: bold">anyURI</span> ;
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasApplicableLaw</span> <span style="color: #00F; font-weight: bold">legal-eu</span>:<span style="color: #008000; font-weight: bold">law-GDPR</span>,
         <span style="color: #00F; font-weight: bold">legal-ie</span>:<span style="color: #008000; font-weight: bold">law-DPA</span> ;
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasJurisdiction</span> <span style="color: #00F; font-weight: bold">loc</span>:<span style="color: #008000; font-weight: bold">IE</span> .
 
-<span style="color: #3D7B7B; font-style: italic"># Authorities can also be &#39;discovered&#39; using location or law</span>
+<span style="color: #3D7B7B; font-style: italic"># Authorities can also be 'discovered' using location or law</span>
 <span style="color: #00F; font-weight: bold">ex</span>:<span style="color: #008000; font-weight: bold">PDH</span> <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">Process</span> ;
 	<span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasApplicableLaw</span> <span style="color: #00F; font-weight: bold">legal-eu</span>:<span style="color: #008000; font-weight: bold">law-GDPR</span> ;
 	<span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasLocation</span> <span style="color: #00F; font-weight: bold">loc</span>:<span style="color: #008000; font-weight: bold">IE</span> . <span style="color: #3D7B7B; font-style: italic"># Get GDPR authority for IE</span>
@@ -1177,15 +1177,15 @@ link: <a href="https://w3id.org/dpv/examples/E0036.ttl">source file</a>;      co
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasOrganisationalUnit</span> <span style="color: #00F; font-weight: bold">ex</span>:<span style="color: #008000; font-weight: bold">Marketing</span>, <span style="color: #00F; font-weight: bold">ex</span>:<span style="color: #008000; font-weight: bold">HR</span>, <span style="color: #00F; font-weight: bold">ex</span>:<span style="color: #008000; font-weight: bold">IT</span> .
 
 <span style="color: #00F; font-weight: bold">ex</span>:<span style="color: #008000; font-weight: bold">Marketing</span> <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">OrganisationalUnit</span> ;
-    <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasName</span> <span style="color: #BA2121">&quot;Marketing Department&quot;</span><span style="color: #666">@</span><span style="font-style: italic">en</span> ;
+    <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasName</span> <span style="color: #BA2121">"Marketing Department"</span><span style="color: #666">@</span><span style="font-style: italic">en</span> ;
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">isOrganisationalUnitOf</span> <span style="color: #00F; font-weight: bold">ex</span>:<span style="color: #008000; font-weight: bold">CompanyA</span> .
 
 <span style="color: #00F; font-weight: bold">ex</span>:<span style="color: #008000; font-weight: bold">HR</span> <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">OrganisationalUnit</span> ;
-    <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasName</span> <span style="color: #BA2121">&quot;HR Department&quot;</span><span style="color: #666">@</span><span style="font-style: italic">en</span> ;
+    <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasName</span> <span style="color: #BA2121">"HR Department"</span><span style="color: #666">@</span><span style="font-style: italic">en</span> ;
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">isOrganisationalUnitOf</span> <span style="color: #00F; font-weight: bold">ex</span>:<span style="color: #008000; font-weight: bold">CompanyA</span> .
 
 <span style="color: #00F; font-weight: bold">ex</span>:<span style="color: #008000; font-weight: bold">IT</span> <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">OrganisationalUnit</span> ;
-    <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasName</span> <span style="color: #BA2121">&quot;IT Department&quot;</span><span style="color: #666">@</span><span style="font-style: italic">en</span> ;
+    <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasName</span> <span style="color: #BA2121">"IT Department"</span><span style="color: #666">@</span><span style="font-style: italic">en</span> ;
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">isOrganisationalUnitOf</span> <span style="color: #00F; font-weight: bold">ex</span>:<span style="color: #008000; font-weight: bold">CompanyA</span> .
 
 <span style="color: #00F; font-weight: bold">ex</span>:<span style="color: #008000; font-weight: bold">PDH1</span> <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">Process</span> ;
@@ -1245,11 +1245,11 @@ link: <a href="https://w3id.org/dpv/examples/E0038.ttl">source file</a>;      co
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasDataSubject</span> [
         <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">DataSubject</span> ;
         <span style="color: #00F; font-weight: bold">skos</span>:<span style="color: #008000; font-weight: bold">broader</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">Customer</span>, <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">Student</span> ;
-        <span style="color: #00F; font-weight: bold">skos</span>:<span style="color: #008000; font-weight: bold">description</span> <span style="color: #BA2121">&quot;Customers that are Students&quot;</span><span style="color: #666">@</span><span style="font-style: italic">en</span> ;
+        <span style="color: #00F; font-weight: bold">skos</span>:<span style="color: #008000; font-weight: bold">description</span> <span style="color: #BA2121">"Customers that are Students"</span><span style="color: #666">@</span><span style="font-style: italic">en</span> ;
     ] ;
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasDataSubject</span> [
         <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">DataSubject</span>, <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">Patient</span> ;
-        <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasIdentifier</span> <span style="color: #BA2121">&quot;X1n31123knf3&quot;</span> ;
+        <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasIdentifier</span> <span style="color: #BA2121">"X1n31123knf3"</span> ;
     ] .
 </pre></div>
 
@@ -1271,14 +1271,14 @@ link: <a href="https://w3id.org/dpv/examples/E0039.ttl">source file</a>;      co
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasHumanSubject</span> [
         <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">HumanSubject</span> ;
         <span style="color: #00F; font-weight: bold">skos</span>:<span style="color: #008000; font-weight: bold">broader</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">Participant</span>, <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">VulnerableHuman</span> ;
-        <span style="color: #00F; font-weight: bold">dct</span>:<span style="color: #008000; font-weight: bold">description</span> <span style="color: #BA2121">&quot;Participating subjects who have condition X&quot;</span><span style="color: #666">@</span><span style="font-style: italic">en</span> ;
+        <span style="color: #00F; font-weight: bold">dct</span>:<span style="color: #008000; font-weight: bold">description</span> <span style="color: #BA2121">"Participating subjects who have condition X"</span><span style="color: #666">@</span><span style="font-style: italic">en</span> ;
     ] .
 <span style="color: #3D7B7B; font-style: italic"># 4) Data Subjects is a specific role for Human Subjects</span>
 <span style="color: #00F; font-weight: bold">ex</span>:<span style="color: #008000; font-weight: bold">DataProcess</span> <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">Process</span> ;
     <span style="color: #3D7B7B; font-style: italic"># Human Subject only indicates involvement of the User as a Human</span>
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasHumanSubject</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">User</span> ;
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasHumanInvolvement</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">HumanInvolvementForOversight</span> ;
-    <span style="color: #3D7B7B; font-style: italic"># Data Subject means the User is the &#39;subject of personal data&#39;</span>
+    <span style="color: #3D7B7B; font-style: italic"># Data Subject means the User is the 'subject of personal data'</span>
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasDataSubject</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">User</span> .
 </pre></div>
 
@@ -1515,10 +1515,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
             <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>
 </td>
         </tr>
         
@@ -1612,10 +1609,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -1795,10 +1789,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
             <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>
 </td>
         </tr>
         
@@ -1886,10 +1877,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -1981,10 +1969,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -2082,10 +2067,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
             <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>
 </td>
         </tr>
         
@@ -2171,10 +2153,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -2263,10 +2242,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -2360,10 +2336,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -2455,10 +2428,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -2550,10 +2520,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
             <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>
 </td>
         </tr>
         
@@ -2641,10 +2608,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -2735,10 +2699,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -2832,10 +2793,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -2934,10 +2892,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -3035,10 +2990,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -3136,10 +3088,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -3237,13 +3186,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
             <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasConcernedSA" class="local-link">eu-gdpr:hasConcernedSA</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasLeadSA" class="local-link">eu-gdpr:hasLeadSA</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasLocalSA" class="local-link">eu-gdpr:hasLocalSA</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>
 </td>
         </tr>
         
@@ -3335,10 +3278,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -3433,10 +3373,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -3538,10 +3475,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -3633,10 +3567,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
             <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>
 </td>
         </tr>
         
@@ -3726,10 +3657,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -3821,10 +3749,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -3914,10 +3839,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
             <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>
 </td>
         </tr>
         
@@ -4006,10 +3928,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
             <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>
 </td>
         </tr>
         
@@ -4097,10 +4016,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -4283,10 +4199,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
             <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>
 </td>
         </tr>
         
@@ -4375,10 +4288,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
             <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>
 </td>
         </tr>
         
@@ -4470,10 +4380,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
             <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>
 </td>
         </tr>
         
@@ -4565,10 +4472,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -4659,10 +4563,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -4751,10 +4652,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
             <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>
 </td>
         </tr>
         
@@ -4843,10 +4741,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
             <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>
 </td>
         </tr>
         
@@ -4933,10 +4828,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -5027,10 +4919,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -5122,10 +5011,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
             <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>
 </td>
         </tr>
         
@@ -5220,10 +5106,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
             <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>
 </td>
         </tr>
         
@@ -5317,10 +5200,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -5413,10 +5293,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -5508,10 +5385,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
             <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>
 </td>
         </tr>
         
@@ -5600,10 +5474,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
             <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>
 </td>
         </tr>
         
@@ -5693,10 +5564,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -5771,13 +5639,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
           <td>            <a href="#Entity" class="local-link">dpv:Entity</a>
                         </td>        </tr>      
       
-<tr>
-          <th>Subject of relation</th>
-          <td>            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
-</td>
-        </tr>       
+       
 <tr>
           <th>Object of relation</th>
           <td>            <a href="https://w3id.org/dpv#hasActiveEntity" class="local-link">dpv:hasActiveEntity</a>, 
@@ -5790,10 +5652,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -5881,10 +5740,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -5984,10 +5840,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -6079,10 +5932,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -6174,10 +6024,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
             <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>
 </td>
         </tr>
         
@@ -6352,10 +6199,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -6447,10 +6291,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
             <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>
 </td>
         </tr>
         
@@ -6545,10 +6386,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
             <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>
 </td>
         </tr>
         
@@ -6647,10 +6485,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
             <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>
 </td>
         </tr>
         
@@ -6831,10 +6666,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
             <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>
 </td>
         </tr>
         
@@ -6923,10 +6755,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -7017,10 +6846,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -7108,10 +6934,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -7202,10 +7025,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -7294,10 +7114,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -7451,10 +7268,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -7541,10 +7355,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -7649,10 +7460,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
             <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>
 </td>
         </tr>
         
@@ -7744,10 +7552,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
             <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>
 </td>
         </tr>
         
@@ -7838,10 +7643,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -7937,10 +7739,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -8027,10 +7826,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -8116,10 +7912,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -8205,10 +7998,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -8296,10 +8086,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -8390,10 +8177,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -8488,10 +8272,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
             <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>
 </td>
         </tr>
         
@@ -8583,10 +8364,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
             <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isSubsidiaryOf" class="local-link">dpv:isSubsidiaryOf</a>
 </td>
         </tr>
         
@@ -8677,10 +8455,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -8777,10 +8552,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -8871,10 +8643,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -8965,10 +8734,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -9060,10 +8826,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -9157,10 +8920,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
             <a href="https://w3id.org/dpv#isImplementedByEntity" class="local-link">dpv:isImplementedByEntity</a>, 
             <a href="https://w3id.org/dpv#isIndicatedBy" class="local-link">dpv:isIndicatedBy</a>, 
             <a href="#isOrganisationalUnitOf" class="local-link">dpv:isOrganisationalUnitOf</a>, 
-            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="#isRepresentativeFor" class="local-link">dpv:isRepresentativeFor</a>
 </td>
         </tr>
         
@@ -10323,11 +10083,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
                         </td>
         </tr>        
         
-<tr class="technical-detail">
-          <th>Domain includes</th>
-          <td>            <a href="https://w3id.org/dpv#RightExerciseActivity" class="local-link">dpv:RightExerciseActivity</a>
-                      </td>
-        </tr>        
+        
 <tr class="technical-detail">
           <th>Range includes</th>
           <td>            <a href="#Recipient" class="local-link">dpv:Recipient</a>
@@ -10339,10 +10095,7 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
           <th>Definition</th>
           <td><i>Indicates Recipient of Data</i></td>
         </tr>        
-<tr>
-          <th>Usage Note</th>
-          <td><i>Also used to indicate the Recipient of a Right Exercise Activity</i></td>
-        </tr>       
+       
        
 
         <tr class="table-separator"></tr>
@@ -10371,7 +10124,6 @@ link: <a href="https://w3id.org/dpv/examples/E0074.ttl">source file</a>;      co
         <tr>
           <th>See More:</th>
           <td>              section <a href="#vocab-entities-legalrole"> ENTITIES-LEGALROLE</a> in <a href="https://w3id.org/dpv#">DPV</a>
-            ,               section <a href="#vocab-rights"> RIGHTS</a> in <a href="https://w3id.org/dpv#">DPV</a>
                       </td>
         </tr>
         </tbody>

@@ -833,27 +833,27 @@
 <p>This example shows the various ways in which duration can be expressed - as a period of time (6 months), as an end date, or as a fixed number of occurrences, or until an event occurs. The example also show some &#39;bad practices&#39; where the information is expressed directly as strings - and instead shows the benefits of providing semantic information to explicitly indicate what kind of a duration it is which is necessary for unambiguous interpretations.    <div class="source" style="background: #f8f8f8"><pre class='nohighlight'style="line-height: 125%;"><span></span><span style="color: #00F; font-weight: bold">ex</span>:<span style="color: #008000; font-weight: bold">PDH1</span> <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">Process</span> ;
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasProcessing</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">Collect</span> ;
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasPersonalData</span> <span style="color: #00F; font-weight: bold">pd</span>:<span style="color: #008000; font-weight: bold">Location</span> ;
-    <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasDuration</span> <span style="color: #BA2121">&quot;P6M&quot;</span> ; <span style="color: #3D7B7B; font-style: italic"># 6 months</span>
+    <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasDuration</span> <span style="color: #BA2121">"P6M"</span> ; <span style="color: #3D7B7B; font-style: italic"># 6 months</span>
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasDuration</span> [
         <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">TemporalDuration</span> ;
-        <span style="color: #00F; font-weight: bold">rdf</span>:<span style="color: #008000; font-weight: bold">value</span> <span style="color: #BA2121">&quot;P6M&quot;</span>^^<span style="color: #00F; font-weight: bold">xsd</span>:<span style="color: #008000; font-weight: bold">duration</span> ; <span style="color: #3D7B7B; font-style: italic"># 6 months - same as above, </span>
+        <span style="color: #00F; font-weight: bold">rdf</span>:<span style="color: #008000; font-weight: bold">value</span> <span style="color: #BA2121">"P6M"</span>^^<span style="color: #00F; font-weight: bold">xsd</span>:<span style="color: #008000; font-weight: bold">duration</span> ; <span style="color: #3D7B7B; font-style: italic"># 6 months - same as above, </span>
             <span style="color: #3D7B7B; font-style: italic"># but more explicit that this is a duration</span>
     ] ;
-    <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasDuration</span> <span style="color: #BA2121">&quot;2023-12-31&quot;</span> ;
+    <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasDuration</span> <span style="color: #BA2121">"2023-12-31"</span> ;
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasDuration</span> [
         <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">UntilTimeDuration</span> ;
-        <span style="color: #00F; font-weight: bold">rdf</span>:<span style="color: #008000; font-weight: bold">value</span> <span style="color: #BA2121">&quot;2023-12-31&quot;</span>^^<span style="color: #00F; font-weight: bold">xsd</span>:<span style="color: #008000; font-weight: bold">date</span> ; <span style="color: #3D7B7B; font-style: italic"># same as above, </span>
+        <span style="color: #00F; font-weight: bold">rdf</span>:<span style="color: #008000; font-weight: bold">value</span> <span style="color: #BA2121">"2023-12-31"</span>^^<span style="color: #00F; font-weight: bold">xsd</span>:<span style="color: #008000; font-weight: bold">date</span> ; <span style="color: #3D7B7B; font-style: italic"># same as above, </span>
             <span style="color: #3D7B7B; font-style: italic">#  but more explicit that this is an end date</span>
     ] ;
-    <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasDuration</span> <span style="color: #BA2121">&quot;1 time&quot;</span><span style="color: #666">@</span><span style="font-style: italic">en</span> ; <span style="color: #3D7B7B; font-style: italic"># bad practice - not machine-readable</span>
+    <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasDuration</span> <span style="color: #BA2121">"1 time"</span><span style="color: #666">@</span><span style="font-style: italic">en</span> ; <span style="color: #3D7B7B; font-style: italic"># bad practice - not machine-readable</span>
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasDuration</span> [
         <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">FixedOccurrencesDuration</span> ; <span style="color: #3D7B7B; font-style: italic"># good practice - unambiguous</span>
-        <span style="color: #00F; font-weight: bold">rdf</span>:<span style="color: #008000; font-weight: bold">value</span> <span style="color: #BA2121">&quot;1&quot;</span>^^<span style="color: #00F; font-weight: bold">xsd</span>:<span style="color: #008000; font-weight: bold">int</span> ; 
+        <span style="color: #00F; font-weight: bold">rdf</span>:<span style="color: #008000; font-weight: bold">value</span> <span style="color: #BA2121">"1"</span>^^<span style="color: #00F; font-weight: bold">xsd</span>:<span style="color: #008000; font-weight: bold">int</span> ; 
     ] ;
-    <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasDuration</span> <span style="color: #BA2121">&quot;until account closure&quot;</span><span style="color: #666">@</span><span style="font-style: italic">en</span> ; <span style="color: #3D7B7B; font-style: italic"># bad practice</span>
+    <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasDuration</span> <span style="color: #BA2121">"until account closure"</span><span style="color: #666">@</span><span style="font-style: italic">en</span> ; <span style="color: #3D7B7B; font-style: italic"># bad practice</span>
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasDuration</span> [
         <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">UntilEventDuration</span> ; <span style="color: #3D7B7B; font-style: italic"># good practice - specifies an event</span>
-        <span style="color: #00F; font-weight: bold">rdf</span>:<span style="color: #008000; font-weight: bold">value</span> <span style="color: #BA2121">&quot;Until Account Closure&quot;</span><span style="color: #666">@</span><span style="font-style: italic">en</span> ; 
+        <span style="color: #00F; font-weight: bold">rdf</span>:<span style="color: #008000; font-weight: bold">value</span> <span style="color: #BA2121">"Until Account Closure"</span><span style="color: #666">@</span><span style="font-style: italic">en</span> ; 
     ] .
 </pre></div>
 
@@ -880,7 +880,7 @@ link: <a href="https://w3id.org/dpv/examples/E0050.ttl">source file</a>;      co
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasPersonalData</span> <span style="color: #00F; font-weight: bold">pd</span>:<span style="color: #008000; font-weight: bold">Location</span> ;
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasDuration</span> [
         <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">TemporalDuration</span> ;
-        <span style="color: #00F; font-weight: bold">rdf</span>:<span style="color: #008000; font-weight: bold">value</span> <span style="color: #BA2121">&quot;P6M&quot;</span>^^<span style="color: #00F; font-weight: bold">xsd</span>:<span style="color: #008000; font-weight: bold">duration</span> ; 
+        <span style="color: #00F; font-weight: bold">rdf</span>:<span style="color: #008000; font-weight: bold">value</span> <span style="color: #BA2121">"P6M"</span>^^<span style="color: #00F; font-weight: bold">xsd</span>:<span style="color: #008000; font-weight: bold">duration</span> ; 
     ] ;
     <span style="color: #3D7B7B; font-style: italic"># various ways to indicate frequencies</span>
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasFrequency</span> [
@@ -894,16 +894,16 @@ link: <a href="https://w3id.org/dpv/examples/E0050.ttl">source file</a>;      co
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasFrequency</span> [
         <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">SporadicFrequency</span> ; <span style="color: #3D7B7B; font-style: italic"># data will be sporadically collected</span>
             <span style="color: #3D7B7B; font-style: italic"># combined with duration - collected sporadically across 6 months</span>
-        <span style="color: #3D7B7B; font-style: italic"># optionally, the &#39;frequency&#39; of sporadic collection can also be</span>
+        <span style="color: #3D7B7B; font-style: italic"># optionally, the 'frequency' of sporadic collection can also be</span>
         <span style="color: #3D7B7B; font-style: italic"># expressed as a duration, i.e., a period</span>
-        <span style="color: #00F; font-weight: bold">rdf</span>:<span style="color: #008000; font-weight: bold">value</span> <span style="color: #BA2121">&quot;10&quot;</span>^^<span style="color: #00F; font-weight: bold">xsd</span>:<span style="color: #008000; font-weight: bold">duration</span> ; <span style="color: #3D7B7B; font-style: italic"># 10 times (across 6 months)</span>
+        <span style="color: #00F; font-weight: bold">rdf</span>:<span style="color: #008000; font-weight: bold">value</span> <span style="color: #BA2121">"10"</span>^^<span style="color: #00F; font-weight: bold">xsd</span>:<span style="color: #008000; font-weight: bold">duration</span> ; <span style="color: #3D7B7B; font-style: italic"># 10 times (across 6 months)</span>
     ] ;
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasFrequency</span> [
         <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">OftenFrequency</span> ; <span style="color: #3D7B7B; font-style: italic"># often is qualitatively more than sporadic</span>
-        <span style="color: #00F; font-weight: bold">rdf</span>:<span style="color: #008000; font-weight: bold">value</span> <span style="color: #BA2121">&quot;1&quot;</span> ; <span style="color: #3D7B7B; font-style: italic"># frequency can also be expressed as occurrences</span>
+        <span style="color: #00F; font-weight: bold">rdf</span>:<span style="color: #008000; font-weight: bold">value</span> <span style="color: #BA2121">"1"</span> ; <span style="color: #3D7B7B; font-style: italic"># frequency can also be expressed as occurrences</span>
         <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasDuration</span> [ <span style="color: #3D7B7B; font-style: italic"># combined with a duration</span>
             <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">TemporalDuration</span> ; 
-            <span style="color: #00F; font-weight: bold">rdf</span>:<span style="color: #008000; font-weight: bold">value</span> <span style="color: #BA2121">&quot;P1D&quot;</span>^^<span style="color: #00F; font-weight: bold">xsd</span>:<span style="color: #008000; font-weight: bold">duration</span> ;
+            <span style="color: #00F; font-weight: bold">rdf</span>:<span style="color: #008000; font-weight: bold">value</span> <span style="color: #BA2121">"P1D"</span>^^<span style="color: #00F; font-weight: bold">xsd</span>:<span style="color: #008000; font-weight: bold">duration</span> ;
         ] ; <span style="color: #3D7B7B; font-style: italic"># the result is: once per day for 6 months (from outer duration)</span>
     ] .
 </pre></div>
@@ -963,10 +963,10 @@ link: <a href="https://w3id.org/dpv/examples/E0052.ttl">source file</a>;      co
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasPersonalData</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">NotAvailable</span> ; 
     <span style="color: #3D7B7B; font-style: italic"># personal data is not involved, so we specify not applicable</span>
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasPersonalData</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">NotApplicable</span> ;
-    <span style="color: #3D7B7B; font-style: italic"># we don&#39;t know yet if personal data is involved - so it is unknown</span>
+    <span style="color: #3D7B7B; font-style: italic"># we don't know yet if personal data is involved - so it is unknown</span>
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasPersonalData</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">UnknownApplicability</span> ;
     <span style="color: #3D7B7B; font-style: italic"># another way to indicate applicability - we know some personal data</span>
-    <span style="color: #3D7B7B; font-style: italic"># is involved but we don&#39;t know anything more about it</span>
+    <span style="color: #3D7B7B; font-style: italic"># is involved but we don't know anything more about it</span>
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasPersonalData</span> [
         <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">PersonalData</span> ;
         <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasApplicability</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">NotAvailable</span> ;
@@ -1403,12 +1403,12 @@ link: <a href="https://w3id.org/dpv/examples/E0054.ttl">source file</a>;      co
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasComplianceStatus</span> [
         <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">ComplianceViolation</span> ;
         <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasApplicableLaw</span> <span style="color: #00F; font-weight: bold">legal-eu</span>:<span style="color: #008000; font-weight: bold">law-GDPR</span> ;
-        <span style="color: #00F; font-weight: bold">dct</span>:<span style="color: #008000; font-weight: bold">description</span> <span style="color: #BA2121">&quot;Records of Processing Activities are not updated&quot;</span><span style="color: #666">@</span><span style="font-style: italic">en</span> ;
-        <span style="color: #00F; font-weight: bold">dct</span>:<span style="color: #008000; font-weight: bold">subject</span> <span style="color: #BA2121">&quot;GDPR Article 30&quot;</span><span style="color: #666">@</span><span style="font-style: italic">en</span> ;
+        <span style="color: #00F; font-weight: bold">dct</span>:<span style="color: #008000; font-weight: bold">description</span> <span style="color: #BA2121">"Records of Processing Activities are not updated"</span><span style="color: #666">@</span><span style="font-style: italic">en</span> ;
+        <span style="color: #00F; font-weight: bold">dct</span>:<span style="color: #008000; font-weight: bold">subject</span> <span style="color: #BA2121">"GDPR Article 30"</span><span style="color: #666">@</span><span style="font-style: italic">en</span> ;
     ] .
 
 <span style="color: #00F; font-weight: bold">ex</span>:<span style="color: #008000; font-weight: bold">PDH2</span> <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">Process</span> ;
-    <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasLawfulness</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">Lawful</span> ; <span style="color: #3D7B7B; font-style: italic"># doesn&#39;t indicate which law</span>
+    <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasLawfulness</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">Lawful</span> ; <span style="color: #3D7B7B; font-style: italic"># doesn't indicate which law</span>
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasLawfulness</span> [
         <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">Lawful</span> ; <span style="color: #3D7B7B; font-style: italic"># lawful for GDPR</span>
         <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasApplicableLaw</span> <span style="color: #00F; font-weight: bold">legal-eu</span>:<span style="color: #008000; font-weight: bold">law-GDPR</span> ;
@@ -1416,7 +1416,7 @@ link: <a href="https://w3id.org/dpv/examples/E0054.ttl">source file</a>;      co
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasLawfulness</span> [
         <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">Lawful</span> ; <span style="color: #3D7B7B; font-style: italic"># lawful for GDPR Article 30</span>
         <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasApplicableLaw</span> <span style="color: #00F; font-weight: bold">legal-eu</span>:<span style="color: #008000; font-weight: bold">law-GDPR</span> ;
-        <span style="color: #00F; font-weight: bold">dct</span>:<span style="color: #008000; font-weight: bold">subject</span> <span style="color: #BA2121">&quot;GDPR Article 30&quot;</span><span style="color: #666">@</span><span style="font-style: italic">en</span> ;
+        <span style="color: #00F; font-weight: bold">dct</span>:<span style="color: #008000; font-weight: bold">subject</span> <span style="color: #BA2121">"GDPR Article 30"</span><span style="color: #666">@</span><span style="font-style: italic">en</span> ;
     ] ;
     <span style="color: #3D7B7B; font-style: italic"># using the EU-GDPR extension </span>
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasLawfulness</span> <span style="color: #00F; font-weight: bold">eu-gdpr</span>:<span style="color: #008000; font-weight: bold">GDPRCompliant</span> .
@@ -1438,26 +1438,26 @@ link: <a href="https://w3id.org/dpv/examples/E0055.ttl">source file</a>;      co
 
 <span style="color: #00F; font-weight: bold">ex</span>:<span style="color: #008000; font-weight: bold">PDH-DPIA-202402</span> <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">DPIA</span> ;
     <span style="color: #00F; font-weight: bold">dct</span>:<span style="color: #008000; font-weight: bold">subject</span> <span style="color: #00F; font-weight: bold">ex</span>:<span style="color: #008000; font-weight: bold">CorpService</span> ; <span style="color: #3D7B7B; font-style: italic"># DPIA covering Corp. Service</span>
-    <span style="color: #00F; font-weight: bold">dct</span>:<span style="color: #008000; font-weight: bold">date</span> <span style="color: #BA2121">&quot;2024-01-01&quot;</span>^^<span style="color: #00F; font-weight: bold">xsd</span>:<span style="color: #008000; font-weight: bold">date</span> ;
+    <span style="color: #00F; font-weight: bold">dct</span>:<span style="color: #008000; font-weight: bold">date</span> <span style="color: #BA2121">"2024-01-01"</span>^^<span style="color: #00F; font-weight: bold">xsd</span>:<span style="color: #008000; font-weight: bold">date</span> ;
     <span style="color: #00F; font-weight: bold">dct</span>:<span style="color: #008000; font-weight: bold">conformsTo</span> <span style="color: #00F; font-weight: bold">ex</span>:<span style="color: #008000; font-weight: bold">OrgPolicy</span> ;
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasAuditStatus</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">AuditRequired</span> ; <span style="color: #3D7B7B; font-style: italic"># an audit is required </span>
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasAuditStatus</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">AuditApproved</span> ; <span style="color: #3D7B7B; font-style: italic"># status if no details are needed</span>
     <span style="color: #3D7B7B; font-style: italic"># or to specify more details about the audit</span>
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasAuditStatus</span> [
         <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">AuditRequested</span> ;
-        <span style="color: #00F; font-weight: bold">dct</span>:<span style="color: #008000; font-weight: bold">date</span> <span style="color: #BA2121">&quot;2024-01-31&quot;</span>^^<span style="color: #00F; font-weight: bold">xsd</span>:<span style="color: #008000; font-weight: bold">date</span> ; <span style="color: #3D7B7B; font-style: italic"># date of approval</span>
+        <span style="color: #00F; font-weight: bold">dct</span>:<span style="color: #008000; font-weight: bold">date</span> <span style="color: #BA2121">"2024-01-31"</span>^^<span style="color: #00F; font-weight: bold">xsd</span>:<span style="color: #008000; font-weight: bold">date</span> ; <span style="color: #3D7B7B; font-style: italic"># date of approval</span>
     ] ;
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasAuditStatus</span> [
         <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">AuditConditionallyApproved</span> ;
-        <span style="color: #00F; font-weight: bold">dct</span>:<span style="color: #008000; font-weight: bold">date</span> <span style="color: #BA2121">&quot;2024-03-31&quot;</span>^^<span style="color: #00F; font-weight: bold">xsd</span>:<span style="color: #008000; font-weight: bold">date</span> ; <span style="color: #3D7B7B; font-style: italic"># date of approval</span>
+        <span style="color: #00F; font-weight: bold">dct</span>:<span style="color: #008000; font-weight: bold">date</span> <span style="color: #BA2121">"2024-03-31"</span>^^<span style="color: #00F; font-weight: bold">xsd</span>:<span style="color: #008000; font-weight: bold">date</span> ; <span style="color: #3D7B7B; font-style: italic"># date of approval</span>
     ] ;
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasAuditStatus</span> [
         <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">AuditRequested</span> ;
-        <span style="color: #00F; font-weight: bold">dct</span>:<span style="color: #008000; font-weight: bold">date</span> <span style="color: #BA2121">&quot;2024-05-31&quot;</span>^^<span style="color: #00F; font-weight: bold">xsd</span>:<span style="color: #008000; font-weight: bold">date</span> ; <span style="color: #3D7B7B; font-style: italic"># date of approval</span>
+        <span style="color: #00F; font-weight: bold">dct</span>:<span style="color: #008000; font-weight: bold">date</span> <span style="color: #BA2121">"2024-05-31"</span>^^<span style="color: #00F; font-weight: bold">xsd</span>:<span style="color: #008000; font-weight: bold">date</span> ; <span style="color: #3D7B7B; font-style: italic"># date of approval</span>
     ] ;
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasAuditStatus</span> [
         <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">AuditApproved</span> ;
-        <span style="color: #00F; font-weight: bold">dct</span>:<span style="color: #008000; font-weight: bold">date</span> <span style="color: #BA2121">&quot;2024-07-31&quot;</span>^^<span style="color: #00F; font-weight: bold">xsd</span>:<span style="color: #008000; font-weight: bold">date</span> ; <span style="color: #3D7B7B; font-style: italic"># date of approval</span>
+        <span style="color: #00F; font-weight: bold">dct</span>:<span style="color: #008000; font-weight: bold">date</span> <span style="color: #BA2121">"2024-07-31"</span>^^<span style="color: #00F; font-weight: bold">xsd</span>:<span style="color: #008000; font-weight: bold">date</span> ; <span style="color: #3D7B7B; font-style: italic"># date of approval</span>
     ] .
 </pre></div>
 
@@ -1498,7 +1498,7 @@ link: <a href="https://w3id.org/dpv/examples/E0057.ttl">source file</a>;      co
 <p>The following example uses the justification HighVolumeOfProcesses to represent a high volume of similar processes or requests causing a delay in fulfilling the rights request. The concept dpv:hasDuration is used to indicate the duration of the delay.    <div class="source" style="background: #f8f8f8"><pre class='nohighlight'style="line-height: 125%;"><span></span><span style="color: #00F; font-weight: bold">ex</span>:<span style="color: #008000; font-weight: bold">PDH</span> <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">RightNonFulfilmentNotice</span> ;
   <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasStatus</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">RequestActionDelayed</span> ;
   <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasJustification</span> <span style="color: #00F; font-weight: bold">justifications</span>:<span style="color: #008000; font-weight: bold">HighVolumeOfProcesses</span> ;
-  <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasDuration</span> <span style="color: #BA2121">&quot;P6M&quot;</span>^^<span style="color: #00F; font-weight: bold">xsd</span>:<span style="color: #008000; font-weight: bold">duration</span> .  <span style="color: #3D7B7B; font-style: italic"># ISO 8601 6 Months</span>
+  <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasDuration</span> <span style="color: #BA2121">"P6M"</span>^^<span style="color: #00F; font-weight: bold">xsd</span>:<span style="color: #008000; font-weight: bold">duration</span> .  <span style="color: #3D7B7B; font-style: italic"># ISO 8601 6 Months</span>
 </pre></div>
 
     <p><small>(<em>META</em> 
@@ -1513,12 +1513,12 @@ link: <a href="https://w3id.org/dpv/examples/E0058.ttl">source file</a>;      co
   <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasJustification</span> <span style="color: #00F; font-weight: bold">justifications</span>:<span style="color: #008000; font-weight: bold">ContestAccuracy</span> ;
   <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasProcess</span> [
     <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">Process</span> ;
-    <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasPersonalData</span> [ <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">pd</span>:<span style="color: #008000; font-weight: bold">EmailAddress</span> ; <span style="color: #00F; font-weight: bold">rdf</span>:<span style="color: #008000; font-weight: bold">value</span> <span style="color: #BA2121">&quot;x@x.com&quot;</span> ;]
+    <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasPersonalData</span> [ <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">pd</span>:<span style="color: #008000; font-weight: bold">EmailAddress</span> ; <span style="color: #00F; font-weight: bold">rdf</span>:<span style="color: #008000; font-weight: bold">value</span> <span style="color: #BA2121">"x@x.com"</span> ;]
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasProcessing</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">Delete</span> ;
   ];
   <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasProcess</span> [
     <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">Process</span> ;
-    <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasPersonalData</span> [ <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">pd</span>:<span style="color: #008000; font-weight: bold">EmailAddress</span> ; <span style="color: #00F; font-weight: bold">rdf</span>:<span style="color: #008000; font-weight: bold">value</span> <span style="color: #BA2121">&quot;y@y.com&quot;</span> ;]
+    <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasPersonalData</span> [ <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">pd</span>:<span style="color: #008000; font-weight: bold">EmailAddress</span> ; <span style="color: #00F; font-weight: bold">rdf</span>:<span style="color: #008000; font-weight: bold">value</span> <span style="color: #BA2121">"y@y.com"</span> ;]
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasProcessing</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">Store</span> ;
   ] .
 </pre></div>
@@ -3412,14 +3412,7 @@ link: <a href="https://w3id.org/dpv/examples/E0060.ttl">source file</a>;      co
              →             <a href="#Location" class="local-link">dpv:Location</a>
                         </td>        </tr>      
       
-<tr>
-          <th>Subject of relation</th>
-          <td>            <a href="https://w3id.org/dpv/loc#iso_alpha2" class="local-link">loc:iso_alpha2</a>, 
-            <a href="https://w3id.org/dpv/loc#iso_alpha3" class="local-link">loc:iso_alpha3</a>, 
-            <a href="https://w3id.org/dpv/loc#iso_numeric" class="local-link">loc:iso_numeric</a>, 
-            <a href="https://w3id.org/dpv/loc#un_m49" class="local-link">loc:un_m49</a>
-</td>
-        </tr>       
+       
 <tr>
           <th>Object of relation</th>
           <td>            <a href="https://w3id.org/dpv#hasJurisdiction" class="local-link">dpv:hasJurisdiction</a>, 
@@ -6106,14 +6099,7 @@ link: <a href="https://w3id.org/dpv/examples/E0060.ttl">source file</a>;      co
              →             <a href="#Location" class="local-link">dpv:Location</a>
                         </td>        </tr>      
       
-<tr>
-          <th>Subject of relation</th>
-          <td>            <a href="https://w3id.org/dpv/loc#iso_alpha2" class="local-link">loc:iso_alpha2</a>, 
-            <a href="https://w3id.org/dpv/loc#iso_alpha3" class="local-link">loc:iso_alpha3</a>, 
-            <a href="https://w3id.org/dpv/loc#iso_numeric" class="local-link">loc:iso_numeric</a>, 
-            <a href="https://w3id.org/dpv/loc#un_m49" class="local-link">loc:un_m49</a>
-</td>
-        </tr>       
+       
 <tr>
           <th>Object of relation</th>
           <td>            <a href="https://w3id.org/dpv#hasJurisdiction" class="local-link">dpv:hasJurisdiction</a>, 
@@ -7151,14 +7137,7 @@ link: <a href="https://w3id.org/dpv/examples/E0060.ttl">source file</a>;      co
              →             <a href="#Location" class="local-link">dpv:Location</a>
                         </td>        </tr>      
       
-<tr>
-          <th>Subject of relation</th>
-          <td>            <a href="https://w3id.org/dpv/loc#iso_alpha2" class="local-link">loc:iso_alpha2</a>, 
-            <a href="https://w3id.org/dpv/loc#iso_alpha3" class="local-link">loc:iso_alpha3</a>, 
-            <a href="https://w3id.org/dpv/loc#iso_numeric" class="local-link">loc:iso_numeric</a>, 
-            <a href="https://w3id.org/dpv/loc#un_m49" class="local-link">loc:un_m49</a>
-</td>
-        </tr>       
+       
 <tr>
           <th>Object of relation</th>
           <td>            <a href="https://w3id.org/dpv#hasJurisdiction" class="local-link">dpv:hasJurisdiction</a>, 
@@ -7235,14 +7214,7 @@ link: <a href="https://w3id.org/dpv/examples/E0060.ttl">source file</a>;      co
        
       
       
-<tr>
-          <th>Subject of relation</th>
-          <td>            <a href="https://w3id.org/dpv/loc#iso_alpha2" class="local-link">loc:iso_alpha2</a>, 
-            <a href="https://w3id.org/dpv/loc#iso_alpha3" class="local-link">loc:iso_alpha3</a>, 
-            <a href="https://w3id.org/dpv/loc#iso_numeric" class="local-link">loc:iso_numeric</a>, 
-            <a href="https://w3id.org/dpv/loc#un_m49" class="local-link">loc:un_m49</a>
-</td>
-        </tr>       
+       
 <tr>
           <th>Object of relation</th>
           <td>            <a href="https://w3id.org/dpv#hasJurisdiction" class="local-link">dpv:hasJurisdiction</a>, 
@@ -7396,14 +7368,7 @@ link: <a href="https://w3id.org/dpv/examples/E0060.ttl">source file</a>;      co
           <td>            <a href="#Location" class="local-link">dpv:Location</a>
                         </td>        </tr>      
       
-<tr>
-          <th>Subject of relation</th>
-          <td>            <a href="https://w3id.org/dpv/loc#iso_alpha2" class="local-link">loc:iso_alpha2</a>, 
-            <a href="https://w3id.org/dpv/loc#iso_alpha3" class="local-link">loc:iso_alpha3</a>, 
-            <a href="https://w3id.org/dpv/loc#iso_numeric" class="local-link">loc:iso_numeric</a>, 
-            <a href="https://w3id.org/dpv/loc#un_m49" class="local-link">loc:un_m49</a>
-</td>
-        </tr>       
+       
 <tr>
           <th>Object of relation</th>
           <td>            <a href="https://w3id.org/dpv#hasJurisdiction" class="local-link">dpv:hasJurisdiction</a>, 
@@ -8840,14 +8805,7 @@ link: <a href="https://w3id.org/dpv/examples/E0060.ttl">source file</a>;      co
              →             <a href="#Location" class="local-link">dpv:Location</a>
                         </td>        </tr>      
       
-<tr>
-          <th>Subject of relation</th>
-          <td>            <a href="https://w3id.org/dpv/loc#iso_alpha2" class="local-link">loc:iso_alpha2</a>, 
-            <a href="https://w3id.org/dpv/loc#iso_alpha3" class="local-link">loc:iso_alpha3</a>, 
-            <a href="https://w3id.org/dpv/loc#iso_numeric" class="local-link">loc:iso_numeric</a>, 
-            <a href="https://w3id.org/dpv/loc#un_m49" class="local-link">loc:un_m49</a>
-</td>
-        </tr>       
+       
 <tr>
           <th>Object of relation</th>
           <td>            <a href="https://w3id.org/dpv#hasJurisdiction" class="local-link">dpv:hasJurisdiction</a>, 
@@ -9087,14 +9045,7 @@ link: <a href="https://w3id.org/dpv/examples/E0060.ttl">source file</a>;      co
              →             <a href="#Location" class="local-link">dpv:Location</a>
                         </td>        </tr>      
       
-<tr>
-          <th>Subject of relation</th>
-          <td>            <a href="https://w3id.org/dpv/loc#iso_alpha2" class="local-link">loc:iso_alpha2</a>, 
-            <a href="https://w3id.org/dpv/loc#iso_alpha3" class="local-link">loc:iso_alpha3</a>, 
-            <a href="https://w3id.org/dpv/loc#iso_numeric" class="local-link">loc:iso_numeric</a>, 
-            <a href="https://w3id.org/dpv/loc#un_m49" class="local-link">loc:un_m49</a>
-</td>
-        </tr>       
+       
 <tr>
           <th>Object of relation</th>
           <td>            <a href="https://w3id.org/dpv#hasJurisdiction" class="local-link">dpv:hasJurisdiction</a>, 
@@ -9173,14 +9124,7 @@ link: <a href="https://w3id.org/dpv/examples/E0060.ttl">source file</a>;      co
              →             <a href="#Location" class="local-link">dpv:Location</a>
                         </td>        </tr>      
       
-<tr>
-          <th>Subject of relation</th>
-          <td>            <a href="https://w3id.org/dpv/loc#iso_alpha2" class="local-link">loc:iso_alpha2</a>, 
-            <a href="https://w3id.org/dpv/loc#iso_alpha3" class="local-link">loc:iso_alpha3</a>, 
-            <a href="https://w3id.org/dpv/loc#iso_numeric" class="local-link">loc:iso_numeric</a>, 
-            <a href="https://w3id.org/dpv/loc#un_m49" class="local-link">loc:un_m49</a>
-</td>
-        </tr>       
+       
 <tr>
           <th>Object of relation</th>
           <td>            <a href="https://w3id.org/dpv#hasJurisdiction" class="local-link">dpv:hasJurisdiction</a>, 
@@ -9275,14 +9219,7 @@ link: <a href="https://w3id.org/dpv/examples/E0060.ttl">source file</a>;      co
              →             <a href="#Location" class="local-link">dpv:Location</a>
                         </td>        </tr>      
       
-<tr>
-          <th>Subject of relation</th>
-          <td>            <a href="https://w3id.org/dpv/loc#iso_alpha2" class="local-link">loc:iso_alpha2</a>, 
-            <a href="https://w3id.org/dpv/loc#iso_alpha3" class="local-link">loc:iso_alpha3</a>, 
-            <a href="https://w3id.org/dpv/loc#iso_numeric" class="local-link">loc:iso_numeric</a>, 
-            <a href="https://w3id.org/dpv/loc#un_m49" class="local-link">loc:un_m49</a>
-</td>
-        </tr>       
+       
 <tr>
           <th>Object of relation</th>
           <td>            <a href="https://w3id.org/dpv#hasJurisdiction" class="local-link">dpv:hasJurisdiction</a>, 
@@ -9371,14 +9308,7 @@ link: <a href="https://w3id.org/dpv/examples/E0060.ttl">source file</a>;      co
              →             <a href="#Location" class="local-link">dpv:Location</a>
                         </td>        </tr>      
       
-<tr>
-          <th>Subject of relation</th>
-          <td>            <a href="https://w3id.org/dpv/loc#iso_alpha2" class="local-link">loc:iso_alpha2</a>, 
-            <a href="https://w3id.org/dpv/loc#iso_alpha3" class="local-link">loc:iso_alpha3</a>, 
-            <a href="https://w3id.org/dpv/loc#iso_numeric" class="local-link">loc:iso_numeric</a>, 
-            <a href="https://w3id.org/dpv/loc#un_m49" class="local-link">loc:un_m49</a>
-</td>
-        </tr>       
+       
 <tr>
           <th>Object of relation</th>
           <td>            <a href="https://w3id.org/dpv#hasJurisdiction" class="local-link">dpv:hasJurisdiction</a>, 
@@ -9456,14 +9386,7 @@ link: <a href="https://w3id.org/dpv/examples/E0060.ttl">source file</a>;      co
              →             <a href="#Location" class="local-link">dpv:Location</a>
                         </td>        </tr>      
       
-<tr>
-          <th>Subject of relation</th>
-          <td>            <a href="https://w3id.org/dpv/loc#iso_alpha2" class="local-link">loc:iso_alpha2</a>, 
-            <a href="https://w3id.org/dpv/loc#iso_alpha3" class="local-link">loc:iso_alpha3</a>, 
-            <a href="https://w3id.org/dpv/loc#iso_numeric" class="local-link">loc:iso_numeric</a>, 
-            <a href="https://w3id.org/dpv/loc#un_m49" class="local-link">loc:un_m49</a>
-</td>
-        </tr>       
+       
 <tr>
           <th>Object of relation</th>
           <td>            <a href="https://w3id.org/dpv#hasJurisdiction" class="local-link">dpv:hasJurisdiction</a>, 
@@ -9540,14 +9463,7 @@ link: <a href="https://w3id.org/dpv/examples/E0060.ttl">source file</a>;      co
           <td>            <a href="#Location" class="local-link">dpv:Location</a>
                         </td>        </tr>      
       
-<tr>
-          <th>Subject of relation</th>
-          <td>            <a href="https://w3id.org/dpv/loc#iso_alpha2" class="local-link">loc:iso_alpha2</a>, 
-            <a href="https://w3id.org/dpv/loc#iso_alpha3" class="local-link">loc:iso_alpha3</a>, 
-            <a href="https://w3id.org/dpv/loc#iso_numeric" class="local-link">loc:iso_numeric</a>, 
-            <a href="https://w3id.org/dpv/loc#un_m49" class="local-link">loc:un_m49</a>
-</td>
-        </tr>       
+       
 <tr>
           <th>Object of relation</th>
           <td>            <a href="https://w3id.org/dpv#hasJurisdiction" class="local-link">dpv:hasJurisdiction</a>, 
@@ -9626,14 +9542,7 @@ link: <a href="https://w3id.org/dpv/examples/E0060.ttl">source file</a>;      co
              →             <a href="#Location" class="local-link">dpv:Location</a>
                         </td>        </tr>      
       
-<tr>
-          <th>Subject of relation</th>
-          <td>            <a href="https://w3id.org/dpv/loc#iso_alpha2" class="local-link">loc:iso_alpha2</a>, 
-            <a href="https://w3id.org/dpv/loc#iso_alpha3" class="local-link">loc:iso_alpha3</a>, 
-            <a href="https://w3id.org/dpv/loc#iso_numeric" class="local-link">loc:iso_numeric</a>, 
-            <a href="https://w3id.org/dpv/loc#un_m49" class="local-link">loc:un_m49</a>
-</td>
-        </tr>       
+       
 <tr>
           <th>Object of relation</th>
           <td>            <a href="https://w3id.org/dpv#hasJurisdiction" class="local-link">dpv:hasJurisdiction</a>, 
@@ -9717,14 +9626,7 @@ link: <a href="https://w3id.org/dpv/examples/E0060.ttl">source file</a>;      co
              →             <a href="#Location" class="local-link">dpv:Location</a>
                         </td>        </tr>      
       
-<tr>
-          <th>Subject of relation</th>
-          <td>            <a href="https://w3id.org/dpv/loc#iso_alpha2" class="local-link">loc:iso_alpha2</a>, 
-            <a href="https://w3id.org/dpv/loc#iso_alpha3" class="local-link">loc:iso_alpha3</a>, 
-            <a href="https://w3id.org/dpv/loc#iso_numeric" class="local-link">loc:iso_numeric</a>, 
-            <a href="https://w3id.org/dpv/loc#un_m49" class="local-link">loc:un_m49</a>
-</td>
-        </tr>       
+       
 <tr>
           <th>Object of relation</th>
           <td>            <a href="https://w3id.org/dpv#hasJurisdiction" class="local-link">dpv:hasJurisdiction</a>, 
@@ -9802,14 +9704,7 @@ link: <a href="https://w3id.org/dpv/examples/E0060.ttl">source file</a>;      co
              →             <a href="#Location" class="local-link">dpv:Location</a>
                         </td>        </tr>      
       
-<tr>
-          <th>Subject of relation</th>
-          <td>            <a href="https://w3id.org/dpv/loc#iso_alpha2" class="local-link">loc:iso_alpha2</a>, 
-            <a href="https://w3id.org/dpv/loc#iso_alpha3" class="local-link">loc:iso_alpha3</a>, 
-            <a href="https://w3id.org/dpv/loc#iso_numeric" class="local-link">loc:iso_numeric</a>, 
-            <a href="https://w3id.org/dpv/loc#un_m49" class="local-link">loc:un_m49</a>
-</td>
-        </tr>       
+       
 <tr>
           <th>Object of relation</th>
           <td>            <a href="https://w3id.org/dpv#hasJurisdiction" class="local-link">dpv:hasJurisdiction</a>, 
@@ -9886,14 +9781,7 @@ link: <a href="https://w3id.org/dpv/examples/E0060.ttl">source file</a>;      co
           <td>            <a href="#Location" class="local-link">dpv:Location</a>
                         </td>        </tr>      
       
-<tr>
-          <th>Subject of relation</th>
-          <td>            <a href="https://w3id.org/dpv/loc#iso_alpha2" class="local-link">loc:iso_alpha2</a>, 
-            <a href="https://w3id.org/dpv/loc#iso_alpha3" class="local-link">loc:iso_alpha3</a>, 
-            <a href="https://w3id.org/dpv/loc#iso_numeric" class="local-link">loc:iso_numeric</a>, 
-            <a href="https://w3id.org/dpv/loc#un_m49" class="local-link">loc:un_m49</a>
-</td>
-        </tr>       
+       
 <tr>
           <th>Object of relation</th>
           <td>            <a href="https://w3id.org/dpv#hasJurisdiction" class="local-link">dpv:hasJurisdiction</a>, 
@@ -10291,14 +10179,7 @@ link: <a href="https://w3id.org/dpv/examples/E0060.ttl">source file</a>;      co
              →             <a href="#Location" class="local-link">dpv:Location</a>
                         </td>        </tr>      
       
-<tr>
-          <th>Subject of relation</th>
-          <td>            <a href="https://w3id.org/dpv/loc#iso_alpha2" class="local-link">loc:iso_alpha2</a>, 
-            <a href="https://w3id.org/dpv/loc#iso_alpha3" class="local-link">loc:iso_alpha3</a>, 
-            <a href="https://w3id.org/dpv/loc#iso_numeric" class="local-link">loc:iso_numeric</a>, 
-            <a href="https://w3id.org/dpv/loc#un_m49" class="local-link">loc:un_m49</a>
-</td>
-        </tr>       
+       
 <tr>
           <th>Object of relation</th>
           <td>            <a href="https://w3id.org/dpv#hasJurisdiction" class="local-link">dpv:hasJurisdiction</a>, 
@@ -11651,14 +11532,7 @@ link: <a href="https://w3id.org/dpv/examples/E0060.ttl">source file</a>;      co
              →             <a href="#Location" class="local-link">dpv:Location</a>
                         </td>        </tr>      
       
-<tr>
-          <th>Subject of relation</th>
-          <td>            <a href="https://w3id.org/dpv/loc#iso_alpha2" class="local-link">loc:iso_alpha2</a>, 
-            <a href="https://w3id.org/dpv/loc#iso_alpha3" class="local-link">loc:iso_alpha3</a>, 
-            <a href="https://w3id.org/dpv/loc#iso_numeric" class="local-link">loc:iso_numeric</a>, 
-            <a href="https://w3id.org/dpv/loc#un_m49" class="local-link">loc:un_m49</a>
-</td>
-        </tr>       
+       
 <tr>
           <th>Object of relation</th>
           <td>            <a href="https://w3id.org/dpv#hasJurisdiction" class="local-link">dpv:hasJurisdiction</a>, 
@@ -12767,14 +12641,7 @@ link: <a href="https://w3id.org/dpv/examples/E0060.ttl">source file</a>;      co
              →             <a href="#Location" class="local-link">dpv:Location</a>
                         </td>        </tr>      
       
-<tr>
-          <th>Subject of relation</th>
-          <td>            <a href="https://w3id.org/dpv/loc#iso_alpha2" class="local-link">loc:iso_alpha2</a>, 
-            <a href="https://w3id.org/dpv/loc#iso_alpha3" class="local-link">loc:iso_alpha3</a>, 
-            <a href="https://w3id.org/dpv/loc#iso_numeric" class="local-link">loc:iso_numeric</a>, 
-            <a href="https://w3id.org/dpv/loc#un_m49" class="local-link">loc:un_m49</a>
-</td>
-        </tr>       
+       
 <tr>
           <th>Object of relation</th>
           <td>            <a href="https://w3id.org/dpv#hasJurisdiction" class="local-link">dpv:hasJurisdiction</a>, 
@@ -12857,14 +12724,7 @@ link: <a href="https://w3id.org/dpv/examples/E0060.ttl">source file</a>;      co
           <td>            <a href="#Location" class="local-link">dpv:Location</a>
                         </td>        </tr>      
       
-<tr>
-          <th>Subject of relation</th>
-          <td>            <a href="https://w3id.org/dpv/loc#iso_alpha2" class="local-link">loc:iso_alpha2</a>, 
-            <a href="https://w3id.org/dpv/loc#iso_alpha3" class="local-link">loc:iso_alpha3</a>, 
-            <a href="https://w3id.org/dpv/loc#iso_numeric" class="local-link">loc:iso_numeric</a>, 
-            <a href="https://w3id.org/dpv/loc#un_m49" class="local-link">loc:un_m49</a>
-</td>
-        </tr>       
+       
 <tr>
           <th>Object of relation</th>
           <td>            <a href="https://w3id.org/dpv#hasJurisdiction" class="local-link">dpv:hasJurisdiction</a>, 
@@ -12947,14 +12807,7 @@ link: <a href="https://w3id.org/dpv/examples/E0060.ttl">source file</a>;      co
           <td>            <a href="#Location" class="local-link">dpv:Location</a>
                         </td>        </tr>      
       
-<tr>
-          <th>Subject of relation</th>
-          <td>            <a href="https://w3id.org/dpv/loc#iso_alpha2" class="local-link">loc:iso_alpha2</a>, 
-            <a href="https://w3id.org/dpv/loc#iso_alpha3" class="local-link">loc:iso_alpha3</a>, 
-            <a href="https://w3id.org/dpv/loc#iso_numeric" class="local-link">loc:iso_numeric</a>, 
-            <a href="https://w3id.org/dpv/loc#un_m49" class="local-link">loc:un_m49</a>
-</td>
-        </tr>       
+       
 <tr>
           <th>Object of relation</th>
           <td>            <a href="https://w3id.org/dpv#hasJurisdiction" class="local-link">dpv:hasJurisdiction</a>, 
@@ -14476,11 +14329,7 @@ link: <a href="https://w3id.org/dpv/examples/E0060.ttl">source file</a>;      co
 
         
         
-<tr class="technical-detail">
-          <th>Domain includes</th>
-          <td>            <a href="https://w3id.org/dpv#RightExerciseActivity" class="local-link">dpv:RightExerciseActivity</a>
-                      </td>
-        </tr>        
+        
 <tr class="technical-detail">
           <th>Range includes</th>
           <td>            <a href="https://w3id.org/dpv#Justification" class="local-link">dpv:Justification</a>
@@ -14492,10 +14341,7 @@ link: <a href="https://w3id.org/dpv/examples/E0060.ttl">source file</a>;      co
           <th>Definition</th>
           <td><i>Indicates a justification for specified concept or context</i></td>
         </tr>        
-<tr>
-          <th>Usage Note</th>
-          <td><i>Also used for specifying a justification for non-fulfilment of Right Exercise</i></td>
-        </tr>       
+       
        
         <tr class="table-separator"></tr>
           <th>Examples</th>
@@ -14521,7 +14367,6 @@ link: <a href="https://w3id.org/dpv/examples/E0060.ttl">source file</a>;      co
         <tr>
           <th>See More:</th>
           <td>              section <a href="#vocab-context"> CONTEXT</a> in <a href="https://w3id.org/dpv#">DEX</a>
-            ,               section <a href="#vocab-rights"> RIGHTS</a> in <a href="https://w3id.org/dpv#">DEX</a>
                       </td>
         </tr>
         </tbody>
@@ -15146,11 +14991,7 @@ link: <a href="https://w3id.org/dpv/examples/E0060.ttl">source file</a>;      co
 
         
         
-<tr class="technical-detail">
-          <th>Domain includes</th>
-          <td>            <a href="https://w3id.org/dpv#RightExerciseActivity" class="local-link">dpv:RightExerciseActivity</a>
-                      </td>
-        </tr>        
+        
 <tr class="technical-detail">
           <th>Range includes</th>
           <td>            <a href="https://w3id.org/dpv#Status" class="local-link">dpv:Status</a>
@@ -15162,13 +15003,7 @@ link: <a href="https://w3id.org/dpv/examples/E0060.ttl">source file</a>;      co
           <th>Definition</th>
           <td><i>Indicates the status of specified concept</i></td>
         </tr>        
-<tr>
-          <th>Usage Note</th>
-          <td><i>Also used to Indicate the status of a Right Exercise Activity</i></td>
-        </tr><tr>
-          <th>Usage Note</th>
-          <td><i>For expressing the status of the DPIA document or process. Here different statuses are used to convey different contextual meanings. For example, dpv:ActivityStatus expresses the state of the activity in terms of whether it is ongoing or completed, and dpv:AuditStatus expresses the state of the audit process in terms of being required, approved, or rejected. These are applied over each step of the DPIA i.e. DPIANecessityAssessment, DPIAProcedure, and DPIAOutcome. Similarly, a process also uses hasStatus with DPIAConformity to indicate adherence to the results of the DPIA process.</i></td>
-        </tr>       
+       
        
         <tr class="table-separator"></tr>
           <th>Examples</th>
@@ -15194,7 +15029,6 @@ link: <a href="https://w3id.org/dpv/examples/E0060.ttl">source file</a>;      co
         <tr>
           <th>See More:</th>
           <td>              section <a href="#vocab-context-status"> CONTEXT-STATUS</a> in <a href="https://w3id.org/dpv#">DEX</a>
-            ,               section <a href="#vocab-rights"> RIGHTS</a> in <a href="https://w3id.org/dpv#">DEX</a>
                       </td>
         </tr>
         </tbody>
@@ -15310,26 +15144,15 @@ link: <a href="https://w3id.org/dpv/examples/E0060.ttl">source file</a>;      co
 
         
         
-<tr class="technical-detail">
-          <th>Domain includes</th>
-          <td>            <a href="https://w3id.org/dpv#RightExerciseActivity" class="local-link">dpv:RightExerciseActivity</a>
-                      </td>
-        </tr>        
-<tr class="technical-detail">
-          <th>Range includes</th>
-          <td>            <a href="https://w3id.org/dpv#RightExerciseActivity" class="local-link">dpv:RightExerciseActivity</a>
-                      </td>
-        </tr>        
+        
+        
         <tr class="table-separator"></tr>
 
 <tr>
           <th>Definition</th>
           <td><i>Indicates the specified concepts is &#39;after&#39; this concept in some context</i></td>
         </tr>        
-<tr>
-          <th>Usage Note</th>
-          <td><i>Also used for specifying a RightExerciseActivity occurs before another RightExerciseActivity</i></td>
-        </tr>       
+       
        
 
         <tr class="table-separator"></tr>
@@ -15352,7 +15175,6 @@ link: <a href="https://w3id.org/dpv/examples/E0060.ttl">source file</a>;      co
         <tr>
           <th>See More:</th>
           <td>              section <a href="#vocab-context"> CONTEXT</a> in <a href="https://w3id.org/dpv#">DPV</a>
-            ,               section <a href="#vocab-rights"> RIGHTS</a> in <a href="https://w3id.org/dpv#">DPV</a>
                       </td>
         </tr>
         </tbody>
@@ -15460,26 +15282,15 @@ link: <a href="https://w3id.org/dpv/examples/E0060.ttl">source file</a>;      co
 
         
         
-<tr class="technical-detail">
-          <th>Domain includes</th>
-          <td>            <a href="https://w3id.org/dpv#RightExerciseActivity" class="local-link">dpv:RightExerciseActivity</a>
-                      </td>
-        </tr>        
-<tr class="technical-detail">
-          <th>Range includes</th>
-          <td>            <a href="https://w3id.org/dpv#RightExerciseActivity" class="local-link">dpv:RightExerciseActivity</a>
-                      </td>
-        </tr>        
+        
+        
         <tr class="table-separator"></tr>
 
 <tr>
           <th>Definition</th>
           <td><i>Indicates the specified concepts is &#39;before&#39; this concept in some context</i></td>
         </tr>        
-<tr>
-          <th>Usage Note</th>
-          <td><i>Also used for specifying a RightExerciseActivity occurs before another RightExerciseActivity</i></td>
-        </tr>       
+       
        
 
         <tr class="table-separator"></tr>
@@ -15502,7 +15313,6 @@ link: <a href="https://w3id.org/dpv/examples/E0060.ttl">source file</a>;      co
         <tr>
           <th>See More:</th>
           <td>              section <a href="#vocab-context"> CONTEXT</a> in <a href="https://w3id.org/dpv#">DPV</a>
-            ,               section <a href="#vocab-rights"> RIGHTS</a> in <a href="https://w3id.org/dpv#">DPV</a>
                       </td>
         </tr>
         </tbody>

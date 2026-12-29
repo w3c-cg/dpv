@@ -117,10 +117,29 @@
 
   <section>
   <h2>Rights Records</h2>
-  <p>To indicate contextual information about Right Exercise activities, DPV suggests reuse of existing relations, such as those from DPV itself and [[[DCT]]]. For example, <code>dct:accessRights</code> can be used to specify constraints or requirements regarding access (e.g. log in required), or <code>dct:hasPart</code> and <code>dct:isPartOf</code> to express records and its contents, <code>dct:valid</code> to express validity constraints on the exercising being made available, <code>foaf:page</code> to specify the location or provision of notice, and {{anchor('dpv:hasStatus')}} with {{anchor('dpv:RequestStatus')}} to represent the status of a rights exercise activity.</p>
-  <p>When rights require the provision of information which beyond a static common notice, for example a document personalised to the individual's information, or a dataset containing the individual's data, DPV recommends using [[[DCAT]]] to model the contents as a <code>dcat:Resource</code> or other relevant concepts from [[DCAT]] and [[DCT]] such as <code>dct:format</code>, <code>dct:accessRights</code>, and <code>dct:valid</code>.</p>
+    <p>To indicate contextual information about Right Exercise activities, DPV suggests reuse of existing relations, such as those from DPV itself and [[[DCT]]]. For example, <code>dct:accessRights</code> can be used to specify constraints or requirements regarding access (e.g. log in required), or <code>dct:hasPart</code> and <code>dct:isPartOf</code> to express records and its contents, <code>dct:valid</code> to express validity constraints on the exercising being made available, <code>foaf:page</code> to specify the location or provision of notice, and {{anchor('dpv:hasStatus')}} with {{anchor('dpv:RequestStatus')}} to represent the status of a rights exercise activity.</p>
+    <p>When rights require the provision of information which beyond a static common notice, for example a document personalised to the individual's information, or a dataset containing the individual's data, DPV recommends using [[[DCAT]]] to model the contents as a <code>dcat:Resource</code> or other relevant concepts from [[DCAT]] and [[DCT]] such as <code>dct:format</code>, <code>dct:accessRights</code>, and <code>dct:valid</code>.</p>
+    </section>
   </section>
-</section>
+
+  <section>
+    <h2>Reusing existing properties</h2>
+    <ul>
+      <li>{{anchor('dcat:Resource')}}: A dataset, data service, or any other resource associated with Right Exercise - such as for providing a copy of data</li>
+      <li>{{anchor('dpv:hasStatus')}}: Also used to Indicate the status of a Right Exercise Activity</li>
+      <li>{{anchor('dpv:hasRecipient')}}: Also used to indicate the Recipient of a Right Exercise Activity</li>
+      <li>{{anchor('dpv:isImplementedByEntity')}}: Also used to indicate the Entity that implements or performs a Right Exercise Activity</li>
+      <li>{{anchor('foaf:page')}}: Also used to indicate a web page or document providing information or functionality associated with a Right Exercise</li>
+      <li>{{anchor('dct:hasPart')}}: Also used for specifying a RightExerciseRecord has RightExerciseActivity as part of its records</li>
+      <li>{{anchor('dct:isPartOf')}}: Also used for specifying a RightExerciseActivity is part of a RightExerciseRecord</li>
+      <li>{{anchor('dpv:isBefore')}}: Also used for specifying a RightExerciseActivity occurs before another RightExerciseActivity</li>
+      <li>{{anchor('dpv:isAfter')}}: Also used for specifying a RightExerciseActivity occurs before another RightExerciseActivity</li>
+      <li>{{anchor('dpv:hasJustification')}}: Also used for specifying a justification for non-fulfilment of Right Exercise</li>
+      <li>{{anchor('dct:format')}}: Also used for specifying the format of provided information, for example a CSV dataset</li>
+      <li>{{anchor('dct:accessRights')}}: Also used for specifying constraints on access associated with Rights Exercising (e.g. User must log in) or access to provided data (e.g. access via link)</li>
+      <li>{{anchor('dct:valid')}}: Also used for specifying the temporal validity of an activity associated with Right Exercise. For example, limits on duration for providing or accessing provided information</li>
+    </ul>
+  </section>
 
 <section>
   <h2>Vocabulary Index</h2>

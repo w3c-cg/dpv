@@ -928,19 +928,19 @@
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasPersonalData</span> [
         <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">PersonalData</span> ;
         <span style="color: #00F; font-weight: bold">skos</span>:<span style="color: #008000; font-weight: bold">broader</span> <span style="color: #00F; font-weight: bold">pd</span>:<span style="color: #008000; font-weight: bold">EmailAddress</span> ;
-        <span style="color: #00F; font-weight: bold">skos</span>:<span style="color: #008000; font-weight: bold">prefLabel</span> <span style="color: #BA2121">&quot;Work Email&quot;</span><span style="color: #666">@</span><span style="font-style: italic">en</span> ;
+        <span style="color: #00F; font-weight: bold">skos</span>:<span style="color: #008000; font-weight: bold">prefLabel</span> <span style="color: #BA2121">"Work Email"</span><span style="color: #666">@</span><span style="font-style: italic">en</span> ;
     ] ;
     <span style="color: #3D7B7B; font-style: italic"># method 3: specify an exact value i.e. an instance</span>
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasPersonalData</span> [
         <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">PersonalData</span>, <span style="color: #00F; font-weight: bold">pd</span>:<span style="color: #008000; font-weight: bold">EmailAddress</span> ;
-        <span style="color: #00F; font-weight: bold">rdf</span>:<span style="color: #008000; font-weight: bold">value</span> <span style="color: #BA2121">&quot;work@example.com&quot;</span> ;
+        <span style="color: #00F; font-weight: bold">rdf</span>:<span style="color: #008000; font-weight: bold">value</span> <span style="color: #BA2121">"work@example.com"</span> ;
     ] ;
     <span style="color: #3D7B7B; font-style: italic"># method 4: use another appropriate vocabulary e.g. schema.org</span>
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasPersonalData</span> [
         <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">schema</span>:<span style="color: #008000; font-weight: bold">ContactPoint</span> ;
         <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">PersonalData</span> ; <span style="color: #3D7B7B; font-style: italic"># strongly recommended for interop</span>
         <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">pd</span>:<span style="color: #008000; font-weight: bold">EmailAddress</span> ; <span style="color: #3D7B7B; font-style: italic"># strongly recommended for interop</span>
-        <span style="color: #00F; font-weight: bold">schema</span>:<span style="color: #008000; font-weight: bold">email</span> <span style="color: #BA2121">&quot;work@example.com&quot;</span> ;
+        <span style="color: #00F; font-weight: bold">schema</span>:<span style="color: #008000; font-weight: bold">email</span> <span style="color: #BA2121">"work@example.com"</span> ;
     ] ;
     <span style="color: #3D7B7B; font-style: italic"># Note: Email Address can be an identifier</span>
     <span style="color: #3D7B7B; font-style: italic"># So good practice is to also declare it when used as an identifier</span>
@@ -950,7 +950,7 @@
     ] ;
     <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasPersonalData</span> [
         <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">PersonalData</span>, <span style="color: #00F; font-weight: bold">pd</span>:<span style="color: #008000; font-weight: bold">EmailAddress</span>, <span style="color: #00F; font-weight: bold">pd</span>:<span style="color: #008000; font-weight: bold">Identifier</span> ;
-        <span style="color: #00F; font-weight: bold">rdf</span>:<span style="color: #008000; font-weight: bold">value</span> <span style="color: #BA2121">&quot;work@example.com&quot;</span> ;
+        <span style="color: #00F; font-weight: bold">rdf</span>:<span style="color: #008000; font-weight: bold">value</span> <span style="color: #BA2121">"work@example.com"</span> ;
     ] .
 </pre></div>
 
