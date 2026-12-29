@@ -1,3 +1,4 @@
+@prefix ai: <https://w3id.org/dpv/ai#> .
 @prefix bibo: <http://purl.org/ontology/bibo/> .
 @prefix dcam: <http://purl.org/dc/dcam/> .
 @prefix dct: <http://purl.org/dc/terms/> .
@@ -278,34 +279,36 @@ eu-aiact:WithdrawnFromService a rdfs:Class,
 
 eu-aiact:hasChangeCategory a rdf:Property,
         skos:Concept ;
-    dcam:domainIncludes tech:AI ;
+    dcam:domainIncludes ai:AI ;
     dcam:rangeIncludes eu-aiact:ChangeCategory ;
     dct:contributor _:person-delaram-golpayegani ;
     dct:created "2024-12-01"^^xsd:date ;
+    dct:modified "2026-12-29"^^xsd:date ;
     rdfs:isDefinedBy eu-aiact: ;
     rdfs:subPropertyOf dpv:hasContext ;
-    sw:term_status "accepted"@en ;
+    sw:term_status "modified"@en ;
     skos:broader dpv:hasContext ;
     skos:definition "Associates the category of change to the AI"@en ;
     skos:inScheme eu-aiact:status-properties ;
     skos:prefLabel "has change category"@en ;
-    schema:domainIncludes tech:AI ;
+    schema:domainIncludes ai:AI ;
     schema:rangeIncludes eu-aiact:ChangeCategory .
 
 eu-aiact:hasChangeDescription a rdf:Property,
         skos:Concept ;
-    dcam:domainIncludes tech:AI ;
+    dcam:domainIncludes ai:AI ;
     dcam:rangeIncludes eu-aiact:ChangeDescription ;
     dct:contributor _:person-delaram-golpayegani ;
     dct:created "2024-12-01"^^xsd:date ;
+    dct:modified "2026-12-29"^^xsd:date ;
     rdfs:isDefinedBy eu-aiact: ;
     rdfs:subPropertyOf dpv:hasContext ;
-    sw:term_status "accepted"@en ;
+    sw:term_status "modified"@en ;
     skos:broader dpv:hasContext ;
     skos:definition "Associates the change description to AI"@en ;
     skos:inScheme eu-aiact:status-properties ;
     skos:prefLabel "has change description"@en ;
-    schema:domainIncludes tech:AI ;
+    schema:domainIncludes ai:AI ;
     schema:rangeIncludes eu-aiact:ChangeDescription .
 
 eu-aiact:serialisation-html a profile:ResourceDescriptor ;

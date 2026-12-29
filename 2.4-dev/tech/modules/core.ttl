@@ -236,17 +236,17 @@ tech:ProvisionMethod a rdfs:Class,
 tech:hasActor a rdf:Property,
         skos:Concept ;
     dcam:domainIncludes dpv:Technology ;
-    dcam:rangeIncludes tech:TechnologyActor ;
+    dcam:rangeIncludes tech:Actor ;
     dct:contributor _:person-harshvardhan-j-pandit ;
     dct:created "2022-10-21"^^xsd:date ;
-    dct:modified "2024-05-17"^^xsd:date ;
+    dct:modified "2026-12-29"^^xsd:date ;
     rdfs:isDefinedBy tech: ;
     sw:term_status "accepted"@en ;
     skos:definition "Indicates an actor associated with technology"@en ;
     skos:inScheme tech:core-properties ;
     skos:prefLabel "has actor"@en ;
     schema:domainIncludes dpv:Technology ;
-    schema:rangeIncludes tech:TechnologyActor .
+    schema:rangeIncludes tech:Actor .
 
 tech:hasCapability a rdf:Property,
         skos:Concept ;

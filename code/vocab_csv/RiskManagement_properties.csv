@@ -1,6 +1,6 @@
 Term,Label,Definition,domain,range,ParentProperty,RelatedTerms,Relation,Usage,Source,Created,Modified,Status,Contributors,Resolution
 Risk Assessment,,,,,,,,,,,,,,,,,,,,,,,,,,,
-refersToRisk,refers to risk,Indicates the incident (subject) is a materialisation of the indicated risk (object),dpv:Incident,dpv:Risk,,,,,,2024-02-14,,accepted,,,,,,,,,,,,,,,
+refersToRisk,refers to risk,Indicates the incident (subject) is a materialisation of the indicated risk (object),risk:Incident,dpv:Risk,,,,,,2024-02-14,,accepted,,,,,,,,,,,,,,,
 hasRiskSource,has risk source,Indicates the risk (subject) has the indicated risk source (object),dpv:Risk,risk:RiskSource,,,,,,2024-02-14,,accepted,,,,,,,,,,,,,,,
 causedByThreat,caused by threat,Indicates the cause of associated context (subject) was the indicated threat (object),dpv:Concept,risk:Threat,,,,,,2024-02-14,,accepted,,,,,,,,,,,,,,,
 hasThreatSource,has threat source,Indicates the threat (subject) has the indicated source (object),risk:Threat,risk:ThreatSource,,,,,,2024-02-14,,accepted,,,,,,,,,,,,,,,

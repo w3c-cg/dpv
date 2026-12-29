@@ -8272,7 +8272,7 @@ risk:recovers a rdf:Property,
 
 risk:refersToRisk a rdf:Property,
         skos:Concept ;
-    dcam:domainIncludes dpv:Incident ;
+    dcam:domainIncludes risk:Incident ;
     dcam:rangeIncludes dpv:Risk ;
     dct:created "2024-02-14"^^xsd:date ;
     vann:example dex:E0069 ;
@@ -8281,7 +8281,7 @@ risk:refersToRisk a rdf:Property,
     skos:definition "Indicates the incident (subject) is a materialisation of the indicated risk (object)"@en ;
     skos:inScheme risk:risk-management-properties ;
     skos:prefLabel "refers to risk"@en ;
-    schema:domainIncludes dpv:Incident ;
+    schema:domainIncludes risk:Incident ;
     schema:rangeIncludes dpv:Risk .
 
 risk:remedies a rdf:Property,

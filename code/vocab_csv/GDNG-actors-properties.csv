@@ -1,2 +1,2 @@
 Term,Label,Definition,domain,range,ParentProperty,RelatedTerms,Relation,Usage,Source,Created,Modified,Status,Contributors,Resolution
-hasDataHolder,has Data Holder,something is related to a data holder,,de-gdng:DataHolder,dpv:hasEntity,de-gdng:DataHolder,,,,2026-01-22,,accepted,Julian Flake,
+hasDataHolder,has Data Holder,something is related to a data holder,,de-gdng:HealthDataHolder,dpv:hasEntity,de-gdng:DataHolder,,,,2026-01-22,2026-12-29,accepted,Julian Flake,

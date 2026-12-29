@@ -682,7 +682,7 @@ tech:hasApplication a rdf:Property,
 
 tech:hasComponent a rdf:Property,
         skos:Concept ;
-    dcam:domainIncludes dpv:System ;
+    dcam:domainIncludes tech:System ;
     dcam:rangeIncludes tech:Component ;
     dct:contributor _:person-delaram-golpayegani,
         _:person-harshvardhan-j-pandit ;
@@ -692,7 +692,7 @@ tech:hasComponent a rdf:Property,
     skos:definition "Indicates the system has or uses the associated component"@en ;
     skos:inScheme tech:tools-properties ;
     skos:prefLabel "has component"@en ;
-    schema:domainIncludes dpv:System ;
+    schema:domainIncludes tech:System ;
     schema:rangeIncludes tech:Component .
 
 tech:hasDevice a rdf:Property,
@@ -805,7 +805,7 @@ tech:hasSystem a rdf:Property,
 tech:isComponentOf a rdf:Property,
         skos:Concept ;
     dcam:domainIncludes tech:Component ;
-    dcam:rangeIncludes dpv:System ;
+    dcam:rangeIncludes tech:System ;
     dct:contributor _:person-delaram-golpayegani,
         _:person-harshvardhan-j-pandit ;
     dct:created "2024-12-01"^^xsd:date ;
@@ -815,7 +815,7 @@ tech:isComponentOf a rdf:Property,
     skos:inScheme tech:tools-properties ;
     skos:prefLabel "is component of"@en ;
     schema:domainIncludes tech:Component ;
-    schema:rangeIncludes dpv:System .
+    schema:rangeIncludes tech:System .
 
 tech:serialisation-html a profile:ResourceDescriptor ;
     dct:conformsTo <https://www.w3.org/TR/html/> ;

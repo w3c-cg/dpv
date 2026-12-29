@@ -915,9 +915,10 @@ de-gdng:Transfer a rdfs:Class,
 
 de-gdng:hasDataHolder a rdf:Property,
         skos:Concept ;
-    dcam:rangeIncludes de-gdng:DataHolder ;
+    dcam:rangeIncludes de-gdng:HealthDataHolder ;
     dct:contributor _:person-julian-flake ;
     dct:created "2026-01-22"^^xsd:date ;
+    dct:modified "2026-12-29"^^xsd:date ;
     rdfs:isDefinedBy de-gdng: ;
     rdfs:subPropertyOf dpv:hasEntity ;
     sw:term_status "accepted"@en ;
@@ -926,7 +927,7 @@ de-gdng:hasDataHolder a rdf:Property,
     skos:inScheme de-gdng:actors-properties ;
     skos:prefLabel "has Data Holder"@en ;
     skos:related de-gdng:DataHolder ;
-    schema:rangeIncludes de-gdng:DataHolder .
+    schema:rangeIncludes de-gdng:HealthDataHolder .
 
 de-gdng:actors-properties a skos:ConceptScheme .
 
