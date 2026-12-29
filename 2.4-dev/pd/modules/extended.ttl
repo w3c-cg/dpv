@@ -2443,11 +2443,12 @@ pd:ProfessionalEvaluation a rdfs:Class,
 
 pd:ProfessionalExperience a rdfs:Class,
         skos:Concept,
-        pd:PersonalData ;
+        dpv:PersonalData ;
     dct:contributor _:person-delaram-golpayegani ;
     dct:created "2026-02-09"^^xsd:date ;
+    dct:modified "2026-12-29"^^xsd:date ;
     rdfs:isDefinedBy pd: ;
-    sw:term_status "accepted"@en ;
+    sw:term_status "modified"@en ;
     skos:broader pd:Professional ;
     skos:definition "Information about professional experiences"@en ;
     skos:inScheme pd:extended-classes ;
