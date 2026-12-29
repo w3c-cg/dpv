@@ -138,6 +138,67 @@ ieee-7012:AgentRequestBehaviour a rdfs:Class,
     skos:inScheme ieee-7012:privacy-term-classes ;
     skos:prefLabel "Agent Request Behaviour"@en .
 
+ieee-7012:Analytics2PAllowed a rdfs:Class,
+        skos:Concept,
+        dpv:Permission,
+        ieee-7012:AnalyticsTerm ;
+    dct:created "2024-12-17"^^xsd:date ;
+    rdfs:isDefinedBy ieee-7012: ;
+    sw:term_status "accepted"@en ;
+    skos:broader ieee-7012:AnalyticsAllowed ;
+    skos:definition "Term that indicates analytics by 2nd Party is allowed"@en ;
+    skos:inScheme ieee-7012:privacy-term-classes ;
+    skos:prefLabel "Analytics by 2nd Party Allowed"@en .
+
+ieee-7012:Analytics3PDisallowed a rdfs:Class,
+        skos:Concept,
+        dpv:Prohibition,
+        ieee-7012:AnalyticsTerm ;
+    dct:created "2024-12-17"^^xsd:date ;
+    rdfs:isDefinedBy ieee-7012: ;
+    sw:term_status "accepted"@en ;
+    skos:broader ieee-7012:AnalyticsDisallowed ;
+    skos:definition "Term that indicates analytics by 3rd Party is disallowed"@en ;
+    skos:inScheme ieee-7012:privacy-term-classes ;
+    skos:prefLabel "Analytics by 3rd Party Allowed"@en .
+
+ieee-7012:AnalyticsAllowed a rdfs:Class,
+        skos:Concept,
+        dpv:Permission,
+        ieee-7012:AnalyticsTerm ;
+    dct:created "2024-12-17"^^xsd:date ;
+    rdfs:isDefinedBy ieee-7012: ;
+    sw:term_status "accepted"@en ;
+    skos:broader dpv:Permission,
+        ieee-7012:AnalyticsTerm ;
+    skos:definition "Term that indicates analytics by 2nd and 3rd parties is allowed"@en ;
+    skos:inScheme ieee-7012:privacy-term-classes ;
+    skos:prefLabel "Analytics Allowed"@en .
+
+ieee-7012:AnalyticsDisallowed a rdfs:Class,
+        skos:Concept,
+        dpv:Prohibition,
+        ieee-7012:AnalyticsTerm ;
+    dct:created "2024-12-17"^^xsd:date ;
+    rdfs:isDefinedBy ieee-7012: ;
+    sw:term_status "accepted"@en ;
+    skos:broader dpv:Prohibition,
+        ieee-7012:AnalyticsTerm ;
+    skos:definition "Term that indicates analytics by 2nd and 3rd parties is disallowed"@en ;
+    skos:inScheme ieee-7012:privacy-term-classes ;
+    skos:prefLabel "Analytics Disallowed"@en .
+
+ieee-7012:AnalyticsTerm a rdfs:Class,
+        skos:Concept ;
+    dct:created "2024-12-17"^^xsd:date ;
+    rdfs:isDefinedBy ieee-7012: ;
+    rdfs:subClassOf dpv:ContractualClause ;
+    sw:term_status "accepted"@en ;
+    skos:broader dpv:ContractualClause ;
+    skos:definition "Term related to Analytics"@en ;
+    skos:inScheme ieee-7012:privacy-term-classes ;
+    skos:prefLabel "Analytics Term"@en .
+
 ieee-7012:ConflictResolutionTerm a rdfs:Class,
         skos:Concept ;
     dct:created "2024-12-17"^^xsd:date ;
@@ -735,6 +796,30 @@ ieee-7012:ResolvePreferringProhibition a rdfs:Class,
     skos:definition "Term that indicates a conflict should be resolved by preferring the prohibition over the permission i.e. if something is both prohibited and permitted, it is assumed to be prohibited"@en ;
     skos:inScheme ieee-7012:privacy-term-classes ;
     skos:prefLabel "Resolve Preferring Prohibition"@en .
+
+ieee-7012:ServiceDeliveryRequired a rdfs:Class,
+        skos:Concept,
+        dpv:Obligation,
+        ieee-7012:ServiceDeliveryTerm ;
+    dct:created "2024-12-17"^^xsd:date ;
+    rdfs:isDefinedBy ieee-7012: ;
+    sw:term_status "accepted"@en ;
+    skos:broader dpv:Obligation,
+        ieee-7012:ServiceDeliveryTerm ;
+    skos:definition "Term that indicates the delivery of associated service is required and obligated"@en ;
+    skos:inScheme ieee-7012:privacy-term-classes ;
+    skos:prefLabel "Service Delivery Required"@en .
+
+ieee-7012:ServiceDeliveryTerm a rdfs:Class,
+        skos:Concept ;
+    dct:created "2024-12-17"^^xsd:date ;
+    rdfs:isDefinedBy ieee-7012: ;
+    rdfs:subClassOf dpv:ContractualClause ;
+    sw:term_status "accepted"@en ;
+    skos:broader dpv:ContractualClause ;
+    skos:definition "Term related to Service Delivery"@en ;
+    skos:inScheme ieee-7012:privacy-term-classes ;
+    skos:prefLabel "Service Delivery Term"@en .
 
 ieee-7012:SharingData3PAllowed a rdfs:Class,
         skos:Concept,

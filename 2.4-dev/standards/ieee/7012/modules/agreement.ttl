@@ -71,8 +71,8 @@ ieee-7012:SD-BASE a rdfs:Class,
     skos:prefLabel "SD-BASE"@en ;
     dpv:hasObligation ieee-7012:ServiceDeliveryRequired ;
     dpv:hasProhibition ieee-7012:AnalyticsDisallowed,
-        ieee-7012:DataSharingDisallowed,
         ieee-7012:ProfilingDisallowed,
+        ieee-7012:SharingDataDisallowed,
         ieee-7012:TrackingDisallowed .
 
 ieee-7012:SD-BASE-A a rdfs:Class,
@@ -88,8 +88,8 @@ ieee-7012:SD-BASE-A a rdfs:Class,
     dpv:hasObligation ieee-7012:ServiceDeliveryRequired ;
     dpv:hasPermission ieee-7012:Analytics2PAllowed ;
     dpv:hasProhibition ieee-7012:Analytics3PDisallowed,
-        ieee-7012:DataSharingDisallowed,
         ieee-7012:ProfilingDisallowed,
+        ieee-7012:SharingDataDisallowed,
         ieee-7012:TrackingDisallowed .
 
 ieee-7012:SD-BASE-A-DP a rdfs:Class,
@@ -107,8 +107,8 @@ ieee-7012:SD-BASE-A-DP a rdfs:Class,
         ieee-7012:ServiceDeliveryRequired ;
     dpv:hasPermission ieee-7012:Analytics2PAllowed ;
     dpv:hasProhibition ieee-7012:Analytics3PDisallowed,
-        ieee-7012:DataSharingDisallowed,
         ieee-7012:ProfilingDisallowed,
+        ieee-7012:SharingDataDisallowed,
         ieee-7012:TrackingDisallowed .
 
 ieee-7012:SD-BASE-AT a rdfs:Class,
@@ -125,8 +125,8 @@ ieee-7012:SD-BASE-AT a rdfs:Class,
     dpv:hasPermission ieee-7012:Analytics2PAllowed,
         ieee-7012:Tracking2PAllowed ;
     dpv:hasProhibition ieee-7012:Analytics3PDisallowed,
-        ieee-7012:DataSharingDisallowed,
         ieee-7012:ProfilingDisallowed,
+        ieee-7012:SharingDataDisallowed,
         ieee-7012:Tracking3PDisallowed .
 
 ieee-7012:SD-BASE-AT-DP a rdfs:Class,
@@ -145,8 +145,8 @@ ieee-7012:SD-BASE-AT-DP a rdfs:Class,
     dpv:hasPermission ieee-7012:Analytics2PAllowed,
         ieee-7012:Tracking2PAllowed ;
     dpv:hasProhibition ieee-7012:Analytics3PDisallowed,
-        ieee-7012:DataSharingDisallowed,
         ieee-7012:ProfilingDisallowed,
+        ieee-7012:SharingDataDisallowed,
         ieee-7012:Tracking3PDisallowed .
 
 ieee-7012:SD-BASE-ATP a rdfs:Class,
@@ -165,8 +165,8 @@ ieee-7012:SD-BASE-ATP a rdfs:Class,
         <https://w3id.org/dpv/standards/ieee/7012#Tracking2PAllowed
 > ;
     dpv:hasProhibition ieee-7012:Analytics3PDisallowed,
-        ieee-7012:DataSharingDisallowed,
         ieee-7012:Profiling3PDisallowed,
+        ieee-7012:SharingDataDisallowed,
         ieee-7012:Tracking3PDisallowed .
 
 ieee-7012:SD-BASE-ATP-DP a rdfs:Class,
@@ -187,8 +187,8 @@ ieee-7012:SD-BASE-ATP-DP a rdfs:Class,
         <https://w3id.org/dpv/standards/ieee/7012#Tracking2PAllowed
 > ;
     dpv:hasProhibition ieee-7012:Analytics3PDisallowed,
-        ieee-7012:DataSharingDisallowed,
         ieee-7012:Profiling3PDisallowed,
+        ieee-7012:SharingDataDisallowed,
         ieee-7012:Tracking3PDisallowed .
 
 ieee-7012:SD-BASE-ATP-S3P a rdfs:Class,
@@ -203,8 +203,8 @@ ieee-7012:SD-BASE-ATP-S3P a rdfs:Class,
     skos:prefLabel "SD BASE-ATP-S3P"@en ;
     dpv:hasObligation ieee-7012:ServiceDeliveryRequired ;
     dpv:hasPermission ieee-7012:Analytics2PAllowed,
-        ieee-7012:DataSharingAnonymised3PAllowed,
         ieee-7012:Profiling2PAllowed,
+        ieee-7012:SharingDataAnonymised3PAllowed,
         <https://w3id.org/dpv/standards/ieee/7012#Tracking2PAllowed
 > ;
     dpv:hasProhibition ieee-7012:Analytics3PDisallowed,
@@ -226,8 +226,8 @@ ieee-7012:SD-BASE-ATP-S3P-DP a rdfs:Class,
     dpv:hasObligation ieee-7012:PortabilityRequired,
         ieee-7012:ServiceDeliveryRequired ;
     dpv:hasPermission ieee-7012:Analytics2PAllowed,
-        ieee-7012:DataSharingAnonymised3PAllowed,
         ieee-7012:Profiling2PAllowed,
+        ieee-7012:SharingDataAnonymised3PAllowed,
         <https://w3id.org/dpv/standards/ieee/7012#Tracking2PAllowed
 > ;
     dpv:hasProhibition ieee-7012:Analytics3PDisallowed,
@@ -248,8 +248,8 @@ ieee-7012:SD-BASE-DP a rdfs:Class,
     dpv:hasObligation ieee-7012:PortabilityRequired,
         ieee-7012:ServiceDeliveryRequired ;
     dpv:hasProhibition ieee-7012:AnalyticsDisallowed,
-        ieee-7012:DataSharingDisallowed,
         ieee-7012:ProfilingDisallowed,
+        ieee-7012:SharingDataDisallowed,
         ieee-7012:TrackingDisallowed .
 
 ieee-7012:TPR a rdfs:Class,
@@ -263,7 +263,7 @@ ieee-7012:TPR a rdfs:Class,
     skos:inScheme ieee-7012:agreement-classes ;
     skos:prefLabel "Trusted Personal Relationship"@en ;
     dpv:hasObligation ieee-7012:ServiceDeliveryRequired ;
-    dpv:hasProhibition ieee-7012:DataSharingDisallowed .
+    dpv:hasProhibition ieee-7012:SharingDataDisallowed .
 
 ieee-7012:TPR-IDENTITY-REF a rdfs:Class,
         skos:Concept,

@@ -171,16 +171,17 @@ ieee-7012:hasHumanDescription a rdf:Property,
 
 ieee-7012:hasParty a rdf:Property,
         skos:Concept ;
-    dcam:rangeIncludes ieee-7012:Party ;
+    dcam:rangeIncludes ieee-7012:Entity ;
     dct:created "2024-12-17"^^xsd:date ;
+    dct:modified "2026-12-29"^^xsd:date ;
     rdfs:isDefinedBy ieee-7012: ;
     rdfs:subPropertyOf dpv:hasEntity ;
-    sw:term_status "accepted"@en ;
+    sw:term_status "modified"@en ;
     skos:broader dpv:hasEntity ;
     skos:definition "Specifies that an entity is a party to the context i.e. it has decision making abilities or has obligations and responsibilities"@en ;
     skos:inScheme ieee-7012:entities-properties ;
     skos:prefLabel "has party"@en ;
-    schema:rangeIncludes ieee-7012:Party .
+    schema:rangeIncludes ieee-7012:Entity .
 
 ieee-7012:hasSecondParty a rdf:Property,
         skos:Concept ;
