@@ -3437,6 +3437,52 @@ link: <a href="https://w3id.org/dpv/examples/E0088.ttl">source file</a>;      co
   </aside>
 
         </section>
+        <section id="E0089">
+          <h4><strong><i>E0089</i>:</strong> Assessing eligibility and enrolment for social welfare benefits</h4>
+            <aside class="example" title="Assessing eligibility and enrolment for social welfare benefits">
+<p>The example shows a government housing authority collecting and using personal data to assess whether a citizen qualifies for housing benefit and to enrol them in the programme. It demonstrates use of public services sector purposes, legal basis (official authority), and relevant personal data from the DPV vocabularies. The processing is based on GDPR Article 6 (1) (e) as the legal basis as its &#34;processing is necessary for the performance of a task carried out in the public interest or in the exercise of official authority vested in the controller&#34;.    <div class="source" style="background: #f8f8f8"><pre class='nohighlight'style="line-height: 125%;"><span></span><span style="color: #008000; font-weight: bold">@prefix</span><span style="color: #BBB"> </span><span style="color: #00F; font-weight: bold">dpv:</span><span style="color: #BBB"> </span><span style="color: #19177C">&lt;https://w3id.org/dpv#&gt;</span><span style="color: #BBB"> </span>.
+<span style="color: #008000; font-weight: bold">@prefix</span><span style="color: #BBB"> </span><span style="color: #00F; font-weight: bold">eu-gdpr:</span><span style="color: #BBB"> </span><span style="color: #19177C">&lt;https://w3id.org/dpv/legal/eu/gdpr#&gt;</span><span style="color: #BBB"> </span>.
+<span style="color: #008000; font-weight: bold">@prefix</span><span style="color: #BBB"> </span><span style="color: #00F; font-weight: bold">ex:</span><span style="color: #BBB"> </span><span style="color: #19177C">&lt;https://example.org/&gt;</span><span style="color: #BBB"> </span>.
+<span style="color: #008000; font-weight: bold">@prefix</span><span style="color: #BBB"> </span><span style="color: #00F; font-weight: bold">pd:</span><span style="color: #BBB"> </span><span style="color: #19177C">&lt;https://w3id.org/dpv/pd#&gt;</span><span style="color: #BBB"> </span>.
+<span style="color: #008000; font-weight: bold">@prefix</span><span style="color: #BBB"> </span><span style="color: #00F; font-weight: bold">sector-publicservices:</span><span style="color: #BBB"> </span><span style="color: #19177C">&lt;https://w3id.org/dpv/sector/publicservices#&gt;</span><span style="color: #BBB"> </span>.
+
+<span style="color: #00F; font-weight: bold">ex</span>:<span style="color: #008000; font-weight: bold">HousingBenefitAssessment</span> <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">Process</span> ;
+    <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasDataController</span> <span style="color: #00F; font-weight: bold">ex</span>:<span style="color: #008000; font-weight: bold">HousingAuthority</span> ;
+    <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasDataSubject</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">Citizen</span> ;
+    <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasLegalBasis</span> <span style="color: #00F; font-weight: bold">eu-gdpr</span>:<span style="color: #008000; font-weight: bold">A6-1-e-official-authority</span> ;
+    <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasPersonalData</span> <span style="color: #00F; font-weight: bold">pd</span>:<span style="color: #008000; font-weight: bold">Financial</span>,
+        <span style="color: #00F; font-weight: bold">pd</span>:<span style="color: #008000; font-weight: bold">Income</span>,
+        <span style="color: #00F; font-weight: bold">pd</span>:<span style="color: #008000; font-weight: bold">MaritalStatus</span>,
+        <span style="color: #00F; font-weight: bold">pd</span>:<span style="color: #008000; font-weight: bold">OfficialID</span>,
+        <span style="color: #00F; font-weight: bold">pd</span>:<span style="color: #008000; font-weight: bold">Residency</span> ;
+    <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasProcessing</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">Collect</span>,
+        <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">Store</span>,
+        <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">Use</span> ;
+    <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasPurpose</span> <span style="color: #00F; font-weight: bold">sector-publicservices</span>:<span style="color: #008000; font-weight: bold">HousingWelfareManagement</span>,
+        <span style="color: #00F; font-weight: bold">sector-publicservices</span>:<span style="color: #008000; font-weight: bold">SocialWelfareEligibilityAssessment</span> .
+
+<span style="color: #00F; font-weight: bold">ex</span>:<span style="color: #008000; font-weight: bold">HousingBenefitEnrolment</span> <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">Process</span> ;
+    <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasDataController</span> <span style="color: #00F; font-weight: bold">ex</span>:<span style="color: #008000; font-weight: bold">HousingAuthority</span> ;
+    <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasDataSubject</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">Citizen</span> ;
+    <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasLegalBasis</span> <span style="color: #00F; font-weight: bold">eu-gdpr</span>:<span style="color: #008000; font-weight: bold">A6-1-e-official-authority</span> ;
+    <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasPersonalData</span> <span style="color: #00F; font-weight: bold">pd</span>:<span style="color: #008000; font-weight: bold">BankAccount</span>,
+        <span style="color: #00F; font-weight: bold">pd</span>:<span style="color: #008000; font-weight: bold">OfficialID</span> ;
+    <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasProcessing</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">Collect</span>,
+        <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">Store</span>,
+        <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">Use</span> ;
+    <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">hasPurpose</span> <span style="color: #00F; font-weight: bold">sector-publicservices</span>:<span style="color: #008000; font-weight: bold">SocialWelfareEnrolmentManagement</span> .
+
+<span style="color: #00F; font-weight: bold">ex</span>:<span style="color: #008000; font-weight: bold">HousingAuthority</span> <span style="color: #B00040">a</span> <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">GovernmentalOrganisation</span>,
+        <span style="color: #00F; font-weight: bold">dpv</span>:<span style="color: #008000; font-weight: bold">PublicSectorBody</span> .
+</pre></div>
+
+    <p><small>(<em>META</em> 
+      Example ID: <a href="https://w3id.org/dpv/examples#E0089"><code>E0089</code></a>;
+link: <a href="https://w3id.org/dpv/examples/E0089.ttl">source file</a>;      contributed by Arthit Suriyawongkul on 2026-04-29)
+    </small></p>
+  </aside>
+
+        </section>
     </section>
 
     <section id="future-work" class="appendix">

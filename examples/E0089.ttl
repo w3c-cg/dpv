@@ -1,0 +1,35 @@
+@prefix dpv: <https://w3id.org/dpv#> .
+@prefix eu-gdpr: <https://w3id.org/dpv/legal/eu/gdpr#> .
+@prefix ex: <https://example.org/> .
+@prefix pd: <https://w3id.org/dpv/pd#> .
+@prefix sector-publicservices: <https://w3id.org/dpv/sector/publicservices#> .
+
+ex:HousingBenefitAssessment a dpv:Process ;
+    dpv:hasDataController ex:HousingAuthority ;
+    dpv:hasDataSubject dpv:Citizen ;
+    dpv:hasLegalBasis eu-gdpr:A6-1-e-official-authority ;
+    dpv:hasPersonalData pd:Financial,
+        pd:Income,
+        pd:MaritalStatus,
+        pd:OfficialID,
+        pd:Residency ;
+    dpv:hasProcessing dpv:Collect,
+        dpv:Store,
+        dpv:Use ;
+    dpv:hasPurpose sector-publicservices:HousingWelfareManagement,
+        sector-publicservices:SocialWelfareEligibilityAssessment .
+
+ex:HousingBenefitEnrolment a dpv:Process ;
+    dpv:hasDataController ex:HousingAuthority ;
+    dpv:hasDataSubject dpv:Citizen ;
+    dpv:hasLegalBasis eu-gdpr:A6-1-e-official-authority ;
+    dpv:hasPersonalData pd:BankAccount,
+        pd:OfficialID ;
+    dpv:hasProcessing dpv:Collect,
+        dpv:Store,
+        dpv:Use ;
+    dpv:hasPurpose sector-publicservices:SocialWelfareEnrolmentManagement .
+
+ex:HousingAuthority a dpv:GovernmentalOrganisation,
+        dpv:PublicSectorBody .
+

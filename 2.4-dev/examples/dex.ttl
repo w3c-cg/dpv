@@ -12,6 +12,7 @@
 @prefix role: <http://www.w3.org/ns/dx/prof/role/> .
 @prefix schema: <https://schema.org/> .
 @prefix scoro: <http://purl.org/spar/scoro/> .
+@prefix sector-publicservices: <https://w3id.org/dpv/sector/publicservices#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix sw: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
 @prefix tech: <https://w3id.org/dpv/tech#> .
@@ -1050,6 +1051,18 @@ dex:E0088 a dex:Example ;
     dct:title "Expressing impact on specific rights" ;
     sw:term_status "accepted"@en .
 
+dex:E0089 a dex:Example ;
+    dct:contributor _:person-arthit-suriyawongkul ;
+    dct:created "2026-04-29"^^xsd:date ;
+    dct:description "The example shows a government housing authority collecting and using personal data to assess whether a citizen qualifies for housing benefit and to enrol them in the programme. It demonstrates use of public services sector purposes, legal basis (official authority), and relevant personal data from the DPV vocabularies. The processing is based on GDPR Article 6 (1) (e) as the legal basis as its \"processing is necessary for the performance of a task carried out in the public interest or in the exercise of official authority vested in the controller\"." ;
+    dct:format "text/turtle" ;
+    dct:source "E0089.ttl"^^xsd:anyURI ;
+    dct:subject dpv:PublicBenefit,
+        eu-gdpr:A6-1-e-official-authority,
+        sector-publicservices:SocialWelfareManagement ;
+    dct:title "Assessing eligibility and enrolment for social welfare benefits" ;
+    sw:term_status "accepted"@en .
+
 dex:serialisation-html a profile:ResourceDescriptor ;
     dct:conformsTo <https://www.w3.org/TR/html/> ;
     dct:format <https://www.iana.org/assignments/media-types/text/html> ;
@@ -1072,7 +1085,8 @@ dex:serialisation-ttl a profile:ResourceDescriptor ;
     dct:conformsTo <http://www.w3.org/2000/01/rdf-schema>,
         <http://www.w3.org/2004/02/skos/core>,
         <https://www.w3.org/TR/html/> ;
-    dct:contributor _:person-harshvardhan-j-pandit ;
+    dct:contributor _:person-arthit-suriyawongkul,
+        _:person-harshvardhan-j-pandit ;
     dct:created "2022-08-18"^^xsd:date ;
     dct:creator _:person-harshvardhan-j-pandit ;
     dct:description "for using DPVCG vocabularies"@en ;
@@ -1122,8 +1136,17 @@ dex:Example a skos:Concept ;
     skos:definition "An example showing the use of DPV concepts"@en ;
     skos:prefLabel "Example"@en .
 
+_:org-adapt-centre-trinity-college-dublin a foaf:Organization ;
+    foaf:name "ADAPT Centre, Trinity College Dublin" .
+
 _:org-ai-accountability-lab-aial-trinity-college-dublin a foaf:Organization ;
     foaf:name "AI Accountability Lab (AIAL), Trinity College Dublin" .
+
+_:person-arthit-suriyawongkul a dct:Agent,
+        foaf:Person ;
+    scoro:hasORCID "0000-0002-9698-1899" ;
+    org:memberOf _:org-adapt-centre-trinity-college-dublin ;
+    foaf:name "Arthit Suriyawongkul" .
 
 _:person-harshvardhan-j-pandit a dct:Agent,
         foaf:Person ;
