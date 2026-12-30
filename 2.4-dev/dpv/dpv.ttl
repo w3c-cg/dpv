@@ -178,7 +178,7 @@ dpv:AccountManagement a rdfs:Class,
     rdfs:isDefinedBy dpv: ;
     sw:term_status "accepted"@en ;
     skos:broader dpv:Purpose ;
-    skos:definition "Account Management refers to purposes associated with account management, such as to create, provide, maintain, and manage accounts"@en ;
+    skos:definition "Purposes associated with account management, such as to create, provide, maintain, and manage accounts"@en ;
     skos:inScheme dpv:purposes-classes ;
     skos:prefLabel "Account Management"@en .
 
@@ -1516,7 +1516,7 @@ dpv:CommunicationForCustomerCare a rdfs:Class,
     sw:term_status "accepted"@en ;
     skos:broader dpv:CommunicationManagement,
         dpv:CustomerCare ;
-    skos:definition "Customer Care Communication refers to purposes associated with communicating with customers for assisting them, resolving issues, ensuring satisfaction, etc. in relation to services provided"@en ;
+    skos:definition "Purposes associated with communicating with customers for assisting them, resolving issues, ensuring satisfaction, etc. in relation to services provided"@en ;
     skos:inScheme dpv:purposes-classes ;
     skos:prefLabel "Communication for Customer Care"@en .
 
@@ -1531,7 +1531,7 @@ dpv:CommunicationManagement a rdfs:Class,
     rdfs:isDefinedBy dpv: ;
     sw:term_status "accepted"@en ;
     skos:broader dpv:Purpose ;
-    skos:definition "Communication Management refers to purposes associated with providing or managing communication activities e.g. to send an email for notifying some information"@en ;
+    skos:definition "Purposes associated with providing or managing communication activities e.g. to send an email for notifying some information"@en ;
     skos:inScheme dpv:purposes-classes ;
     skos:prefLabel "Communication Management"@en ;
     skos:scopeNote "This purpose by itself does not sufficiently and clearly indicate what the communication is about. As such, it is recommended to combine it with another purpose to indicate the application. For example, Communication of Payment."@en .
@@ -3064,7 +3064,7 @@ dpv:CounterMoneyLaundering a rdfs:Class,
     rdfs:isDefinedBy dpv: ;
     sw:term_status "accepted"@en ;
     skos:broader dpv:FraudPreventionAndDetection ;
-    skos:definition "Purposes associated with detection, prevention, and mitigation of mitigate money laundering"@en ;
+    skos:definition "Purposes associated with detection, prevention, and mitigation of money laundering"@en ;
     skos:inScheme dpv:purposes-classes ;
     skos:prefLabel "Counter Money Laundering"@en .
 
@@ -3191,7 +3191,7 @@ dpv:CustomerCare a rdfs:Class,
     rdfs:isDefinedBy dpv: ;
     sw:term_status "accepted"@en ;
     skos:broader dpv:CustomerManagement ;
-    skos:definition "Customer Care refers to purposes associated with purposes for providing assistance, resolving issues, ensuring satisfaction, etc. in relation to services provided"@en ;
+    skos:definition "Purposes associated with providing assistance, resolving issues, ensuring satisfaction, and other tasks in relation to customer care as part of services provided"@en ;
     skos:inScheme dpv:purposes-classes ;
     skos:prefLabel "Customer Care"@en ;
     skos:related svpu:Feedback .
@@ -3207,7 +3207,7 @@ dpv:CustomerClaimsManagement a rdfs:Class,
     rdfs:isDefinedBy dpv: ;
     sw:term_status "accepted"@en ;
     skos:broader dpv:CustomerManagement ;
-    skos:definition "Customer Claims Management refers to purposes associated with managing claims, including repayment of monies owed"@en ;
+    skos:definition "Purposes associated with managing claims, including repayment of monies owed"@en ;
     skos:inScheme dpv:purposes-classes ;
     skos:prefLabel "Customer Claims Management"@en .
 
@@ -3221,7 +3221,7 @@ dpv:CustomerManagement a rdfs:Class,
     rdfs:isDefinedBy dpv: ;
     sw:term_status "accepted"@en ;
     skos:broader dpv:Purpose ;
-    skos:definition "Customer Management refers to purposes associated with managing activities related with past, current, and future customers"@en ;
+    skos:definition "Purposes associated with managing activities related with past, current, and future customers"@en ;
     skos:inScheme dpv:purposes-classes ;
     skos:prefLabel "Customer Management"@en .
 
@@ -3236,7 +3236,7 @@ dpv:CustomerOrderManagement a rdfs:Class,
     rdfs:isDefinedBy dpv: ;
     sw:term_status "accepted"@en ;
     skos:broader dpv:CustomerManagement ;
-    skos:definition "Customer Order Management refers to purposes associated with managing customer orders i.e. processing of an order related to customer's purchase of good or services"@en ;
+    skos:definition "Purposes associated with managing customer orders i.e. processing of an order related to customer's purchase of good or services"@en ;
     skos:inScheme dpv:purposes-classes ;
     skos:prefLabel "Customer Order Management"@en .
 
@@ -3250,7 +3250,7 @@ dpv:CustomerRelationshipManagement a rdfs:Class,
     rdfs:isDefinedBy dpv: ;
     sw:term_status "accepted"@en ;
     skos:broader dpv:CustomerManagement ;
-    skos:definition "Customer Relationship Management refers to purposes associated with managing and analysing interactions with past, current, and potential customers"@en ;
+    skos:definition "Purposes associated with managing and analysing interactions with past, current, and potential customers"@en ;
     skos:inScheme dpv:purposes-classes ;
     skos:prefLabel "Customer Relationship Management"@en .
 
@@ -3265,7 +3265,7 @@ dpv:CustomerSolvencyMonitoring a rdfs:Class,
     rdfs:isDefinedBy dpv: ;
     sw:term_status "accepted"@en ;
     skos:broader dpv:CustomerManagement ;
-    skos:definition "Customer Solvency Monitoring refers to purposes associated with monitor solvency of customers for financial diligence"@en ;
+    skos:definition "Purposes associated with monitoring solvency of customers for financial diligence"@en ;
     skos:inScheme dpv:purposes-classes ;
     skos:prefLabel "Customer Solvency Monitoring"@en .
 
@@ -4819,7 +4819,7 @@ dpv:EnforceSecurity a rdfs:Class,
     skos:definition "Purposes associated with ensuring and enforcing security for data, personnel, or other related matters"@en ;
     skos:inScheme dpv:purposes-classes ;
     skos:prefLabel "Enforce Security"@en ;
-    skos:scopeNote "Was previous \"Security\". Prefixed to distinguish from TechOrg measures."@en .
+    skos:scopeNote "Was previously \"dpv:Security\". The prefix \"enforce\" was added to distinguish it from technical/organisational measures, which form the generic concept 'security'"@en .
 
 dpv:EnterIntoContract a rdfs:Class,
         skos:Concept,
@@ -5407,7 +5407,7 @@ dpv:FulfilmentOfContractualObligation a rdfs:Class,
     rdfs:isDefinedBy dpv: ;
     sw:term_status "accepted"@en ;
     skos:broader dpv:FulfilmentOfObligation ;
-    skos:definition "Purposes associated with carrying out data processing to fulfill a contractual obligation"@en ;
+    skos:definition "Purposes associated with carrying out data processing to fulfil a contractual obligation"@en ;
     skos:inScheme dpv:purposes-classes ;
     skos:prefLabel "Fulfilment of Contractual Obligation"@en .
 
@@ -5420,7 +5420,7 @@ dpv:FulfilmentOfObligation a rdfs:Class,
     rdfs:isDefinedBy dpv: ;
     sw:term_status "accepted"@en ;
     skos:broader dpv:Purpose ;
-    skos:definition "Purposes associated with carrying out data processing to fulfill an obligation"@en ;
+    skos:definition "Purposes associated with carrying out data processing to fulfil an obligation"@en ;
     skos:inScheme dpv:purposes-classes ;
     skos:prefLabel "Fulfilment of Obligation"@en .
 
@@ -6784,10 +6784,10 @@ dpv:LegalCompliance a rdfs:Class,
     rdfs:isDefinedBy dpv: ;
     sw:term_status "accepted"@en ;
     skos:broader dpv:FulfilmentOfObligation ;
-    skos:definition "Purposes associated with carrying out data processing to fulfill a legal or statutory obligation"@en ;
+    skos:definition "Purposes associated with carrying out data processing to fulfil a legal or statutory obligation"@en ;
     skos:inScheme dpv:purposes-classes ;
     skos:prefLabel "Legal Compliance"@en ;
-    skos:scopeNote "This purpose only refers to processing that is additionally required in order to fulfill the obligations and requirements associated with a law. For example, the use of consent would have its own separate purposes, with this purpose addressing a legal requirement for maintaining consent record (along with RecordManagement). This purpose will typically be used with Legal Obligation as the legal basis."@en .
+    skos:scopeNote "This purpose only refers to processing that is additionally required in order to fulfil the obligations and requirements associated with a law. For example, the use of consent would have its own separate purposes, with this purpose addressing a legal requirement for maintaining consent record (along with RecordManagement). This purpose will typically be used with Legal Obligation as the legal basis."@en .
 
 dpv:LegalComplianceAssessment a rdfs:Class,
         skos:Concept,
@@ -7293,7 +7293,7 @@ dpv:MemberPartnerManagement a rdfs:Class,
     skos:broader dpv:OrganisationGovernance ;
     skos:definition "Purposes associated with maintaining a registry of shareholders, members, or partners for governance, administration, and management functions"@en ;
     skos:inScheme dpv:purposes-classes ;
-    skos:prefLabel "Members and Partners Management"@en .
+    skos:prefLabel "Member and Partner Management"@en .
 
 dpv:MentallyVulnerableDataSubject a rdfs:Class,
         skos:Concept,
@@ -7355,9 +7355,9 @@ dpv:MisusePreventionAndDetection a rdfs:Class,
     rdfs:isDefinedBy dpv: ;
     sw:term_status "accepted"@en ;
     skos:broader dpv:EnforceSecurity ;
-    skos:definition "Prevention and Detection of Misuse or Abuse of services"@en ;
+    skos:definition "Purposes associated with prevention and detection of misuse or abuse of services"@en ;
     skos:inScheme dpv:purposes-classes ;
-    skos:prefLabel "Misuse, Prevention and Detection"@en .
+    skos:prefLabel "Misuse Prevention and Detection"@en .
 
 dpv:MobilePlatformSecurity a rdfs:Class,
         skos:Concept,
@@ -7626,7 +7626,7 @@ dpv:NonCommercialPurpose a rdfs:Class,
     skos:broader dpv:Purpose ;
     skos:definition "Purposes associated with processing activities performed in a non-commercial setting or without intention to commercialise"@en ;
     skos:inScheme dpv:purposes-classes ;
-    skos:prefLabel "Non-commercial Purpose"@en .
+    skos:prefLabel "Non-Commercial Purpose"@en .
 
 dpv:NonCommercialResearch a rdfs:Class,
         skos:Concept,
@@ -7643,7 +7643,7 @@ dpv:NonCommercialResearch a rdfs:Class,
     sw:term_status "accepted"@en ;
     skos:broader dpv:NonCommercialPurpose,
         dpv:ResearchAndDevelopment ;
-    skos:definition "Purposes associated with conducting research in a non-commercial setting e.g. for a non-profit-organisation (NGO)"@en ;
+    skos:definition "Purposes associated with conducting research in a non-commercial setting e.g. for a non-profit organisation (NGO)"@en ;
     skos:inScheme dpv:purposes-classes ;
     skos:prefLabel "Non-Commercial Research"@en .
 
@@ -9010,7 +9010,7 @@ dpv:PersonnelWorkloadManagement a rdfs:Class,
     rdfs:isDefinedBy dpv: ;
     sw:term_status "accepted"@en ;
     skos:broader dpv:PersonnelManagement ;
-    skos:definition "Purposes assocaited with determination, scheduling, planning, and carrying out workload management of personnel"@en ;
+    skos:definition "Purposes associated with determination, scheduling, planning, and carrying out workload management of personnel"@en ;
     skos:inScheme dpv:purposes-classes ;
     skos:prefLabel "Personnel Workload Management"@en .
 
@@ -10283,7 +10283,7 @@ dpv:RecordManagement a rdfs:Class,
     rdfs:isDefinedBy dpv: ;
     sw:term_status "accepted"@en ;
     skos:broader dpv:Purpose ;
-    skos:definition "Purposes associated with manage creation, storage, and use of records relevant to operations, events, and processes e.g. to store logs or access requests"@en ;
+    skos:definition "Purposes associated with management of records relevant to operations, events, and processes e.g. to create, store, and use as logs or access requests"@en ;
     skos:inScheme dpv:purposes-classes ;
     skos:prefLabel "Record Management"@en ;
     skos:scopeNote "This purpose relates specifically for record creation and management. This can be combined or used along with other purposes to express intentions such as records for legal compliance or vendor payments."@en .
@@ -10312,7 +10312,7 @@ dpv:RecruitmentAdvertising a rdfs:Class,
     sw:term_status "accepted"@en ;
     skos:broader dpv:Advertising,
         dpv:PersonnelHiring ;
-    skos:definition "Purposes associated with advertisement for Recruitments and personnel hiring"@en ;
+    skos:definition "Purposes associated with advertisement for recruitments and personnel hiring"@en ;
     skos:inScheme dpv:purposes-classes ;
     skos:prefLabel "Recruitment Advertising"@en .
 
@@ -10323,7 +10323,7 @@ dpv:RecruitmentApplicantBackgroundCheck a rdfs:Class,
     rdfs:isDefinedBy dpv: ;
     sw:term_status "accepted"@en ;
     skos:broader dpv:RecruitmentManagement ;
-    skos:definition "Purposes assocaited with conducting background checks for prospective and current job applicants for recruitment"@en ;
+    skos:definition "Purposes associated with conducting background checks for prospective and current job applicants for recruitment"@en ;
     skos:inScheme dpv:purposes-classes ;
     skos:prefLabel "Recruitment Applicant Background Check"@en .
 
@@ -10367,7 +10367,7 @@ dpv:RecruitmentApplicationAnalysis a rdfs:Class,
     rdfs:isDefinedBy dpv: ;
     sw:term_status "accepted"@en ;
     skos:broader dpv:RecruitmentApplicationManagement ;
-    skos:definition "Purposes assocaited with analysis of job applications or job candidates for recruitment"@en ;
+    skos:definition "Purposes associated with analysis of job applications or job candidates for recruitment"@en ;
     skos:inScheme dpv:purposes-classes ;
     skos:prefLabel "Recruitment Application Analysis"@en .
 
@@ -10400,7 +10400,7 @@ dpv:RecruitmentInterviewAnalysis a rdfs:Class,
     rdfs:isDefinedBy dpv: ;
     sw:term_status "accepted"@en ;
     skos:broader dpv:RecruitmentInterviewManagement ;
-    skos:definition "Purposes associated with analysis of interviews, including the people and involved, for recruitment"@en ;
+    skos:definition "Purposes associated with analysis of interviews, including the people and information involved, for recruitment"@en ;
     skos:inScheme dpv:purposes-classes ;
     skos:prefLabel "Recruitment Interview Analysis"@en .
 
@@ -10422,7 +10422,7 @@ dpv:RecruitmentInterviewManagement a rdfs:Class,
     rdfs:isDefinedBy dpv: ;
     sw:term_status "accepted"@en ;
     skos:broader dpv:RecruitmentManagement ;
-    skos:definition "Purposes associated conducting and managing interviews for recruitment"@en ;
+    skos:definition "Purposes associated with conducting and managing interviews for recruitment"@en ;
     skos:inScheme dpv:purposes-classes ;
     skos:prefLabel "Recruitment Interview Management"@en .
 
@@ -10444,7 +10444,7 @@ dpv:RecruitmentManagement a rdfs:Class,
     rdfs:isDefinedBy dpv: ;
     sw:term_status "accepted"@en ;
     skos:broader dpv:PersonnelHiring ;
-    skos:definition "Purposes assocaited with recruitment of personnel, which includes identifying, sourcing, screening, filtering, shortlisting, and interviewing candidates"@en ;
+    skos:definition "Purposes associated with recruitment of personnel, which includes identifying, sourcing, screening, filtering, shortlisting, and interviewing candidates"@en ;
     skos:inScheme dpv:purposes-classes ;
     skos:prefLabel "Recruitment Management"@en .
 
@@ -10456,7 +10456,7 @@ dpv:RecruitmentTargetedAdvertising a rdfs:Class,
     sw:term_status "accepted"@en ;
     skos:broader dpv:RecruitmentAdvertising,
         dpv:TargetedAdvertising ;
-    skos:definition "Purposes associated with targeted advertisement for Recruitments and personnel hiring"@en ;
+    skos:definition "Purposes associated with targeted advertisement for recruitments and personnel hiring"@en ;
     skos:inScheme dpv:purposes-classes ;
     skos:prefLabel "Targeted Recruitment Advertising"@en .
 
@@ -11067,10 +11067,10 @@ dpv:RightsFulfilment a rdfs:Class,
     rdfs:isDefinedBy dpv: ;
     sw:term_status "modified"@en ;
     skos:broader dpv:LegalObligation ;
-    skos:definition "Purposes associated with the fulfillment of rights specified in law"@en ;
+    skos:definition "Purposes associated with the fulfilment of rights specified in law"@en ;
     skos:inScheme dpv:purposes-classes ;
     skos:prefLabel "Rights Fulfilment"@en ;
-    skos:scopeNote "Where Rights Fulfillment includes activities that are not legal obligations, for example conducting Identity Verification, the documentation should indicate this by expressing them as separate purposes within the same activity"@en .
+    skos:scopeNote "Where Rights Fulfilment includes activities that are not legal obligations, for example conducting Identity Verification, the documentation should indicate this by expressing them as separate purposes within the same activity"@en .
 
 dpv:RightsImpactAssessment a rdfs:Class,
         skos:Concept,
@@ -13054,7 +13054,7 @@ dpv:VendorManagement a rdfs:Class,
     rdfs:isDefinedBy dpv: ;
     sw:term_status "accepted"@en ;
     skos:broader dpv:Purpose ;
-    skos:definition "Purposes associated with manage orders, payment, evaluation, and prospecting related to vendors"@en ;
+    skos:definition "Purposes associated with management of orders, payment, evaluation, and prospecting related to vendors"@en ;
     skos:inScheme dpv:purposes-classes ;
     skos:prefLabel "Vendor Management"@en .
 
@@ -13115,7 +13115,7 @@ dpv:Verification a rdfs:Class,
     rdfs:isDefinedBy dpv: ;
     sw:term_status "accepted"@en ;
     skos:broader dpv:EnforceSecurity ;
-    skos:definition "Purposes association with verification e.g. information, identity, integrity"@en ;
+    skos:definition "Purposes associated with verification e.g. information, identity, integrity"@en ;
     skos:inScheme dpv:purposes-classes ;
     skos:prefLabel "Verification"@en .
 
