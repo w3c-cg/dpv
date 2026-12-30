@@ -515,8 +515,8 @@ dpv:VulnerableHuman a rdfs:Class,
         profile:Profile ;
     rdfs:label "DPV"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
-    dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
-        "http://www.w3.org/2004/02/skos/core" ;
+    dct:conformsTo <http://www.w3.org/2000/01/rdf-schema>,
+        <http://www.w3.org/2004/02/skos/core> ;
     dct:contributor _:person-axel-polleres,
         _:person-beatriz-esteves,
         _:person-bud-bruegger,
@@ -527,7 +527,7 @@ dpv:VulnerableHuman a rdfs:Class,
         _:person-julian-flake,
         _:person-mark-lizar,
         _:person-paul-ryan ;
-    dct:created "2022-08-18"@en ;
+    dct:created "2022-08-18"^^xsd:date ;
     dct:creator _:person-beatriz-esteves,
         _:person-delaram-golpayegani,
         _:person-georg-p-krog,
@@ -536,9 +536,9 @@ dpv:VulnerableHuman a rdfs:Class,
         _:person-paul-ryan ;
     dct:description "The Data Privacy Vocabulary (DPV) provides terms (classes and properties) to represent information about processing of personal data, for example - purposes, processing operations, personal data, technical and organisational measures."@en ;
     dct:identifier "https://w3id.org/dpv" ;
-    dct:issued "2022-08-18"@en ;
+    dct:issued "2022-08-18"^^xsd:date ;
     dct:license <https://www.w3.org/copyright/document-license-2023/> ;
-    dct:modified "2026-07-31"@en ;
+    dct:modified "2026-07-31"^^xsd:date ;
     dct:publisher <https://www.w3.org/> ;
     dct:source <https://www.w3.org/groups/cg/dpvcg/> ;
     dct:title "Data Privacy Vocabulary (DPV)"@en ;
@@ -599,14 +599,14 @@ dpv:serialisation-html a profile:ResourceDescriptor ;
     dct:conformsTo <https://www.w3.org/TR/html/> ;
     dct:format <https://www.iana.org/assignments/media-types/text/html> ;
     dct:title "Data Privacy Vocabulary (DPV) - HTML serialisation" ;
-    profile:hasArtifact <https://w3id.org/dpv/dpv.html> ;
+    profile:hasArtifact <https://w3id.org/dpv/2.4-dev/dpv.html> ;
     profile:hasRole role:specification .
 
 dpv:serialisation-ttl a profile:ResourceDescriptor ;
     dct:conformsTo <https://www.w3.org/TR/turtle/> ;
     dct:format <https://www.iana.org/assignments/media-types/text/turtle> ;
     dct:title "Data Privacy Vocabulary (DPV) - Turtle serialisation" ;
-    profile:hasArtifact <https://w3id.org/dpv/dpv/dpv.ttl> ;
+    profile:hasArtifact <https://w3id.org/dpv/2.4-dev/dpv.ttl> ;
     profile:hasRole role:vocabulary .
 
 dpv:hasHumanSubject a rdf:Property,

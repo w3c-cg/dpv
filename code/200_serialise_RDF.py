@@ -250,10 +250,10 @@ def serialize_graph(triples:list, filepath:str, vocab:str, hook:str=None) -> Non
     graph.add((vocab_iri, BIBO.status, Literal(BIBO[f'status/{metadata["bibo:status"]}'])))
     graph.add((vocab_iri, RDFS.label, Literal(vocab.upper(), lang='en')))
     graph.add((vocab_iri, DCTERMS.description, Literal(metadata['dct:description'], lang='en')))
-    graph.add((vocab_iri, DCTERMS.created, Literal(metadata['dct:created'], lang='en')))
-    graph.add((vocab_iri, DCTERMS.issued, Literal(metadata['dct:created'], lang='en')))
+    graph.add((vocab_iri, DCTERMS.created, Literal(metadata['dct:created'], datatype=XSD.date)))
+    graph.add((vocab_iri, DCTERMS.issued, Literal(metadata['dct:created'], datatype=XSD.date)))
     if 'dct:modified' in metadata:
-        graph.add((vocab_iri, DCTERMS.modified, Literal(metadata['dct:modified'], lang='en')))
+        graph.add((vocab_iri, DCTERMS.modified, Literal(metadata['dct:modified'], datatype=XSD.date)))
     for person in metadata['dct:creator'].split(','):
         person = PERSON_DICT(person)
         graph.add((vocab_iri, DCTERMS.creator, person['person']))
@@ -262,8 +262,8 @@ def serialize_graph(triples:list, filepath:str, vocab:str, hook:str=None) -> Non
     graph.add((vocab_iri, SDO.version, Literal(metadata['schema:version'])))
     graph.add((vocab_iri, OWL.versionInfo, Literal(metadata['schema:version'])))
     graph.add((vocab_iri, DCTERMS.identifier, Literal(vocab_iri)))
-    graph.add((vocab_iri, DCTERMS.conformsTo, Literal(str(RDFS)[:-1])))
-    graph.add((vocab_iri, DCTERMS.conformsTo, Literal(str(SKOS)[:-1])))
+    graph.add((vocab_iri, DCTERMS.conformsTo, URIRef(str(RDFS)[:-1])))
+    graph.add((vocab_iri, DCTERMS.conformsTo, URIRef(str(SKOS)[:-1])))
     graph.add((vocab_iri, BIBO.doi, Literal("10.5281/zenodo.12505841")))
     graph.add((vocab_iri, DCTERMS.bibliographicCitation, Literal("Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10")))
     graph.add((vocab_iri, DCTERMS.publisher, URIRef("https://www.w3.org/")))
@@ -276,6 +276,7 @@ def serialize_graph(triples:list, filepath:str, vocab:str, hook:str=None) -> Non
         graph.add((vocab_iri, DCTERMS.contributor, person))
     # TODO: dct:hasFormat/dct:isFormatOf - defined for each serialisation
     # TODO: dct:hasVersion/dct:isVersionOf - between RDFS/SKOS and OWL variants
+    # TODO: also remember to do this for the OWL SPARQL conversions
     graph.add((
         vocab_iri, DCTERMS.license, 
         URIRef('https://www.w3.org/copyright/document-license-2023/')))
@@ -315,10 +316,11 @@ def serialize_graph(triples:list, filepath:str, vocab:str, hook:str=None) -> Non
 
     # HTML specification
     artifact = URIRef(vocab_iri + f'#serialisation-html')
+    artifactpath = vocab_iri.replace('https://w3id.org/dpv', f'https://w3id.org/dpv/{DPV_VERSION}')
     graph.add((artifact, RDF.type, PROFILE.ResourceDescriptor))
     graph.add((vocab_iri, PROFILE.hasResource, artifact))
     graph.add((artifact, PROFILE.hasRole, ROLE.specification))
-    graph.add((artifact, PROFILE.hasArtifact, URIRef(f'{vocab_iri}/{vocab}.html')))
+    graph.add((artifact, PROFILE.hasArtifact, URIRef(f'{artifactpath}/{vocab}.html')))
     graph.add((artifact, DCTERMS.format, URIRef(IANA_TYPES['html']['format'])))
     graph.add((artifact, DCTERMS.conformsTo, URIRef(IANA_TYPES['html']['standard'])))
     graph.add((artifact, DCTERMS.title, Literal(f"{metadata['dct:title']} - {IANA_TYPES['html']['title']} serialisation")))
@@ -328,10 +330,10 @@ def serialize_graph(triples:list, filepath:str, vocab:str, hook:str=None) -> Non
         graph.add((vocab_iri, PROFILE.hasResource, artifact))
         graph.add((artifact, RDF.type, PROFILE.ResourceDescriptor))
         graph.add((artifact, PROFILE.hasRole, ROLE.vocabulary))
-        if vocab == 'dpv':
-            graph.add((artifact, PROFILE.hasArtifact, URIRef(f'{vocab_iri}/{vocab}/{vocab}.{ext}')))
-        else:
-            graph.add((artifact, PROFILE.hasArtifact, URIRef(f'{vocab_iri}/{vocab}.{ext}')))
+        # if vocab == 'dpv':
+        #     graph.add((artifact, PROFILE.hasArtifact, URIRef(f'{vocab_iri}/{vocab}.{ext}')))
+        # else:
+        graph.add((artifact, PROFILE.hasArtifact, URIRef(f'{artifactpath}/{vocab}.{ext}')))
         graph.add((artifact, DCTERMS.format, URIRef(IANA_TYPES[ext]['format'])))
         graph.add((artifact, DCTERMS.conformsTo, URIRef(IANA_TYPES[ext]['standard'])))
         graph.add((artifact, DCTERMS.title, Literal(f"{metadata['dct:title']} - {IANA_TYPES[ext]['title']} serialisation")))
@@ -398,11 +400,13 @@ def serialize_graph(triples:list, filepath:str, vocab:str, hook:str=None) -> Non
     # ](https://www.w3.org/2006/07/SWD/SKOS/skos-and-owl/master.html)
 
     # remove conformance with SKOS, replace with conformance to OWL2
+    # TODO: replace format/version declarations (see earlier code)
+    # <{str(vocab_iri)}> dct:hasVersion <{str(vocab_iri)}> }}
     graph.update(f"""
         DELETE {{ <{str(vocab_iri)}> dct:conformsTo <{str(SKOS)[:-1]}> }}
         INSERT {{ 
             <{str(vocab_iri)}> dct:conformsTo <{str(OWL)[:-1]}> . 
-            <{str(vocab_iri)}> dct:hasVersion <{str(vocab_iri)}> }}
+        }}
         WHERE {{ <{str(vocab_iri)}> dct:conformsTo ?o }}
         """)
 
@@ -449,22 +453,6 @@ def serialize_graph(triples:list, filepath:str, vocab:str, hook:str=None) -> Non
         DELETE { ?s skos:broader ?o }
         WHERE { ?s skos:broader ?o }
         """)
-    # Update profile metadata
-    graph.update(f"""
-        DELETE {{ ?s profile:isProfileOf ?o }}
-        INSERT {{ 
-            ?s profile:isProfileOf <{str(OWL)[:-1]}> .
-            ?s profile:isProfileOf <{str(vocab_iri)}> .
-        }}
-        WHERE {{ ?s profile:isProfileOf ?o }}
-        """)
-    if metadata['profile:isProfileOf']:
-        graph.update(f"""
-            INSERT {{ 
-                ?s profile:isProfileOf <{str(NAMESPACES[metadata['profile:isProfileOf']+'-owl'])[:-1]}>
-            }}
-            WHERE {{ ?s profile:isProfileOf ?o }}
-            """)
     # replace main vocab iri with owl vocab iri
     vocab_owl_iri = URIRef(NAMESPACES[vocab+'-owl'][:-1])
     graph.update(f"""
@@ -482,6 +470,34 @@ def serialize_graph(triples:list, filepath:str, vocab:str, hook:str=None) -> Non
         INSERT {{ ?s ?p <{str(vocab_owl_iri)}> }}
         WHERE {{  ?s ?p <{str(vocab_iri)}> }}
         """)
+    # Update profile metadata
+    graph.update(f"""
+        DELETE {{ ?s profile:isProfileOf ?o }}
+        INSERT {{ 
+            ?s profile:isProfileOf <{str(OWL)[:-1]}> .
+            ?s profile:isProfileOf <{str(vocab_iri)}> .
+        }}
+        WHERE {{ ?s profile:isProfileOf ?o }}
+        """)
+    if metadata['profile:isProfileOf']:
+        graph.update(f"""
+            INSERT {{ 
+                ?s profile:isProfileOf <{str(NAMESPACES[metadata['profile:isProfileOf']+'-owl'])[:-1]}>
+            }}
+            WHERE {{ ?s profile:isProfileOf ?o }}
+            """)
+    graph.update(f"""
+        DELETE {{ ?s vann:preferredNamespaceUri ?o }}
+        INSERT {{ 
+            ?s vann:preferredNamespaceUri "{str(vocab_owl_iri)}" .
+        }}
+        WHERE {{ ?s vann:preferredNamespaceUri ?o }}
+        """)
+    for ext, format in RDF_SERIALIZATIONS.items():
+        artifact = URIRef(vocab_owl_iri + f'serialisation-{ext}')
+        graph.remove((artifact, DCTERMS.title, Literal(f"{metadata['dct:title']} - {IANA_TYPES[ext]['title']} serialisation")))
+        graph.add((artifact, DCTERMS.title, Literal(f"{metadata['dct:title']} - {IANA_TYPES[ext]['title']} OWL serialisation")))
+
     # replace artifact iris
     # graph.update(f"""
     #     DELETE {{ ?s profile:hasArtifact ?o }}

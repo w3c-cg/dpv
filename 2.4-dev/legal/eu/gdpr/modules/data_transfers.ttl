@@ -167,13 +167,13 @@ eu-gdpr:SupplementaryMeasure a rdfs:Class,
         profile:Profile ;
     rdfs:label "EU-GDPR"@en ;
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
-    dct:conformsTo "http://www.w3.org/2000/01/rdf-schema",
-        "http://www.w3.org/2004/02/skos/core" ;
+    dct:conformsTo <http://www.w3.org/2000/01/rdf-schema>,
+        <http://www.w3.org/2004/02/skos/core> ;
     dct:contributor _:person-david-hickey,
         _:person-georg-p-krog,
         _:person-harshvardhan-j-pandit,
         _:person-paul-ryan ;
-    dct:created "2019-06-18"@en ;
+    dct:created "2019-06-18"^^xsd:date ;
     dct:creator [ a dct:Agent,
                 foaf:Person ;
             scoro:hasORCID "0000-0003-0259-7560" ;
@@ -191,9 +191,9 @@ eu-gdpr:SupplementaryMeasure a rdfs:Class,
         _:person-paul-ryan ;
     dct:description "Extension to the Data Privacy Vocabulary (DPV) providing concepts for representing information associated with EU GDPR"@en ;
     dct:identifier "https://w3id.org/dpv/legal/eu/gdpr" ;
-    dct:issued "2019-06-18"@en ;
+    dct:issued "2019-06-18"^^xsd:date ;
     dct:license <https://www.w3.org/copyright/document-license-2023/> ;
-    dct:modified "2026-07-31"@en ;
+    dct:modified "2026-07-31"^^xsd:date ;
     dct:publisher <https://www.w3.org/> ;
     dct:source <https://www.w3.org/groups/cg/dpvcg/> ;
     dct:title "EU General Data Protection Regulation (GDPR)"@en ;
@@ -218,14 +218,14 @@ eu-gdpr:serialisation-html a profile:ResourceDescriptor ;
     dct:conformsTo <https://www.w3.org/TR/html/> ;
     dct:format <https://www.iana.org/assignments/media-types/text/html> ;
     dct:title "EU General Data Protection Regulation (GDPR) - HTML serialisation" ;
-    profile:hasArtifact <https://w3id.org/dpv/legal/eu/gdpr/eu-gdpr.html> ;
+    profile:hasArtifact <https://w3id.org/dpv/2.4-dev/legal/eu/gdpr/eu-gdpr.html> ;
     profile:hasRole role:specification .
 
 eu-gdpr:serialisation-ttl a profile:ResourceDescriptor ;
     dct:conformsTo <https://www.w3.org/TR/turtle/> ;
     dct:format <https://www.iana.org/assignments/media-types/text/turtle> ;
     dct:title "EU General Data Protection Regulation (GDPR) - Turtle serialisation" ;
-    profile:hasArtifact <https://w3id.org/dpv/legal/eu/gdpr/eu-gdpr.ttl> ;
+    profile:hasArtifact <https://w3id.org/dpv/2.4-dev/legal/eu/gdpr/eu-gdpr.ttl> ;
     profile:hasRole role:vocabulary .
 
 <https://w3id.org/dpv/examples> a profile:ResourceDescriptor ;

@@ -107,4 +107,4 @@
 "ThirdParty","class","https://w3id.org/dpv/legal/de/gdng#ThirdParty","Third Party","","","https://w3id.org/dpv#ThirdParty","https://w3id.org/dpv#ThirdParty","","2026-02-10","","de-gdng","https://w3id.org/dpv/legal/de/gdng"
 "Transfer","class","https://w3id.org/dpv/legal/de/gdng#Transfer","Weitergabe","Weitergabe von personenbezogenen Daten an Dritte","","","","","2026-02-06","","de-gdng","https://w3id.org/dpv/legal/de/gdng"
 "Transfer","class","https://w3id.org/dpv/legal/de/gdng#Transfer","Transfer","Weitergabe von personenbezogenen Daten an Dritte","","","","","2026-02-06","","de-gdng","https://w3id.org/dpv/legal/de/gdng"
-"hasDataHolder","property","https://w3id.org/dpv/legal/de/gdng#hasDataHolder","has Data Holder","something is related to a data holder","","","https://w3id.org/dpv#hasEntity","","2026-01-22","","de-gdng","https://w3id.org/dpv/legal/de/gdng"
+"hasDataHolder","property","https://w3id.org/dpv/legal/de/gdng#hasDataHolder","has Data Holder","something is related to a data holder","","","https://w3id.org/dpv#hasEntity","","2026-01-22","2026-12-29","de-gdng","https://w3id.org/dpv/legal/de/gdng"
