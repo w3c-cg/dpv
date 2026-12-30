@@ -1,14 +1,19 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dpv: <https://w3id.org/dpv#> .
+@prefix eu-gdpr: <https://w3id.org/dpv/legal/eu/gdpr#> .
+@prefix ex: <https://example.org/> .
+@prefix legal-eu: <https://w3id.org/dpv/legal/eu#> .
+
 ex:PN2024 a dpv:PrivacyNotice ;
     dpv:hasApplicableLaw legal-eu:law-GDPR ;
-    dpv:hasRight eu-gdpr:A15, # right of access
-        eu-gdpr:A16, # right to rectification
-        eu-gdpr:A17, # right to erasure / to be forgotten
-        eu-gdpr:A18, # right to restrict processing
-        eu-gdpr:A20, # right to data portability
-        eu-gdpr:A21 ; # right to object
-    dpv:hasRight [
-        a dpv:DataSubjectRight ;
-        dpv:hasApplicableLaw ex:SomeLaw ;
-        dct:description "specific right to do X"@en ;
-        dpv:hasProcess ex:SomeRightsProcess ;
-    ] .
+    dpv:hasRight [ a dpv:DataSubjectRight ;
+            dct:description "specific right to do X"@en ;
+            dpv:hasApplicableLaw ex:SomeLaw ;
+            dpv:hasProcess ex:SomeRightsProcess ],
+        eu-gdpr:A15,
+        eu-gdpr:A16,
+        eu-gdpr:A17,
+        eu-gdpr:A18,
+        eu-gdpr:A20,
+        eu-gdpr:A21 .
+

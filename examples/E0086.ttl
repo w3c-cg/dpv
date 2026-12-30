@@ -1,37 +1,40 @@
-ex:UnwantedEvent a dpv:Risk ;
-    dpv:hasConsequence ex:UnwantedEffect .
+@prefix dpv: <https://w3id.org/dpv#> .
+@prefix ex: <https://example.org/> .
+@prefix risk: <https://w3id.org/dpv/risk#> .
+
+ex:SomeProcess a dpv:Process ;
+    dpv:hasRisk ex:UnwantedEvent ;
+    risk:hasControl [ a risk:AvoidSource,
+                risk:MonitorVulnerabilities,
+                risk:OversightControl,
+                risk:RiskControl ],
+        [ a risk:ContainmentControl,
+                risk:DetectionControl,
+                risk:LoggingControl,
+                risk:RiskControl ;
+            risk:contains ex:UnwantedEvent ;
+            risk:detects ex:UnwantedEvent ;
+            risk:logs ex:UnwantedEvent ],
+        [ a risk:AvoidConsequence,
+                risk:RiskControl ;
+            risk:avoids ex:UnwantedEffect ],
+        [ a risk:HaltImpact,
+                risk:ImpactControl,
+                risk:MonitorImpact,
+                risk:RiskControl,
+                risk:TransparencyControl ;
+            dpv:hasNotice [ a dpv:SecurityIncidentNotice ;
+                    dpv:hasRecipient ex:SomePerson ] ;
+            risk:interrupts ex:UnwantedEvent ;
+            risk:monitors ex:UnwantedEffectOnPerson ] .
+
 ex:UnwantedEffect a dpv:Consequence ;
     dpv:hasConsequenceOn ex:SomeTechnicalSystem ;
     dpv:hasImpact ex:UnwantedEffectOnPerson .
+
 ex:UnwantedEffectOnPerson a dpv:Impact ;
     dpv:hasImpactOn ex:SomePerson .
 
-ex:SomeProcess a dpv:Process ;
-  dpv:hasRisk ex:UnwantedEvent ;
-  risk:hasControl [
-    a risk:RiskControl ;
-    a risk:AvoidSource, risk:MonitorVulnerabilities, risk:OversightControl ;
-  ] ;
-  risk:hasControl [
-    a risk:RiskControl ;
-    a risk:DetectionControl, risk:ContainmentControl, risk:LoggingControl ;
-    risk:detects ex:UnwantedEvent ; # detect risk occurring
-    risk:contains ex:UnwantedEvent ; # if it occurs, contain it
-    risk:logs ex:UnwantedEvent ; # record it occurred
-  ] ;
-  risk:hasControl [
-    a risk:RiskControl ;
-    a risk:AvoidConsequence ; # specifically avoid consequence event 
-    risk:avoids ex:UnwantedEffect ; # try to prevent consequence
-  ] ;
-  risk:hasControl [
-    a risk:RiskControl ;
-    a risk:ImpactControl ; # specifically control the impact event
-    a risk:MonitorImpact, risk:TransparencyControl, risk:HaltImpact ;
-    risk:monitors ex:UnwantedEffectOnPerson ; # monitors for event
-    risk:interrupts ex:UnwantedEvent ; # interrupts to halt the event
-    dpv:hasNotice [ # informs the person about it
-        a dpv:SecurityIncidentNotice ;
-        dpv:hasRecipient ex:SomePerson ;
-    ] ;
-  ] .
+ex:UnwantedEvent a dpv:Risk ;
+    dpv:hasConsequence ex:UnwantedEffect .
+

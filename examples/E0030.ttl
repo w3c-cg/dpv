@@ -1,9 +1,11 @@
-ex:Policy a dpv:Obligation, odrl:Policy ;
-    odrl:profile ex: 
-    odrl:uid <https://example.com/policy/1> ;
-    odrl:obligation [
-        odrl:action ex:Use ;
-        odrl:duty [
-            odrl:action ex:Anonymise
-        ]
-    ] .
+@prefix dpv: <https://w3id.org/dpv#> .
+@prefix ex: <https://example.org/> .
+@prefix odrl: <http://www.w3.org/ns/odrl/2/> .
+
+ex:Policy a odrl:Policy,
+        dpv:Obligation ;
+    odrl:obligation [ odrl:action ex:Use ;
+            odrl:duty [ odrl:action ex:Anonymise ] ] ;
+    odrl:profile ex: ;
+    odrl:uid <https://example.com/policy/1> .
+

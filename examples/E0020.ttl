@@ -1,7 +1,13 @@
-ex:RSAEncryption rdf:type dpv:TechnicalMeasure ;
+@prefix dpv: <https://w3id.org/dpv#> .
+@prefix ex: <https://example.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+ex:RBACCredential a dpv:TechnicalMeasure ;
+    skos:broader dpv:AccessControlMethod ;
+    skos:definition "An access control mechanism around roles and privileges"@en ;
+    skos:prefLabel "Role-Based Access Control"@en .
+
+ex:RSAEncryption a dpv:TechnicalMeasure ;
     skos:broader dpv:Encryption ;
     skos:scopeNote "Key size: 2048, Custom Implementation"@en .
-ex:RBACCredential rdf:type dpv:TechnicalMeasure ;
-    skos:prefLabel "Role-Based Access Control"@en ;
-    skos:definition "An access control mechanism around roles and privileges"@en ;
-    skos:broader dpv:AccessControlMethod .
+

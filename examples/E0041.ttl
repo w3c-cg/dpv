@@ -1,33 +1,39 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dpv: <https://w3id.org/dpv#> .
+@prefix ex: <https://example.org/> .
+@prefix pd: <https://w3id.org/dpv/pd#> .
+
 ex:MyProduct a dpv:Service ;
     dct:title "My Product Streaming Service"@en ;
-    dpv:hasProcess ex:Register, ex:Service, ex:FraudManagement .
+    dpv:hasProcess ex:FraudManagement,
+        ex:Register,
+        ex:Service .
+
+ex:FraudManagement a dpv:Process ;
+    dpv:hasLegalBasis dpv:LegitimateInterest ;
+    dpv:hasPersonalData pd:EmailAddress,
+        pd:Location ;
+    dpv:hasProcessing dpv:Use ;
+    dpv:hasPurpose dpv:FraudPreventionAndDetection .
 
 ex:Register a dpv:Process ;
-    dpv:hasPurpose dpv:ServiceRegistration ;
+    dpv:hasLegalBasis dpv:EnterIntoContract ;
     dpv:hasPersonalData pd:EmailAddress ;
-    dpv:hasProcessing dpv:Collect, dpv:Store, dpv:Use ;
-    dpv:hasLegalBasis dpv:EnterIntoContract .
+    dpv:hasProcessing dpv:Collect,
+        dpv:Store,
+        dpv:Use ;
+    dpv:hasPurpose dpv:ServiceRegistration .
 
 ex:Service a dpv:Process ;
     dpv:hasLegalBasis dpv:ContractPerformance ;
-    dpv:hasPurpose dpv:ServiceManagement ;
-    dpv:hasProcess [
-        a dpv:Process ;
-        dpv:hasProcessing dpv:Use ;
-        dpv:hasPersonalData pd:EmailAddress ;
-        dpv:hasPurpose dpv:IdentityVerification ;
-        dpv:hasPurpose dpv:ServiceAccessDetermination ;
-    ] ;
-    dpv:hasProcess [
-        a dpv:Process ;
-        dpv:hasProcessing dpv:Use ;
-        dpv:hasPersonalData pd:Location ;
-        dpv:hasPurpose dpv:ServiceProvision ;
-    ] .
-
-ex:FraudManagement a dpv:Process ;
-    dpv:hasPurpose dpv:FraudPreventionAndDetection ;
-    dpv:hasProcessing dpv:Use ;
-    dpv:hasPersonalData pd:EmailAddress, pd:Location ;
-    dpv:hasLegalBasis dpv:LegitimateInterest .
+    dpv:hasProcess [ a dpv:Process ;
+            dpv:hasPersonalData pd:EmailAddress ;
+            dpv:hasProcessing dpv:Use ;
+            dpv:hasPurpose dpv:IdentityVerification,
+                dpv:ServiceAccessDetermination ],
+        [ a dpv:Process ;
+            dpv:hasPersonalData pd:Location ;
+            dpv:hasProcessing dpv:Use ;
+            dpv:hasPurpose dpv:ServiceProvision ] ;
+    dpv:hasPurpose dpv:ServiceManagement .
 

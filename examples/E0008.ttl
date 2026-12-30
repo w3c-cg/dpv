@@ -1,6 +1,10 @@
+@prefix dpv: <https://w3id.org/dpv#> .
+@prefix ex: <https://example.org/> .
 @prefix nace: <http://data.europa.eu/ux2/nace2.1/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 
-:RestrictPersonnelAccess a dpv:Purpose ;
-  skos:broader dpv:EnforceSecurity ;
-  skos:prefLabel "Limit access to lab by checking personnel identity" ;
-  dpv:hasSector nace:72 . 
+ex:RestrictPersonnelAccess a dpv:Purpose ;
+    skos:broader dpv:EnforceSecurity ;
+    skos:prefLabel "Limit access to lab by checking personnel identity" ;
+    dpv:hasSector nace:72 .
+

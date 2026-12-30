@@ -1,56 +1,57 @@
-ex:Acme rdf:type dpv:DataController .
-ex:BetaInc rdf:type dpv:DataProcessor .
+@prefix dpv: <https://w3id.org/dpv#> .
+@prefix ex: <https://example.org/> .
+@prefix pd: <https://w3id.org/dpv/pd#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 
-ex:AcmeBetaContract rdf:type dpv:ControllerProcessorAgreement ;
+ex:AcmeBetaContract a dpv:ControllerProcessorAgreement ;
     dpv:hasDataController ex:Acme ;
     dpv:hasDataProcessor ex:Beta ;
-    # part1: acme sends data to beta
-    dpv:hasProcess ex:AcmeProvision ;
-    # part2: beta sends data to acme
-    dpv:hasProcess ex:BetaProvision .
+    dpv:hasProcess ex:AcmeProvision,
+        ex:BetaProvision .
 
-ex:AcmeProvision rdf:type dpv:Process ;
+ex:AcmeProvision a dpv:Process ;
     skos:note "Acme transfers call logs to Beta"@en ;
-    dpv:hasPersonalData ex:CallLogs ;
-    dpv:hasProcessing ex:TransferCallLogs ;
     dpv:hasDataController ex:Acme ;
-    dpv:hasDataProcessor ex:BetaInc .
-
-ex:BetaProvision rdf:type dpv:Process ;
-    skos:note "Beta analyses and transfers call statistics to Acme"@en ;
-    dpv:hasPersonalData ex:CallStatistics ;
-    dpv:hasProcessing ex:AnalyseCalls, ex:TransferStatistics ;
     dpv:hasDataProcessor ex:BetaInc ;
-    dpv:hasRecipientDataController ex:Acme ;
-    # alternative way to explicitly indicate who is implementing this
+    dpv:hasPersonalData ex:CallLogs ;
+    dpv:hasProcessing ex:TransferCallLogs .
+
+ex:AnalyseCalls a dpv:Processing ;
+    skos:broader dpv:Analyse ;
     dpv:isImplementedByEntity ex:BetaInc .
 
-ex:CallLogs rdf:type dpv:PersonalData ;
-    skos:broader pd:CallLog ;
-    # denoting source of data as part of agreement
-    dpv:hasDataSource ex:Acme .
-ex:CallStatistics rdf:type dpv:DerivedData ;
+ex:BetaProvision a dpv:Process ;
+    skos:note "Beta analyses and transfers call statistics to Acme"@en ;
+    dpv:hasDataProcessor ex:BetaInc ;
+    dpv:hasPersonalData ex:CallStatistics ;
+    dpv:hasProcessing ex:AnalyseCalls,
+        ex:TransferStatistics ;
+    dpv:hasRecipientDataController ex:Acme ;
+    dpv:isImplementedByEntity ex:BetaInc .
+
+ex:TransferCallLogs a dpv:Processing ;
+    skos:broader dpv:Transfer ;
+    dpv:hasDataExporter ex:Acme ;
+    dpv:hasDataImporter ex:BetaInc ;
+    dpv:hasPersonalData ex:CallLogs ;
+    dpv:hasRecipient ex:BetaInc ;
+    dpv:isImplementedByEntity ex:Acme .
+
+ex:TransferStatistics a dpv:Processing ;
+    skos:broader dpv:Transfer ;
+    dpv:hasDataExporter ex:BetaInc ;
+    dpv:hasDataImporter ex:Acme ;
+    dpv:hasPersonalData ex:CallStatistics .
+
+ex:CallStatistics a dpv:DerivedData ;
     skos:broader ex:CallLogs ;
     dpv:hasDataSource ex:BetaInc .
 
-ex:TransferCallLogs rdf:type dpv:Processing ;
-    skos:broader dpv:Transfer ;
-    dpv:hasPersonalData ex:CallLogs ;
-    # alternative 1 - based on implementation and recipient
-    dpv:isImplementedByEntity ex:Acme ;
-    dpv:hasRecipient ex:BetaInc ; 
-    # alternative 2 - based on data exporter/importer roles
-    dpv:hasDataExporter ex:Acme ;
-    dpv:hasDataImporter ex:BetaInc .
+ex:CallLogs a dpv:PersonalData ;
+    skos:broader pd:CallLog ;
+    dpv:hasDataSource ex:Acme .
 
-ex:AnalyseCalls rdf:type dpv:Processing ;
-    skos:broader dpv:Analyse ;
-    # no recipients, data is analysed by BetaInc
-    dpv:isImplementedByEntity ex:BetaInc .
+ex:Acme a dpv:DataController .
 
-ex:TransferStatistics rdf:type dpv:Processing ;
-    skos:broader dpv:Transfer ;
-    dpv:hasPersonalData ex:CallStatistics ;
-    # using alternative 2 from above
-    dpv:hasDataExporter ex:BetaInc ;
-    dpv:hasDataImporter ex:Acme .
+ex:BetaInc a dpv:DataProcessor .
+

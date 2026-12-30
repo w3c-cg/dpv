@@ -1,6 +1,13 @@
-ex:Acme rdf:type dpv:DataController .
-ex:AcmeMarketing rdf:type dpv:Process ;
+@prefix dpv: <https://w3id.org/dpv#> .
+@prefix ex: <https://example.org/> .
+@prefix pd: <https://w3id.org/dpv/pd#> .
+
+ex:AcmeMarketing a dpv:Process ;
     dpv:hasDataController ex:Acme ;
     dpv:hasPersonalData pd:EmailAddress ;
-    dpv:hasProcessing dpv:Collect, dpv:Use ;
+    dpv:hasProcessing dpv:Collect,
+        dpv:Use ;
     dpv:hasPurpose dpv:ServiceProvision .
+
+ex:Acme a dpv:DataController .
+

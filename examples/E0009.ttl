@@ -1,19 +1,28 @@
-ex:PersonaliseWebsiteForVisitors rdf:type dpv:Process ;
-      dpv:hasPurpose dpv:Personalisation ;
-      dpv:hasPersonalData pd:BrowserFingerprint,
-                          pd:IPAddress ;
-      dpv:hasProcessing dpv:Collect, dpv:Use ;
-      dpv:hasProcess ex:DeriveVisitorCountry ;
-      dpv:hasProcess ex:InferVisitorLanguage .
+@prefix dpv: <https://w3id.org/dpv#> .
+@prefix ex: <https://example.org/> .
+@prefix pd: <https://w3id.org/dpv/pd#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 
-  ex:DeriveVisitorCountry rdf:type dpv:Process ;
-      dpv:hasProcessing dpv:Derive ;
-      dpv:hasPersonalData ex:VisitorCountry .
-  ex:VisitorCountry rdf:type dpv:DerivedPersonalData ;
-      skos:broader pd:Country .
+ex:PersonaliseWebsiteForVisitors a dpv:Process ;
+    dpv:hasPersonalData pd:BrowserFingerprint,
+        pd:IPAddress ;
+    dpv:hasProcess ex:DeriveVisitorCountry,
+        ex:InferVisitorLanguage ;
+    dpv:hasProcessing dpv:Collect,
+        dpv:Use ;
+    dpv:hasPurpose dpv:Personalisation .
 
-  ex:InferVisitorLanguage rdf:type dpv:Process ;
-      dpv:hasProcessing dpv:Infer ;
-      dpv:hasPersonalData ex:VisitorLanguage .
-  ex:VisitorLanguage rdf:type dpv:InferredPersonalData ;
-      skos:broader pd:Language .
+ex:DeriveVisitorCountry a dpv:Process ;
+    dpv:hasPersonalData ex:VisitorCountry ;
+    dpv:hasProcessing dpv:Derive .
+
+ex:InferVisitorLanguage a dpv:Process ;
+    dpv:hasPersonalData ex:VisitorLanguage ;
+    dpv:hasProcessing dpv:Infer .
+
+ex:VisitorCountry a dpv:DerivedPersonalData ;
+    skos:broader pd:Country .
+
+ex:VisitorLanguage a dpv:InferredPersonalData ;
+    skos:broader pd:Language .
+

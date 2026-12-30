@@ -1,15 +1,16 @@
+@prefix dpv: <https://w3id.org/dpv#> .
+@prefix ex: <https://example.org/> .
+@prefix pd: <https://w3id.org/dpv/pd#> .
+
 ex:PDH a dpv:Process ;
-    dpv:hasProcess [
-        a dpv:Process ;
-        dpv:hasProcessing dpv:Collect ;
-        dpv:hasPersonalData pd:EmailAddress ;
-        dpv:hasNecessity dpv:Required ;
-        dpv:hasImportance dpv:PrimaryImportance ;
-    ] ;
-    dpv:hasProcess [
-        a dpv:Process ;
-        dpv:hasProcessing dpv:Collect ;
-        dpv:hasPersonalData pd:Name ;
-        dpv:hasNecessity dpv:Optional ;
-        dpv:hasImportance dpv:SecondaryImportance ;
-    ] .
+    dpv:hasProcess [ a dpv:Process ;
+            dpv:hasImportance dpv:PrimaryImportance ;
+            dpv:hasNecessity dpv:Required ;
+            dpv:hasPersonalData pd:EmailAddress ;
+            dpv:hasProcessing dpv:Collect ],
+        [ a dpv:Process ;
+            dpv:hasImportance dpv:SecondaryImportance ;
+            dpv:hasNecessity dpv:Optional ;
+            dpv:hasPersonalData pd:Name ;
+            dpv:hasProcessing dpv:Collect ] .
+

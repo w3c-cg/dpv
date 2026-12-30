@@ -1,22 +1,26 @@
+@prefix dpv: <https://w3id.org/dpv#> .
+@prefix ex: <https://example.org/> .
+@prefix risk: <https://w3id.org/dpv/risk#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
 ex:IN11 a risk:Incident ;
-  skos:broader risk:DataBreach ;
-  dpv:hasStatus risk:IncidentConcluded ;
-  dpv:hasConsequence [
-    a risk:Incident, risk:DataLoss ;
+    skos:broader risk:DataBreach ;
+    dpv:hasConsequence [ a risk:DataLoss,
+                risk:Incident ;
+            dpv:hasImpact [ a risk:IdentityFraud,
+                        risk:Incident,
+                        risk:IntentionalMisuse ;
+                    skos:prefLabel "Breached information may be misused in identity fraud"@en ;
+                    dpv:hasImpactOn dpv:DataSubject ;
+                    dpv:hasSeverity risk:HighSeverity ;
+                    dpv:hasStatus risk:IncidentOngoing ],
+                [ a dpv:Risk,
+                        risk:FinancialLoss ;
+                    skos:prefLabel "Loss suffered due to breach"@en ;
+                    dpv:hasImpactOn dpv:DataController ;
+                    dpv:hasLikelihood risk:LowLikelihood ;
+                    dpv:hasSeverity risk:HighSeverity ] ;
+            dpv:hasStatus risk:IncidentConcluded ] ;
     dpv:hasStatus risk:IncidentConcluded ;
-    dpv:hasImpact [
-      a risk:Incident, risk:IntentionalMisuse, risk:IdentityFraud ;
-      dpv:hasStatus risk:IncidentOngoing ;
-      skos:prefLabel "Breached information may be misused in identity fraud"@en ;
-      dpv:hasImpactOn dpv:DataSubject ;
-      dpv:hasSeverity risk:HighSeverity ;
-    ] ;
-    dpv:hasImpact [
-      a dpv:Risk, risk:FinancialLoss ;
-      skos:prefLabel "Loss suffered due to breach"@en ;
-      dpv:hasImpactOn dpv:DataController ;
-      dpv:hasLikelihood risk:LowLikelihood ;
-      dpv:hasSeverity risk:HighSeverity ;
-    ] ;
-  ] ;
-  risk:refersToRisk ex:R2DB .
+    risk:refersToRisk ex:R2DB .
+

@@ -1,26 +1,18 @@
+@prefix dpv: <https://w3id.org/dpv#> .
+@prefix ex: <https://example.org/> .
+@prefix pd: <https://w3id.org/dpv/pd#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
 ex:PDH a dpv:Process ;
-    dpv:hasProcess [
-        a dpv:Process ; 
-        # Collects email addresses from data subjects
-        # The statements about processing, data category, and data source
-        # are aligned but represent different concepts
-        dpv:hasProcessing dpv:Collect ;
-        dpv:hasPersonalData [ 
-            a dpv:PersonalData ;
-            a dpv:ProvidedPersonalData ;
-            skos:broader pd:EmailAddress ;
-        ] ;
-        dpv:hasDataSource dpv:DataSubjectDataSource ;
-    ] ;
-    dpv:hasProcess [
-        a dpv:Process ;
-        # The existing email address is used to derive an account id
-        # (not mentioned here, but occurs in the same broader process)
-        # e.g. by using a MD5 hash technique (not mentioned here)
-        dpv:hasProcessing dpv:Derive;
-        dpv:hasPersonalData [
-            a dpv:PersonalData ;
-            a dpv:DerivedPersonalData ;
-            skos:broader pd:AccountIdentifier ;
-        ] ;
-    ] . 
+    dpv:hasProcess [ a dpv:Process ;
+            dpv:hasDataSource dpv:DataSubjectDataSource ;
+            dpv:hasPersonalData [ a dpv:PersonalData,
+                        dpv:ProvidedPersonalData ;
+                    skos:broader pd:EmailAddress ] ;
+            dpv:hasProcessing dpv:Collect ],
+        [ a dpv:Process ;
+            dpv:hasPersonalData [ a dpv:DerivedPersonalData,
+                        dpv:PersonalData ;
+                    skos:broader pd:AccountIdentifier ] ;
+            dpv:hasProcessing dpv:Derive ] .
+

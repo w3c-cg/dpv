@@ -1,6 +1,11 @@
-ex:TransferPolicy a dpv:ControllerProcessorAgreement, 
-                    dpv:SafeguardForDataTransfer ;
-    dpv:hasTechnicalMeasure dpv:Encryption ;
-    dpv:hasOrganisationalMeasure eu-gdpr:SCCByCommission ;
+@prefix dpv: <https://w3id.org/dpv#> .
+@prefix eu-gdpr: <https://w3id.org/dpv/legal/eu/gdpr#> .
+@prefix ex: <https://example.org/> .
+
+ex:TransferPolicy a dpv:ControllerProcessorAgreement,
+        dpv:SafeguardForDataTransfer ;
     dpv:hasDataExporter ex:Acme ;
-    dpv:hasDataImporter ex:Beta .
+    dpv:hasDataImporter ex:Beta ;
+    dpv:hasOrganisationalMeasure eu-gdpr:SCCByCommission ;
+    dpv:hasTechnicalMeasure dpv:Encryption .
+

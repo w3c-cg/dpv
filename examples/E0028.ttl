@@ -1,5 +1,10 @@
+@prefix dpv: <https://w3id.org/dpv#> .
+@prefix ex: <https://example.org/> .
+@prefix pd: <https://w3id.org/dpv/pd#> .
+
 ex:PDH a dpv:Process ;
-    dpv:hasRule dpv:Permission ;
-    dpv:hasPurpose dpv:ServiceProvision ;
+    dpv:hasLegalBasis dpv:Consent ;
     dpv:hasPersonalData pd:EmailAddress ;
-    dpv:hasLegalBasis dpv:Consent .
+    dpv:hasPurpose dpv:ServiceProvision ;
+    dpv:hasRule dpv:Permission .
+

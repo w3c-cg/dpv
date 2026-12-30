@@ -1,19 +1,17 @@
-# Approach 1: specify notice for an instance of consent
-ex:UserConsent rdf:type dpv:Consent ;
-    dpv:hasDataSubject ex:User12345 ;
-    # notice can be references in different forms, e.g. URL, string
-    dpv:hasNotice ex:AcmeConsentNotice ; # RDF
-    dpv:hasNotice "https://example.com/AcmeConsentNotice" ; # URL
-    dpv:hasNotice "Notice-v3.456" . # identifier
+@prefix dpv: <https://w3id.org/dpv#> .
+@prefix ex: <https://example.org/> .
 
-# Approach 2: specify notice for a group of activities
-ex:PDH rdf:type dpv:Process ;
-    dpv:hasPurpose ex:SomePurpose ;
-    dpv:hasProcessing ex:SomeProcessing ;
-    dpv:hasPersonalData ex:SomePersonalData ;
-    dpv:hasLegalBasis dpv:Consent ;
-    dpv:hasNotice ex:AcmeConsentNotice .
-ex:UserConsent rdf:type dpv:Consent ;
+ex:UserConsent a dpv:Consent ;
     dpv:hasDataSubject ex:User12345 ;
-    # notice is part of PDH, not declared for each consent instance
+    dpv:hasNotice ex:AcmeConsentNotice,
+        "Notice-v3.456",
+        "https://example.com/AcmeConsentNotice" ;
     dpv:hasProcess ex:PDH .
+
+ex:PDH a dpv:Process ;
+    dpv:hasLegalBasis dpv:Consent ;
+    dpv:hasNotice ex:AcmeConsentNotice ;
+    dpv:hasPersonalData ex:SomePersonalData ;
+    dpv:hasProcessing ex:SomeProcessing ;
+    dpv:hasPurpose ex:SomePurpose .
+

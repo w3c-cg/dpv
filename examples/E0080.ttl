@@ -1,15 +1,17 @@
-ex:SomeProcess a dpv:Process ;
-    dpv:hasLegalBasis [
-        a dpv:LegitimateInterestOfController ;
-        dpv:hasJustification [
-            a dpv:Justification ;
-            dct:description "detect fraud as part of operations"@en ;
-        ] ;
-        # use of legitimate interest informed to data subjects
-        dpv:hasStatus dpv:LegitimateInterestInformed ;
-    ] .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dpv: <https://w3id.org/dpv#> .
+@prefix ex: <https://example.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 ex:Log a dpv:LegitimateInterestStatus ;
+    dct:date "2024-12-31"^^xsd:date ;
     skos:broader dpv:LegitimateInterestObjected ;
-    dpv:hasDataSubject ex:Alice ;
-    dct:date "2024-12-31"^^xsd:date .
+    dpv:hasDataSubject ex:Alice .
+
+ex:SomeProcess a dpv:Process ;
+    dpv:hasLegalBasis [ a dpv:LegitimateInterestOfController ;
+            dpv:hasJustification [ a dpv:Justification ;
+                    dct:description "detect fraud as part of operations"@en ] ;
+            dpv:hasStatus dpv:LegitimateInterestInformed ] .
+

@@ -1,29 +1,22 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dpv: <https://w3id.org/dpv#> .
+@prefix ex: <https://example.org/> .
+@prefix loc: <https://w3id.org/dpv/loc#> .
+
 ex:PDH a dpv:Process ;
     dpv:hasProcessing dpv:Store ;
-    dpv:hasStorageCondition [
-        a dpv:StorageDuration ;
-        dpv:hasDuration [
-            a dpv:UntilEventDuration ;
-            dct:description "account closure"@en ;
-        ] ;
-    ] ;
-    dpv:hasStorageCondition [
-        a dpv:StorageLocation ;
-        dpv:hasLocation loc:IE, loc:NL ;
-    ] ;
-    dpv:hasStorageCondition [
-        a dpv:StorageDeletion ;
-        dpv:hasDuration [
-            a dpv:UntilEventDuration ;
-            dpv:hasDuration "P6M" ;
-            dct:description "6 months from account closure"@en ;
-        ] ;
-    ] ;
-    dpv:hasStorageCondition [
-        a dpv:StorageRestoration ;
-        dpv:isImplementedUsingTechnology [
-            a dpv:Technology ;
-            dct:description "backup systems" ;
-            dpv:hasLocation loc:IE ;
-        ] ;
-    ] .
+    dpv:hasStorageCondition [ a dpv:StorageDuration ;
+            dpv:hasDuration [ a dpv:UntilEventDuration ;
+                    dct:description "account closure"@en ] ],
+        [ a dpv:StorageLocation ;
+            dpv:hasLocation loc:IE,
+                loc:NL ],
+        [ a dpv:StorageDeletion ;
+            dpv:hasDuration [ a dpv:UntilEventDuration ;
+                    dct:description "6 months from account closure"@en ;
+                    dpv:hasDuration "P6M" ] ],
+        [ a dpv:StorageRestoration ;
+            dpv:isImplementedUsingTechnology [ a dpv:Technology ;
+                    dct:description "backup systems" ;
+                    dpv:hasLocation loc:IE ] ] .
+

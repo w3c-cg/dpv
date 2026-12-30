@@ -1,35 +1,27 @@
-# Example using DPV (RDFS+SKOS)
-# Case1: Where further categories are required to 'group' related purposes
-# creating a new subclass or category of Marketing for use-case
-ex:MarketingOfNewProducts a dpv:Purpose ;
-    skos:broader dpv:Marketing ;
-    skos:prefLabel "Marketing of New Products" .
+@prefix dpv: <https://w3id.org/dpv#> .
+@prefix ex: <https://example.org/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 
-# more specific purposes under group ‘Marketing of New Products’
-ex:NewslettersOffers a dpv:Purpose ;
-    skos:broader ex:MarketingOfNewProducts ;
-    skos:prefLabel "Newsletters about Offers" .
 ex:EmailsSeasonalOffers a dpv:Purpose ;
+    rdfs:subClassOf ex:MarketingOfNewProducts ;
     skos:broader ex:MarketingOfNewProducts ;
     skos:prefLabel "Emails about Seasonal Offers" .
 
-# Case2: A single final and definite purpose within EmailSeasonalOffers
+ex:MarketingSeasonalOffer a dpv:Marketing ;
+    skos:prefLabel "Sending Email Newsletters with Seasonal Offers" .
+
 ex:MarketingSeasonalOffer2021 a dpv:Purpose ;
     skos:broader dpv:Marketing ;
     skos:prefLabel "Sending Email Newsletters with Seasonal Offers" .
 
-# Example using DPV-OWL (OWL2)
-# Case1: Where further categories are required to 'group' related purposes
-# creating a new subclass or category of Marketing for use-case
-ex:MarketingOfNewProducts rdfs:subClassOf dpv:Marketing ;
+ex:NewslettersOffers a dpv:Purpose ;
+    rdfs:subClassOf ex:MarketingOfNewProducts ;
+    skos:broader ex:MarketingOfNewProducts ;
+    skos:prefLabel "Newsletters about Offers" .
+
+ex:MarketingOfNewProducts a dpv:Purpose ;
+    rdfs:subClassOf dpv:Marketing ;
+    skos:broader dpv:Marketing ;
     skos:prefLabel "Marketing of New Products" .
 
-# more specific categories of group ‘Marketing of New Products’
-ex:NewslettersOffers rdfs:subClassOf ex:MarketingOfNewProducts ;
-    skos:prefLabel "Newsletters about Offers" .
-ex:EmailsSeasonalOffers rdfs:subClassOf ex:MarketingOfNewProducts ;
-    skos:prefLabel "Emails about Seasonal Offers" .
-
-# Case2: A single final and definite purpose within EmailSeasonalOffers
-ex:MarketingSeasonalOffer rdf:type dpv:Marketing ;
-    skos:prefLabel "Sending Email Newsletters with Seasonal Offers" .

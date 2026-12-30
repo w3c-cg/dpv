@@ -1,13 +1,20 @@
-ex:PDH a dpv:RightExerciseActivity, eu-gdpr:A16 ;
-  dpv:hasStatus dpv:RequestInitiated ;
-  dpv:hasJustification justifications:ContestAccuracy ;
-  dpv:hasProcess [
-    a dpv:Process ;
-    dpv:hasPersonalData [ a pd:EmailAddress ; rdf:value "x@x.com" ;]
-    dpv:hasProcessing dpv:Delete ;
-  ];
-  dpv:hasProcess [
-    a dpv:Process ;
-    dpv:hasPersonalData [ a pd:EmailAddress ; rdf:value "y@y.com" ;]
-    dpv:hasProcessing dpv:Store ;
-  ] .
+@prefix dpv: <https://w3id.org/dpv#> .
+@prefix eu-gdpr: <https://w3id.org/dpv/legal/eu/gdpr#> .
+@prefix ex: <https://example.org/> .
+@prefix justifications: <https://w3id.org/dpv/justifications#> .
+@prefix pd: <https://w3id.org/dpv/pd#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+
+ex:PDH a dpv:RightExerciseActivity,
+        eu-gdpr:A16 ;
+    dpv:hasJustification justifications:ContestAccuracy ;
+    dpv:hasProcess [ a dpv:Process ;
+            dpv:hasPersonalData [ a pd:EmailAddress ;
+                    rdf:value "x@x.com" ] ;
+            dpv:hasProcessing dpv:Delete ],
+        [ a dpv:Process ;
+            dpv:hasPersonalData [ a pd:EmailAddress ;
+                    rdf:value "y@y.com" ] ;
+            dpv:hasProcessing dpv:Store ] ;
+    dpv:hasStatus dpv:RequestInitiated .
+

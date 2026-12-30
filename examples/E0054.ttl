@@ -1,9 +1,14 @@
+@prefix dpv: <https://w3id.org/dpv#> .
+@prefix ex: <https://example.org/> .
+@prefix pd: <https://w3id.org/dpv/pd#> .
+
 ex:PDH1 a dpv:Process ;
+    dpv:hasActivityStatus dpv:ActivityOngoing ;
     dpv:hasPersonalData pd:EmailAddress ;
-    dpv:hasPurpose dpv:ServiceProvision ;
-    dpv:hasActivityStatus dpv:ActivityOngoing .
+    dpv:hasPurpose dpv:ServiceProvision .
 
 ex:PDH2 a dpv:Process ;
+    dpv:hasActivityStatus dpv:ActivityProposed ;
     dpv:hasPersonalData pd:Biometric ;
-    dpv:hasPurpose dpv:IdentityVerification ;
-    dpv:hasActivityStatus dpv:ActivityProposed .
+    dpv:hasPurpose dpv:IdentityVerification .
+

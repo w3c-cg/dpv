@@ -1,8 +1,14 @@
+@prefix dpv: <https://w3id.org/dpv#> .
+@prefix ex: <https://example.org/> .
+@prefix risk: <https://w3id.org/dpv/risk#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
 ex:R3DB a dpv:Risk ;
-  skos:broader risk:DataBreach ;
-  dpv:hasRiskLevel risk:LowRisk ;
-  dpv:hasConsequence [
-    a dpv:Risk, risk:IntentionalMisuse ;
-    dpv:isMitigatedByMeasure dpv:DataBackupProtocols, dpv:Encryption ;
-    risk:hasControl risk:RemoveConsequence ;
-  ] .
+    skos:broader risk:DataBreach ;
+    dpv:hasConsequence [ a dpv:Risk,
+                risk:IntentionalMisuse ;
+            dpv:isMitigatedByMeasure dpv:DataBackupProtocols,
+                dpv:Encryption ;
+            risk:hasControl risk:RemoveConsequence ] ;
+    dpv:hasRiskLevel risk:LowRisk .
+

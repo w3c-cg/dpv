@@ -1,9 +1,12 @@
+@prefix dpv: <https://w3id.org/dpv#> .
+@prefix ex: <https://example.org/> .
+@prefix justifications: <https://w3id.org/dpv/justifications#> .
+
 ex:PDH a dpv:RightExerciseRecord ;
-  dpv:hasStatus dpv:RequestRequiresAction ;
-  dpv:hasJustification justifications:IdentityVerificationFailure ;
-  dpv:hasProcess [
-    a dpv:Process ;
-    dpv:hasProcessing dpv:Share ;
-    dpv:hasPersonalData dpv:IdentifyingPersonalData ;
-    dpv:isImplementedByEntity dpv:DataSubject ;
-    ] .
+    dpv:hasJustification justifications:IdentityVerificationFailure ;
+    dpv:hasProcess [ a dpv:Process ;
+            dpv:hasPersonalData dpv:IdentifyingPersonalData ;
+            dpv:hasProcessing dpv:Share ;
+            dpv:isImplementedByEntity dpv:DataSubject ] ;
+    dpv:hasStatus dpv:RequestRequiresAction .
+

@@ -1,28 +1,18 @@
-# Method 1: associating an existing process as a rule
-ex:PDH a dpv:Process ;
-    dpv:hasPermission [
-        a dpv:Process ;
-        # a dpv:Permission ; <-- inferred
-        dpv:hasPurpose dpv:ServiceProvision ;
-        dpv:hasLegalBasis dpv:Consent ;
-    ] ;
-    dpv:hasProhibition [
-        a dpv:Process ;
-        # a dpv:Prohibition ; <-- inferred
-        dpv:hasProcessing dpv:Profiling ;
-        dpv:hasLegalBasis dpv:LegitimateInterest ;
-    ] .
+@prefix dpv: <https://w3id.org/dpv#> .
+@prefix ex: <https://example.org/> .
 
-# Method 2: indicating rules as a status 
 ex:PDH a dpv:Process ;
-    dpv:hasProcess [
-        a dpv:Process ;
-        dpv:hasRule dpv:Permission ; # <-- 
-        dpv:hasPurpose dpv:ServiceProvision ;
-        dpv:hasLegalBasis dpv:Consent ;
-    ] ;
-    dpv:hasProcess [
-        dpv:hasRule dpv:Prohibition ; # <--
-        dpv:hasProcessing dpv:Profiling ;
-        dpv:hasLegalBasis dpv:LegitimateInterest ;
-    ] .
+    dpv:hasPermission [ a dpv:Process ;
+            dpv:hasLegalBasis dpv:Consent ;
+            dpv:hasPurpose dpv:ServiceProvision ] ;
+    dpv:hasProcess [ a dpv:Process ;
+            dpv:hasLegalBasis dpv:Consent ;
+            dpv:hasPurpose dpv:ServiceProvision ;
+            dpv:hasRule dpv:Permission ],
+        [ dpv:hasLegalBasis dpv:LegitimateInterest ;
+            dpv:hasProcessing dpv:Profiling ;
+            dpv:hasRule dpv:Prohibition ] ;
+    dpv:hasProhibition [ a dpv:Process ;
+            dpv:hasLegalBasis dpv:LegitimateInterest ;
+            dpv:hasProcessing dpv:Profiling ] .
+

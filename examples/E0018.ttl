@@ -1,6 +1,8 @@
-# Approach 1: specifying a specific consent type is required as legal basis
+@prefix dpv: <https://w3id.org/dpv#> .
+@prefix ex: <https://example.org/> .
+
 ex:PDH a dpv:Process ;
     dpv:hasLegalBasis dpv:ExplicitlyExpressedConsent .
 
-# Approach 2: creating instances of consent
 ex:UserConsent a dpv:ExpressedConsent .
+

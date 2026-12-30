@@ -1,18 +1,26 @@
-ex:Alpha a dpv:DataController ;
-    dpv:hasName "Alpha" ;
-    dpv:hasAddress "Somewhere, somewhere, somewhere" ;
-    dpv:hasContact "email@example.com" ;
-    dpv:hasRepresentative ex:RepA, ex:RepB .
-
-ex:RepA a dpv:Representative, dpv:Organisation ;
-    dpv:hasName "CompanyA Inc." ;
-    dpv:isRepresentativeFor ex:Alpha ;
-    dpv:hasJurisdiction loc:EU .
-
-ex:RepB a dpv:Representative, dpv:Organisation ;
-    dpv:hasName "CompanyB Inc." ;
-    dpv:isRepresentativeFor ex:Alpha ;
-    dpv:hasJurisdiction loc:US .
+@prefix dpv: <https://w3id.org/dpv#> .
+@prefix ex: <https://example.org/> .
+@prefix loc: <https://w3id.org/dpv/loc#> .
 
 ex:PDH a dpv:Process ;
     dpv:hasDataController ex:Alpha .
+
+ex:RepA a dpv:Organisation,
+        dpv:Representative ;
+    dpv:hasJurisdiction loc:EU ;
+    dpv:hasName "CompanyA Inc." ;
+    dpv:isRepresentativeFor ex:Alpha .
+
+ex:RepB a dpv:Organisation,
+        dpv:Representative ;
+    dpv:hasJurisdiction loc:US ;
+    dpv:hasName "CompanyB Inc." ;
+    dpv:isRepresentativeFor ex:Alpha .
+
+ex:Alpha a dpv:DataController ;
+    dpv:hasAddress "Somewhere, somewhere, somewhere" ;
+    dpv:hasContact "email@example.com" ;
+    dpv:hasName "Alpha" ;
+    dpv:hasRepresentative ex:RepA,
+        ex:RepB .
+

@@ -1,29 +1,22 @@
+@prefix dpv: <https://w3id.org/dpv#> .
+@prefix ex: <https://example.org/> .
+@prefix loc: <https://w3id.org/dpv/loc#> .
+@prefix tech: <https://w3id.org/dpv/tech#> .
+
 ex:PDH a dpv:Process ;
-    # specifying the location and jurisdiction using the LOC extension
-    dpv:hasLocation loc:IE ; # process takes place in Ireland
-    dpv:hasJurisdiction loc:IE, loc:EU ; # under Irish and EU jurisdictions
-    # specifying data transfer to a third country
-    dpv:hasProcessing [
-        a dpv:Transfer ;
-        dpv:hasLocation loc:US ;
-    ] ;
-    dpv:hasProcessing [
-        # or explicitly specifying USA as a third country
-        # for cross-border data transfer
-        a dpv:CrossBorderTransfer ;
-        dpv:hasThirdCountry loc:US ;
-    ] ;
-    dpv:hasProcessing [
-        a dpv:Store ; # data is stored within device
-        dpv:hasLocation dpv:WithinDevice ;
-    ] ;
-    dpv:hasStorageCondition [ # same as above, but expressed as a condition
-        a dpv:StorageLocation ;
-        dpv:hasLocation dpv:WithinDevice ;
-    ] ;
-    dpv:hasProcessing [
-        a dpv:Transfer ; # data is transferred to a cloud service location
-        dpv:hasLocation dpv:CloudLocation ;
-        dpv:isImplementedUsingTechnology tech:CloudService ;
-        dpv:isImplementedByEntity <https://www.hetzner.com/> ;
-    ] . 
+    dpv:hasJurisdiction loc:EU,
+        loc:IE ;
+    dpv:hasLocation loc:IE ;
+    dpv:hasProcessing [ a dpv:Transfer ;
+            dpv:hasLocation loc:US ],
+        [ a dpv:CrossBorderTransfer ;
+            dpv:hasThirdCountry loc:US ],
+        [ a dpv:Store ;
+            dpv:hasLocation dpv:WithinDevice ],
+        [ a dpv:Transfer ;
+            dpv:hasLocation dpv:CloudLocation ;
+            dpv:isImplementedByEntity <https://www.hetzner.com/> ;
+            dpv:isImplementedUsingTechnology tech:CloudService ] ;
+    dpv:hasStorageCondition [ a dpv:StorageLocation ;
+            dpv:hasLocation dpv:WithinDevice ] .
+

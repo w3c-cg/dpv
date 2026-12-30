@@ -1,20 +1,24 @@
-ex:SpamFilter rdf:type dpv:Process ;
-	dpv:hasProcessing dpv:Analyse ;
-	dpv:hasAutomationLevel dpv:FullAutomation ;
-	dpv:hasEntityInvolvement [
-		a dpv:EntityInvolvement,
-		dpv:ReversingProcessEffects,
-		dpv:CannotOptOutFromProcess ;
-		dpv:isImplementedByEntity dpv:User ;
-	] ;
-	dpv:hasAlgorithmicLogic ex:SpamDetection .
+@prefix dpv: <https://w3id.org/dpv#> .
+@prefix ex: <https://example.org/> .
+@prefix pd: <https://w3id.org/dpv/pd#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 
-ex:SpamDetection rdf:type dpv:AlgorithmicLogic ;
-	skos:broader dpv:InnovativeUseOfNewTechnologies ;
-	dpv:hasContext dpv:AutomatedDecisionMaking, 
-        dpv:SystematicMonitoring,
-        dpv:EvaluationScoring ;
-	dpv:hasHumanInvolvement dpv:HumanInvolvementForInput,
+ex:SpamFilter a dpv:Process ;
+    dpv:hasAlgorithmicLogic ex:SpamDetection ;
+    dpv:hasAutomationLevel dpv:FullAutomation ;
+    dpv:hasEntityInvolvement [ a dpv:CannotOptOutFromProcess,
+                dpv:EntityInvolvement,
+                dpv:ReversingProcessEffects ;
+            dpv:isImplementedByEntity dpv:User ] ;
+    dpv:hasProcessing dpv:Analyse .
+
+ex:SpamDetection a dpv:AlgorithmicLogic ;
+    skos:broader dpv:InnovativeUseOfNewTechnologies ;
+    dpv:hasContext dpv:AutomatedDecisionMaking,
+        dpv:EvaluationScoring,
+        dpv:SystematicMonitoring ;
+    dpv:hasDataSource ex:EmailSender ;
+    dpv:hasHumanInvolvement dpv:HumanInvolvementForInput,
         dpv:HumanInvolvementForIntervention ;
-        dpv:hasPersonalData pd:Communication ;
-        dpv:hasDataSource ex:EmailSender .
+    dpv:hasPersonalData pd:Communication .
+

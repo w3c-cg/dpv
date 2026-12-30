@@ -1,9 +1,16 @@
-ex:PatientStudy rdf:type dpv:Process ;
-  dpv:hasPersonalData ex:BloodSamples, ex:PatientIdentifier .
+@prefix dpv: <https://w3id.org/dpv#> .
+@prefix ex: <https://example.org/> .
+@prefix pd: <https://w3id.org/dpv/pd#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 
-ex:BloodSamples rdf:type dpv:SpecialCategoryPersonalData ;
-  skos:broader pd:MedicalHealth ;
-  skos:narrower pd:BloodType .
+ex:PatientStudy a dpv:Process ;
+    dpv:hasPersonalData ex:BloodSamples,
+        ex:PatientIdentifier .
 
-ex:PatientIdentifier rdf:type dpv:SensitivePersonalData ;
-  skos:broader pd:Identifying .
+ex:BloodSamples a dpv:SpecialCategoryPersonalData ;
+    skos:broader pd:MedicalHealth ;
+    skos:narrower pd:BloodType .
+
+ex:PatientIdentifier a dpv:SensitivePersonalData ;
+    skos:broader pd:Identifying .
+

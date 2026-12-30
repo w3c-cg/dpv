@@ -1,43 +1,38 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dpv: <https://w3id.org/dpv#> .
+@prefix ex: <https://example.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
 ex:SomeContract a dpv:Contract ;
-    dpv:hasEntity ex:AcmeInc, ex:BetaInc ; # parties to the contract
-    # 1) stating status of contract within the contract
-    dpv:hasContractStatus dpv:ContractFullyExecuted ;
-    # 2) multiple statuses, and a timestamp for the event
-    dpv:hasContractStatus [
-        a dpv:ContractStatus ;
-        skos:broader dpv:ContractDrafted, dpv:ContractOffered ;
-        dct:date "2024-12-31"^^xsd:date ;
-    ] ;
-    # 3) status per entity - a type of provenance
-    dpv:hasContractStatus [
-        a dpv:ContractStatus ; # Acme received the contract and accepted it
-        dpv:hasEntity ex:AcmeInc ;
-        skos:broader dpv:ContractOffered, dpv:ContractSignedByParty ;
-        dct:date "2024-12-29"^^xsd:date ;
-    ], [
-        a dpv:ContractStatus ; # Beta received the contract and accepted it
-        dpv:hasEntity ex:BetaInc ; # All parties have accepted the contract
-        skos:broader dpv:ContractOffered, dpv:ContractSignedByParty ;
-        dct:date "2024-12-30"^^xsd:date ;
-    ], [
-        a dpv:ContractStatus ;
-        dpv:hasEntity ex:AcmeInc ; # Acme gets the completed/signed contract
-        skos:broader dpv:ContractFullySigned ;
-        dct:date "2024-12-31"^^xsd:date ;
-    ] .
+    dpv:hasContractStatus [ a dpv:ContractStatus ;
+            dct:date "2024-12-31"^^xsd:date ;
+            skos:broader dpv:ContractDrafted,
+                dpv:ContractOffered ],
+        [ a dpv:ContractStatus ;
+            dct:date "2024-12-29"^^xsd:date ;
+            skos:broader dpv:ContractOffered,
+                dpv:ContractSignedByParty ;
+            dpv:hasEntity ex:AcmeInc ],
+        [ a dpv:ContractStatus ;
+            dct:date "2024-12-30"^^xsd:date ;
+            skos:broader dpv:ContractOffered,
+                dpv:ContractSignedByParty ;
+            dpv:hasEntity ex:BetaInc ],
+        [ a dpv:ContractStatus ;
+            dct:date "2024-12-31"^^xsd:date ;
+            skos:broader dpv:ContractFullySigned ;
+            dpv:hasEntity ex:AcmeInc ],
+        dpv:ContractFullyExecuted ;
+    dpv:hasEntity ex:AcmeInc,
+        ex:BetaInc .
 
 ex:SomeOtherContract a dpv:Contract ;
-    # 1) Contract fulfilments are not complete, but no breaches either
-    dpv:hasContractualFulfilmentStatus dpv:ContractPartiallyFulfilled ;
-    # 2) Contract is fulfilled - date recorded for event
-    dpv:hasContractualFulfilmentStatus [
-        a dpv:ContractStatus ;
-        skos:broader dpv:ContractFulfilled ;
-        dct:date "2024-12-31"^^xsd:date ;
-    ] ;
-    # 3) Contract violation - with date and justification
-    dpv:hasContractualFulfilmentStatus [
-        a dpv:ContractViolated ;
-        dct:date "2024-12-31"^^xsd:date ;
-        dpv:hasJustification "explanation of the violation"@en ;
-    ] .
+    dpv:hasContractualFulfilmentStatus [ a dpv:ContractStatus ;
+            dct:date "2024-12-31"^^xsd:date ;
+            skos:broader dpv:ContractFulfilled ],
+        [ a dpv:ContractViolated ;
+            dct:date "2024-12-31"^^xsd:date ;
+            dpv:hasJustification "explanation of the violation"@en ],
+        dpv:ContractPartiallyFulfilled .
+

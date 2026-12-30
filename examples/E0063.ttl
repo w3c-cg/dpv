@@ -1,3 +1,9 @@
+@prefix dpv: <https://w3id.org/dpv#> .
+@prefix eu-gdpr: <https://w3id.org/dpv/legal/eu/gdpr#> .
+@prefix ex: <https://example.org/> .
+@prefix justifications: <https://w3id.org/dpv/justifications#> .
+
 ex:PDH a eu-gdpr:DataBreachReport ;
-  dpv:hasStatus eu-gdpr:BreachNotificationNotNeeded ;
-  dpv:hasJustification justifications:RightsFreedomsImpactUnlikely .
+    dpv:hasJustification justifications:RightsFreedomsImpactUnlikely ;
+    dpv:hasStatus eu-gdpr:BreachNotificationNotNeeded .
+

@@ -1,15 +1,21 @@
-:PDH1 a dpv:Process ;
-  # optionally also declare data and purpose for PDH1
-  dpv:hasPersonalData pd:EmailAddressPersonal, pd:AccountIdentifier ;
-  dpv:hasPurpose dpv:CommunicationForCustomerCare ;
-  dpv:hasProcess :PDH2, :PDH3 .
+@prefix dpv: <https://w3id.org/dpv#> .
+@prefix ex: <https://example.org/> .
+@prefix pd: <https://w3id.org/dpv/pd#> .
 
-:PDH2 a dpv:Process ;
-  dpv:hasContext dpv:Optional ;
-  dpv:hasPersonalData pd:EmailAddressPersonal ;
-  dpv:hasPurpose dpv:CommunicationForCustomerCare .
+ex:PDH1 a dpv:Process ;
+    dpv:hasPersonalData pd:AccountIdentifier,
+        pd:EmailAddressPersonal ;
+    dpv:hasProcess ex:PDH2,
+        ex:PDH3 ;
+    dpv:hasPurpose dpv:CommunicationForCustomerCare .
 
-:PDH3 a dpv:Process ;
-  dpv:hasContext dpv:Required ;
-  dpv:hasPersonalData pd:AccountIdentifier ;
-  dpv:hasPurpose dpv:CommunicationForCustomerCare .
+ex:PDH2 a dpv:Process ;
+    dpv:hasContext dpv:Optional ;
+    dpv:hasPersonalData pd:EmailAddressPersonal ;
+    dpv:hasPurpose dpv:CommunicationForCustomerCare .
+
+ex:PDH3 a dpv:Process ;
+    dpv:hasContext dpv:Required ;
+    dpv:hasPersonalData pd:AccountIdentifier ;
+    dpv:hasPurpose dpv:CommunicationForCustomerCare .
+

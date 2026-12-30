@@ -1,25 +1,19 @@
-# 1: instance of legal basis
-# interpretation: consent of user #00145667 is the legal basis
-ex:PDH1 rdf:type dpv:Process ;
+@prefix dpv: <https://w3id.org/dpv#> .
+@prefix ex: <https://example.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+ex:PDH1 a dpv:Process ;
     dpv:hasDataController ex:Acme ;
     dpv:hasDataSubject ex:ServiceConsumers ;
-    dpv:hasLegalBasis ex:ConsentUserN00145667 .
-ex:ConsentUserN00145667 rdf:type dpv:LegalBasis, dpv:Consent ;
+    dpv:hasLegalBasis ex:ConsentUserN00145667,
+        ex:UserConsent,
+        dpv:Consent .
+
+ex:ConsentUserN00145667 a dpv:Consent,
+        dpv:LegalBasis ;
     dpv:hasDataSubject ex:UserN00145667 .
 
-# 2: category of legal basis
-# interpretation: consent is the legal basis
-ex:PDH1 rdf:type dpv:Process ;
-    dpv:hasDataController ex:Acme ;
-    dpv:hasDataSubject ex:ServiceConsumers ;
-    dpv:hasLegalBasis dpv:Consent .
-
-# 3: category of legal basis with contextual information
-# interpretation: consent of service consumers is the legal basis
-ex:PDH1 rdf:type dpv:Process ;
-    dpv:hasDataController ex:Acme ;
-    dpv:hasDataSubject ex:ServiceConsumers ;
-    dpv:hasLegalBasis ex:UserConsent .
-ex:UserConsent rdf:type dpv:LegalBasis ;
+ex:UserConsent a dpv:LegalBasis ;
     skos:broader dpv:Consent ;
     dpv:hasDataSubject ex:ServiceConsumers .
+

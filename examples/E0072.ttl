@@ -1,60 +1,57 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dpv: <https://w3id.org/dpv#> .
+@prefix eu-gdpr: <https://w3id.org/dpv/legal/eu/gdpr#> .
+@prefix ex: <https://example.org/> .
+@prefix legal-eu: <https://w3id.org/dpv/legal/eu#> .
+@prefix loc: <https://w3id.org/dpv/loc#> .
+@prefix pd: <https://w3id.org/dpv/pd#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
 ex:ExampleNotice a dpv:ConsentNotice ;
-    dct:title "Consent Notice for Service X"@en ;
     dct:hasLocation "https://example.com/service-x"^^xsd:anyURI ;
-    dpv:hasNoticeLayer [  # Layer showing the 'overview'
-        a dpv:NoticeLayer ;
-        dct:description "Consent to use location for providing x"@en ;
-        dpv:hasPurpose dpv:ServicePersonalisation ;
-        dpv:hasPersonalData pd:Location, pd:EmailAddressPersonal ;
-        dpv:hasLegalBasis dpv:ExpressedConsent ;
-        dpv:hasConsentControl [  # Consent control with label and icon
-            a dpv:ProvideConsent ; 
-            dct:title "Accept"@en ;
-            dpv:hasNoticeIcon ex:iconGiveConsent ; 
-        ], [ 
-            a dpv:RefuseConsent ;
-            dct:title "Refuse"@en ; 
-            dpv:hasNoticeIcon ex:iconRefuseConsent ; 
-        ] ;
-    ], [  # Layer showing the 'detailed' view
-        a dpv:NoticeLayer ;
-        # link to full privacy notice for the service
-        dpv:hasNotice "https://example.com/privacy-notice"^^xsd:anyURI ;
-        dpv:hasProcess [ # process for use of location
-            a dpv:Process ;
-            dpv:hasPurpose dpv:ServicePersonalisation ;
-            dpv:hasPersonalData pd:Location ;
-            dpv:hasProcessing dpv:Collect, dpv:Use ;
-            dpv:hasLegalBasis eu-gdpr:A6-1-a ;
-        ], [ # process stating location is also used to prevent fraud
-            a dpv:Process ;
-            dpv:hasPurpose dpv:FraudPreventionAndDetection ;
-            dpv:hasPersonalData pd:Location ;
-            dpv:hasProcessing dpv:Collect, dpv:Store, dpv:Use ;
-            dpv:hasLegalBasis dpv:LegitimateInterest ;
-            dpv:hasStorageCondition [ 
-                a dpv:StorageLocation ; 
-                dpv:hasLocation loc:EU ;
-            ] ; 
-            dpv:hasRecipient ex:AcmeInc ;
-        ] ;
-        dpv:hasConsentControl [
-            a dpv:ManageConsent ; 
-            dct:title "Manage Consent"@en ;
-            dpv:hasNoticeIcon ex:iconManageConsent ; 
-        ], [ 
-            a dpv:WithdrawConsent ;
-            dpv:hasRight eu-gdpr:A7-3 ;  # asserts control includes a right
-            dct:title "Withdraw Consent"@en ;
-            dpv:hasNoticeIcon ex:iconWithdrawConsent ; 
-        ] ;
-        dpv:hasRight [
-            a eu-gdpr:A20 ; # icon used to indicate rights exercise
-            dct:title "Right to Data Portability"@en ;
-            dpv:isExercisedAt "https://example.com/rights"^^xsd:anyURI ;
-            dpv:hasNoticeIcon ex:iconExerciseRight ; 
-        ] ;
-        dpv:hasDataController ex:Company ;
-        dpv:hasDataProcessor ex:AcmeInc ;
-        dpv:hasApplicableLaw legal-eu:law-GDPR ;
-    ] .
+    dct:title "Consent Notice for Service X"@en ;
+    dpv:hasNoticeLayer [ a dpv:NoticeLayer ;
+            dct:description "Consent to use location for providing x"@en ;
+            dpv:hasConsentControl [ a dpv:ProvideConsent ;
+                    dct:title "Accept"@en ;
+                    dpv:hasNoticeIcon ex:iconGiveConsent ],
+                [ a dpv:RefuseConsent ;
+                    dct:title "Refuse"@en ;
+                    dpv:hasNoticeIcon ex:iconRefuseConsent ] ;
+            dpv:hasLegalBasis dpv:ExpressedConsent ;
+            dpv:hasPersonalData pd:EmailAddressPersonal,
+                pd:Location ;
+            dpv:hasPurpose dpv:ServicePersonalisation ],
+        [ a dpv:NoticeLayer ;
+            dpv:hasApplicableLaw legal-eu:law-GDPR ;
+            dpv:hasConsentControl [ a dpv:ManageConsent ;
+                    dct:title "Manage Consent"@en ;
+                    dpv:hasNoticeIcon ex:iconManageConsent ],
+                [ a dpv:WithdrawConsent ;
+                    dct:title "Withdraw Consent"@en ;
+                    dpv:hasNoticeIcon ex:iconWithdrawConsent ;
+                    dpv:hasRight eu-gdpr:A7-3 ] ;
+            dpv:hasDataController ex:Company ;
+            dpv:hasDataProcessor ex:AcmeInc ;
+            dpv:hasNotice "https://example.com/privacy-notice"^^xsd:anyURI ;
+            dpv:hasProcess [ a dpv:Process ;
+                    dpv:hasLegalBasis eu-gdpr:A6-1-a ;
+                    dpv:hasPersonalData pd:Location ;
+                    dpv:hasProcessing dpv:Collect,
+                        dpv:Use ;
+                    dpv:hasPurpose dpv:ServicePersonalisation ],
+                [ a dpv:Process ;
+                    dpv:hasLegalBasis dpv:LegitimateInterest ;
+                    dpv:hasPersonalData pd:Location ;
+                    dpv:hasProcessing dpv:Collect,
+                        dpv:Store,
+                        dpv:Use ;
+                    dpv:hasPurpose dpv:FraudPreventionAndDetection ;
+                    dpv:hasRecipient ex:AcmeInc ;
+                    dpv:hasStorageCondition [ a dpv:StorageLocation ;
+                            dpv:hasLocation loc:EU ] ] ;
+            dpv:hasRight [ a eu-gdpr:A20 ;
+                    dct:title "Right to Data Portability"@en ;
+                    dpv:hasNoticeIcon ex:iconExerciseRight ;
+                    dpv:isExercisedAt "https://example.com/rights"^^xsd:anyURI ] ] .
+

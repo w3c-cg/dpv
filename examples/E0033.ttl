@@ -1,6 +1,10 @@
+@prefix dpv: <https://w3id.org/dpv#> .
+@prefix ex: <https://example.org/> .
+
 ex:PDH a dpv:Process ;
-    dpv:hasProcessing dpv:Collect, dpv:Store ;
     dpv:hasDataController ex:Alpha ;
     dpv:hasDataProcessor ex:Beta ;
-    # explicitly specifying which entity is implementing
+    dpv:hasProcessing dpv:Collect,
+        dpv:Store ;
     dpv:isImplementedByEntity ex:Beta .
+

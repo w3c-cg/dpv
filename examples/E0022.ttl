@@ -1,18 +1,19 @@
-# Associating a Notice with DPV metadata
-ex:Service rdf:type dpv:Process ;
-    dpv:hasNotice ex:AcmePrivacyPolicy .
-ex:AcmePrivacyPolicy rdf:type dpv:PrivacyNotice ;
-    dct:title "Acme's Privacy Policy"@en ;
-    foaf:page "https://example.com/"^^xsd:anyURI .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dpv: <https://w3id.org/dpv#> .
+@prefix ex: <https://example.org/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix pd: <https://w3id.org/dpv/pd#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-# Describing a Notice using DPV metadata
-ex:AcmePrivacyPolicy rdf:type dpv:PrivacyNotice ;
-    # Approach 1: delegate contents to a PDH instance
-    dpv:hasProcess ex:Service ;
-    # Approach 2: declare specifics directly
-    dpv:hasPurpose dpv:ServiceProvision ;
+ex:AcmePrivacyPolicy a dpv:PrivacyNotice ;
+    dct:title "Acme's Privacy Policy"@en ;
+    foaf:page "https://example.com/"^^xsd:anyURI ;
+    dpv:hasLocation "https://example.com"^^xsd:anyURI ;
     dpv:hasPersonalData pd:EmailAddressPersonal ;
+    dpv:hasProcess ex:Service ;
     dpv:hasProcessing dpv:Collect ;
-    # Specifying location of notice
-    # In this case, as a website, or could be a domain
-    dpv:hasLocation "https://example.com"^^xsd:anyURI .
+    dpv:hasPurpose dpv:ServiceProvision .
+
+ex:Service a dpv:Process ;
+    dpv:hasNotice ex:AcmePrivacyPolicy .
+

@@ -1,21 +1,24 @@
-# 1: annotating implementations with risks involved
-  ex:DataStore rdf:type dpv:Technology ;
-      dpv:hasTechnicalMeasure ex:RBACCredential ;
-      dpv:hasRisk ex:UnAuthorisedAccess . 
+@prefix dpv: <https://w3id.org/dpv#> .
+@prefix ex: <https://example.org/> .
+@prefix risk: <https://w3id.org/dpv/risk#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 
-  # 2: risk registry denoting risks and mitigations
-  ex:UnAuthorisedAccess rdf:type dpv:Risk ;
-      dpv:hasConsequence risk:UnauthorisedDataAccess ;
-      dpv:hasImpact risk:Harm ;
-      dpv:isMitigatedByMeasure ex:RBACCredential .
+ex:DataStore a dpv:Technology ;
+    dpv:hasRisk ex:UnAuthorisedAccess ;
+    dpv:hasTechnicalMeasure ex:RBACCredential .
 
-  # 3: annotating measures with risks mitigated
-  ex:RBACCredential rdf:type dpv:TechnicalMeasure, dpv:RiskMitigationMeasure ;
-      skos:broader dpv:AccessControlMethod ;
-      dpv:mitigatesRisk ex:UnAuthorisedAccess .
+ex:SecurityPolicy a dpv:OrganisationalMeasure ;
+    skos:broader dpv:Policy ;
+    dpv:hasOrganisationalMeasure dpv:StaffTraining ;
+    dpv:mitigatesRisk ex:UnAuthorisedAccess .
 
-  # 4: policies and training as risk mitigations
-  ex:SecurityPolicy rdf:type dpv:OrganisationalMeasure ;
-      skos:broader dpv:Policy ;
-      dpv:hasOrganisationalMeasure dpv:StaffTraining ;
-      dpv:mitigatesRisk ex:UnAuthorisedAccess .
+ex:RBACCredential a dpv:RiskMitigationMeasure,
+        dpv:TechnicalMeasure ;
+    skos:broader dpv:AccessControlMethod ;
+    dpv:mitigatesRisk ex:UnAuthorisedAccess .
+
+ex:UnAuthorisedAccess a dpv:Risk ;
+    dpv:hasConsequence risk:UnauthorisedDataAccess ;
+    dpv:hasImpact risk:Harm ;
+    dpv:isMitigatedByMeasure ex:RBACCredential .
+

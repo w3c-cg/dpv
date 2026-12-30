@@ -1,18 +1,18 @@
-# 1: directly associating staff training with credentials used
-ex:StaffCredentialsTraining rdf:type dpv:OrganisationalMeasure ;
-    skos:broader dpv:StaffTraining .
-ex:RBACCredential rdf:type dpv:TechnicalMeasure ;
-    skos:prefLabel "Role-Based Access Control"@en ;
-    skos:definition "An access control mechanism around roles and privileges"@en ;
-    dpv:hasOrganisationalMeasure ex:StaffCredentialTraining .
+@prefix dpv: <https://w3id.org/dpv#> .
+@prefix ex: <https://example.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 
-# 2: security policy containing staff training and access control
-ex:SecurityPolicy rdf:type dpv:OrganisationalMeasure ;
+ex:SecurityPolicy a dpv:OrganisationalMeasure ;
     skos:broader dpv:Policy ;
     dpv:hasOrganisationalMeasure dpv:StaffTraining ;
     dpv:hasTechnicalMeasure dpv:AccessControlMethod .
 
-# 3: indicating staff training contains access control methods
-ex:StaffCredentialsTraining rdf:type dpv:OrganisationalMeasure ;
+ex:StaffCredentialsTraining a dpv:OrganisationalMeasure ;
     skos:broader dpv:StaffTraining ;
     dpv:hasTechnicalMeasure ex:RBACCredential .
+
+ex:RBACCredential a dpv:TechnicalMeasure ;
+    skos:definition "An access control mechanism around roles and privileges"@en ;
+    skos:prefLabel "Role-Based Access Control"@en ;
+    dpv:hasOrganisationalMeasure ex:StaffCredentialTraining .
+

@@ -1,18 +1,26 @@
-ex:Acme rdf:type dpv:DataController .
-ex:AcmeMarketing rdf:type dpv:Process ;
-    dpv:hasProcess ex:InternalAnalytics ;
-    dpv:hasProcess ex:SendingNewsletters .
+@prefix dpv: <https://w3id.org/dpv#> .
+@prefix ex: <https://example.org/> .
+@prefix pd: <https://w3id.org/dpv/pd#> .
 
-ex:InternalAnalytics rdf:type dpv:Process ;
+ex:Acme a dpv:DataController .
+
+ex:AcmeMarketing a dpv:Process ;
+    dpv:hasProcess ex:InternalAnalytics,
+        ex:SendingNewsletters .
+
+ex:FooTech a dpv:DataProcessor .
+
+ex:InternalAnalytics a dpv:Process ;
+    dpv:hasLegalBasis dpv:LegitimateInterestOfController ;
     dpv:hasPersonalData pd:EmailAddressPersonal ;
-    dpv:hasProcessing dpv:Collect, dpv:Store ;
-    dpv:hasPurpose dpv:InternalResourceOptimisation ;
-    dpv:hasLegalBasis dpv:LegitimateInterestOfController .
+    dpv:hasProcessing dpv:Collect,
+        dpv:Store ;
+    dpv:hasPurpose dpv:InternalResourceOptimisation .
 
-ex:FooTech rdf:type dpv:DataProcessor .
-ex:SendingNewsletters rdf:type dpv:Process ;
+ex:SendingNewsletters a dpv:Process ;
+    dpv:hasDataProcessor ex:FooTech ;
+    dpv:hasLegalBasis dpv:Consent ;
     dpv:hasPersonalData pd:EmailAddressPersonal ;
     dpv:hasProcessing dpv:Share ;
-    dpv:hasPurpose dpv:Marketing ;
-    dpv:hasDataProcessor ex:FooTech ;
-    dpv:hasLegalBasis dpv:Consent .
+    dpv:hasPurpose dpv:Marketing .
+

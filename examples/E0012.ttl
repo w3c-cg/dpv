@@ -1,14 +1,20 @@
-ex:S01 dpv:hasDataSource dpv:DataSubject .
-ex:S01 dpv:hasProcessing dpv:Collect .
+@prefix dpv: <https://w3id.org/dpv#> .
+@prefix ex: <https://example.org/> .
 
-ex:S02 dpv:hasDataSource dpv:DataSubject .
-ex:S02 dpv:hasProcessing dpv:Derive, dpv:Observe .
+ex:S01 dpv:hasDataSource dpv:DataSubject ;
+    dpv:hasProcessing dpv:Collect .
 
-ex:S03 dpv:hasDataSource dpv:DataController .
-ex:S03 dpv:hasProcessing dpv:Infer .
+ex:S02 dpv:hasDataSource dpv:DataSubject ;
+    dpv:hasProcessing dpv:Derive,
+        dpv:Observe .
+
+ex:S03 dpv:hasDataSource dpv:DataController ;
+    dpv:hasProcessing dpv:Infer .
 
 ex:S04 dpv:hasDataSource ex:Acme .
+
+ex:S05 dpv:hasDataSource dpv:DataPublishedByDataSubject ;
+    dpv:hasProcessing dpv:Collect .
+
 ex:Acme a dpv:ThirdParty .
 
-ex:S05 dpv:hasDataSource dpv:DataPublishedByDataSubject .
-ex:S05 dpv:hasProcessing dpv:Collect .
