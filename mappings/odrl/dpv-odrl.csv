@@ -22,4 +22,4 @@
 "odrl:LeftOperand","dpv:hasHumanSubject","rdf:type"
 "odrl:LeftOperand","dpv:hasDataSubject","rdf:type"
 "odrl:LeftOperand","dpv:hasContext","rdf:type"
-"odrl:LeftOperand","dpv:hasTechnology","rdf:type"
+"odrl:LeftOperand","dpv:isImplementedUsingTechnology","rdf:type"
