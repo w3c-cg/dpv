@@ -261,12 +261,13 @@ legal-eu:law-AIAct a rdfs:Class,
         skos:Concept,
         dpv:Law ;
     dct:created "2023-12-09"^^xsd:date ;
+    dct:modified "2026-02-06"^^xsd:date ;
     rdfs:isDefinedBy legal-eu: ;
     sw:term_status "accepted"@en ;
     skos:broader dpv:Law ;
     skos:inScheme legal-eu:eu-classes ;
     skos:prefLabel "AI Act"@en ;
-    foaf:homepage "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52021PC0206"^^xsd:anyURI ;
+    foaf:homepage "http://data.europa.eu/eli/reg/2024/1689/oj"^^xsd:anyURI ;
     dpv:hasJurisdiction loc:EU .
 
 legal-eu:law-DGA a rdfs:Class,
@@ -287,6 +288,7 @@ legal-eu:law-DMA a rdfs:Class,
         skos:Concept,
         dpv:Law ;
     dct:created "2023-12-07"^^xsd:date ;
+    dct:modified "2026-02-06"^^xsd:date ;
     dct:temporal [ a time:ProperInterval ;
             time:hasBeginning [ time:inXSDDate "2022-11-01"^^xsd:date ] ] ;
     rdfs:isDefinedBy legal-eu: ;
@@ -315,12 +317,25 @@ legal-eu:law-DataAct a rdfs:Class,
         skos:Concept,
         dpv:Law ;
     dct:created "2023-12-08"^^xsd:date ;
+    dct:modified "2026-02-06"^^xsd:date ;
     rdfs:isDefinedBy legal-eu: ;
     sw:term_status "accepted"@en ;
     skos:broader dpv:Law ;
     skos:inScheme legal-eu:eu-classes ;
     skos:prefLabel "Data Act"@en ;
-    foaf:homepage "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=COM%3A2022%3A68%3AFIN"^^xsd:anyURI ;
+    foaf:homepage "http://data.europa.eu/eli/reg/2023/2854/oj"^^xsd:anyURI ;
+    dpv:hasJurisdiction loc:EU .
+
+legal-eu:law-EHDS a rdfs:Class,
+        skos:Concept,
+        dpv:Law ;
+    dct:created "2026-02-06"^^xsd:date ;
+    rdfs:isDefinedBy legal-eu: ;
+    sw:term_status "accepted"@en ;
+    skos:broader dpv:Law ;
+    skos:inScheme legal-eu:eu-classes ;
+    skos:prefLabel "European Health Data Space (EHDS)"@en ;
+    foaf:homepage "http://data.europa.eu/eli/reg/2025/327/oj"^^xsd:anyURI ;
     dpv:hasJurisdiction loc:EU .
 
 legal-eu:law-GDPR a rdfs:Class,

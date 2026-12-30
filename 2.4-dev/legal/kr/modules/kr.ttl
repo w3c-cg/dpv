@@ -33,6 +33,22 @@ legal-kr:DPA-KR a rdfs:Class,
         legal-kr:law-PIPA ;
     dpv:hasJurisdiction loc:KR .
 
+legal-kr:law-AIBasicAct a rdfs:Class,
+        skos:Concept,
+        dpv:Law ;
+    dct:contributor _:person-arthit-suriyawongkul ;
+    dct:created "2025-01-21"^^xsd:date ;
+    dct:temporal [ a time:ProperInterval ;
+            time:hasBeginning [ time:inXSDDate "2026-01-22"^^xsd:date ] ] ;
+    rdfs:isDefinedBy legal-kr: ;
+    sw:term_status "accepted"@en ;
+    skos:broader dpv:Law ;
+    skos:inScheme legal-kr:kr-classes ;
+    skos:prefLabel "Framework Act on the Development of Artificial Intelligence and the Creation of a Foundation for Trust (AI Basic Act)"@en ;
+    foaf:homepage "20250121)"^^xsd:anyURI,
+        "https://www.law.go.kr/%EC%98%81%EB%AC%B8%EB%B2%95%EB%A0%B9/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EB%B0%9C%EC%A0%84%EA%B3%BC%EC%8B%A0%EB%A2%B0%EA%B8%B0%EB%B0%98%EC%A1%B0%EC%84%B1%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EA%B8%B0%EB%B3%B8%EB%B2%95/(20676"^^xsd:anyURI ;
+    dpv:hasJurisdiction loc:KR .
+
 legal-kr:law-CIA a rdfs:Class,
         skos:Concept,
         dpv:Law ;

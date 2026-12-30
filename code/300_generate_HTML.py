@@ -912,10 +912,16 @@ def __skip(vocab):
 # === Load RDF data ===
 def _load_rdf_data():
     # DEBUG(DATA.skip)
-    for vocab, vocab_data in RDF_VOCABS.items(): 
+    load_dex = False
+    for vocab, vocab_data in RDF_VOCABS.items():
         # Load vocab RDF data into DATA dicts
         if __skip(vocab) is False:
+            if vocab == "dex":
+                load_dex = True
+                continue
             DATA.load_vocab(vocab_data['vocab'], vocab)
+    if load_dex:
+        DATA.load_vocab(RDF_VOCABS['dex']['vocab'], 'dex')
 
 
 def _generate():

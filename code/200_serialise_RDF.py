@@ -717,7 +717,7 @@ if __name__ == '__main__':
     # any file and will extract ALL CSVs from existing files.
     import argparse
     parser = argparse.ArgumentParser()
-    # parser.add_argument('-A', '--all', action='store_true', help="generate all rdf outputs")
+    parser.add_argument('-A', '--all', action='store_true', help="generate all rdf outputs")
     parser.add_argument('-V', '--vocab', nargs='+', help="generate specific vocab outputs")
     parser.add_argument('-C', '--collate', nargs='+', help="generate collations")
     args = parser.parse_args()
@@ -727,7 +727,9 @@ if __name__ == '__main__':
         # any vocab may have examples, so always include dex
         INFO(f'Generating outputs only for {vocabs}')
         _generate_triples(vocabs)
-    else:
+    if args.collate:
+        _generate_collations()
+    if args.all:
         INFO('Generating outputs for ALL vocabulries')
         _generate_triples(CSVFILES.keys())
         _generate_collations()

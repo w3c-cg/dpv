@@ -32,6 +32,18 @@ legal-tw:DPA-TW a rdfs:Class,
     dpv:hasApplicableLaw legal-tw:law-PDPA ;
     dpv:hasJurisdiction loc:TW .
 
+legal-tw:law-AIBasicAct a rdfs:Class,
+        skos:Concept,
+        dpv:Law ;
+    dct:contributor _:person-arthit-suriyawongkul ;
+    rdfs:isDefinedBy legal-tw: ;
+    sw:term_status "accepted"@en ;
+    skos:broader dpv:Law ;
+    skos:inScheme legal-tw:tw-classes ;
+    skos:prefLabel "Artificial Intelligence Fundamental Act"@en ;
+    foaf:homepage "https://law.nstc.gov.tw/EngLawContent.aspx?id=10099&lan=E"^^xsd:anyURI ;
+    dpv:hasJurisdiction loc:TW .
+
 legal-tw:law-PDPA a rdfs:Class,
         skos:Concept,
         dpv:Law ;
@@ -109,14 +121,14 @@ legal-tw:serialisation-ttl a profile:ResourceDescriptor ;
     profile:hasArtifact <https://w3id.org/dpv/guides> ;
     profile:hasRole role:guidance .
 
-legal-tw:tw-classes a skos:ConceptScheme .
-
 <https://w3id.org/dpv/primer> a profile:ResourceDescriptor ;
     dct:conformsTo <https://www.w3.org/TR/html/> ;
     dct:format <https://www.iana.org/assignments/media-types/text/html> ;
     dct:title "Primer for Data Privacy Vocabulary" ;
     profile:hasArtifact <https://w3id.org/dpv/primer> ;
     profile:hasRole role:guidance .
+
+legal-tw:tw-classes a skos:ConceptScheme .
 
 _:org-adapt-centre-trinity-college-dublin a foaf:Organization ;
     foaf:name "ADAPT Centre, Trinity College Dublin" .

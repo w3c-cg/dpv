@@ -1184,6 +1184,7 @@ eu-gdpr:A6-1-e-official-authority a rdfs:Class,
     dct:created "2022-08-24"^^xsd:date ;
     dct:modified "2022-11-24"^^xsd:date ;
     dct:source _:b4ce2d87b306066cf1e144af024bccf4f ;
+    vann:example dex:E0089 ;
     rdfs:isDefinedBy eu-gdpr: ;
     sw:term_status "accepted"@en ;
     skos:broader dpv:OfficialAuthorityOfController,

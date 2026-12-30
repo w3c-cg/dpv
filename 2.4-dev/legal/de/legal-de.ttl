@@ -415,6 +415,19 @@ legal-de:law-BY-BayDSG a rdfs:Class,
         legal-de:DPA-DE-BY-public ;
     dpv:hasJurisdiction loc:DE-BY .
 
+legal-de:law-GDNG a rdfs:Class,
+        skos:Concept,
+        dpv:Law ;
+    dct:contributor _:person-julian-flake ;
+    dct:created "2026-02-06"^^xsd:date ;
+    rdfs:isDefinedBy legal-de: ;
+    sw:term_status "accepted"@en ;
+    skos:broader dpv:Law ;
+    skos:inScheme legal-de:de-classes ;
+    skos:prefLabel "Health Data Use Act"@en ;
+    foaf:homepage "https://www.recht.bund.de/eli/bund/bgbl-1/2024/102"^^xsd:anyURI ;
+    dpv:hasJurisdiction loc:DE .
+
 legal-de:law-HB-BremDSGVOAG a rdfs:Class,
         skos:Concept,
         dpv:Law ;

@@ -9840,6 +9840,7 @@ dpv:PublicBenefit a rdfs:Class,
         dpv:Purpose ;
     dct:contributor _:person-harshvardhan-j-pandit ;
     dct:created "2024-02-14"^^xsd:date ;
+    vann:example dex:E0089 ;
     rdfs:isDefinedBy dpv: ;
     sw:term_status "accepted"@en ;
     skos:broader dpv:Purpose ;
