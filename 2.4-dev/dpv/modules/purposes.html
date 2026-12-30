@@ -852,6 +852,11 @@ link: <a href="https://w3id.org/dpv/examples/E0007.ttl">source file</a>;      co
       <small><a href="https://w3id.org/dpv#ProtectionOfIPR" class="local-link">go to full definition</a></small>
       
   </li>
+  <li>
+    <strong>dpv:RightsFulfilment</strong>: Purposes associated with the fulfilment of legally specified rights
+      <small><a href="https://w3id.org/dpv#RightsFulfilment" class="local-link">go to full definition</a></small>
+      
+  </li>
 </ul>
   </li>
   <li>
@@ -1460,11 +1465,6 @@ link: <a href="https://w3id.org/dpv/examples/E0007.ttl">source file</a>;      co
 </ul>
   </li>
 </ul>
-  </li>
-  <li>
-    <strong>dpv:RightsFulfilment</strong>: Purposes associated with the fulfilment of rights specified in law
-      <small><a href="https://w3id.org/dpv#RightsFulfilment" class="local-link">go to full definition</a></small>
-      
   </li>
   <li>
     <strong>dpv:Sector</strong>: Sector describes the area of application or domain that indicates or restricts scope for interpretation and application of purpose e.g. Agriculture, Banking
@@ -9567,14 +9567,14 @@ link: <a href="https://w3id.org/dpv/examples/E0043.ttl">source file</a>;      co
        
         <tr class="technical-detail">
           <th>Broader/Parent types</th>
-          <td>            <a href="https://w3id.org/dpv#LegalObligation" class="local-link">dpv:LegalObligation</a>
-             →             <a href="https://w3id.org/dpv#LegalBasis" class="local-link">dpv:LegalBasis</a>
+          <td>            <a href="#FulfilmentOfObligation" class="local-link">dpv:FulfilmentOfObligation</a>
+             →             <a href="#Purpose" class="local-link">dpv:Purpose</a>
                         </td>        </tr>      
       
        
 <tr>
           <th>Object of relation</th>
-          <td>            <a href="https://w3id.org/dpv#hasLegalBasis" class="local-link">dpv:hasLegalBasis</a>
+          <td>            <a href="https://w3id.org/dpv#hasPurpose" class="local-link">dpv:hasPurpose</a>
 </td>
         </tr>
         
@@ -9585,11 +9585,11 @@ link: <a href="https://w3id.org/dpv/examples/E0043.ttl">source file</a>;      co
 
 <tr>
           <th>Definition</th>
-          <td><i>Purposes associated with the fulfilment of rights specified in law</i></td>
+          <td><i>Purposes associated with the fulfilment of legally specified rights</i></td>
         </tr>        
 <tr>
           <th>Usage Note</th>
-          <td><i>Where Rights Fulfilment includes activities that are not legal obligations, for example conducting Identity Verification, the documentation should indicate this by expressing them as separate purposes within the same activity</i></td>
+          <td><i>Note regarding separation of purposes: Activities that are needed for rights fulfilment but are not themselves part of the right, for example verification of identity before providing data, should be indicated using other purposes and should not be mixed or combined with the rights fulfilment purpose</i></td>
         </tr>       
        
 
@@ -9605,7 +9605,7 @@ link: <a href="https://w3id.org/dpv/examples/E0043.ttl">source file</a>;      co
         </tr>        
 <tr>
           <th>Date Modified</th>
-          <td><i>2025-08-06</i></td>
+          <td><i>2026-12-30</i></td>
         </tr>       
 <tr>
           <th>Contributors</th>

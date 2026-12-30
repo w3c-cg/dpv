@@ -11063,14 +11063,14 @@ dpv:RightsFulfilment a rdfs:Class,
         _:person-georg-p-krog,
         _:person-harshvardhan-j-pandit ;
     dct:created "2024-02-14"^^xsd:date ;
-    dct:modified "2025-08-06"^^xsd:date ;
+    dct:modified "2026-12-30"^^xsd:date ;
     rdfs:isDefinedBy dpv: ;
     sw:term_status "modified"@en ;
-    skos:broader dpv:LegalObligation ;
-    skos:definition "Purposes associated with the fulfilment of rights specified in law"@en ;
+    skos:broader dpv:FulfilmentOfObligation ;
+    skos:definition "Purposes associated with the fulfilment of legally specified rights"@en ;
     skos:inScheme dpv:purposes-classes ;
     skos:prefLabel "Rights Fulfilment"@en ;
-    skos:scopeNote "Where Rights Fulfilment includes activities that are not legal obligations, for example conducting Identity Verification, the documentation should indicate this by expressing them as separate purposes within the same activity"@en .
+    skos:scopeNote "Note regarding separation of purposes: Activities that are needed for rights fulfilment but are not themselves part of the right, for example verification of identity before providing data, should be indicated using other purposes and should not be mixed or combined with the rights fulfilment purpose"@en .
 
 dpv:RightsImpactAssessment a rdfs:Class,
         skos:Concept,
