@@ -16,8 +16,7 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 eu-gdpr:PurposeCompatibility a rdfs:Class,
-        skos:Concept,
-        dpv:ReuseCompatibility ;
+        skos:Concept ;
     dct:contributor _:person-arthit-suriyawongkul,
         _:person-beatriz-esteves,
         _:person-delaram-golpayegani,
@@ -29,6 +28,7 @@ eu-gdpr:PurposeCompatibility a rdfs:Class,
         _:person-paul-ryan ;
     dct:created "2025-10-10"^^xsd:date ;
     rdfs:isDefinedBy eu-gdpr: ;
+    rdfs:subClassOf dpv:ReuseCompatibility ;
     sw:term_status "accepted"@en ;
     skos:broader dpv:ReuseCompatibility ;
     skos:definition "Status representing the compatibility of the new purpose with the principle of purpose limitation according to the GDPR"@en ;
@@ -55,9 +55,21 @@ eu-gdpr:PurposeCompatibilityAssessment a rdfs:Class,
     skos:inScheme eu-gdpr:purpose-compatibility-classes ;
     skos:prefLabel "Purpose Compatibility Assessment"@en .
 
+eu-gdpr:PurposeCompatibilityUnknown a rdfs:Class,
+        skos:Concept,
+        eu-gdpr:PurposeCompatibility ;
+    dct:contributor _:person-harshvardhan-j-pandit ;
+    dct:created "2026-12-31"^^xsd:date ;
+    rdfs:isDefinedBy eu-gdpr: ;
+    sw:term_status "accepted"@en ;
+    skos:broader dpv:CompatibilityUnknown ;
+    skos:definition "Status representing the compatibility of purposes cannot be determined or is unknown in the context of the GDPR's purpose limitation principle"@en ;
+    skos:inScheme eu-gdpr:purpose-compatibility-classes ;
+    skos:prefLabel "Purpose Compatibility Unknown"@en .
+
 eu-gdpr:PurposeCompatible a rdfs:Class,
         skos:Concept,
-        dpv:ReuseCompatibility ;
+        eu-gdpr:PurposeCompatibility ;
     dct:contributor _:person-arthit-suriyawongkul,
         _:person-beatriz-esteves,
         _:person-delaram-golpayegani,
@@ -70,8 +82,7 @@ eu-gdpr:PurposeCompatible a rdfs:Class,
     dct:created "2025-10-10"^^xsd:date ;
     rdfs:isDefinedBy eu-gdpr: ;
     sw:term_status "accepted"@en ;
-    skos:broader dpv:PrimaryUse,
-        eu-gdpr:PurposeCompatibility ;
+    skos:broader dpv:PrimaryUse ;
     skos:definition "Status representing the new purpose is compatible with the principle of purpose limitation according to the GDPR"@en ;
     skos:inScheme eu-gdpr:purpose-compatibility-classes ;
     skos:prefLabel "Purpose Compatible"@en ;
@@ -79,7 +90,7 @@ eu-gdpr:PurposeCompatible a rdfs:Class,
 
 eu-gdpr:PurposeIncompatible a rdfs:Class,
         skos:Concept,
-        dpv:ReuseCompatibility ;
+        eu-gdpr:PurposeCompatibility ;
     dct:contributor _:person-arthit-suriyawongkul,
         _:person-beatriz-esteves,
         _:person-delaram-golpayegani,
@@ -92,8 +103,7 @@ eu-gdpr:PurposeIncompatible a rdfs:Class,
     dct:created "2025-10-10"^^xsd:date ;
     rdfs:isDefinedBy eu-gdpr: ;
     sw:term_status "accepted"@en ;
-    skos:broader dpv:SecondaryUse,
-        eu-gdpr:PurposeCompatibility ;
+    skos:broader dpv:SecondaryUse ;
     skos:definition "Status representing the new purpose is incompatible with the principle of purpose limitation according to the GDPR"@en ;
     skos:inScheme eu-gdpr:purpose-compatibility-classes ;
     skos:prefLabel "Purpose Incompatible"@en ;
@@ -247,16 +257,16 @@ _:person-georg-p-krog a dct:Agent,
     foaf:homepage "https://www.linkedin.com/in/georg-philip-krog-a2a278104/" ;
     foaf:name "Georg P. Krog" .
 
+_:person-paul-ryan a dct:Agent,
+        foaf:Person ;
+    scoro:hasORCID "0000-0003-0770-2737" ;
+    org:memberOf _:org-uniphar-plc ;
+    foaf:name "Paul Ryan" .
+
 _:person-harshvardhan-j-pandit a dct:Agent,
         foaf:Person ;
     scoro:hasORCID "0000-0002-5068-3714" ;
     org:memberOf _:org-ai-accountability-lab-aial-trinity-college-dublin ;
     foaf:homepage "https://harshp.com/" ;
     foaf:name "Harshvardhan J. Pandit" .
-
-_:person-paul-ryan a dct:Agent,
-        foaf:Person ;
-    scoro:hasORCID "0000-0003-0770-2737" ;
-    org:memberOf _:org-uniphar-plc ;
-    foaf:name "Paul Ryan" .
 

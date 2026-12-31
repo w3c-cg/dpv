@@ -723,7 +723,7 @@ if __name__ == '__main__':
     args = parser.parse_args()
 
     if args.vocab:
-        vocabs = [s.strip() for s in args.vocab[0].split(',')]
+        vocabs = [s.strip() for s in args.vocab]
         # any vocab may have examples, so always include dex
         INFO(f'Generating outputs only for {vocabs}')
         _generate_triples(vocabs)

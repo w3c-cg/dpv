@@ -1134,11 +1134,11 @@ if __name__ == '__main__':
         DATA.vocabs = ['dex']
         DATA.skip = [vocab for vocab in RDF_VOCABS.keys() if vocab != 'dex']
     elif args.vocab:
-        DATA.vocabs = [s.strip() for s in args.vocab[0].split(',')]
+        DATA.vocabs = [s.strip() for s in args.vocab]
         vocabs = args.vocab
     elif args.fastvocab:
         vocabs = args.fastvocab
-        DATA.vocabs = [s.strip() for s in args.fastvocab[0].split(',')]
+        DATA.vocabs = [s.strip() for s in args.fastvocab]
     else:
         vocabs = RDF_VOCABS.keys()
         DATA.vocabs = vocabs
@@ -1146,7 +1146,7 @@ if __name__ == '__main__':
     INFO(f'Generating outputs for {DATA.vocabs} vocabularies')
 
     if args.skip:
-        DATA.skip = [s.strip() for s in args.skip[0].split(',')]
+        DATA.skip = [s.strip() for s in args.skip]
     elif args.fastvocab:
         DATA.skip = ['loc*', 'legal*', 'eu*', 'sector*']
     INFO(f'Skipping loading data from {DATA.skip}')

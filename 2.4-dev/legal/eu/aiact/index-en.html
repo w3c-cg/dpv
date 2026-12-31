@@ -1417,18 +1417,29 @@ ex:PDH3 a dpv:Process ;
     
     <div class="list-hierarchy"><ul class="concept-list">
   <li>
-    <strong>eu-aiact:IntendedPurposeCompatibility</strong>: An assessment of the compatbility with a specific Intended Purpose
+    <strong>eu-aiact:IntendedPurposeCompatibility</strong>: Status representing compatbility of a subsequent purpose with a prior intended purpose
       <small><a href="https://w3id.org/dpv/legal/eu/aiact#IntendedPurposeCompatibility" class="local-link">go to full definition</a></small>
+      <ul class="concept-list">
+  <li>
+    <strong>eu-aiact:IntendedPurposeCompatibilityUnknown</strong>: Status representing the compatibility of purpose with the intended purpose cannot be determined or is unknown in the context of the AI Act
+      <small><a href="https://w3id.org/dpv/legal/eu/aiact#IntendedPurposeCompatibilityUnknown" class="local-link">go to full definition</a></small>
       
   </li>
   <li>
-    <strong>eu-aiact:IntendedPurposeCompatible</strong>: An assessment that the specified use or purpose is compatible with the Intended Purpose
+    <strong>eu-aiact:IntendedPurposeCompatible</strong>: Status representing the subsequent purpose is compatible with the intended purpose
       <small><a href="https://w3id.org/dpv/legal/eu/aiact#IntendedPurposeCompatible" class="local-link">go to full definition</a></small>
       
   </li>
   <li>
-    <strong>eu-aiact:IntendedPurposeIncompatible</strong>: An assessment that the specified use or purpose is incompatible with the Intended Purpose
+    <strong>eu-aiact:IntendedPurposeIncompatible</strong>: Status representing the subsequent purpose is not compatible with the intended purpose
       <small><a href="https://w3id.org/dpv/legal/eu/aiact#IntendedPurposeIncompatible" class="local-link">go to full definition</a></small>
+      
+  </li>
+</ul>
+  </li>
+  <li>
+    <strong>eu-aiact:IntendedPurposeCompatibilityAssessment</strong>: An assessment for evaluating the compatibility of a subsequent purpose with the prior intended purpose according to the AI Act
+      <small><a href="https://w3id.org/dpv/legal/eu/aiact#IntendedPurposeCompatibilityAssessment" class="local-link">go to full definition</a></small>
       
   </li>
 </ul></div>
@@ -10966,10 +10977,21 @@ Regulation (EU) 2016/425 of the European Parliament and of the Council of 9 Marc
           <td><a href="http://www.w3.org/2000/01/rdf-schema#Class" class="local-link">rdfs:Class</a>, <a href="http://www.w3.org/2004/02/skos/core#Concept" class="local-link">skos:Concept</a></td>
         </tr>
        
-      
+        <tr class="technical-detail">
+          <th>Broader/Parent types</th>
+          <td>            <a href="https://w3id.org/dpv#ReuseCompatibility" class="local-link">dpv:ReuseCompatibility</a>
+             →             <a href="https://w3id.org/dpv#Status" class="local-link">dpv:Status</a>
+             →             <a href="https://w3id.org/dpv#Context" class="local-link">dpv:Context</a>
+                        </td>        </tr>      
       
        
-
+<tr>
+          <th>Object of relation</th>
+          <td>            <a href="https://w3id.org/dpv#hasContext" class="local-link">dpv:hasContext</a>, 
+            <a href="https://w3id.org/dpv#hasReuseCompatibility" class="local-link">dpv:hasReuseCompatibility</a>, 
+            <a href="https://w3id.org/dpv#hasStatus" class="local-link">dpv:hasStatus</a>
+</td>
+        </tr>
         
         
         
@@ -10978,7 +11000,7 @@ Regulation (EU) 2016/425 of the European Parliament and of the Council of 9 Marc
 
 <tr>
           <th>Definition</th>
-          <td><i>An assessment of the compatbility with a specific Intended Purpose</i></td>
+          <td><i>Status representing compatbility of a subsequent purpose with a prior intended purpose</i></td>
         </tr>        
        
        
@@ -10997,6 +11019,165 @@ Regulation (EU) 2016/425 of the European Parliament and of the Council of 9 Marc
 <tr>
           <th>Contributors</th>
           <td><i>Arthit Suriyawongkul, Beatriz Esteves, Delaram Golpayegani, Georg P. Krog, Harshvardhan J. Pandit, Julian Flake, Julio Hernandez, Paul Ryan</i></td>
+        </tr>
+        <tr class="table-separator"></tr>
+       
+        <tr>
+          <th>See More:</th>
+          <td>              section <a href="#vocab-purpose-compatibility"> PURPOSE-COMPATIBILITY</a> in <a href="https://w3id.org/dpv/legal/eu/aiact#">EU-AIACT</a>
+                      </td>
+        </tr>
+        </tbody>
+      </table>
+    </section>
+     <section class="term-def" id="IntendedPurposeCompatibilityAssessment">
+      <h4>Intended Purpose Compatibility Assessment</h4>
+      <table class="term-contents">
+      <tbody>
+        <tr>
+          <th>Term</th>
+          <td><dfn>IntendedPurposeCompatibilityAssessment</dfn></td>
+          <th>Prefix</th>
+          <td>eu-aiact</td>
+        </tr>
+        <tr>
+          <th>Label</th>
+          <td><i>Intended Purpose Compatibility Assessment</i></td>
+        </tr>
+        <tr class="technical-detail">
+          <th>IRI</th>
+          <td><a href="https://w3id.org/dpv/legal/eu/aiact#IntendedPurposeCompatibilityAssessment" class="local-link">https://w3id.org/dpv/legal/eu/aiact#IntendedPurposeCompatibilityAssessment</a></td>
+        </tr>
+        
+        <tr class="table-separator"></tr>
+        
+        <tr class="technical-detail">
+          <th>Type</th>
+          <td><a href="http://www.w3.org/2000/01/rdf-schema#Class" class="local-link">rdfs:Class</a>, <a href="http://www.w3.org/2004/02/skos/core#Concept" class="local-link">skos:Concept</a>, <a href="https://w3id.org/dpv#OrganisationalMeasure" class="local-link">dpv:OrganisationalMeasure</a></td>
+        </tr>
+       
+        <tr class="technical-detail">
+          <th>Broader/Parent types</th>
+          <td>            <a href="https://w3id.org/dpv#Assessment" class="local-link">dpv:Assessment</a>
+             →             <a href="https://w3id.org/dpv#OrganisationalMeasure" class="local-link">dpv:OrganisationalMeasure</a>
+             →             <a href="https://w3id.org/dpv#TechnicalOrganisationalMeasure" class="local-link">dpv:TechnicalOrganisationalMeasure</a>
+                        </td>        </tr>      
+      
+       
+<tr>
+          <th>Object of relation</th>
+          <td>            <a href="https://w3id.org/dpv#hasAssessment" class="local-link">dpv:hasAssessment</a>, 
+            <a href="https://w3id.org/dpv#hasOrganisationalMeasure" class="local-link">dpv:hasOrganisationalMeasure</a>, 
+            <a href="https://w3id.org/dpv#hasTechnicalOrganisationalMeasure" class="local-link">dpv:hasTechnicalOrganisationalMeasure</a>
+</td>
+        </tr>
+        
+        
+        
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Definition</th>
+          <td><i>An assessment for evaluating the compatibility of a subsequent purpose with the prior intended purpose according to the AI Act</i></td>
+        </tr>        
+       
+       
+
+        <tr class="table-separator"></tr>
+        
+       
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Date Created</th>
+          <td><i>2026-12-31</i></td>
+        </tr>        
+       
+<tr>
+          <th>Contributors</th>
+          <td><i>Arthit Suriyawongkul, Beatriz Esteves, Delaram Golpayegani, Georg P. Krog, Harshvardhan J. Pandit, Julian Flake, Julio Hernandez, Paul Ryan</i></td>
+        </tr>
+        <tr class="table-separator"></tr>
+       
+        <tr>
+          <th>See More:</th>
+          <td>              section <a href="#vocab-purpose-compatibility"> PURPOSE-COMPATIBILITY</a> in <a href="https://w3id.org/dpv/legal/eu/aiact#">EU-AIACT</a>
+                      </td>
+        </tr>
+        </tbody>
+      </table>
+    </section>
+     <section class="term-def" id="IntendedPurposeCompatibilityUnknown">
+      <h4>Intended Purpose Compatibility Unknown</h4>
+      <table class="term-contents">
+      <tbody>
+        <tr>
+          <th>Term</th>
+          <td><dfn>IntendedPurposeCompatibilityUnknown</dfn></td>
+          <th>Prefix</th>
+          <td>eu-aiact</td>
+        </tr>
+        <tr>
+          <th>Label</th>
+          <td><i>Intended Purpose Compatibility Unknown</i></td>
+        </tr>
+        <tr class="technical-detail">
+          <th>IRI</th>
+          <td><a href="https://w3id.org/dpv/legal/eu/aiact#IntendedPurposeCompatibilityUnknown" class="local-link">https://w3id.org/dpv/legal/eu/aiact#IntendedPurposeCompatibilityUnknown</a></td>
+        </tr>
+        
+        <tr class="table-separator"></tr>
+        
+        <tr class="technical-detail">
+          <th>Type</th>
+          <td><a href="http://www.w3.org/2000/01/rdf-schema#Class" class="local-link">rdfs:Class</a>, <a href="http://www.w3.org/2004/02/skos/core#Concept" class="local-link">skos:Concept</a>, <a href="https://w3id.org/dpv/legal/eu/aiact#IntendedPurposeCompatibility" class="local-link">eu-aiact:IntendedPurposeCompatibility</a></td>
+        </tr>
+       
+        <tr class="technical-detail">
+          <th>Broader/Parent types</th>
+          <td>            <a href="https://w3id.org/dpv#CompatibilityUnknown" class="local-link">dpv:CompatibilityUnknown</a>
+             →             <a href="https://w3id.org/dpv#ReuseCompatibility" class="local-link">dpv:ReuseCompatibility</a>
+             →             <a href="https://w3id.org/dpv#Status" class="local-link">dpv:Status</a>
+             →             <a href="https://w3id.org/dpv#Context" class="local-link">dpv:Context</a>
+                        </td>        </tr>      
+      
+       
+<tr>
+          <th>Object of relation</th>
+          <td>            <a href="https://w3id.org/dpv#hasContext" class="local-link">dpv:hasContext</a>, 
+            <a href="https://w3id.org/dpv#hasReuseCompatibility" class="local-link">dpv:hasReuseCompatibility</a>, 
+            <a href="https://w3id.org/dpv#hasStatus" class="local-link">dpv:hasStatus</a>
+</td>
+        </tr>
+        
+        
+        
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Definition</th>
+          <td><i>Status representing the compatibility of purpose with the intended purpose cannot be determined or is unknown in the context of the AI Act</i></td>
+        </tr>        
+       
+       
+
+        <tr class="table-separator"></tr>
+        
+       
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Date Created</th>
+          <td><i>2026-12-31</i></td>
+        </tr>        
+       
+<tr>
+          <th>Contributors</th>
+          <td><i>Harshvardhan J. Pandit</i></td>
         </tr>
         <tr class="table-separator"></tr>
        
@@ -11058,7 +11239,7 @@ Regulation (EU) 2016/425 of the European Parliament and of the Council of 9 Marc
 
 <tr>
           <th>Definition</th>
-          <td><i>An assessment that the specified use or purpose is compatible with the Intended Purpose</i></td>
+          <td><i>Status representing the subsequent purpose is compatible with the intended purpose</i></td>
         </tr>        
        
        
@@ -11138,7 +11319,7 @@ Regulation (EU) 2016/425 of the European Parliament and of the Council of 9 Marc
 
 <tr>
           <th>Definition</th>
-          <td><i>An assessment that the specified use or purpose is incompatible with the Intended Purpose</i></td>
+          <td><i>Status representing the subsequent purpose is not compatible with the intended purpose</i></td>
         </tr>        
        
        
@@ -17342,7 +17523,7 @@ a maximum period of at least four years.</i></td>
       <li id="rdf:Property"><dfn>rdf:Property</dfn> to denote a concept is a property or a relation</li>
       </ul>
     <p>The following external concepts are re-used within DPV:</p>
-    <h3>External</h3>                                                                                                                                                                                                                                    
+    <h3>External</h3>                                                                                                                                                                                                                                      
   </section>
 </section>
 

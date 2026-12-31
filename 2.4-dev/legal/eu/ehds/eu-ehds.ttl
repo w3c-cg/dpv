@@ -1195,6 +1195,27 @@ eu-ehds:PersonalElectronicHealthData a rdfs:Class,
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Personal Electronic Health Data"@en .
 
+eu-ehds:PrimaryUse a rdfs:Class,
+        skos:Concept,
+        eu-ehds:ReuseCompatibility ;
+    dct:contributor _:person-arthit-suriyawongkul,
+        _:person-beatriz-esteves,
+        _:person-delaram-golpayegani,
+        _:person-georg-p-krog,
+        _:person-harshvardhan-j-pandit,
+        _:person-julian-flake,
+        _:person-julio-hernandez,
+        _:person-paul-ryan ;
+    dct:created "2026-12-30"^^xsd:date ;
+    dct:source "EHDS Art.2-2d"@en ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader sector-health:PrimaryUse ;
+    skos:definition "Status indicating the reuse of health is compatible with the original purpose or use i.e. it can be considered as 'Primary Use' under the EHDS"@en ;
+    skos:inScheme eu-ehds:purpose-compatibility-classes ;
+    skos:prefLabel "Primary Use"@en ;
+    skos:scopeNote "The status 'primary use' only represents the compatibility between purposes. It should not be used to represent other concepts, such as the Article 23 defined MyHealth@EU or EHDS1, which concern data and infrastructure based on primary uses"@en .
+
 eu-ehds:ProtectAgainstCrossBorderThreatsToHealth a rdfs:Class,
         skos:Concept,
         dpv:Purpose ;
@@ -1331,6 +1352,83 @@ eu-ehds:ResearchCohortData a rdfs:Class,
     skos:definition "Information about health data from research cohorts"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Research Cohort Data"@en .
+
+eu-ehds:ReuseCompatibility a rdfs:Class,
+        skos:Concept ;
+    dct:contributor _:person-arthit-suriyawongkul,
+        _:person-beatriz-esteves,
+        _:person-delaram-golpayegani,
+        _:person-georg-p-krog,
+        _:person-harshvardhan-j-pandit,
+        _:person-julian-flake,
+        _:person-julio-hernandez,
+        _:person-paul-ryan ;
+    dct:created "2026-12-30"^^xsd:date ;
+    dct:source "EHDS"@en ;
+    rdfs:isDefinedBy eu-ehds: ;
+    rdfs:subClassOf sector-health:ReuseCompatibility ;
+    sw:term_status "accepted"@en ;
+    skos:broader sector-health:ReuseCompatibility ;
+    skos:definition "Status indicating whether the reuse of health data is compatible for given context as per the EHDS"@en ;
+    skos:inScheme eu-ehds:purpose-compatibility-classes ;
+    skos:prefLabel "Reuse Compatibility"@en .
+
+eu-ehds:ReuseCompatibilityAssessment a rdfs:Class,
+        skos:Concept,
+        dpv:OrganisationalMeasure ;
+    dct:contributor _:person-harshvardhan-j-pandit ;
+    dct:created "2026-12-31"^^xsd:date ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader sector-health:ReuseCompatibilityAssessment ;
+    skos:definition "An assessment for evaluating the compatibility between purposes to determine if they are primary or secondary uses according to the EHDS"@en ;
+    skos:inScheme eu-ehds:purpose-compatibility-classes ;
+    skos:prefLabel "Reuse Compatibility Assessment"@en .
+
+eu-ehds:ReuseCompatibilityUnknown a rdfs:Class,
+        skos:Concept,
+        eu-ehds:ReuseCompatibility ;
+    dct:contributor _:person-harshvardhan-j-pandit ;
+    dct:created "2026-12-31"^^xsd:date ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader sector-health:CompatibilityUnknown ;
+    skos:definition "Status indicating the compatibility for reuse of health data under EHDS is currently unknown"@en ;
+    skos:inScheme eu-ehds:purpose-compatibility-classes ;
+    skos:prefLabel "Reuse Compatibility Unknown"@en .
+
+eu-ehds:ReuseIncompatible a rdfs:Class,
+        skos:Concept,
+        eu-ehds:ReuseCompatibility ;
+    dct:contributor _:person-harshvardhan-j-pandit ;
+    dct:created "2026-12-31"^^xsd:date ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader sector-health:SecondaryUse ;
+    skos:definition "Status indicating the reuse of health is incompatible with both the original purpose or use as well as the approved secondary uses within the EHDS"@en ;
+    skos:inScheme eu-ehds:purpose-compatibility-classes ;
+    skos:prefLabel "Reuse Incompatible"@en .
+
+eu-ehds:SecondaryUse a rdfs:Class,
+        skos:Concept,
+        eu-ehds:ReuseCompatibility ;
+    dct:contributor _:person-arthit-suriyawongkul,
+        _:person-beatriz-esteves,
+        _:person-delaram-golpayegani,
+        _:person-georg-p-krog,
+        _:person-harshvardhan-j-pandit,
+        _:person-julian-flake,
+        _:person-julio-hernandez,
+        _:person-paul-ryan ;
+    dct:created "2026-12-30"^^xsd:date ;
+    dct:source "EHDS Art.2-2e"@en ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader sector-health:SecondaryUse ;
+    skos:definition "Status indicating the reuse of health is incompatible with the original purpose or use, but where the reuse meets one of the approved criteria i.e. it is considered as 'Secondary Use' within the EHDS"@en ;
+    skos:inScheme eu-ehds:purpose-compatibility-classes ;
+    skos:prefLabel "Secondary Use"@en ;
+    skos:scopeNote "The status 'secondary use' only represents the (in)compatibility between purposes. It should not be used to represent other concepts, such as the Article 75 defined HealthData@EU or EHDS2, which concern data and infrastructure based on secondary uses"@en .
 
 eu-ehds:SocialServicesProvision a rdfs:Class,
         skos:Concept,
@@ -1488,7 +1586,12 @@ eu-ehds:WellnessApplicationLabel a rdfs:Class,
         <http://www.w3.org/2004/02/skos/core> ;
     dct:contributor _:person-arthit-suriyawongkul,
         _:person-beatriz-esteves,
-        _:person-harshvardhan-j-pandit ;
+        _:person-delaram-golpayegani,
+        _:person-georg-p-krog,
+        _:person-harshvardhan-j-pandit,
+        _:person-julian-flake,
+        _:person-julio-hernandez,
+        _:person-paul-ryan ;
     dct:created "2024-12-01"^^xsd:date ;
     dct:creator _:person-beatriz-esteves,
         _:person-harshvardhan-j-pandit ;
@@ -1556,6 +1659,8 @@ eu-ehds:process-classes a skos:ConceptScheme .
 
 eu-ehds:entities-classes a skos:ConceptScheme .
 
+eu-ehds:purpose-compatibility-classes a skos:ConceptScheme .
+
 eu-ehds:technology-classes a skos:ConceptScheme .
 
 eu-ehds:TOM-classes a skos:ConceptScheme .
@@ -1566,14 +1671,55 @@ eu-ehds:purposes-classes a skos:ConceptScheme .
 
 eu-ehds:data-classes a skos:ConceptScheme .
 
-_:org-adapt-centre-trinity-college-dublin a foaf:Organization ;
-    foaf:name "ADAPT Centre, Trinity College Dublin" .
-
 _:org-ai-accountability-lab-aial-trinity-college-dublin a foaf:Organization ;
     foaf:name "AI Accountability Lab (AIAL), Trinity College Dublin" .
 
+_:org-dublin-city-university a foaf:Organization ;
+    foaf:name "Dublin City University" .
+
 _:org-idlab-imec-ghent-university a foaf:Organization ;
     foaf:name "IDLab, IMEC, Ghent University" .
+
+_:org-signatu-as a foaf:Organization ;
+    foaf:name "Signatu AS" .
+
+_:org-uniphar-plc a foaf:Organization ;
+    foaf:name "Uniphar PLC" .
+
+_:org-university-of-koblenz a foaf:Organization ;
+    foaf:name "University of Koblenz" .
+
+_:org-adapt-centre-trinity-college-dublin a foaf:Organization ;
+    foaf:name "ADAPT Centre, Trinity College Dublin" .
+
+_:person-delaram-golpayegani a dct:Agent,
+        foaf:Person ;
+    scoro:hasORCID "0000-0002-1208-186X" ;
+    org:memberOf _:org-adapt-centre-trinity-college-dublin ;
+    foaf:name "Delaram Golpayegani" .
+
+_:person-georg-p-krog a dct:Agent,
+        foaf:Person ;
+    org:memberOf _:org-signatu-as ;
+    foaf:homepage "https://www.linkedin.com/in/georg-philip-krog-a2a278104/" ;
+    foaf:name "Georg P. Krog" .
+
+_:person-julian-flake a dct:Agent,
+        foaf:Person ;
+    scoro:hasORCID "0009-0006-4623-1463" ;
+    org:memberOf _:org-university-of-koblenz ;
+    foaf:name "Julian Flake" .
+
+_:person-julio-hernandez a dct:Agent,
+        foaf:Person ;
+    org:memberOf _:org-dublin-city-university ;
+    foaf:name "Julio Hernandez" .
+
+_:person-paul-ryan a dct:Agent,
+        foaf:Person ;
+    scoro:hasORCID "0000-0003-0770-2737" ;
+    org:memberOf _:org-uniphar-plc ;
+    foaf:name "Paul Ryan" .
 
 _:person-arthit-suriyawongkul a dct:Agent,
         foaf:Person ;

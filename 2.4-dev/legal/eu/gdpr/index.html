@@ -2851,6 +2851,11 @@ ex:PDH2 a dpv:Process ;
       <small><a href="https://w3id.org/dpv/legal/eu/gdpr#PurposeCompatibility" class="local-link">go to full definition</a></small>
       <ul class="concept-list">
   <li>
+    <strong>eu-gdpr:PurposeCompatibilityUnknown</strong>: Status representing the compatibility of purposes cannot be determined or is unknown in the context of the GDPR&#39;s purpose limitation principle
+      <small><a href="https://w3id.org/dpv/legal/eu/gdpr#PurposeCompatibilityUnknown" class="local-link">go to full definition</a></small>
+      
+  </li>
+  <li>
     <strong>eu-gdpr:PurposeCompatible</strong>: Status representing the new purpose is compatible with the principle of purpose limitation according to the GDPR
       <small><a href="https://w3id.org/dpv/legal/eu/gdpr#PurposeCompatible" class="local-link">go to full definition</a></small>
       
@@ -21819,7 +21824,7 @@ ex:PDH2 a dpv:Process ;
         
         <tr class="technical-detail">
           <th>Type</th>
-          <td><a href="http://www.w3.org/2000/01/rdf-schema#Class" class="local-link">rdfs:Class</a>, <a href="http://www.w3.org/2004/02/skos/core#Concept" class="local-link">skos:Concept</a>, <a href="https://w3id.org/dpv#ReuseCompatibility" class="local-link">dpv:ReuseCompatibility</a></td>
+          <td><a href="http://www.w3.org/2000/01/rdf-schema#Class" class="local-link">rdfs:Class</a>, <a href="http://www.w3.org/2004/02/skos/core#Concept" class="local-link">skos:Concept</a></td>
         </tr>
        
         <tr class="technical-detail">
@@ -21954,6 +21959,86 @@ ex:PDH2 a dpv:Process ;
         </tbody>
       </table>
     </section>
+     <section class="term-def" id="PurposeCompatibilityUnknown">
+      <h4>Purpose Compatibility Unknown</h4>
+      <table class="term-contents">
+      <tbody>
+        <tr>
+          <th>Term</th>
+          <td><dfn>PurposeCompatibilityUnknown</dfn></td>
+          <th>Prefix</th>
+          <td>eu-gdpr</td>
+        </tr>
+        <tr>
+          <th>Label</th>
+          <td><i>Purpose Compatibility Unknown</i></td>
+        </tr>
+        <tr class="technical-detail">
+          <th>IRI</th>
+          <td><a href="https://w3id.org/dpv/legal/eu/gdpr#PurposeCompatibilityUnknown" class="local-link">https://w3id.org/dpv/legal/eu/gdpr#PurposeCompatibilityUnknown</a></td>
+        </tr>
+        
+        <tr class="table-separator"></tr>
+        
+        <tr class="technical-detail">
+          <th>Type</th>
+          <td><a href="http://www.w3.org/2000/01/rdf-schema#Class" class="local-link">rdfs:Class</a>, <a href="http://www.w3.org/2004/02/skos/core#Concept" class="local-link">skos:Concept</a>, <a href="https://w3id.org/dpv/legal/eu/gdpr#PurposeCompatibility" class="local-link">eu-gdpr:PurposeCompatibility</a></td>
+        </tr>
+       
+        <tr class="technical-detail">
+          <th>Broader/Parent types</th>
+          <td>            <a href="https://w3id.org/dpv#CompatibilityUnknown" class="local-link">dpv:CompatibilityUnknown</a>
+             →             <a href="https://w3id.org/dpv#ReuseCompatibility" class="local-link">dpv:ReuseCompatibility</a>
+             →             <a href="https://w3id.org/dpv#Status" class="local-link">dpv:Status</a>
+             →             <a href="https://w3id.org/dpv#Context" class="local-link">dpv:Context</a>
+                        </td>        </tr>      
+      
+       
+<tr>
+          <th>Object of relation</th>
+          <td>            <a href="https://w3id.org/dpv#hasContext" class="local-link">dpv:hasContext</a>, 
+            <a href="https://w3id.org/dpv#hasReuseCompatibility" class="local-link">dpv:hasReuseCompatibility</a>, 
+            <a href="https://w3id.org/dpv#hasStatus" class="local-link">dpv:hasStatus</a>
+</td>
+        </tr>
+        
+        
+        
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Definition</th>
+          <td><i>Status representing the compatibility of purposes cannot be determined or is unknown in the context of the GDPR&#39;s purpose limitation principle</i></td>
+        </tr>        
+       
+       
+
+        <tr class="table-separator"></tr>
+        
+       
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Date Created</th>
+          <td><i>2026-12-31</i></td>
+        </tr>        
+       
+<tr>
+          <th>Contributors</th>
+          <td><i>Harshvardhan J. Pandit</i></td>
+        </tr>
+        <tr class="table-separator"></tr>
+       
+        <tr>
+          <th>See More:</th>
+          <td>              section <a href="#vocab-purpose-compatibility"> PURPOSE-COMPATIBILITY</a> in <a href="https://w3id.org/dpv/legal/eu/gdpr#">EU-GDPR</a>
+                      </td>
+        </tr>
+        </tbody>
+      </table>
+    </section>
      <section class="term-def" id="PurposeCompatible">
       <h4>Purpose Compatible</h4>
       <table class="term-contents">
@@ -21977,18 +22062,12 @@ ex:PDH2 a dpv:Process ;
         
         <tr class="technical-detail">
           <th>Type</th>
-          <td><a href="http://www.w3.org/2000/01/rdf-schema#Class" class="local-link">rdfs:Class</a>, <a href="http://www.w3.org/2004/02/skos/core#Concept" class="local-link">skos:Concept</a>, <a href="https://w3id.org/dpv#ReuseCompatibility" class="local-link">dpv:ReuseCompatibility</a></td>
+          <td><a href="http://www.w3.org/2000/01/rdf-schema#Class" class="local-link">rdfs:Class</a>, <a href="http://www.w3.org/2004/02/skos/core#Concept" class="local-link">skos:Concept</a>, <a href="https://w3id.org/dpv/legal/eu/gdpr#PurposeCompatibility" class="local-link">eu-gdpr:PurposeCompatibility</a></td>
         </tr>
        
         <tr class="technical-detail">
           <th>Broader/Parent types</th>
           <td>            <a href="https://w3id.org/dpv#PrimaryUse" class="local-link">dpv:PrimaryUse</a>
-             →             <a href="https://w3id.org/dpv#ReuseCompatibility" class="local-link">dpv:ReuseCompatibility</a>
-             →             <a href="https://w3id.org/dpv#Status" class="local-link">dpv:Status</a>
-             →             <a href="https://w3id.org/dpv#Context" class="local-link">dpv:Context</a>
-                        </td>        <tr class="technical-detail">
-          <th>Broader/Parent types</th>
-          <td>            <a href="#PurposeCompatibility" class="local-link">eu-gdpr:PurposeCompatibility</a>
              →             <a href="https://w3id.org/dpv#ReuseCompatibility" class="local-link">dpv:ReuseCompatibility</a>
              →             <a href="https://w3id.org/dpv#Status" class="local-link">dpv:Status</a>
              →             <a href="https://w3id.org/dpv#Context" class="local-link">dpv:Context</a>
@@ -22066,16 +22145,10 @@ ex:PDH2 a dpv:Process ;
         
         <tr class="technical-detail">
           <th>Type</th>
-          <td><a href="http://www.w3.org/2000/01/rdf-schema#Class" class="local-link">rdfs:Class</a>, <a href="http://www.w3.org/2004/02/skos/core#Concept" class="local-link">skos:Concept</a>, <a href="https://w3id.org/dpv#ReuseCompatibility" class="local-link">dpv:ReuseCompatibility</a></td>
+          <td><a href="http://www.w3.org/2000/01/rdf-schema#Class" class="local-link">rdfs:Class</a>, <a href="http://www.w3.org/2004/02/skos/core#Concept" class="local-link">skos:Concept</a>, <a href="https://w3id.org/dpv/legal/eu/gdpr#PurposeCompatibility" class="local-link">eu-gdpr:PurposeCompatibility</a></td>
         </tr>
        
         <tr class="technical-detail">
-          <th>Broader/Parent types</th>
-          <td>            <a href="#PurposeCompatibility" class="local-link">eu-gdpr:PurposeCompatibility</a>
-             →             <a href="https://w3id.org/dpv#ReuseCompatibility" class="local-link">dpv:ReuseCompatibility</a>
-             →             <a href="https://w3id.org/dpv#Status" class="local-link">dpv:Status</a>
-             →             <a href="https://w3id.org/dpv#Context" class="local-link">dpv:Context</a>
-                        </td>        <tr class="technical-detail">
           <th>Broader/Parent types</th>
           <td>            <a href="https://w3id.org/dpv#SecondaryUse" class="local-link">dpv:SecondaryUse</a>
              →             <a href="https://w3id.org/dpv#ReuseCompatibility" class="local-link">dpv:ReuseCompatibility</a>
@@ -23932,7 +24005,7 @@ ex:PDH2 a dpv:Process ;
         </tbody>
       </table>
     </section>
-                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                             
   </section>
 </section>
 

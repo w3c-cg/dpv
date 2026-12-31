@@ -1117,7 +1117,7 @@ ex:PDH2 a dpv:Process ;
       <p>Assessing the compatibility of purposes under the GDPR represents an evaluation of whether a given purpose is compatible with the purposes specified in the legal basis. This is necessary, for instance, when assessing whether an activity can be carried out for the purposes of 'Service Personalisation' where the contractual agreement being used as the legal basis allows purposes related to 'Service Provision'. This is represented using the concept [=PurposeCompatibility=] as a status with [=PurposeCompatible=] and [=PurposeIncompatible=] as possible outcomes. These can be associated using the `dpv:hasStatus` relation.</p>
       <p>To represent the organisational measure of conducting purpose compatibility assessments, the concept  [=PurposeCompatibilityAssessment=] is provided. This can be associated using the `dpv:hasOrganisationalMeasure` relation.</p>
 
-      {{ list_hierarchy(modules['purpose_compatibility']['classes']) }}
+      {{ list_hierarchy(modules['purpose_compatibility']['classes'], mode='taxonomy') }}
     </section>
 
     <section id="vocab-proportionality">

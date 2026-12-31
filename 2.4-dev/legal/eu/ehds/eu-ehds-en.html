@@ -588,9 +588,23 @@
   <span><a href="https://w3id.org/people/besteves"><b>Beatriz Esteves</b></a>
   </span>
   <small><i>(IDLab, IMEC, Ghent University)</i></small>, 
+  <span><a href="https://orcid.org/0000-0002-1208-186X"><b>Delaram Golpayegani</b></a>
+  </span>
+  <small><i>(ADAPT Centre, Trinity College Dublin)</i></small>, 
+  <span><a href="https://www.linkedin.com/in/georg-philip-krog-a2a278104/"><b>Georg P. Krog</b></a>
+  </span>
+  <small><i>(Signatu AS)</i></small>, 
   <span><a href="https://harshp.com/"><b>Harshvardhan J. Pandit</b></a>
   </span>
-  <small><i>(AI Accountability Lab (AIAL), Trinity College Dublin)</i></small>.
+  <small><i>(AI Accountability Lab (AIAL), Trinity College Dublin)</i></small>, 
+  <span><a href="https://orcid.org/0009-0006-4623-1463"><b>Julian Flake</b></a>
+  </span>
+  <small><i>(University of Koblenz)</i></small>, 
+  <span><b>Julio Hernandez</b>  </span>
+  <small><i>(Dublin City University)</i></small>, 
+  <span><a href="https://orcid.org/0000-0003-0770-2737"><b>Paul Ryan</b></a>
+  </span>
+  <small><i>(Uniphar PLC)</i></small>.
 <small>NOTE: The affiliations are informative, do not represent formal endorsements, and may be outdated as this list is generated automatically from existing data.</small></p>
   <section id="abstract">
     <p>This extension provides concepts to support implementations of the EU Health Data Space ([[EHDS]]) regulation by providing concepts and methods for implementing the regulation, as well as to support its alignment with other regulations such as GDPR, DGA, and AI Act.</p>
@@ -1036,6 +1050,44 @@
   <li>
     <strong>eu-ehds:TrainTestAndEvaluateMedicalDevicesAlgorithms</strong>: Purposes associated with training, testing and evaluating algorithms in medical devices
       <small><a href="https://w3id.org/dpv/legal/eu/ehds#TrainTestAndEvaluateMedicalDevicesAlgorithms" class="local-link">go to full definition</a></small>
+      
+  </li>
+</ul></div>
+  </section>
+
+  <section>
+    <h2 id="vocab-purpose-compatibility">Primary/Secondary Uses</h2>
+    <p>This section contains concepts indicating the status of compatibility between purposes, where compatible purposes are considered [=PrimaryUse=] as per EHDS Art.2-2d. Incompatible purposes are considered [=SecondaryUse=] as per EHDS Art.2-2e but only for the purposes set out in EHDS Chapter IV. Other uses are considered [=ReuseIncompatible=] i.e. neither primary nor secondary (approved) uses. If the status of compatibility is unknown, it is represented using [=ReuseCompatibilityUnknown=]. The concept [=ReuseCompatibilityAssessment=] represents the assessment done to determine the reuse compatibility.</p>
+    <div class="list-hierarchy"><ul class="concept-list">
+  <li>
+    <strong>eu-ehds:ReuseCompatibility</strong>: Status indicating whether the reuse of health data is compatible for given context as per the EHDS
+      <small><a href="https://w3id.org/dpv/legal/eu/ehds#ReuseCompatibility" class="local-link">go to full definition</a></small>
+      <ul class="concept-list">
+  <li>
+    <strong>eu-ehds:PrimaryUse</strong>: Status indicating the reuse of health is compatible with the original purpose or use i.e. it can be considered as &#39;Primary Use&#39; under the EHDS
+      <small><a href="https://w3id.org/dpv/legal/eu/ehds#PrimaryUse" class="local-link">go to full definition</a></small>
+      
+  </li>
+  <li>
+    <strong>eu-ehds:ReuseCompatibilityUnknown</strong>: Status indicating the compatibility for reuse of health data under EHDS is currently unknown
+      <small><a href="https://w3id.org/dpv/legal/eu/ehds#ReuseCompatibilityUnknown" class="local-link">go to full definition</a></small>
+      
+  </li>
+  <li>
+    <strong>eu-ehds:ReuseIncompatible</strong>: Status indicating the reuse of health is incompatible with both the original purpose or use as well as the approved secondary uses within the EHDS
+      <small><a href="https://w3id.org/dpv/legal/eu/ehds#ReuseIncompatible" class="local-link">go to full definition</a></small>
+      
+  </li>
+  <li>
+    <strong>eu-ehds:SecondaryUse</strong>: Status indicating the reuse of health is incompatible with the original purpose or use, but where the reuse meets one of the approved criteria i.e. it is considered as &#39;Secondary Use&#39; within the EHDS
+      <small><a href="https://w3id.org/dpv/legal/eu/ehds#SecondaryUse" class="local-link">go to full definition</a></small>
+      
+  </li>
+</ul>
+  </li>
+  <li>
+    <strong>eu-ehds:ReuseCompatibilityAssessment</strong>: An assessment for evaluating the compatibility between purposes to determine if they are primary or secondary uses according to the EHDS
+      <small><a href="https://w3id.org/dpv/legal/eu/ehds#ReuseCompatibilityAssessment" class="local-link">go to full definition</a></small>
       
   </li>
 </ul></div>
@@ -9578,6 +9630,93 @@
         </tbody>
       </table>
     </section>
+     <section class="term-def" id="PrimaryUse">
+      <h4>Primary Use</h4>
+      <table class="term-contents">
+      <tbody>
+        <tr>
+          <th>Term</th>
+          <td><dfn>PrimaryUse</dfn></td>
+          <th>Prefix</th>
+          <td>eu-ehds</td>
+        </tr>
+        <tr>
+          <th>Label</th>
+          <td><i>Primary Use</i></td>
+        </tr>
+        <tr class="technical-detail">
+          <th>IRI</th>
+          <td><a href="https://w3id.org/dpv/legal/eu/ehds#PrimaryUse" class="local-link">https://w3id.org/dpv/legal/eu/ehds#PrimaryUse</a></td>
+        </tr>
+        
+        <tr class="table-separator"></tr>
+        
+        <tr class="technical-detail">
+          <th>Type</th>
+          <td><a href="http://www.w3.org/2000/01/rdf-schema#Class" class="local-link">rdfs:Class</a>, <a href="http://www.w3.org/2004/02/skos/core#Concept" class="local-link">skos:Concept</a>, <a href="https://w3id.org/dpv/legal/eu/ehds#ReuseCompatibility" class="local-link">eu-ehds:ReuseCompatibility</a></td>
+        </tr>
+       
+        <tr class="technical-detail">
+          <th>Broader/Parent types</th>
+          <td>            <a href="https://w3id.org/dpv/sector/health#PrimaryUse" class="local-link">sector-health:PrimaryUse</a>
+             →             <a href="https://w3id.org/dpv#PrimaryUse" class="local-link">dpv:PrimaryUse</a>
+             →             <a href="https://w3id.org/dpv#ReuseCompatibility" class="local-link">dpv:ReuseCompatibility</a>
+             →             <a href="https://w3id.org/dpv#Status" class="local-link">dpv:Status</a>
+             →             <a href="https://w3id.org/dpv#Context" class="local-link">dpv:Context</a>
+                        </td>        </tr>      
+      
+       
+<tr>
+          <th>Object of relation</th>
+          <td>            <a href="https://w3id.org/dpv#hasContext" class="local-link">dpv:hasContext</a>, 
+            <a href="https://w3id.org/dpv#hasReuseCompatibility" class="local-link">dpv:hasReuseCompatibility</a>, 
+            <a href="https://w3id.org/dpv#hasStatus" class="local-link">dpv:hasStatus</a>
+</td>
+        </tr>
+        
+        
+        
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Definition</th>
+          <td><i>Status indicating the reuse of health is compatible with the original purpose or use i.e. it can be considered as &#39;Primary Use&#39; under the EHDS</i></td>
+        </tr>        
+<tr>
+          <th>Usage Note</th>
+          <td><i>The status &#39;primary use&#39; only represents the compatibility between purposes. It should not be used to represent other concepts, such as the Article 23 defined MyHealth@EU or EHDS1, which concern data and infrastructure based on primary uses</i></td>
+        </tr>       
+       
+
+        <tr class="table-separator"></tr>
+        
+<tr>
+          <th>Source</th>
+          <td><i>EHDS Art.2-2d</i></td>
+        </tr>       
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Date Created</th>
+          <td><i>2026-12-30</i></td>
+        </tr>        
+       
+<tr>
+          <th>Contributors</th>
+          <td><i>Arthit Suriyawongkul, Beatriz Esteves, Delaram Golpayegani, Georg P. Krog, Harshvardhan J. Pandit, Julian Flake, Julio Hernandez, Paul Ryan</i></td>
+        </tr>
+        <tr class="table-separator"></tr>
+       
+        <tr>
+          <th>See More:</th>
+          <td>              section <a href="#vocab-purpose-compatibility"> PURPOSE-COMPATIBILITY</a> in <a href="https://w3id.org/dpv/legal/eu/ehds#">EU-EHDS</a>
+                      </td>
+        </tr>
+        </tbody>
+      </table>
+    </section>
       <section class="term-def" id="ProtectAgainstCrossBorderThreatsToHealth">
       <h4>Protect against Cross-border Threats to Health</h4>
       <table class="term-contents">
@@ -10201,7 +10340,7 @@
         </tbody>
       </table>
     </section>
-      <section class="term-def" id="ReimbursementAdminData">
+       <section class="term-def" id="ReimbursementAdminData">
       <h4>Health-related Administrative Data on Reimbursements</h4>
       <table class="term-contents">
       <tbody>
@@ -10497,7 +10636,419 @@
         </tbody>
       </table>
     </section>
-      <section class="term-def" id="SocialServicesProvision">
+     <section class="term-def" id="ReuseCompatibility">
+      <h4>Reuse Compatibility</h4>
+      <table class="term-contents">
+      <tbody>
+        <tr>
+          <th>Term</th>
+          <td><dfn>ReuseCompatibility</dfn></td>
+          <th>Prefix</th>
+          <td>eu-ehds</td>
+        </tr>
+        <tr>
+          <th>Label</th>
+          <td><i>Reuse Compatibility</i></td>
+        </tr>
+        <tr class="technical-detail">
+          <th>IRI</th>
+          <td><a href="https://w3id.org/dpv/legal/eu/ehds#ReuseCompatibility" class="local-link">https://w3id.org/dpv/legal/eu/ehds#ReuseCompatibility</a></td>
+        </tr>
+        
+        <tr class="table-separator"></tr>
+        
+        <tr class="technical-detail">
+          <th>Type</th>
+          <td><a href="http://www.w3.org/2000/01/rdf-schema#Class" class="local-link">rdfs:Class</a>, <a href="http://www.w3.org/2004/02/skos/core#Concept" class="local-link">skos:Concept</a></td>
+        </tr>
+       
+        <tr class="technical-detail">
+          <th>Broader/Parent types</th>
+          <td>            <a href="https://w3id.org/dpv/sector/health#ReuseCompatibility" class="local-link">sector-health:ReuseCompatibility</a>
+             →             <a href="https://w3id.org/dpv#ReuseCompatibility" class="local-link">dpv:ReuseCompatibility</a>
+             →             <a href="https://w3id.org/dpv#Status" class="local-link">dpv:Status</a>
+             →             <a href="https://w3id.org/dpv#Context" class="local-link">dpv:Context</a>
+                        </td>        </tr>      
+      
+       
+<tr>
+          <th>Object of relation</th>
+          <td>            <a href="https://w3id.org/dpv#hasContext" class="local-link">dpv:hasContext</a>, 
+            <a href="https://w3id.org/dpv#hasReuseCompatibility" class="local-link">dpv:hasReuseCompatibility</a>, 
+            <a href="https://w3id.org/dpv#hasStatus" class="local-link">dpv:hasStatus</a>
+</td>
+        </tr>
+        
+        
+        
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Definition</th>
+          <td><i>Status indicating whether the reuse of health data is compatible for given context as per the EHDS</i></td>
+        </tr>        
+       
+       
+
+        <tr class="table-separator"></tr>
+        
+<tr>
+          <th>Source</th>
+          <td><i>EHDS</i></td>
+        </tr>       
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Date Created</th>
+          <td><i>2026-12-30</i></td>
+        </tr>        
+       
+<tr>
+          <th>Contributors</th>
+          <td><i>Arthit Suriyawongkul, Beatriz Esteves, Delaram Golpayegani, Georg P. Krog, Harshvardhan J. Pandit, Julian Flake, Julio Hernandez, Paul Ryan</i></td>
+        </tr>
+        <tr class="table-separator"></tr>
+       
+        <tr>
+          <th>See More:</th>
+          <td>              section <a href="#vocab-purpose-compatibility"> PURPOSE-COMPATIBILITY</a> in <a href="https://w3id.org/dpv/legal/eu/ehds#">EU-EHDS</a>
+                      </td>
+        </tr>
+        </tbody>
+      </table>
+    </section>
+     <section class="term-def" id="ReuseCompatibilityAssessment">
+      <h4>Reuse Compatibility Assessment</h4>
+      <table class="term-contents">
+      <tbody>
+        <tr>
+          <th>Term</th>
+          <td><dfn>ReuseCompatibilityAssessment</dfn></td>
+          <th>Prefix</th>
+          <td>eu-ehds</td>
+        </tr>
+        <tr>
+          <th>Label</th>
+          <td><i>Reuse Compatibility Assessment</i></td>
+        </tr>
+        <tr class="technical-detail">
+          <th>IRI</th>
+          <td><a href="https://w3id.org/dpv/legal/eu/ehds#ReuseCompatibilityAssessment" class="local-link">https://w3id.org/dpv/legal/eu/ehds#ReuseCompatibilityAssessment</a></td>
+        </tr>
+        
+        <tr class="table-separator"></tr>
+        
+        <tr class="technical-detail">
+          <th>Type</th>
+          <td><a href="http://www.w3.org/2000/01/rdf-schema#Class" class="local-link">rdfs:Class</a>, <a href="http://www.w3.org/2004/02/skos/core#Concept" class="local-link">skos:Concept</a>, <a href="https://w3id.org/dpv#OrganisationalMeasure" class="local-link">dpv:OrganisationalMeasure</a></td>
+        </tr>
+       
+        <tr class="technical-detail">
+          <th>Broader/Parent types</th>
+          <td>            <a href="https://w3id.org/dpv/sector/health#ReuseCompatibilityAssessment" class="local-link">sector-health:ReuseCompatibilityAssessment</a>
+             →             <a href="https://w3id.org/dpv#Assessment" class="local-link">dpv:Assessment</a>
+             →             <a href="https://w3id.org/dpv#OrganisationalMeasure" class="local-link">dpv:OrganisationalMeasure</a>
+             →             <a href="https://w3id.org/dpv#TechnicalOrganisationalMeasure" class="local-link">dpv:TechnicalOrganisationalMeasure</a>
+                        </td>        </tr>      
+      
+       
+<tr>
+          <th>Object of relation</th>
+          <td>            <a href="https://w3id.org/dpv#hasAssessment" class="local-link">dpv:hasAssessment</a>, 
+            <a href="https://w3id.org/dpv#hasOrganisationalMeasure" class="local-link">dpv:hasOrganisationalMeasure</a>, 
+            <a href="https://w3id.org/dpv#hasTechnicalOrganisationalMeasure" class="local-link">dpv:hasTechnicalOrganisationalMeasure</a>
+</td>
+        </tr>
+        
+        
+        
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Definition</th>
+          <td><i>An assessment for evaluating the compatibility between purposes to determine if they are primary or secondary uses according to the EHDS</i></td>
+        </tr>        
+       
+       
+
+        <tr class="table-separator"></tr>
+        
+       
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Date Created</th>
+          <td><i>2026-12-31</i></td>
+        </tr>        
+       
+<tr>
+          <th>Contributors</th>
+          <td><i>Harshvardhan J. Pandit</i></td>
+        </tr>
+        <tr class="table-separator"></tr>
+       
+        <tr>
+          <th>See More:</th>
+          <td>              section <a href="#vocab-purpose-compatibility"> PURPOSE-COMPATIBILITY</a> in <a href="https://w3id.org/dpv/legal/eu/ehds#">EU-EHDS</a>
+                      </td>
+        </tr>
+        </tbody>
+      </table>
+    </section>
+     <section class="term-def" id="ReuseCompatibilityUnknown">
+      <h4>Reuse Compatibility Unknown</h4>
+      <table class="term-contents">
+      <tbody>
+        <tr>
+          <th>Term</th>
+          <td><dfn>ReuseCompatibilityUnknown</dfn></td>
+          <th>Prefix</th>
+          <td>eu-ehds</td>
+        </tr>
+        <tr>
+          <th>Label</th>
+          <td><i>Reuse Compatibility Unknown</i></td>
+        </tr>
+        <tr class="technical-detail">
+          <th>IRI</th>
+          <td><a href="https://w3id.org/dpv/legal/eu/ehds#ReuseCompatibilityUnknown" class="local-link">https://w3id.org/dpv/legal/eu/ehds#ReuseCompatibilityUnknown</a></td>
+        </tr>
+        
+        <tr class="table-separator"></tr>
+        
+        <tr class="technical-detail">
+          <th>Type</th>
+          <td><a href="http://www.w3.org/2000/01/rdf-schema#Class" class="local-link">rdfs:Class</a>, <a href="http://www.w3.org/2004/02/skos/core#Concept" class="local-link">skos:Concept</a>, <a href="https://w3id.org/dpv/legal/eu/ehds#ReuseCompatibility" class="local-link">eu-ehds:ReuseCompatibility</a></td>
+        </tr>
+       
+        <tr class="technical-detail">
+          <th>Broader/Parent types</th>
+          <td>            <a href="https://w3id.org/dpv/sector/health#CompatibilityUnknown" class="local-link">sector-health:CompatibilityUnknown</a>
+             →             <a href="https://w3id.org/dpv#CompatibilityUnknown" class="local-link">dpv:CompatibilityUnknown</a>
+             →             <a href="https://w3id.org/dpv#ReuseCompatibility" class="local-link">dpv:ReuseCompatibility</a>
+             →             <a href="https://w3id.org/dpv#Status" class="local-link">dpv:Status</a>
+             →             <a href="https://w3id.org/dpv#Context" class="local-link">dpv:Context</a>
+                        </td>        </tr>      
+      
+       
+<tr>
+          <th>Object of relation</th>
+          <td>            <a href="https://w3id.org/dpv#hasContext" class="local-link">dpv:hasContext</a>, 
+            <a href="https://w3id.org/dpv#hasReuseCompatibility" class="local-link">dpv:hasReuseCompatibility</a>, 
+            <a href="https://w3id.org/dpv#hasStatus" class="local-link">dpv:hasStatus</a>
+</td>
+        </tr>
+        
+        
+        
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Definition</th>
+          <td><i>Status indicating the compatibility for reuse of health data under EHDS is currently unknown</i></td>
+        </tr>        
+       
+       
+
+        <tr class="table-separator"></tr>
+        
+       
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Date Created</th>
+          <td><i>2026-12-31</i></td>
+        </tr>        
+       
+<tr>
+          <th>Contributors</th>
+          <td><i>Harshvardhan J. Pandit</i></td>
+        </tr>
+        <tr class="table-separator"></tr>
+       
+        <tr>
+          <th>See More:</th>
+          <td>              section <a href="#vocab-purpose-compatibility"> PURPOSE-COMPATIBILITY</a> in <a href="https://w3id.org/dpv/legal/eu/ehds#">EU-EHDS</a>
+                      </td>
+        </tr>
+        </tbody>
+      </table>
+    </section>
+     <section class="term-def" id="ReuseIncompatible">
+      <h4>Reuse Incompatible</h4>
+      <table class="term-contents">
+      <tbody>
+        <tr>
+          <th>Term</th>
+          <td><dfn>ReuseIncompatible</dfn></td>
+          <th>Prefix</th>
+          <td>eu-ehds</td>
+        </tr>
+        <tr>
+          <th>Label</th>
+          <td><i>Reuse Incompatible</i></td>
+        </tr>
+        <tr class="technical-detail">
+          <th>IRI</th>
+          <td><a href="https://w3id.org/dpv/legal/eu/ehds#ReuseIncompatible" class="local-link">https://w3id.org/dpv/legal/eu/ehds#ReuseIncompatible</a></td>
+        </tr>
+        
+        <tr class="table-separator"></tr>
+        
+        <tr class="technical-detail">
+          <th>Type</th>
+          <td><a href="http://www.w3.org/2000/01/rdf-schema#Class" class="local-link">rdfs:Class</a>, <a href="http://www.w3.org/2004/02/skos/core#Concept" class="local-link">skos:Concept</a>, <a href="https://w3id.org/dpv/legal/eu/ehds#ReuseCompatibility" class="local-link">eu-ehds:ReuseCompatibility</a></td>
+        </tr>
+       
+        <tr class="technical-detail">
+          <th>Broader/Parent types</th>
+          <td>            <a href="https://w3id.org/dpv/sector/health#SecondaryUse" class="local-link">sector-health:SecondaryUse</a>
+             →             <a href="https://w3id.org/dpv#SecondaryUse" class="local-link">dpv:SecondaryUse</a>
+             →             <a href="https://w3id.org/dpv#ReuseCompatibility" class="local-link">dpv:ReuseCompatibility</a>
+             →             <a href="https://w3id.org/dpv#Status" class="local-link">dpv:Status</a>
+             →             <a href="https://w3id.org/dpv#Context" class="local-link">dpv:Context</a>
+                        </td>        </tr>      
+      
+       
+<tr>
+          <th>Object of relation</th>
+          <td>            <a href="https://w3id.org/dpv#hasContext" class="local-link">dpv:hasContext</a>, 
+            <a href="https://w3id.org/dpv#hasReuseCompatibility" class="local-link">dpv:hasReuseCompatibility</a>, 
+            <a href="https://w3id.org/dpv#hasStatus" class="local-link">dpv:hasStatus</a>
+</td>
+        </tr>
+        
+        
+        
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Definition</th>
+          <td><i>Status indicating the reuse of health is incompatible with both the original purpose or use as well as the approved secondary uses within the EHDS</i></td>
+        </tr>        
+       
+       
+
+        <tr class="table-separator"></tr>
+        
+       
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Date Created</th>
+          <td><i>2026-12-31</i></td>
+        </tr>        
+       
+<tr>
+          <th>Contributors</th>
+          <td><i>Harshvardhan J. Pandit</i></td>
+        </tr>
+        <tr class="table-separator"></tr>
+       
+        <tr>
+          <th>See More:</th>
+          <td>              section <a href="#vocab-purpose-compatibility"> PURPOSE-COMPATIBILITY</a> in <a href="https://w3id.org/dpv/legal/eu/ehds#">EU-EHDS</a>
+                      </td>
+        </tr>
+        </tbody>
+      </table>
+    </section>
+      <section class="term-def" id="SecondaryUse">
+      <h4>Secondary Use</h4>
+      <table class="term-contents">
+      <tbody>
+        <tr>
+          <th>Term</th>
+          <td><dfn>SecondaryUse</dfn></td>
+          <th>Prefix</th>
+          <td>eu-ehds</td>
+        </tr>
+        <tr>
+          <th>Label</th>
+          <td><i>Secondary Use</i></td>
+        </tr>
+        <tr class="technical-detail">
+          <th>IRI</th>
+          <td><a href="https://w3id.org/dpv/legal/eu/ehds#SecondaryUse" class="local-link">https://w3id.org/dpv/legal/eu/ehds#SecondaryUse</a></td>
+        </tr>
+        
+        <tr class="table-separator"></tr>
+        
+        <tr class="technical-detail">
+          <th>Type</th>
+          <td><a href="http://www.w3.org/2000/01/rdf-schema#Class" class="local-link">rdfs:Class</a>, <a href="http://www.w3.org/2004/02/skos/core#Concept" class="local-link">skos:Concept</a>, <a href="https://w3id.org/dpv/legal/eu/ehds#ReuseCompatibility" class="local-link">eu-ehds:ReuseCompatibility</a></td>
+        </tr>
+       
+        <tr class="technical-detail">
+          <th>Broader/Parent types</th>
+          <td>            <a href="https://w3id.org/dpv/sector/health#SecondaryUse" class="local-link">sector-health:SecondaryUse</a>
+             →             <a href="https://w3id.org/dpv#SecondaryUse" class="local-link">dpv:SecondaryUse</a>
+             →             <a href="https://w3id.org/dpv#ReuseCompatibility" class="local-link">dpv:ReuseCompatibility</a>
+             →             <a href="https://w3id.org/dpv#Status" class="local-link">dpv:Status</a>
+             →             <a href="https://w3id.org/dpv#Context" class="local-link">dpv:Context</a>
+                        </td>        </tr>      
+      
+       
+<tr>
+          <th>Object of relation</th>
+          <td>            <a href="https://w3id.org/dpv#hasContext" class="local-link">dpv:hasContext</a>, 
+            <a href="https://w3id.org/dpv#hasReuseCompatibility" class="local-link">dpv:hasReuseCompatibility</a>, 
+            <a href="https://w3id.org/dpv#hasStatus" class="local-link">dpv:hasStatus</a>
+</td>
+        </tr>
+        
+        
+        
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Definition</th>
+          <td><i>Status indicating the reuse of health is incompatible with the original purpose or use, but where the reuse meets one of the approved criteria i.e. it is considered as &#39;Secondary Use&#39; within the EHDS</i></td>
+        </tr>        
+<tr>
+          <th>Usage Note</th>
+          <td><i>The status &#39;secondary use&#39; only represents the (in)compatibility between purposes. It should not be used to represent other concepts, such as the Article 75 defined HealthData@EU or EHDS2, which concern data and infrastructure based on secondary uses</i></td>
+        </tr>       
+       
+
+        <tr class="table-separator"></tr>
+        
+<tr>
+          <th>Source</th>
+          <td><i>EHDS Art.2-2e</i></td>
+        </tr>       
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Date Created</th>
+          <td><i>2026-12-30</i></td>
+        </tr>        
+       
+<tr>
+          <th>Contributors</th>
+          <td><i>Arthit Suriyawongkul, Beatriz Esteves, Delaram Golpayegani, Georg P. Krog, Harshvardhan J. Pandit, Julian Flake, Julio Hernandez, Paul Ryan</i></td>
+        </tr>
+        <tr class="table-separator"></tr>
+       
+        <tr>
+          <th>See More:</th>
+          <td>              section <a href="#vocab-purpose-compatibility"> PURPOSE-COMPATIBILITY</a> in <a href="https://w3id.org/dpv/legal/eu/ehds#">EU-EHDS</a>
+                      </td>
+        </tr>
+        </tbody>
+      </table>
+    </section>
+     <section class="term-def" id="SocialServicesProvision">
       <h4>Social Services Provision</h4>
       <table class="term-contents">
       <tbody>
@@ -11549,11 +12100,11 @@
 
   </section>
   <section id="dpv-properties">
-    <h3>Properties</h3>         
+    <h3>Properties</h3>          
   </section>
   <section id="external-concepts">
     <p>The following external concepts are re-used within DPV:</p>
-    <h3>External</h3>                                                                                                                                       
+    <h3>External</h3>                                                                                                                                                        
   </section>
 </section>
 

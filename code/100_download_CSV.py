@@ -393,6 +393,7 @@ DPV_FILES = {
             'EHDS_Technology',
             'EHDS_Right',
             'EHDS_TOM',
+            'EHDS_Purpose_Compatibility',
             ),
     },
     'de-gdng': {

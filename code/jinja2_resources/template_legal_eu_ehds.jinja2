@@ -114,6 +114,12 @@
     {{ list_hierarchy(modules['purposes']['classes']) }}
   </section>
 
+  <section>
+    <h2 id="vocab-purpose-compatibility">Primary/Secondary Uses</h2>
+    <p>This section contains concepts indicating the status of compatibility between purposes, where compatible purposes are considered [=PrimaryUse=] as per EHDS Art.2-2d. Incompatible purposes are considered [=SecondaryUse=] as per EHDS Art.2-2e but only for the purposes set out in EHDS Chapter IV. Other uses are considered [=ReuseIncompatible=] i.e. neither primary nor secondary (approved) uses. If the status of compatibility is unknown, it is represented using [=ReuseCompatibilityUnknown=]. The concept [=ReuseCompatibilityAssessment=] represents the assessment done to determine the reuse compatibility.</p>
+    {{ list_hierarchy(modules['purpose-compatibility']['classes'], mode='taxonomy') }}
+  </section>
+
   <section id="vocab-process">
     <h2>Processes</h2>
     <p>This section contains miscellaneous concepts that can be considered as processes under the EHDS. These will be changed in future versions of the extension. The current concepts of 'health data request' and 'data permit' represent the mechanisms through which data is to be requested and through which it will be permitted to be used. The DPVCG is interested in modelling these in terms of specific activities - including how to request, how to express information in a request, lifecycle of a request (e.g., request made, being considered, accepted, or refused), and the accompanying assessments (request validity, risk/impact assessment), and documentation (request log, request report). Likewise, the use of data will also require specific concepts that model such specific processes and artefacts. Further, the DPVCG is interested in establishing specific legal bases and mechanisms that are crucial for the implementation of the EHDS, including its alignment with other extensions implementing regulations such as [[EU-GDPR]] and [[EU-DGA]].</p>

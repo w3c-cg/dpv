@@ -68,6 +68,18 @@ sector-health:ReuseCompatibility a rdfs:Class,
     skos:prefLabel "ReuseCompatibility"@en ;
     skos:scopeNote "Compatibility refers to whether two contexts, such as dpv:Process instances, are compatible with each other based on a criteria which is not defined by the concept. This criteria can be based on requirements from law, such as GDPR's purpose compatibility or can be based on privacy norms such as contextual integrity. To express such interpretations, further concepts should be expanded from this base concept"@en .
 
+sector-health:ReuseCompatibilityAssessment a rdfs:Class,
+        skos:Concept,
+        dpv:OrganisationalMeasure ;
+    dct:contributor _:person-harshvardhan-j-pandit ;
+    dct:created "2026-12-31"^^xsd:date ;
+    rdfs:isDefinedBy sector-health: ;
+    sw:term_status "accepted"@en ;
+    skos:broader dpv:Assessment ;
+    skos:definition "An assessment for evaluating whether the reuse of health data is compatible for a given context"@en ;
+    skos:inScheme sector-health:status-classes ;
+    skos:prefLabel "Reuse Compatibility Assessment"@en .
+
 sector-health:SecondaryUse a rdfs:Class,
         skos:Concept,
         sector-health:ReuseCompatibility ;
@@ -204,16 +216,16 @@ _:person-beatriz-esteves a dct:Agent,
     foaf:homepage "https://w3id.org/people/besteves" ;
     foaf:name "Beatriz Esteves" .
 
+_:person-julian-flake a dct:Agent,
+        foaf:Person ;
+    scoro:hasORCID "0009-0006-4623-1463" ;
+    org:memberOf _:org-university-of-koblenz ;
+    foaf:name "Julian Flake" .
+
 _:person-harshvardhan-j-pandit a dct:Agent,
         foaf:Person ;
     scoro:hasORCID "0000-0002-5068-3714" ;
     org:memberOf _:org-ai-accountability-lab-aial-trinity-college-dublin ;
     foaf:homepage "https://harshp.com/" ;
     foaf:name "Harshvardhan J. Pandit" .
-
-_:person-julian-flake a dct:Agent,
-        foaf:Person ;
-    scoro:hasORCID "0009-0006-4623-1463" ;
-    org:memberOf _:org-university-of-koblenz ;
-    foaf:name "Julian Flake" .
 

@@ -821,6 +821,9 @@ CSVFILES = {
         'TOM': {
             'taxonomy': f'{IMPORT_CSV_PATH}/EHDS_TOM.csv',
         },
+        'purpose-compatibility': {
+            'taxonomy': f'{IMPORT_CSV_PATH}/EHDS_Purpose_Compatibility.csv',
+        },
     },
     'eu-rights': {
         'fundamental': {
@@ -2233,6 +2236,7 @@ RDF_VOCABS = {
             'technology': f'{IMPORT_PATH}/legal/eu/ehds/modules/technology.ttl',
             'rights': f'{IMPORT_PATH}/legal/eu/ehds/modules/rights.ttl',
             'TOM': f'{IMPORT_PATH}/legal/eu/ehds/modules/TOM.ttl',
+            'purpose-compatibility': f'{IMPORT_PATH}/legal/eu/ehds/modules/purpose-compatibility.ttl',
         },
         'metadata': {
             "dct:title": "EU European Health Data Spaces (EHDS)",
