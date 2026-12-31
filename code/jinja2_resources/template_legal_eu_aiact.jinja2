@@ -361,6 +361,19 @@ ex:PDH3 a dpv:Process ;
     {{ list_hierarchy(modules['compliance']['classes']) }}
   </section>
 
+  <section id="vocab-purpose-compatibility">
+    <h3>Purpose Compatibility</h3>
+    <p>The [[AIAct]] requires a compatibility assessment between the intended purpose, such as for which the AI system or model was developed and provided, and the applied purpose i.e. the goal for which the system or model is being used. The outcome of this compatibility represents whether the two purposes are compatible, and if they are not, it can result in changes to the roles and obligations based on applicable articles. To represent these, the concept {{ anchor('eu-aiact:IntendedPurposeCompatibility') }} is provided. Examples of where this concept may be useful are:</p>
+
+    <ol>
+      <li><i>Article 3(23) Substantial modification</i> regarding modifications to the intended purpose</li>
+      <li><i>Section 2 Articles 8-27</i> where intended purpose is central to several compliance obligations and processes</li>
+      <li><i>Article 25(1)(c) modification of intended purpose</i> which may result in the distributor, importer, deployer or other third-party becoming a provider</li>
+    </ol>
+    
+    {{ list_hierarchy(modules['purpose-compatibility']['classes']) }}
+  </section>
+
   <section id="vocab-sector">
     <h3>Sectors</h3>
     <p>The [[AIAct]] implicitly refers to various sectors, such as when stating the high-risk uses of AI systems in Annex III. To enable referring to such implied sectors, this extension provides an ad-hoc taxonomy. This taxonomy may change in the future as sectors are also an important concept in other laws, such as [[EU-NIS2]]</p>
@@ -478,7 +491,6 @@ ex:PDH3 a dpv:Process ;
   <aside class="issue" data-number="261"></aside>
   <aside class="issue" data-number="281"></aside>
   <aside class="issue" data-number="282"></aside>
-  <aside class="issue" data-number="300"></aside>
 </section>
 
 {% block ACKNOWLEDGEMENTS %}

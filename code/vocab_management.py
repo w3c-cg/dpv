@@ -787,6 +787,9 @@ CSVFILES = {
         'highrisk-systems': {
             'taxonomy-aiact': f'{IMPORT_CSV_PATH}/aiact-highrisk-systems.csv',
         },
+        'purpose-compatibility': {
+            'taxonomy': f'{IMPORT_CSV_PATH}/aiact-purpose-compatibility.csv',
+        },
     },
     'eu-nis2': {
         'notice': {
@@ -2186,6 +2189,7 @@ RDF_VOCABS = {
             'sector': f'{IMPORT_PATH}/legal/eu/aiact/modules/sector.ttl',
             'prohibited-systems': f'{IMPORT_PATH}/legal/eu/aiact/modules/prohibited-systems.ttl',
             'highrisk-systems': f'{IMPORT_PATH}/legal/eu/aiact/modules/highrisk-systems.ttl',
+            'purpose-compatibility': f'{IMPORT_PATH}/legal/eu/aiact/modules/purpose-compatibility.ttl',
         },
         'metadata': {
             "dct:title": "EU Artificial Intelligence Act (AI Act)",

@@ -1473,6 +1473,61 @@ eu-aiact:IntendedPurpose a rdfs:Class,
     skos:inScheme eu-aiact:misc-classes ;
     skos:prefLabel "Intended Purpose"@en .
 
+eu-aiact:IntendedPurposeCompatibility a rdfs:Class,
+        skos:Concept ;
+    dct:contributor _:person-arthit-suriyawongkul,
+        _:person-beatriz-esteves,
+        _:person-delaram-golpayegani,
+        _:person-georg-p-krog,
+        _:person-harshvardhan-j-pandit,
+        _:person-julian-flake,
+        _:person-julio-hernandez,
+        _:person-paul-ryan ;
+    dct:created "2026-12-31"^^xsd:date ;
+    rdfs:isDefinedBy eu-aiact: ;
+    sw:term_status "accepted"@en ;
+    skos:definition "An assessment of the compatbility with a specific Intended Purpose"@en ;
+    skos:inScheme eu-aiact:purpose-compatibility-classes ;
+    skos:prefLabel "Intended Purpose Compatibility"@en .
+
+eu-aiact:IntendedPurposeCompatible a rdfs:Class,
+        skos:Concept,
+        eu-aiact:IntendedPurposeCompatibility ;
+    dct:contributor _:person-arthit-suriyawongkul,
+        _:person-beatriz-esteves,
+        _:person-delaram-golpayegani,
+        _:person-georg-p-krog,
+        _:person-harshvardhan-j-pandit,
+        _:person-julian-flake,
+        _:person-julio-hernandez,
+        _:person-paul-ryan ;
+    dct:created "2026-12-31"^^xsd:date ;
+    rdfs:isDefinedBy eu-aiact: ;
+    sw:term_status "accepted"@en ;
+    skos:broader dpv:PrimaryUse ;
+    skos:definition "An assessment that the specified use or purpose is compatible with the Intended Purpose"@en ;
+    skos:inScheme eu-aiact:purpose-compatibility-classes ;
+    skos:prefLabel "Intended Purpose Compatible"@en .
+
+eu-aiact:IntendedPurposeIncompatible a rdfs:Class,
+        skos:Concept,
+        eu-aiact:IntendedPurposeCompatibility ;
+    dct:contributor _:person-arthit-suriyawongkul,
+        _:person-beatriz-esteves,
+        _:person-delaram-golpayegani,
+        _:person-georg-p-krog,
+        _:person-harshvardhan-j-pandit,
+        _:person-julian-flake,
+        _:person-julio-hernandez,
+        _:person-paul-ryan ;
+    dct:created "2026-12-31"^^xsd:date ;
+    rdfs:isDefinedBy eu-aiact: ;
+    sw:term_status "accepted"@en ;
+    skos:broader dpv:SecondaryUse ;
+    skos:definition "An assessment that the specified use or purpose is incompatible with the Intended Purpose"@en ;
+    skos:inScheme eu-aiact:purpose-compatibility-classes ;
+    skos:prefLabel "Intended Purpose Incompatible"@en .
+
 eu-aiact:JusticeSector a rdfs:Class,
         skos:Concept,
         dpv:Sector ;
@@ -2450,7 +2505,10 @@ eu-aiact:WithdrawnFromService a rdfs:Class,
         _:person-beatriz-esteves,
         _:person-delaram-golpayegani,
         _:person-georg-p-krog,
-        _:person-harshvardhan-j-pandit ;
+        _:person-harshvardhan-j-pandit,
+        _:person-julian-flake,
+        _:person-julio-hernandez,
+        _:person-paul-ryan ;
     dct:created "2024-04-10"^^xsd:date ;
     dct:creator _:person-delaram-golpayegani ;
     dct:description "Extension to the Data Privacy Vocabulary (DPV) providing concepts for representing information associated with EU AI Act"@en ;
@@ -2567,6 +2625,8 @@ eu-aiact:status-properties a skos:ConceptScheme .
     profile:hasArtifact <https://w3id.org/dpv/primer> ;
     profile:hasRole role:guidance .
 
+eu-aiact:purpose-compatibility-classes a skos:ConceptScheme .
+
 eu-aiact:compliance-classes a skos:ConceptScheme .
 
 eu-aiact:data-classes a skos:ConceptScheme .
@@ -2598,14 +2658,40 @@ eu-aiact:highrisk-systems-classes a skos:ConceptScheme .
 _:org-ai-accountability-lab-aial-trinity-college-dublin a foaf:Organization ;
     foaf:name "AI Accountability Lab (AIAL), Trinity College Dublin" .
 
+_:org-dublin-city-university a foaf:Organization ;
+    foaf:name "Dublin City University" .
+
 _:org-idlab-imec-ghent-university a foaf:Organization ;
     foaf:name "IDLab, IMEC, Ghent University" .
 
 _:org-signatu-as a foaf:Organization ;
     foaf:name "Signatu AS" .
 
+_:org-uniphar-plc a foaf:Organization ;
+    foaf:name "Uniphar PLC" .
+
+_:org-university-of-koblenz a foaf:Organization ;
+    foaf:name "University of Koblenz" .
+
 _:org-adapt-centre-trinity-college-dublin a foaf:Organization ;
     foaf:name "ADAPT Centre, Trinity College Dublin" .
+
+_:person-julian-flake a dct:Agent,
+        foaf:Person ;
+    scoro:hasORCID "0009-0006-4623-1463" ;
+    org:memberOf _:org-university-of-koblenz ;
+    foaf:name "Julian Flake" .
+
+_:person-julio-hernandez a dct:Agent,
+        foaf:Person ;
+    org:memberOf _:org-dublin-city-university ;
+    foaf:name "Julio Hernandez" .
+
+_:person-paul-ryan a dct:Agent,
+        foaf:Person ;
+    scoro:hasORCID "0000-0003-0770-2737" ;
+    org:memberOf _:org-uniphar-plc ;
+    foaf:name "Paul Ryan" .
 
 _:person-beatriz-esteves a dct:Agent,
         foaf:Person ;

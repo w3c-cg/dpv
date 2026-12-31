@@ -609,7 +609,15 @@
   <small><i>(Signatu AS)</i></small>, 
   <span><a href="https://harshp.com/"><b>Harshvardhan J. Pandit</b></a>
   </span>
-  <small><i>(AI Accountability Lab (AIAL), Trinity College Dublin)</i></small>.
+  <small><i>(AI Accountability Lab (AIAL), Trinity College Dublin)</i></small>, 
+  <span><a href="https://orcid.org/0009-0006-4623-1463"><b>Julian Flake</b></a>
+  </span>
+  <small><i>(University of Koblenz)</i></small>, 
+  <span><b>Julio Hernandez</b>  </span>
+  <small><i>(Dublin City University)</i></small>, 
+  <span><a href="https://orcid.org/0000-0003-0770-2737"><b>Paul Ryan</b></a>
+  </span>
+  <small><i>(Uniphar PLC)</i></small>.
 <small>NOTE: The affiliations are informative, do not represent formal endorsements, and may be outdated as this list is generated automatically from existing data.</small></p>
   <section id="abstract">
     <p>The EU-AIAct extension extends the [[[DPV]]] to provide concepts such as systems, purposes, risks, roles, documentation, and assessments based on the [[[AIAct]]]. The canonical URL for EU-AIAct extension is <a href="https://w3id.org/dpv/legal/eu/aiact">https://w3id.org/dpv/legal/eu/aiact</a>, the namespace for terms is <a href="https://w3id.org/dpv/legal/eu/aiact#"><code>https://w3id.org/dpv/legal/eu/aiact#</code></a>, the suggested prefix is <code>eu-aiact</code>, and this document along with source and releases are available at <a href="https://github.com/w3c/dpv">https://github.com/w3c/dpv</a>.</p>
@@ -1392,6 +1400,36 @@ ex:PDH3 a dpv:Process ;
       
   </li>
 </ul>
+  </li>
+</ul></div>
+  </section>
+
+  <section id="vocab-purpose-compatibility">
+    <h3>Purpose Compatibility</h3>
+    <p>The [[AIAct]] requires a compatibility assessment between the intended purpose, such as for which the AI system or model was developed and provided, and the applied purpose i.e. the goal for which the system or model is being used. The outcome of this compatibility represents whether the two purposes are compatible, and if they are not, it can result in changes to the roles and obligations based on applicable articles. To represent these, the concept <a href='https://w3id.org/dpv/legal/eu/aiact#IntendedPurposeCompatibility'><code>eu-aiact:IntendedPurposeCompatibility</code></a>
+ is provided. Examples of where this concept may be useful are:</p>
+
+    <ol>
+      <li><i>Article 3(23) Substantial modification</i> regarding modifications to the intended purpose</li>
+      <li><i>Section 2 Articles 8-27</i> where intended purpose is central to several compliance obligations and processes</li>
+      <li><i>Article 25(1)(c) modification of intended purpose</i> which may result in the distributor, importer, deployer or other third-party becoming a provider</li>
+    </ol>
+    
+    <div class="list-hierarchy"><ul class="concept-list">
+  <li>
+    <strong>eu-aiact:IntendedPurposeCompatibility</strong>: An assessment of the compatbility with a specific Intended Purpose
+      <small><a href="https://w3id.org/dpv/legal/eu/aiact#IntendedPurposeCompatibility" class="local-link">go to full definition</a></small>
+      
+  </li>
+  <li>
+    <strong>eu-aiact:IntendedPurposeCompatible</strong>: An assessment that the specified use or purpose is compatible with the Intended Purpose
+      <small><a href="https://w3id.org/dpv/legal/eu/aiact#IntendedPurposeCompatible" class="local-link">go to full definition</a></small>
+      
+  </li>
+  <li>
+    <strong>eu-aiact:IntendedPurposeIncompatible</strong>: An assessment that the specified use or purpose is incompatible with the Intended Purpose
+      <small><a href="https://w3id.org/dpv/legal/eu/aiact#IntendedPurposeIncompatible" class="local-link">go to full definition</a></small>
+      
   </li>
 </ul></div>
   </section>
@@ -10902,6 +10940,234 @@ Regulation (EU) 2016/425 of the European Parliament and of the Council of 9 Marc
         </tbody>
       </table>
     </section>
+     <section class="term-def" id="IntendedPurposeCompatibility">
+      <h4>Intended Purpose Compatibility</h4>
+      <table class="term-contents">
+      <tbody>
+        <tr>
+          <th>Term</th>
+          <td><dfn>IntendedPurposeCompatibility</dfn></td>
+          <th>Prefix</th>
+          <td>eu-aiact</td>
+        </tr>
+        <tr>
+          <th>Label</th>
+          <td><i>Intended Purpose Compatibility</i></td>
+        </tr>
+        <tr class="technical-detail">
+          <th>IRI</th>
+          <td><a href="https://w3id.org/dpv/legal/eu/aiact#IntendedPurposeCompatibility" class="local-link">https://w3id.org/dpv/legal/eu/aiact#IntendedPurposeCompatibility</a></td>
+        </tr>
+        
+        <tr class="table-separator"></tr>
+        
+        <tr class="technical-detail">
+          <th>Type</th>
+          <td><a href="http://www.w3.org/2000/01/rdf-schema#Class" class="local-link">rdfs:Class</a>, <a href="http://www.w3.org/2004/02/skos/core#Concept" class="local-link">skos:Concept</a></td>
+        </tr>
+       
+      
+      
+       
+
+        
+        
+        
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Definition</th>
+          <td><i>An assessment of the compatbility with a specific Intended Purpose</i></td>
+        </tr>        
+       
+       
+
+        <tr class="table-separator"></tr>
+        
+       
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Date Created</th>
+          <td><i>2026-12-31</i></td>
+        </tr>        
+       
+<tr>
+          <th>Contributors</th>
+          <td><i>Arthit Suriyawongkul, Beatriz Esteves, Delaram Golpayegani, Georg P. Krog, Harshvardhan J. Pandit, Julian Flake, Julio Hernandez, Paul Ryan</i></td>
+        </tr>
+        <tr class="table-separator"></tr>
+       
+        <tr>
+          <th>See More:</th>
+          <td>              section <a href="#vocab-purpose-compatibility"> PURPOSE-COMPATIBILITY</a> in <a href="https://w3id.org/dpv/legal/eu/aiact#">EU-AIACT</a>
+                      </td>
+        </tr>
+        </tbody>
+      </table>
+    </section>
+     <section class="term-def" id="IntendedPurposeCompatible">
+      <h4>Intended Purpose Compatible</h4>
+      <table class="term-contents">
+      <tbody>
+        <tr>
+          <th>Term</th>
+          <td><dfn>IntendedPurposeCompatible</dfn></td>
+          <th>Prefix</th>
+          <td>eu-aiact</td>
+        </tr>
+        <tr>
+          <th>Label</th>
+          <td><i>Intended Purpose Compatible</i></td>
+        </tr>
+        <tr class="technical-detail">
+          <th>IRI</th>
+          <td><a href="https://w3id.org/dpv/legal/eu/aiact#IntendedPurposeCompatible" class="local-link">https://w3id.org/dpv/legal/eu/aiact#IntendedPurposeCompatible</a></td>
+        </tr>
+        
+        <tr class="table-separator"></tr>
+        
+        <tr class="technical-detail">
+          <th>Type</th>
+          <td><a href="http://www.w3.org/2000/01/rdf-schema#Class" class="local-link">rdfs:Class</a>, <a href="http://www.w3.org/2004/02/skos/core#Concept" class="local-link">skos:Concept</a>, <a href="https://w3id.org/dpv/legal/eu/aiact#IntendedPurposeCompatibility" class="local-link">eu-aiact:IntendedPurposeCompatibility</a></td>
+        </tr>
+       
+        <tr class="technical-detail">
+          <th>Broader/Parent types</th>
+          <td>            <a href="https://w3id.org/dpv#PrimaryUse" class="local-link">dpv:PrimaryUse</a>
+             →             <a href="https://w3id.org/dpv#ReuseCompatibility" class="local-link">dpv:ReuseCompatibility</a>
+             →             <a href="https://w3id.org/dpv#Status" class="local-link">dpv:Status</a>
+             →             <a href="https://w3id.org/dpv#Context" class="local-link">dpv:Context</a>
+                        </td>        </tr>      
+      
+       
+<tr>
+          <th>Object of relation</th>
+          <td>            <a href="https://w3id.org/dpv#hasContext" class="local-link">dpv:hasContext</a>, 
+            <a href="https://w3id.org/dpv#hasReuseCompatibility" class="local-link">dpv:hasReuseCompatibility</a>, 
+            <a href="https://w3id.org/dpv#hasStatus" class="local-link">dpv:hasStatus</a>
+</td>
+        </tr>
+        
+        
+        
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Definition</th>
+          <td><i>An assessment that the specified use or purpose is compatible with the Intended Purpose</i></td>
+        </tr>        
+       
+       
+
+        <tr class="table-separator"></tr>
+        
+       
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Date Created</th>
+          <td><i>2026-12-31</i></td>
+        </tr>        
+       
+<tr>
+          <th>Contributors</th>
+          <td><i>Arthit Suriyawongkul, Beatriz Esteves, Delaram Golpayegani, Georg P. Krog, Harshvardhan J. Pandit, Julian Flake, Julio Hernandez, Paul Ryan</i></td>
+        </tr>
+        <tr class="table-separator"></tr>
+       
+        <tr>
+          <th>See More:</th>
+          <td>              section <a href="#vocab-purpose-compatibility"> PURPOSE-COMPATIBILITY</a> in <a href="https://w3id.org/dpv/legal/eu/aiact#">EU-AIACT</a>
+                      </td>
+        </tr>
+        </tbody>
+      </table>
+    </section>
+     <section class="term-def" id="IntendedPurposeIncompatible">
+      <h4>Intended Purpose Incompatible</h4>
+      <table class="term-contents">
+      <tbody>
+        <tr>
+          <th>Term</th>
+          <td><dfn>IntendedPurposeIncompatible</dfn></td>
+          <th>Prefix</th>
+          <td>eu-aiact</td>
+        </tr>
+        <tr>
+          <th>Label</th>
+          <td><i>Intended Purpose Incompatible</i></td>
+        </tr>
+        <tr class="technical-detail">
+          <th>IRI</th>
+          <td><a href="https://w3id.org/dpv/legal/eu/aiact#IntendedPurposeIncompatible" class="local-link">https://w3id.org/dpv/legal/eu/aiact#IntendedPurposeIncompatible</a></td>
+        </tr>
+        
+        <tr class="table-separator"></tr>
+        
+        <tr class="technical-detail">
+          <th>Type</th>
+          <td><a href="http://www.w3.org/2000/01/rdf-schema#Class" class="local-link">rdfs:Class</a>, <a href="http://www.w3.org/2004/02/skos/core#Concept" class="local-link">skos:Concept</a>, <a href="https://w3id.org/dpv/legal/eu/aiact#IntendedPurposeCompatibility" class="local-link">eu-aiact:IntendedPurposeCompatibility</a></td>
+        </tr>
+       
+        <tr class="technical-detail">
+          <th>Broader/Parent types</th>
+          <td>            <a href="https://w3id.org/dpv#SecondaryUse" class="local-link">dpv:SecondaryUse</a>
+             →             <a href="https://w3id.org/dpv#ReuseCompatibility" class="local-link">dpv:ReuseCompatibility</a>
+             →             <a href="https://w3id.org/dpv#Status" class="local-link">dpv:Status</a>
+             →             <a href="https://w3id.org/dpv#Context" class="local-link">dpv:Context</a>
+                        </td>        </tr>      
+      
+       
+<tr>
+          <th>Object of relation</th>
+          <td>            <a href="https://w3id.org/dpv#hasContext" class="local-link">dpv:hasContext</a>, 
+            <a href="https://w3id.org/dpv#hasReuseCompatibility" class="local-link">dpv:hasReuseCompatibility</a>, 
+            <a href="https://w3id.org/dpv#hasStatus" class="local-link">dpv:hasStatus</a>
+</td>
+        </tr>
+        
+        
+        
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Definition</th>
+          <td><i>An assessment that the specified use or purpose is incompatible with the Intended Purpose</i></td>
+        </tr>        
+       
+       
+
+        <tr class="table-separator"></tr>
+        
+       
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Date Created</th>
+          <td><i>2026-12-31</i></td>
+        </tr>        
+       
+<tr>
+          <th>Contributors</th>
+          <td><i>Arthit Suriyawongkul, Beatriz Esteves, Delaram Golpayegani, Georg P. Krog, Harshvardhan J. Pandit, Julian Flake, Julio Hernandez, Paul Ryan</i></td>
+        </tr>
+        <tr class="table-separator"></tr>
+       
+        <tr>
+          <th>See More:</th>
+          <td>              section <a href="#vocab-purpose-compatibility"> PURPOSE-COMPATIBILITY</a> in <a href="https://w3id.org/dpv/legal/eu/aiact#">EU-AIACT</a>
+                      </td>
+        </tr>
+        </tbody>
+      </table>
+    </section>
      <section class="term-def" id="JusticeSector">
       <h4>Justice Sector</h4>
       <table class="term-contents">
@@ -13703,7 +13969,7 @@ a maximum period of at least four years.</i></td>
         </tbody>
       </table>
     </section>
-     <section class="term-def" id="PutIntoService">
+      <section class="term-def" id="PutIntoService">
       <h4>Put in to Service</h4>
       <table class="term-contents">
       <tbody>
@@ -17065,7 +17331,7 @@ a maximum period of at least four years.</i></td>
         </tbody>
       </table>
     </section>
-           
+            
   </section>
   <section id="external-concepts">
     <p>DPV uses the following terms from [[RDF]] and [[RDFS]] with their defined meanings:</p>
@@ -17076,7 +17342,7 @@ a maximum period of at least four years.</i></td>
       <li id="rdf:Property"><dfn>rdf:Property</dfn> to denote a concept is a property or a relation</li>
       </ul>
     <p>The following external concepts are re-used within DPV:</p>
-    <h3>External</h3>                                                                                                                                                                                                                         
+    <h3>External</h3>                                                                                                                                                                                                                                    
   </section>
 </section>
 
@@ -17088,7 +17354,6 @@ a maximum period of at least four years.</i></td>
   <aside class="issue" data-number="261"></aside>
   <aside class="issue" data-number="281"></aside>
   <aside class="issue" data-number="282"></aside>
-  <aside class="issue" data-number="300"></aside>
 </section>
 
 <section id="funding-acknowledgements" class="notoc">

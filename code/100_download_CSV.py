@@ -371,6 +371,7 @@ DPV_FILES = {
             'aiact-sector',
             'aiact-prohibited-systems',
             'aiact-highrisk-systems',
+            'aiact-purpose-compatibility',
             ),
     },
     'eu-nis2': {
