@@ -115,135 +115,711 @@
 
 <section id="mapping">
   <h2>Mapping GDPR concepts to DPV</h2>
-  <aside class="issue" data-number="186"></aside>
-  <p>This draft mapping table shows how the DPV and EU-GDPR extension represents specific concepts within the GDPR.</p>
-  <table>
-    <thead>
+  <section id="mapping-definitions">
+    <h3>Definitions</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>GDPR concept</th>
+          <th>EU-GDPR concept</th>
+          <th>Parent concept</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+            <td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/art_4/par_1/oj">Art.4-1 Personal Data</a></td>
+            <td>[=PersonalData=]</td>
+            <td>`dpv:PersonalData`</td>
+        </tr>
+        <tr>
+            <td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/art_4/par_1/oj">Art.4-1 Data Subject</a></td>
+            <td>[=DataSubject=]</td>
+            <td>`dpv:DataSubject`</td>
+        </tr>
+        <tr>
+            <td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/art_4/par_2/oj">Art.4-2 Processing</a></td>
+            <td>[=Processing=]</td>
+            <td>`dpv:Processing`</td>
+        </tr>
+        <tr>
+            <td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/art_4/par_4/oj">Art.4-4 Profiling</a></td>
+            <td>[=Profiling=]</td>
+            <td>`dpv:Profiling`</td>
+        </tr>
+        <tr>
+            <td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/art_4/par_5/oj">Art.4-5 Pseudonymisation</a></td>
+            <td>[=Pseudonymisation=]</td>
+            <td>`dpv:Pseudonymisation`</td>
+        </tr>
+        <tr>
+            <td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/art_4/par_7/oj">Art.4-7 Controller</a></td>
+            <td>[=Controller=]</td>
+            <td>`dpv:DataController`</td>
+        </tr>
+        <tr>
+            <td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/art_4/par_8/oj">Art.4-8 Processor</a></td>
+            <td>[=Processor=]</td>
+            <td>`dpv:DataProcessor`</td>
+        </tr>
+        <tr>
+            <td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/art_4/par_9/oj">Art.4-9 Recipient</a></td>
+            <td>[=Recipient=]</td>
+            <td>`dpv:Recipient`</td>
+        </tr>
+        <tr>
+            <td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/art_4/par_10/oj">Art.4-10 Third Party</a></td>
+            <td>[=ThirdParty=]</td>
+            <td>`dpv:ThirdParty`</td>
+        </tr>
+        <tr>
+            <td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/art_4/par_11/oj">Art.4-11 Consent</a></td>
+            <td>[=Consent=]</td>
+            <td>`dpv:Consent`</td>
+        </tr>
+        <tr>
+            <td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/art_4/par_12/oj">Art.4-12 Personal Data Breach</a></td>
+            <td>[=DataBreach=]</td>
+            <td>`risk:DataBreach`</td>
+        </tr>
+        <tr>
+            <td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/art_4/par_13/oj">Art.4-13 Genetic Data</a></td>
+            <td>[=GeneticData=]</td>
+            <td>`pd:Genetic`</td>
+        </tr>
+        <tr>
+            <td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/art_4/par_14/oj">Art.4-14 Biometric Data</a></td>
+            <td>[=BiometricData=]</td>
+            <td>`pd:Biometric`</td>
+        </tr>
+        <tr>
+            <td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/art_4/par_15/oj">Art.4-15 Health Data</a></td>
+            <td>[=HealthData=]</td>
+            <td>`pd:MedicalHealth`</td>
+        </tr>
+        <tr>
+            <td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/art_4/par_16/oj">Art.4-16 Main Establishment</a></td>
+            <td>[=MainEstablishment=]</td>
+            <td>`dpv:Organisation`</td>
+        </tr>
+        <tr>
+            <td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/art_4/par_17/oj">Art.4-17 Representative</a></td>
+            <td>[=Representative=]</td>
+            <td>`dpv:Representative`</td>
+        </tr>
+        <tr>
+            <td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/art_4/par_20/oj">Art.4-20 Binding Corporate Rules</a></td>
+            <td>[=BindingCorporateRules=]</td>
+            <td>`dpv:OrganisationalMeasure`</td>
+        </tr>
+        <tr>
+            <td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/art_4/par_21/oj">Art.4-21 Supervisory Authority</a></td>
+            <td>[=DataProtectionAuthority=]</td>
+            <td>`dpv:DataProtectionAuthority`</td>
+        </tr>
+        <tr>
+            <td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/art_4/par_22/oj">Art.4-22 Concerned Supervisory Authority</a></td>
+            <td>[=ConcernedSupervisoryAuthority=]</td>
+            <td>`dpv:DataProtectionAuthority`</td>
+        </tr>
+        <tr>
+            <td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/art_4/par_23/oj">Art.4-23 Cross Border Processing</a></td>
+            <td>[=CrossBorderProcessing=]</td>
+            <td>`dpv:Processing`</td>
+        </tr>
+        <tr>
+            <td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/art_4/par_25/oj">Art.4-25 Information Society Service</a></td>
+            <td>[=InformationSocietyService=]</td>
+            <td>`dpv:Service`</td>
+        </tr>
+        <tr>
+            <td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/art_4/par_26/oj">Art.4-26 International Organisation</a></td>
+            <td>[=InternationalOrganisation=]</td>
+            <td>`dpv:InternationalOrganisation`</td>
+        </tr> 
+      </tbody>
+    </table>
+  </section>
+  <section>
+    <h3>Articles</h3>
+        <table>
       <tr>
-        <th>GDPR concept</th>
-        <th>EU-GDPR concept</th>
-        <th>Parent concept</th>
+          <td>Article</td>
+          <td>Description</td>
+          <td>Relevant Concepts</td>
+          <td>Coverage</td>
       </tr>
-    </thead>
-    <tbody>
       <tr>
-          <td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/art_4/par_1/oj">Art.4-1 Personal Data</a></td>
-          <td>[=PersonalData=]</td>
-          <td>`dpv:PersonalData`</td>
+          <td>1</td>
+          <td>Subject-matter and objectives</td>
+          <td></td>
+          <td>out of scope</td>
       </tr>
       <tr>
-          <td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/art_4/par_1/oj">Art.4-1 Data Subject</a></td>
-          <td>[=DataSubject=]</td>
-          <td>`dpv:DataSubject`</td>
+          <td>2</td>
+          <td>Material Scope</td>
+          <td>[=PersonalData=], [=Processing=]</td>
+          <td>out of scope</td>
       </tr>
       <tr>
-          <td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/art_4/par_2/oj">Art.4-2 Processing</a></td>
-          <td>[=Processing=]</td>
-          <td>`dpv:Processing`</td>
+          <td>3</td>
+          <td>Territorial Scope</td>
+          <td>concepts to represent existence of jurisdiction e.g. personal data, controller, EU</td>
+          <td>in scope, covered at a conceptual level</td>
       </tr>
       <tr>
-          <td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/art_4/par_4/oj">Art.4-4 Profiling</a></td>
-          <td>[=Profiling=]</td>
-          <td>`dpv:Profiling`</td>
+          <td>4</td>
+          <td>Definitions</td>
+          <td><a href="#mapping-definitions">definitions section</a></td>
+          <td>in scope, covered fully regarding information/activity</td>
       </tr>
       <tr>
-          <td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/art_4/par_5/oj">Art.4-5 Pseudonymisation</a></td>
-          <td>[=Pseudonymisation=]</td>
-          <td>`dpv:Pseudonymisation`</td>
+          <td>5</td>
+          <td>Principles relating to processing of personal data</td>
+          <td><a href="#vocab-principles">principles</a></td>
+          <td>in scope, covered fully regarding information/activity</td>
       </tr>
       <tr>
-          <td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/art_4/par_7/oj">Art.4-7 Controller</a></td>
-          <td>[=Controller=]</td>
-          <td>`dpv:DataController`</td>
+          <td>6</td>
+          <td>Lawfulness of processing</td>
+          <td>{{anchor('dpv:LegalBasis')}} with <a href="#vocab-legal-basis">GDPR legal bases</a></td>
+          <td>in scope, covered fully regarding information/activity</td>
       </tr>
       <tr>
-          <td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/art_4/par_8/oj">Art.4-8 Processor</a></td>
-          <td>[=Processor=]</td>
-          <td>`dpv:DataProcessor`</td>
+          <td>7</td>
+          <td>Conditions for consent</td>
+          <td><a href="https://w3id.org/dpv/modules/legal_basisvocab-legal-basis-consent">DPV consent section</a></td>
+          <td>in scope, covered, conditions for valid consent missing</td>
       </tr>
       <tr>
-          <td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/art_4/par_9/oj">Art.4-9 Recipient</a></td>
-          <td>[=Recipient=]</td>
-          <td>`dpv:Recipient`</td>
+          <td>8</td>
+          <td>Conditions applicable to child&#39;s consent in relation to information society services</td>
+          <td>{{anchor('dpv:ParentOfDataSubject')}}, {{anchor('dpv:GuardianOfDataSubject')}}, {{anchor('dpv:Consent')}}</td>
+          <td>in scope, covered at a conceptual level</td>
       </tr>
       <tr>
-          <td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/art_4/par_10/oj">Art.4-10 Third Party</a></td>
-          <td>[=ThirdParty=]</td>
-          <td>`dpv:ThirdParty`</td>
+          <td>9</td>
+          <td>Processing of special categories of personal data</td>
+          <td>{{anchor('dpv:LegalBasis')}} with <a href="#vocab-legal-basis">GDPR legal bases</a></td>
+          <td>in scope, covered fully regarding information/activity</td>
       </tr>
       <tr>
-          <td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/art_4/par_11/oj">Art.4-11 Consent</a></td>
-          <td>[=Consent=]</td>
-          <td>`dpv:Consent`</td>
+          <td>10</td>
+          <td>Processing of personal data relating to criminal convictions and offences</td>
+          <td>{{anchor('dpv:OfficialAuthorityOfController')}} or {{anchor('dpv:LegalEntity')}}</td>
+          <td>in scope, but not covered at all</td>
       </tr>
       <tr>
-          <td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/art_4/par_12/oj">Art.4-12 Personal Data Breach</a></td>
-          <td>[=DataBreach=]</td>
-          <td>`risk:DataBreach`</td>
+          <td>11</td>
+          <td>Processing which does not require identification</td>
+          <td></td>
+          <td>in scope, but not covered at all</td>
       </tr>
       <tr>
-          <td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/art_4/par_13/oj">Art.4-13 Genetic Data</a></td>
-          <td>[=GeneticData=]</td>
-          <td>`pd:Genetic`</td>
+          <td>12</td>
+          <td>Transparent information, communication and modalities for the exercise of the rights of the data subject.</td>
+          <td>{{anchor('dpv:CommunicationManagement')}}, {{anchor('eu-gdpr:TransparencyPrinciple')}}, {{anchor('dpv:DataSubjectRightsManagement')}}, [[JUSTIFICATIONS]]</td>
+          <td>in scope, covered fully regarding information/activity</td>
       </tr>
       <tr>
-          <td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/art_4/par_14/oj">Art.4-14 Biometric Data</a></td>
-          <td>[=BiometricData=]</td>
-          <td>`pd:Biometric`</td>
+          <td>13</td>
+          <td>Information to be provided where personal data are collected from data subject</td>
+          <td>{{anchor('dpv:DataSubjectRight')}}, {{anchor('eu-gdpr:A13')}}, <a href="#vocab-rights">GDPR rights</a></td>
+          <td>in scope, covered fully regarding information/activity</td>
       </tr>
       <tr>
-          <td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/art_4/par_15/oj">Art.4-15 Health Data</a></td>
-          <td>[=HealthData=]</td>
-          <td>`pd:MedicalHealth`</td>
+          <td>14</td>
+          <td>Information to be provided where personal data are collected from othersources</td>
+          <td>{{anchor('eu-gdpr:A14')}}, <a href="#vocab-rights">GDPR rights</a>,</td>
+          <td>in scope, covered fully regarding information/activity</td>
       </tr>
       <tr>
-          <td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/art_4/par_16/oj">Art.4-16 Main Establishment</a></td>
-          <td>[=MainEstablishment=]</td>
-          <td>`dpv:Organisation`</td>
+          <td>15</td>
+          <td>Right to access by data subject</td>
+          <td>{{anchor('eu-gdpr:A15')}}, <a href="#vocab-rights">GDPR rights</a>,</td>
+          <td>in scope, covered fully regarding information/activity</td>
       </tr>
       <tr>
-          <td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/art_4/par_17/oj">Art.4-17 Representative</a></td>
-          <td>[=Representative=]</td>
-          <td>`dpv:Representative`</td>
+          <td>16</td>
+          <td>Right to rectification</td>
+          <td>{{anchor('eu-gdpr:A16')}}, <a href="#vocab-rights">GDPR rights</a>,</td>
+          <td>in scope, covered fully regarding information/activity</td>
       </tr>
       <tr>
-          <td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/art_4/par_20/oj">Art.4-20 Binding Corporate Rules</a></td>
-          <td>[=BindingCorporateRules=]</td>
-          <td>`dpv:OrganisationalMeasure`</td>
+          <td>17</td>
+          <td>Right to erasure</td>
+          <td>{{anchor('eu-gdpr:A17')}}, <a href="#vocab-rights">GDPR rights</a>,</td>
+          <td>in scope, covered fully regarding information/activity</td>
       </tr>
       <tr>
-          <td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/art_4/par_21/oj">Art.4-21 Supervisory Authority</a></td>
-          <td>[=DataProtectionAuthority=]</td>
-          <td>`dpv:DataProtectionAuthority`</td>
+          <td>18</td>
+          <td>Right to restriction of processing</td>
+          <td>{{anchor('eu-gdpr:A18')}}, <a href="#vocab-rights">GDPR rights</a>,</td>
+          <td>in scope, covered fully regarding information/activity</td>
       </tr>
       <tr>
-          <td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/art_4/par_22/oj">Art.4-22 Concerned Supervisory Authority</a></td>
-          <td>[=ConcernedSupervisoryAuthority=]</td>
-          <td>`dpv:DataProtectionAuthority`</td>
+          <td>19</td>
+          <td>Notification obligation regarding rectification or erasure of personal dtaa or restriction of processing</td>
+          <td>{{anchor('eu-gdpr:A19')}}, <a href="#vocab-rights">GDPR rights</a>,</td>
+          <td>in scope, covered fully regarding information/activity</td>
       </tr>
       <tr>
-          <td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/art_4/par_23/oj">Art.4-23 Cross Border Processing</a></td>
-          <td>[=CrossBorderProcessing=]</td>
-          <td>`dpv:Processing`</td>
+          <td>20</td>
+          <td>Right to data portability</td>
+          <td>{{anchor('eu-gdpr:A20')}}, <a href="#vocab-rights">GDPR rights</a>,</td>
+          <td>in scope, covered fully regarding information/activity</td>
       </tr>
       <tr>
-          <td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/art_4/par_25/oj">Art.4-25 Information Society Service</a></td>
-          <td>[=InformationSocietyService=]</td>
-          <td>`dpv:Service`</td>
+          <td>21</td>
+          <td>Right to object</td>
+          <td>{{anchor('eu-gdpr:A21')}}, <a href="#vocab-rights">GDPR rights</a>,</td>
+          <td>in scope, covered fully regarding information/activity</td>
       </tr>
       <tr>
-          <td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/art_4/par_26/oj">Art.4-26 International Organisation</a></td>
-          <td>[=InternationalOrganisation=]</td>
-          <td>`dpv:InternationalOrganisation`</td>
-      </tr> 
-    </tbody>
-  </table>
+          <td>22</td>
+          <td>Automated individual decision-making, including profiling</td>
+          <td>{{anchor('eu-gdpr:A22')}}, <a href="#vocab-rights">GDPR rights</a>,</td>
+          <td>in scope, covered fully regarding information/activity</td>
+      </tr>
+      <tr>
+          <td>23</td>
+          <td>Restrictions</td>
+          <td></td>
+          <td>in scope, but not covered at all</td>
+      </tr>
+      <tr>
+          <td>24</td>
+          <td>Responsibility of controller</td>
+          <td>[=Controller=], <a href="https://w3id.org/dpv/modules/TOM">DPV's technical / organisational measures</a></td>
+          <td>in scope, but not covered at all</td>
+      </tr>
+      <tr>
+          <td>25</td>
+          <td>Data protection by design and by default</td>
+          <td><a href="https://w3id.org/dpv/modules/TOM">DPV's technical / organisational measures</a> with [[RISK]] extension</td>
+          <td>in scope, covered fully regarding information/activity</td>
+      </tr>
+      <tr>
+          <td>26</td>
+          <td>Joint Controller</td>
+          <td>{{anchor('dpv:JointDataControllers')}}, <a href="https://w3id.org/dpv/modules/TOM#tom-agreements">agreements</a></td>
+          <td>in scope, covered fully regarding information/activity</td>
+      </tr>
+      <tr>
+          <td>27</td>
+          <td>Representatives of controllers or processors not established in the Union</td>
+          <td>{{anchor('dpv:Representative')}}, <a href="#vocab-entities">indicating establishment</a></td>
+          <td>in scope, covered fully regarding information/activity</td>
+      </tr>
+      <tr>
+          <td>28</td>
+          <td>Processor</td>
+          <td>[=Processor=], <a href="https://w3id.org/dpv/modules/TOM#tom-agreements">agreements</a></td>
+          <td>in scope, covered fully regarding information/activity</td>
+      </tr>
+      <tr>
+          <td>29</td>
+          <td>Processing under the authority of the controller or processor</td>
+          <td><a href="https://w3id.org/dpv/modules/TOM#tom-agreements">agreements</a></td>
+          <td>in scope, covered fully regarding information/activity</td>
+      </tr>
+      <tr>
+          <td>30</td>
+          <td>Records of processing activities</td>
+          <td>{{anchor('dpv:ROPA')}}</td>
+          <td>in scope, covered fully regarding information/activity</td>
+      </tr>
+      <tr>
+          <td>31</td>
+          <td>Cooperation with supervisory authority</td>
+          <td>[=DataProtectionAuthority=] with <a href="#vocab-entities-authorities">concerned authorities</a></td>
+          <td>in scope, covered fully regarding information/activity</td>
+      </tr>
+      <tr>
+          <td>32</td>
+          <td>Security of processing</td>
+          <td><a href="https://w3id.org/dpv/modules/TOM">DPV's technical / organisational measures</a></td>
+          <td>in scope, covered fully regarding information/activity</td>
+      </tr>
+      <tr>
+          <td>33</td>
+          <td>Notification of a personal data breach to the supervisory authority</td>
+          <td><a href="#vocab-data-breach">data breach</a></td>
+          <td>in scope, covered fully regarding information/activity</td>
+      </tr>
+      <tr>
+          <td>34</td>
+          <td>Communication of a personal data breach to the data subject</td>
+          <td><a href="#vocab-data-breach">data breach</a></td>
+          <td>in scope, covered fully regarding information/activity</td>
+      </tr>
+      <tr>
+          <td>35</td>
+          <td>Data protection impact assessment</td>
+          <td><a href="#vocab-dpia">DPIA</a></td>
+          <td>in scope, covered fully regarding information/activity</td>
+      </tr>
+      <tr>
+          <td>36</td>
+          <td>Prior consultation</td>
+          <td>{{anchor('dpv:ConsultationwithAuthority')}}, {{anchor('dpv:')}} ConsultationWithDPO</td>
+          <td>in scope, covered fully regarding information/activity</td>
+      </tr>
+      <tr>
+          <td>37</td>
+          <td>Designation of the data protection officer</td>
+          <td>{{anchor('dpv:DataProtectionOfficer')}}</td>
+          <td>out of scope</td>
+      </tr>
+      <tr>
+          <td>38</td>
+          <td>Position of the data protection officer</td>
+          <td>{{anchor('dpv:DataProtectionOfficer')}}</td>
+          <td>in scope, covered fully regarding information/activity</td>
+      </tr>
+      <tr>
+          <td>39</td>
+          <td>Tasks of the data protection officer</td>
+          <td>{{anchor('dpv:DataProtectionOfficer')}}</td>
+          <td>out of scope</td>
+      </tr>
+      <tr>
+          <td>40</td>
+          <td>Codes of conduct</td>
+          <td>{{anchor('dpv:CodeOfConduct')}}</td>
+          <td>in scope, covered fully regarding information/activity</td>
+      </tr>
+      <tr>
+          <td>41</td>
+          <td>Monitoring of approved codes of conduct</td>
+          <td></td>
+          <td>out of scope</td>
+      </tr>
+      <tr>
+          <td>42</td>
+          <td>Certification</td>
+          <td>{{anchor('dpv:Certification')}}</td>
+          <td>in scope, covered fully regarding information/activity</td>
+      </tr>
+      <tr>
+          <td>43</td>
+          <td>Certification Bodies</td>
+          <td></td>
+          <td>out of scope</td>
+      </tr>
+      <tr>
+          <td>44</td>
+          <td>General principle for transfers</td>
+          <td>{{anchor('dpv:CrossBorderTransfer')}}</td>
+          <td>in scope, covered fully regarding information/activity</td>
+      </tr>
+      <tr>
+          <td>45</td>
+          <td>Transfer on the basis of an adequacy decision</td>
+          <td>legal-eu:Adequacy-EU-concepts, {{anchor('eu-gdpr:AdequacyDecision')}}</td>
+          <td>in scope, covered fully regarding information/activity</td>
+      </tr>
+      <tr>
+          <td>46</td>
+          <td>Transfer subject to appropriate safeguards</td>
+          <td>{{anchor('dpv:SafeguardForDataTransfer')}}, {{anchor('eu-gdpr:A46')}} concepts</td>
+          <td>in scope, covered fully regarding information/activity</td>
+      </tr>
+      <tr>
+          <td>47</td>
+          <td>Binding corporate rules</td>
+          <td>{{anchor('eu-gdpr:BindingCorporateRules')}}</td>
+          <td>in scope, covered fully regarding information/activity</td>
+      </tr>
+      <tr>
+          <td>48</td>
+          <td>Transfer or disclosures not authoriased by Union law</td>
+          <td>{{anchor('dpv:SensitivityLevel')}}</td>
+          <td>out of scope</td>
+      </tr>
+      <tr>
+          <td>49</td>
+          <td>Derogations for specific situations (datatransfers)</td>
+          <td>{{anchor('eu-gdpr:A49')}} concepts</td>
+          <td>in scope, covered fully regarding information/activity</td>
+      </tr>
+      <tr>
+          <td>50</td>
+          <td>International cooperation for tthe protection of personal data</td>
+          <td></td>
+          <td>out of scope</td>
+      </tr>
+      <tr>
+          <td>51</td>
+          <td>Supervisory Authority</td>
+          <td>[=DataProtectionAuthority=] with <a href="#vocab-entities-authorities">concerned authorities</a></td>
+          <td>in scope, covered fully regarding information/activity</td>
+      </tr>
+      <tr>
+          <td>52</td>
+          <td>Independence</td>
+          <td></td>
+          <td>out of scope</td>
+      </tr>
+      <tr>
+          <td>53</td>
+          <td>General conditions for the members of the supervisory authority</td>
+          <td></td>
+          <td>out of scope</td>
+      </tr>
+      <tr>
+          <td>54</td>
+          <td>Rules on the establishment of the supervisory authority</td>
+          <td></td>
+          <td>out of scope</td>
+      </tr>
+      <tr>
+          <td>55</td>
+          <td>Competence</td>
+          <td></td>
+          <td>out of scope</td>
+      </tr>
+      <tr>
+          <td>56</td>
+          <td>Competence of lead supervisory authority</td>
+          <td>[=DataProtectionAuthority=] with <a href="#vocab-entities-authorities">concerned authorities</a></td>
+          <td>in scope, covered fully regarding information/activity</td>
+      </tr>
+      <tr>
+          <td>57</td>
+          <td>Tasks (for supervisory authorities)</td>
+          <td></td>
+          <td>out of scope</td>
+      </tr>
+      <tr>
+          <td>58</td>
+          <td>Powers</td>
+          <td></td>
+          <td>out of scope</td>
+      </tr>
+      <tr>
+          <td>59</td>
+          <td>Activity report</td>
+          <td></td>
+          <td>out of scope</td>
+      </tr>
+      <tr>
+          <td>60</td>
+          <td>Cooperation between the lead supervisory authority and the other supervisory authorities concerned</td>
+          <td></td>
+          <td>out of scope</td>
+      </tr>
+      <tr>
+          <td>61</td>
+          <td>Mutual assistance</td>
+          <td></td>
+          <td>out of scope</td>
+      </tr>
+      <tr>
+          <td>62</td>
+          <td>Joint operations of supervisory authorities</td>
+          <td></td>
+          <td>out of scope</td>
+      </tr>
+      <tr>
+          <td>63</td>
+          <td>Consistency mechanism</td>
+          <td></td>
+          <td>out of scope</td>
+      </tr>
+      <tr>
+          <td>64</td>
+          <td>Opinion of the Board</td>
+          <td></td>
+          <td>in scope, covered at a conceptual level</td>
+      </tr>
+      <tr>
+          <td>65</td>
+          <td>Dispute Resolution by the Board</td>
+          <td></td>
+          <td>in scope, covered partially regarding information/activity</td>
+      </tr>
+      <tr>
+          <td>66</td>
+          <td>Urgency procedure</td>
+          <td></td>
+          <td>out of scope</td>
+      </tr>
+      <tr>
+          <td>67</td>
+          <td>Exchange of information</td>
+          <td></td>
+          <td>out of scope</td>
+      </tr>
+      <tr>
+          <td>68</td>
+          <td>European Data Protection Board</td>
+          <td>{{anchor('legal-eu:DPA-EDPB')}}</td>
+          <td>in scope, but not covered at all</td>
+      </tr>
+      <tr>
+          <td>69</td>
+          <td>Independence</td>
+          <td></td>
+          <td>out of scope</td>
+      </tr>
+      <tr>
+          <td>70</td>
+          <td>Tasks of the Board</td>
+          <td></td>
+          <td>out of scope</td>
+      </tr>
+      <tr>
+          <td>71</td>
+          <td>Reports</td>
+          <td></td>
+          <td>out of scope</td>
+      </tr>
+      <tr>
+          <td>72</td>
+          <td>Procedure</td>
+          <td></td>
+          <td>out of scope</td>
+      </tr>
+      <tr>
+          <td>73</td>
+          <td>Chair</td>
+          <td></td>
+          <td>out of scope</td>
+      </tr>
+      <tr>
+          <td>74</td>
+          <td>Tasks of the Chair</td>
+          <td></td>
+          <td>out of scope</td>
+      </tr>
+      <tr>
+          <td>75</td>
+          <td>Secretariat</td>
+          <td></td>
+          <td>out of scope</td>
+      </tr>
+      <tr>
+          <td>76</td>
+          <td>Confidentiality</td>
+          <td></td>
+          <td>out of scope</td>
+      </tr>
+      <tr>
+          <td>77</td>
+          <td>Right to lodge a complaint with a supervisory authority</td>
+          <td>{{anchor('eu-gdpr:A77')}}, <a href="#vocab-rights">GDPR rights</a>,</td>
+          <td>in scope, covered fully regarding information/activity</td>
+      </tr>
+      <tr>
+          <td>78</td>
+          <td>Right to an effective judicial remedy against a supervisory authority</td>
+          <td>{{anchor('eu-gdpr:A78')}}, <a href="#vocab-rights">GDPR rights</a>,</td>
+          <td>in scope, covered fully regarding information/activity</td>
+      </tr>
+      <tr>
+          <td>79</td>
+          <td>Right to an effective judicial remedy against a controller or processor</td>
+          <td>{{anchor('eu-gdpr:A79')}}, <a href="#vocab-rights">GDPR rights</a>,</td>
+          <td>in scope, covered fully regarding information/activity</td>
+      </tr>
+      <tr>
+          <td>80</td>
+          <td>Representation of Data Subjects</td>
+          <td>{{anchor('dpv:Representative')}}</td>
+          <td>in scope, but not covered at all</td>
+      </tr>
+      <tr>
+          <td>81</td>
+          <td>Suspension of proceedings</td>
+          <td></td>
+          <td>out of scope</td>
+      </tr>
+      <tr>
+          <td>82</td>
+          <td>Right to Compensation and liability</td>
+          <td></td>
+          <td>in scope, but not covered at all</td>
+      </tr>
+      <tr>
+          <td>83</td>
+          <td>General conditions for imposing administrative fines</td>
+          <td></td>
+          <td>in scope, but not covered at all</td>
+      </tr>
+      <tr>
+          <td>84</td>
+          <td>Penalties</td>
+          <td></td>
+          <td>in scope, but not covered at all</td>
+      </tr>
+      <tr>
+          <td>85</td>
+          <td>Processing and freedom of expression and information</td>
+          <td>[[JUSTIFICATIONS]]</td>
+          <td>in scope, covered at a conceptual level</td>
+      </tr>
+      <tr>
+          <td>86</td>
+          <td>Processing and public access to official documents</td>
+          <td></td>
+          <td>out of scope</td>
+      </tr>
+      <tr>
+          <td>87</td>
+          <td>Processing of the national identiofication number</td>
+          <td></td>
+          <td>out of scope</td>
+      </tr>
+      <tr>
+          <td>88</td>
+          <td>Processing in the context of employment</td>
+          <td></td>
+          <td>out of scope</td>
+      </tr>
+      <tr>
+          <td>89</td>
+          <td>Safeguards and derogations relating to processing for archiving purposes in the public interest, scientific or historical research purposes or statistical purposes</td>
+          <td><a href="https://w3id.org/dpv/modules/TOM">DPV's technical / organisational measures</a></td>
+          <td>in scope, but not covered at all</td>
+      </tr>
+      <tr>
+          <td>90</td>
+          <td>Obligations of secrecy</td>
+          <td></td>
+          <td>out of scope</td>
+      </tr>
+      <tr>
+          <td>91</td>
+          <td>Existing data protection rules of churches and religious associations</td>
+          <td>{{anchor('dpv:ReligiousAssociations')}}</td>
+          <td>in scope, covered fully regarding information/activity</td>
+      </tr>
+      <tr>
+          <td>92</td>
+          <td>Exercise of delegation</td>
+          <td>{{anchor('dpv:Authority')}}</td>
+          <td>in scope, covered fully regarding information/activity</td>
+      </tr>
+      <tr>
+          <td>93</td>
+          <td>Committee procedures</td>
+          <td></td>
+          <td>out of scope</td>
+      </tr>
+      <tr>
+          <td>94-99</td>
+          <td>Final provisions</td>
+          <td></td>
+          <td>out of scope</td>
+      </tr>
+    </table>
+  </section>
 </section>
 
 {% block VOCAB %}
   <section id="vocab-legal-basis">
     <h2>Legal Basis</h2>
-    <p>GDPR Article 6 specifies that it is mandatory for every processing to have one (or more) legal basis that justifies its compliance. These are represented as <a href="#vocab-legal-basis-core">Core Legal Basis</a> concepts by extending relevant <code>dpv:LegalBasis</code> concepts, such as for consent or contract. Similarly, Article 9 legal basis are represented as <a href="#vocab-legal-basis-special">Special Category Legal Basis</a>, and those from Articles 45, 46, and 49 are represented as instances of <code>dpv:DataTransferLegalBasis</code> to create <a href="#vocab-legal-basis-data-transfer">Data Transfer Legal Basis</a>.</p>
+    <p>GDPR Article 6 specifies that it is mandatory for every processing to have one (or more) legal basis that justifies its compliance. These are represented as <a href="#vocab-legal-basis-core">Core Legal Basis</a> concepts by extending relevant {{anchor('dpv:LegalBasis')}} concepts, such as for consent or contract. Similarly, Article 9 legal basis are represented as <a href="#vocab-legal-basis-special">Special Category Legal Basis</a>, and those from Articles 45, 46, and 49 are represented as instances of <code>dpv:DataTransferLegalBasis</code> to create <a href="#vocab-legal-basis-data-transfer">Data Transfer Legal Basis</a>.</p>
     <aside class="note" title="DPV does not define validity of legal basis">
       <p>[[DPV]] and the [[EU-GDPR]] extension represents legal basis and their use as well as validity as concepts, and evaluating compliance or assessing the validity of specific instances is not in the scope of this work. For example, determining whether an instance of given consent is valid, or the appropriateness of a legal basis for its application in a use-case. The DPVCG is interested in providing "helpful assistance" to support such tasks through its concepts, and welcomes discussions and contributions for the same. Planned work regarding this includes providing 'hints' or 'suggestions' for which [[EU-GDPR]] legal basis can be used for specific [[DPV]] purposes based on authoritative guidance and case law.</p>
     </aside>
