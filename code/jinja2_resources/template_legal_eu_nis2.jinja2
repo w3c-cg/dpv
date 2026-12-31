@@ -1,6 +1,6 @@
 {% from 'macro_term_table.jinja2' import table_classes %}
 {% from 'macro_term_table.jinja2' import table_properties %}
-{% from 'macro_term_table.jinja2' import list_hierarchy, index_concepts %}
+{% from 'macro_term_table.jinja2' import list_hierarchy, index_concepts, anchor %}
 {% from 'macro_dpv_document_family.jinja2' import dpv_document_family, sotd, funding_acknowledgements, contributors_list, authors_list %}
 <!DOCTYPE html>
 <html>
@@ -101,6 +101,258 @@
     </ul>
   </section>
 {% endblock INTRODUCTION %}
+
+  <section id="mapping">
+    <h2>Mapping NIS2 concepts to DPV</h2>
+    <table>
+      <tr>
+          <td>Article</td>
+          <td>Description</td>
+          <td>Existing concepts</td>
+          <td>Coverage Level</td>
+      </tr>
+      <tr>
+          <td>1</td>
+          <td>subject matter</td>
+          <td></td>
+          <td>Out of scope</td>
+      </tr>
+      <tr>
+          <td>2</td>
+          <td>scope</td>
+          <td></td>
+          <td>Out of scope</td>
+      </tr>
+      <tr>
+          <td>3</td>
+          <td>essential and important entities</td>
+          <td>{{anchor('dpv:Entity')}}</td>
+          <td>in scope, covered at a conceptual level</td>
+      </tr>
+      <tr>
+          <td>6</td>
+          <td>definitions</td>
+          <td></td>
+          <td>in scope, but not covered at all</td>
+      </tr>
+      <tr>
+          <td>7</td>
+          <td>national cybersecurity strategy</td>
+          <td>{{anchor('dpv:Policy')}}</td>
+          <td>in scope, covered at a conceptual level</td>
+      </tr>
+      <tr>
+          <td>8</td>
+          <td>competent authorities and single points of contact</td>
+          <td>{{anchor('dpv:Authority')}}</td>
+          <td>in scope, covered partially regarding information/activity</td>
+      </tr>
+      <tr>
+          <td>9</td>
+          <td>national cyber crisis management frameworks</td>
+          <td></td>
+          <td>in scope, but not covered at all</td>
+      </tr>
+      <tr>
+          <td>10</td>
+          <td>computer security incident response teams (CSIRTs)</td>
+          <td>{{anchor('dpv:IncidentManagementProcedures')}}</td>
+          <td>in scope, covered partially regarding information/activity</td>
+      </tr>
+      <tr>
+          <td>11</td>
+          <td>requirements, technical capabilities and tasks for CSIRTs</td>
+          <td>{{anchor('dpv:TechnicalStandard')}}</td>
+          <td>in scope, covered partially regarding information/activity</td>
+      </tr>
+      <tr>
+          <td>12</td>
+          <td>coordinated vulnerability disclosure and a European Vulnerability database</td>
+          <td>{{anchor('dpv:VulnerabilityTestingMethods')}}</td>
+          <td>in scope, covered at a conceptual level</td>
+      </tr>
+      <tr>
+          <td>13</td>
+          <td>cooperation at national level</td>
+          <td>{{anchor('dpv:hasJurisdiction')}} (relation)</td>
+          <td>in scope, but not covered at all</td>
+      </tr>
+      <tr>
+          <td>14</td>
+          <td>cooperation group</td>
+          <td></td>
+          <td>in scope, but not covered at all</td>
+      </tr>
+      <tr>
+          <td>15</td>
+          <td>CSIRTs network</td>
+          <td></td>
+          <td>in scope, but not covered at all</td>
+      </tr>
+      <tr>
+          <td>16</td>
+          <td>EU-CyCLONe</td>
+          <td></td>
+          <td>in scope, but not covered at all</td>
+      </tr>
+      <tr>
+          <td>17</td>
+          <td>International Cooperation</td>
+          <td></td>
+          <td>in scope, but not covered at all</td>
+      </tr>
+      <tr>
+          <td>18</td>
+          <td>Report on the state of cybersecurity in the Union</td>
+          <td>{{anchor('dpv:CybersecurityAssessment')}}</td>
+          <td>in scope, covered partially regarding information/activity</td>
+      </tr>
+      <tr>
+          <td>19</td>
+          <td>Peer Reviews</td>
+          <td>{{anchor('dpv:ReviewProcedure')}}</td>
+          <td>Out of scope</td>
+      </tr>
+      <tr>
+          <td>20</td>
+          <td>Governance</td>
+          <td>{{anchor('dpv:GovernanceProcedures')}}</td>
+          <td>in scope, covered at a conceptual level</td>
+      </tr>
+      <tr>
+          <td>21</td>
+          <td>Cybersecurity risk-management measures</td>
+          <td>{{anchor('dpv:OrganisationGovernance')}}, {{anchor('dpv:OrganisationRiskManagement')}}, [[RISK]] extension</td>
+          <td>in scope, covered partially regarding information/activity</td>
+      </tr>
+      <tr>
+          <td>22</td>
+          <td>Union level coordinated security risk assessments of critical supply chains</td>
+          <td>{{anchor('dpv:RiskAssessment')}}, {{anchor('dpv:SecurityAssessment')}}</td>
+          <td>in scope, but not covered at all</td>
+      </tr>
+      <tr>
+          <td>23</td>
+          <td>Reporting Obligation</td>
+          <td>{{anchor('dpv:SecurityIncidentRecord')}}, {{anchor('dpv:DataBreachNotice')}}, {{anchor('dpv:DataBreachNotification')}}, <a href="#vocab-notice">NIS2 notices</a></td>
+          <td>in scope, covered fully regarding information/activity</td>
+      </tr>
+      <tr>
+          <td>24</td>
+          <td>Use of European cybersecurity certification schemes</td>
+          <td>{{anchor('dpv:CertificationSeal')}}, {{anchor('dpv:Certification')}}, {{anchor('dpv:Seal')}}</td>
+          <td>in scope, covered partially regarding information/activity</td>
+      </tr>
+      <tr>
+          <td>25</td>
+          <td>Standardisation</td>
+          <td>{{anchor('dpv:OrganisationGovernance')}}, {{anchor('dpv:OrganisationRiskManagement')}}, {{anchor('dpv:StandardsConformance')}}, {{anchor('dpv:TechnicalStandard')}},</td>
+          <td>in scope, covered partially regarding information/activity</td>
+      </tr>
+      <tr>
+          <td>26</td>
+          <td>Jurisdiction and territoriality</td>
+          <td>{{anchor('dpv:Jurisdiction')}}</td>
+          <td>in scope, covered at a conceptual level</td>
+      </tr>
+      <tr>
+          <td>27</td>
+          <td>Registry of entities</td>
+          <td>{{anchor('dpv:PublicRegisterofEntities')}}</td>
+          <td>in scope, covered partially regarding information/activity</td>
+      </tr>
+      <tr>
+          <td>28</td>
+          <td>Database of domain name registration data</td>
+          <td></td>
+          <td>Out of scope</td>
+      </tr>
+      <tr>
+          <td>29</td>
+          <td>Cybersecurity inforation-sharing arrangements</td>
+          <td>{{anchor('dpv:DataAltruism')}}</td>
+          <td>in scope, but not covered at all</td>
+      </tr>
+      <tr>
+          <td>30</td>
+          <td>Voluntary notification of relevant information</td>
+          <td>{{anchor('dpv:SecurityIncidentRecord')}}, {{anchor('dpv:DataBreachNotice')}}, {{anchor('dpv:DataBreachNotification')}}, {{anchor('eu-nis2:EarlyWarningReport')}}, {{anchor('eu-nis2:IncidentAssessmentReport')}}, {{anchor('eu-nis2:FinalReport')}}</td>
+          <td>in scope, covered partially regarding information/activity</td>
+      </tr>
+      <tr>
+          <td>31</td>
+          <td>General aspects concerning supervision and enforcement</td>
+          <td>{{anchor('dpv:LawEnforcementOrganisation')}}</td>
+          <td>Out of scope</td>
+      </tr>
+      <tr>
+          <td>32</td>
+          <td>Supervisory and enforcement measures in relation to essential entities</td>
+          <td></td>
+          <td>Out of scope</td>
+      </tr>
+      <tr>
+          <td>33</td>
+          <td>Supervisory and enforcement measures in relation to important entities</td>
+          <td></td>
+          <td>Out of scope</td>
+      </tr>
+      <tr>
+          <td>34</td>
+          <td>General conditions for imposing admnistrative fines on essential and important entities</td>
+          <td></td>
+          <td>Out of scope</td>
+      </tr>
+      <tr>
+          <td>35</td>
+          <td>Infringements entailing a personal data breach</td>
+          <td>{{anchor('dpv:DataBreachNotice')}}, {{anchor('dpv:DataBreachNotification')}}</td>
+          <td>in scope, covered at a conceptual level</td>
+      </tr>
+      <tr>
+          <td>36</td>
+          <td>Penalties</td>
+          <td>{{anchor('dpv:LawEnforcementOrganisation')}}</td>
+          <td>Out of scope</td>
+      </tr>
+      <tr>
+          <td>37</td>
+          <td>Mutual Assistance</td>
+          <td>{{anchor('dpv:ReviewProcedure')}}</td>
+          <td>Out of scope</td>
+      </tr>
+      <tr>
+          <td>38</td>
+          <td>Exercise of Delegation (authority of Commission to adopt delegated acts)</td>
+          <td></td>
+          <td>Out of scope</td>
+      </tr>
+      <tr>
+          <td>39</td>
+          <td>Committee procedure</td>
+          <td></td>
+          <td>Out of scope</td>
+      </tr>
+      <tr>
+          <td>40</td>
+          <td>Review</td>
+          <td>{{anchor('dpv:ReviewProcedure')}}</td>
+          <td>Out of scope</td>
+      </tr>
+      <tr>
+          <td>41</td>
+          <td>Transposition</td>
+          <td></td>
+          <td>Out of scope</td>
+      </tr>
+      <tr>
+          <td>42-46</td>
+          <td>Amendments, Repeal and Entery into force</td>
+          <td></td>
+          <td>Out of scope</td>
+      </tr>
+    </table>
+  </section>
 {% block VOCAB %}
 
   <section id="vocab-notice">
