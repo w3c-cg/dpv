@@ -1,0 +1,5 @@
+Term,Label,Definition,ParentTerm,ParentType,RelatedTerms,Relation,Source,Usage,Created,Contributors,Status,,,,,,,,,,,,,,,,,,
+EHDSLawfulness,EHDS Lawfulness,Status or state associated with being lawful or legally compliant regarding EHDS,,dpv:Lawfulness,,,,,2026-12-21,"Harshvardhan J. Pandit, Beatriz Esteves",accepted,,,,,,,,,,,,,,,,,,
+EHDSCompliant,EHDS Compliant,State of being lawful or legally compliant for EHDS,eu-ehds:EHDSLawfulness,dpv:Lawfulness,,,,,2026-12-21,"Harshvardhan J. Pandit, Beatriz Esteves",accepted,,,,,,,,,,,,,,,,,,
+EHDSNonCompliant,EHDS Non-compliant,State of being unlawful or legally non-compliant for EHDS,eu-ehds:EHDSLawfulness,dpv:Lawfulness,,,,,2026-12-21,"Harshvardhan J. Pandit, Beatriz Esteves",accepted,,,,,,,,,,,,,,,,,,
+EHDSComplianceUnknown,EHDS Compliance Unknown,State where lawfulness or compliance with EHDS is unknown,eu-ehds:EHDSLawfulness,dpv:Lawfulness,,,,,2026-12-21,"Harshvardhan J. Pandit, Beatriz Esteves",accepted,,,,,,,,,,,,,,,,,,

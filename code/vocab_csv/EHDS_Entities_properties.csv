@@ -1,0 +1,4 @@
+Term,Label,Definition,domain,range,ParentProperty,RelatedTerms,Relation,Usage,Source,CreationDate,Modified,Status,Contributors,Resolution
+hasHDAB,has health data access body,,dpv:hasEntity,eu-ehds:HealthDataAccessBody,,,,,,2026-12-16,,accepted,"Beatriz Esteves, Marlin Kisia, Gabriela Kurteva, Julian Flake, Christian Draeger, Matthias Löbe",,,,,,,,,,,,,,
+hasDataUser,has data user,Indicates association with data user,,sector-health:DataUser,sector-health:hasDataUser,,,,,2026-12-21,,accepted,"Beatriz Esteves, Marlin Kisia, Gabriela Kurteva, Julian Flake, Christian Draeger, Matthias Löbe",,,,,,,,,,,,,,
+hasDataHolder,has data holder,Indicates association with data holder,,sector-health:DataHolder,sector-health:hasDataHolder,,,,,2026-12-21,,accepted,"Beatriz Esteves, Marlin Kisia, Gabriela Kurteva, Julian Flake, Christian Draeger, Matthias Löbe",,,,,,,,,,,,,,
