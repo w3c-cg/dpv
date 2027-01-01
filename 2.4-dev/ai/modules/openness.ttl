@@ -1,0 +1,404 @@
+@prefix ai: <https://w3id.org/dpv/ai#> .
+@prefix bibo: <http://purl.org/ontology/bibo/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dpv: <https://w3id.org/dpv#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix org: <http://www.w3.org/ns/org#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix profile: <http://www.w3.org/ns/dx/prof/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix role: <http://www.w3.org/ns/dx/prof/role/> .
+@prefix schema: <https://schema.org/> .
+@prefix scoro: <http://purl.org/spar/scoro/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix sw: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ai:ModelOpennessStatus a rdfs:Class,
+        skos:Concept ;
+    dct:contributor _:person-arthit-suriyawongkul,
+        _:person-dick-blankvoort,
+        _:person-harshvardhan-j-pandit ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source "AIA Article 2(12)"@en ;
+    rdfs:isDefinedBy ai: ;
+    rdfs:subClassOf dpv:Status ;
+    sw:term_status "accepted"@en ;
+    skos:broader dpv:Status ;
+    skos:definition "Status indicating the degree to which the model is considered open or closed"@en ;
+    skos:inScheme ai:openness-classes ;
+    skos:prefLabel "Model Openness Status"@en .
+
+ai:ModelStatusClosed a rdfs:Class,
+        skos:Concept,
+        ai:ModelOpennessStatus ;
+    dct:contributor _:person-arthit-suriyawongkul,
+        _:person-dick-blankvoort,
+        _:person-harshvardhan-j-pandit ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source "AIA Article 2(12)"@en ;
+    rdfs:isDefinedBy ai: ;
+    sw:term_status "accepted"@en ;
+    skos:broader ai:ModelOpennessStatus ;
+    skos:definition "Status indicating the model is considered closed (without strictly defining according to what criteria)"@en ;
+    skos:inScheme ai:openness-classes ;
+    skos:prefLabel "Model Status - Closed"@en .
+
+ai:ModelStatusMOF a rdfs:Class,
+        skos:Concept ;
+    dct:contributor _:person-arthit-suriyawongkul,
+        _:person-dick-blankvoort,
+        _:person-harshvardhan-j-pandit ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source _:bf210b1e18e3c73e410c1f88b849590a4 ;
+    rdfs:isDefinedBy ai: ;
+    rdfs:subClassOf ai:ModelOpennessStatus ;
+    sw:term_status "accepted"@en ;
+    skos:broader ai:ModelOpennessStatus ;
+    skos:definition "Status indicating the model meets the criteria for openness under one of the Model Openness Framework (MOF) classes"@en ;
+    skos:inScheme ai:openness-classes ;
+    skos:prefLabel "Model Status per MOF"@en ;
+    skos:scopeNote "This is a broad concept representing all MOF open classes. See the specific concepts representing each of the MOF classes provided in this vocabulary"@en .
+
+ai:ModelStatusMOFClassI a rdfs:Class,
+        skos:Concept,
+        ai:ModelStatusMOF ;
+    dct:contributor _:person-arthit-suriyawongkul,
+        _:person-dick-blankvoort,
+        _:person-harshvardhan-j-pandit ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source _:bf210b1e18e3c73e410c1f88b849590a4 ;
+    rdfs:isDefinedBy ai: ;
+    sw:term_status "accepted"@en ;
+    skos:broader ai:ModelStatusOpenSource ;
+    skos:definition "Status indicating the model meets the criteria for Model Openness Framework (MOF) Class I i.e. it meets all Class II and Class III requirements and additionally also provides Research Paper, Datasets, Data Preprocessing Code, Intermediate Model Parameters, and optionally Model Metadata"@en ;
+    skos:inScheme ai:openness-classes ;
+    skos:prefLabel "Model Status MOF Class I - Open Science"@en .
+
+ai:ModelStatusMOFClassII a rdfs:Class,
+        skos:Concept,
+        ai:ModelStatusMOF ;
+    dct:contributor _:person-arthit-suriyawongkul,
+        _:person-dick-blankvoort,
+        _:person-harshvardhan-j-pandit ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source _:bf210b1e18e3c73e410c1f88b849590a4 ;
+    rdfs:isDefinedBy ai: ;
+    sw:term_status "accepted"@en ;
+    skos:broader ai:ModelStatusOpenSource ;
+    skos:definition "Status indicating the model meets the criteria for Model Openness Framework (MOF) Class II i.e. it meets all Class III requirements and additionally also provides Training, Validation, and Testing Code, Inference Code, Evaluation Code, Evaluation Data, Supporting Libraries, and Tools"@en ;
+    skos:inScheme ai:openness-classes ;
+    skos:prefLabel "Model Status MOF Class II - Open Tooling"@en .
+
+ai:ModelStatusMOFClassIII a rdfs:Class,
+        skos:Concept,
+        ai:ModelStatusMOF ;
+    dct:contributor _:person-arthit-suriyawongkul,
+        _:person-dick-blankvoort,
+        _:person-harshvardhan-j-pandit ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source _:bf210b1e18e3c73e410c1f88b849590a4 ;
+    rdfs:isDefinedBy ai: ;
+    sw:term_status "accepted"@en ;
+    skos:broader ai:ModelStatusOpenWeight ;
+    skos:definition "Status indicating the model meets the criteria for Model Openness Framework (MOF) Class I i.e. it provides  Model Architecture, Final Model Parameters, Technical Report or Research Paper, Evaluation Results, Model Card, Data Card, and optionally Sample Model Outputs"@en ;
+    skos:inScheme ai:openness-classes ;
+    skos:prefLabel "Model Status MOF Class-III - Open Model"@en .
+
+ai:ModelStatusMOFNone a rdfs:Class,
+        skos:Concept,
+        ai:ModelStatusMOF ;
+    dct:contributor _:person-arthit-suriyawongkul,
+        _:person-dick-blankvoort,
+        _:person-harshvardhan-j-pandit ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source _:bf210b1e18e3c73e410c1f88b849590a4 ;
+    rdfs:isDefinedBy ai: ;
+    sw:term_status "accepted"@en ;
+    skos:broader ai:ModelStatusClosed ;
+    skos:definition "Status indicating the model does not meet the criteria for any of the MOF Classes I-III"@en ;
+    skos:inScheme ai:openness-classes ;
+    skos:prefLabel "Model Status MOF None"@en .
+
+ai:ModelStatusOSAI a rdfs:Class,
+        skos:Concept ;
+    dct:contributor _:person-arthit-suriyawongkul,
+        _:person-dick-blankvoort,
+        _:person-harshvardhan-j-pandit ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source _:b9f2653c26d8b5f2f85c60aa23709f996 ;
+    rdfs:isDefinedBy ai: ;
+    rdfs:subClassOf ai:ModelOpennessStatus ;
+    sw:term_status "accepted"@en ;
+    skos:broader ai:ModelOpennessStatus ;
+    skos:definition "Status indicating whether the model meets the criteria for open source as defined by the Open Source AI Index (OSAI)"@en ;
+    skos:inScheme ai:openness-classes ;
+    skos:prefLabel "Model Status per OSAI"@en .
+
+ai:ModelStatusOSAINotOpen a rdfs:Class,
+        skos:Concept,
+        ai:ModelStatusOSAI ;
+    dct:contributor _:person-arthit-suriyawongkul,
+        _:person-dick-blankvoort,
+        _:person-harshvardhan-j-pandit ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source _:b9f2653c26d8b5f2f85c60aa23709f996 ;
+    rdfs:isDefinedBy ai: ;
+    sw:term_status "accepted"@en ;
+    skos:broader ai:ModelStatusClosed ;
+    skos:definition "Status indicating the model does not meet the criteria for open source defined by the Open Source AI Index (OSAI) where one or more of Model Weights, Training Code, Training Pipeline, Training Data, and Data Composition are not fully disclosed or shared"@en ;
+    skos:inScheme ai:openness-classes ;
+    skos:prefLabel "Model Status OSAI Not Open"@en .
+
+ai:ModelStatusOSAIOpen a rdfs:Class,
+        skos:Concept,
+        ai:ModelStatusOSAI ;
+    dct:contributor _:person-arthit-suriyawongkul,
+        _:person-dick-blankvoort,
+        _:person-harshvardhan-j-pandit ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source _:b9f2653c26d8b5f2f85c60aa23709f996 ;
+    rdfs:isDefinedBy ai: ;
+    sw:term_status "accepted"@en ;
+    skos:broader ai:ModelStatusOpenSource ;
+    skos:definition "Status indicating the model meets the criteria for open source defined by the Open Source AI Index (OSAI) where Model Weights, Training Code, Training Pipeline, Training Data, and Data Composition are fully disclosed or shared"@en ;
+    skos:inScheme ai:openness-classes ;
+    skos:prefLabel "Model Status OSAI Open"@en .
+
+ai:ModelStatusOpen a rdfs:Class,
+        skos:Concept,
+        ai:ModelOpennessStatus ;
+    dct:contributor _:person-arthit-suriyawongkul,
+        _:person-dick-blankvoort,
+        _:person-harshvardhan-j-pandit ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source "AIA Article 2(12)"@en ;
+    rdfs:isDefinedBy ai: ;
+    sw:term_status "accepted"@en ;
+    skos:broader ai:ModelOpennessStatus ;
+    skos:definition "Status indicating the model is considered open (without strictly defining according to what criteria)"@en ;
+    skos:inScheme ai:openness-classes ;
+    skos:prefLabel "Model Status - Open"@en ;
+    skos:scopeNote "Openness is a concept with several definitions across groups and jurisdictions, including as open source and open weights. This concept only represents the general notion of being open without specifying according to what criteria. To represent openness based on specific criteria, this concept should be expended. See provided concepts in this extention for specific forms of openness"@en .
+
+ai:ModelStatusOpenSource a rdfs:Class,
+        skos:Concept,
+        ai:ModelOpennessStatus ;
+    dct:contributor _:person-arthit-suriyawongkul,
+        _:person-dick-blankvoort,
+        _:person-harshvardhan-j-pandit ;
+    dct:created "2026-12-31"^^xsd:date ;
+    rdfs:isDefinedBy ai: ;
+    sw:term_status "accepted"@en ;
+    skos:broader ai:ModelStatusOpen ;
+    skos:definition "Status indicating a model is 'open source' i.e. the code or source for the model is available along with its weights"@en ;
+    skos:inScheme ai:openness-classes ;
+    skos:prefLabel "Model Status - Open Source"@en .
+
+ai:ModelStatusOpenWeight a rdfs:Class,
+        skos:Concept,
+        ai:ModelOpennessStatus ;
+    dct:contributor _:person-arthit-suriyawongkul,
+        _:person-dick-blankvoort,
+        _:person-harshvardhan-j-pandit ;
+    dct:created "2026-12-31"^^xsd:date ;
+    rdfs:isDefinedBy ai: ;
+    sw:term_status "accepted"@en ;
+    skos:broader ai:ModelStatusOpen ;
+    skos:definition "Status indicating a model is 'open weights' i.e. the code or source for the model is not available but its weights are available"@en ;
+    skos:inScheme ai:openness-classes ;
+    skos:prefLabel "Model Status - Open Weight"@en .
+
+ai:ModelStatusOpennessUnknown a rdfs:Class,
+        skos:Concept,
+        ai:ModelOpennessStatus ;
+    dct:contributor _:person-arthit-suriyawongkul,
+        _:person-dick-blankvoort,
+        _:person-harshvardhan-j-pandit ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source "AIA Article 2(12)"@en ;
+    rdfs:isDefinedBy ai: ;
+    sw:term_status "accepted"@en ;
+    skos:broader ai:ModelOpennessStatus ;
+    skos:definition "Status indicating the status of model being open or closed is currently unknown"@en ;
+    skos:inScheme ai:openness-classes ;
+    skos:prefLabel "Model Status - Openness Unknown"@en .
+
+ai:OSAIDConformant a rdfs:Class,
+        skos:Concept,
+        ai:OSAIDConformityStatus ;
+    dct:contributor _:person-arthit-suriyawongkul,
+        _:person-dick-blankvoort,
+        _:person-harshvardhan-j-pandit ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source _:ba8cd495b598d25d3dcc2932f36e734cf ;
+    rdfs:isDefinedBy ai: ;
+    sw:term_status "accepted"@en ;
+    skos:broader ai:OSAIDConformityStatus ;
+    skos:definition "Status indicating an AI system meets the requirements for Open Source AI as defined by the OSAID where the AI system is made freely available with all necessary code, data and parameters under legal terms approved by the Open Source Initiative"@en ;
+    skos:inScheme ai:openness-classes ;
+    skos:prefLabel "OSAID Conformant"@en .
+
+ai:OSAIDConformityStatus a rdfs:Class,
+        skos:Concept ;
+    dct:contributor _:person-arthit-suriyawongkul,
+        _:person-dick-blankvoort,
+        _:person-harshvardhan-j-pandit ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source _:ba8cd495b598d25d3dcc2932f36e734cf ;
+    rdfs:isDefinedBy ai: ;
+    rdfs:subClassOf dpv:Status ;
+    sw:term_status "accepted"@en ;
+    skos:broader dpv:Status ;
+    skos:definition "Status indicating conformity with the Open Source AI Definition (OSAID)"@en ;
+    skos:inScheme ai:openness-classes ;
+    skos:prefLabel "OSAID Conformity Status"@en .
+
+ai:OSAIDNonConformant a rdfs:Class,
+        skos:Concept,
+        ai:OSAIDConformityStatus ;
+    dct:contributor _:person-arthit-suriyawongkul,
+        _:person-dick-blankvoort,
+        _:person-harshvardhan-j-pandit ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source _:ba8cd495b598d25d3dcc2932f36e734cf ;
+    rdfs:isDefinedBy ai: ;
+    sw:term_status "accepted"@en ;
+    skos:broader ai:OSAIDConformityStatus ;
+    skos:definition "Status indicating an AI system does not meets the requirements for Open Source AI as defined by the OSAID"@en ;
+    skos:inScheme ai:openness-classes ;
+    skos:prefLabel "OSAID Non-Conformant"@en .
+
+ai:OSAIDUknownConformity a rdfs:Class,
+        skos:Concept,
+        ai:OSAIDConformityStatus ;
+    dct:contributor _:person-arthit-suriyawongkul,
+        _:person-dick-blankvoort,
+        _:person-harshvardhan-j-pandit ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source _:ba8cd495b598d25d3dcc2932f36e734cf ;
+    rdfs:isDefinedBy ai: ;
+    sw:term_status "accepted"@en ;
+    skos:broader ai:OSAIDConformityStatus ;
+    skos:definition "Status indicating whether an AI system meets the requirements for Open Source AI as defined by the OSAID is currently unknown"@en ;
+    skos:inScheme ai:openness-classes ;
+    skos:prefLabel "OSAID Unknown Conformity"@en .
+
+<https://w3id.org/dpv/ai> a owl:Ontology,
+        profile:Profile ;
+    rdfs:label "AI"@en ;
+    dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
+    dct:conformsTo <http://www.w3.org/2000/01/rdf-schema>,
+        <http://www.w3.org/2004/02/skos/core> ;
+    dct:contributor _:person-arthit-suriyawongkul,
+        _:person-dick-blankvoort,
+        _:person-harshvardhan-j-pandit ;
+    dct:created "2024-05-31"^^xsd:date ;
+    dct:creator [ a dct:Agent,
+                foaf:Person ;
+            scoro:hasORCID "0000-0002-1208-186X" ;
+            org:memberOf _:org-adapt-centre-trinity-college-dublin ;
+            foaf:name "Delaram Golpayegani" ],
+        _:person-harshvardhan-j-pandit ;
+    dct:description "Extension to the Data Privacy Vocabulary (DPV) providing concepts for representing information about AI technologies"@en ;
+    dct:identifier "https://w3id.org/dpv/ai" ;
+    dct:issued "2024-05-31"^^xsd:date ;
+    dct:license <https://www.w3.org/copyright/document-license-2023/> ;
+    dct:modified "2026-07-31"^^xsd:date ;
+    dct:publisher <https://www.w3.org/> ;
+    dct:source <https://www.w3.org/groups/cg/dpvcg/> ;
+    dct:title "AI Technology Concepts"@en ;
+    bibo:doi "10.5281/zenodo.12505841" ;
+    bibo:status "http://purl.org/ontology/bibo/status/published" ;
+    vann:preferredNamespacePrefix "ai" ;
+    vann:preferredNamespaceUri "https://w3id.org/dpv/ai#" ;
+    owl:versionIRI <https://w3id.org/dpv/2.4-dev/ai> ;
+    owl:versionInfo "2.4-dev" ;
+    profile:hasResource ai:serialisation-html,
+        ai:serialisation-ttl,
+        <https://w3id.org/dpv/examples>,
+        <https://w3id.org/dpv/guides>,
+        <https://w3id.org/dpv/primer> ;
+    profile:isProfileOf rdfs:,
+        skos:,
+        <https://w3id.org/dpv/tech> ;
+    foaf:logo <https://w3id.org/dpv/media/logo.png> ;
+    schema:version "2.4-dev" .
+
+ai:serialisation-html a profile:ResourceDescriptor ;
+    dct:conformsTo <https://www.w3.org/TR/html/> ;
+    dct:format <https://www.iana.org/assignments/media-types/text/html> ;
+    dct:title "AI Technology Concepts - HTML serialisation" ;
+    profile:hasArtifact <https://w3id.org/dpv/2.4-dev/ai/ai.html> ;
+    profile:hasRole role:specification .
+
+ai:serialisation-ttl a profile:ResourceDescriptor ;
+    dct:conformsTo <https://www.w3.org/TR/turtle/> ;
+    dct:format <https://www.iana.org/assignments/media-types/text/turtle> ;
+    dct:title "AI Technology Concepts - Turtle serialisation" ;
+    profile:hasArtifact <https://w3id.org/dpv/2.4-dev/ai/ai.ttl> ;
+    profile:hasRole role:vocabulary .
+
+<https://w3id.org/dpv/examples> a profile:ResourceDescriptor ;
+    dct:conformsTo <https://www.w3.org/TR/html/> ;
+    dct:format <https://www.iana.org/assignments/media-types/text/html> ;
+    dct:title "Examples" ;
+    profile:hasArtifact <https://w3id.org/dpv/examples> ;
+    profile:hasRole role:guidance .
+
+<https://w3id.org/dpv/guides> a profile:ResourceDescriptor ;
+    dct:conformsTo <https://www.w3.org/TR/html/> ;
+    dct:format <https://www.iana.org/assignments/media-types/text/html> ;
+    dct:title "Guides for Data Privacy Vocabulary" ;
+    profile:hasArtifact <https://w3id.org/dpv/guides> ;
+    profile:hasRole role:guidance .
+
+<https://w3id.org/dpv/primer> a profile:ResourceDescriptor ;
+    dct:conformsTo <https://www.w3.org/TR/html/> ;
+    dct:format <https://www.iana.org/assignments/media-types/text/html> ;
+    dct:title "Primer for Data Privacy Vocabulary" ;
+    profile:hasArtifact <https://w3id.org/dpv/primer> ;
+    profile:hasRole role:guidance .
+
+ai:openness-classes a skos:ConceptScheme .
+
+_:org-ai-accountability-lab-aial-trinity-college-dublin a foaf:Organization ;
+    foaf:name "AI Accountability Lab (AIAL), Trinity College Dublin" .
+
+_:org-university-of-st-gallen a foaf:Organization ;
+    foaf:name "University of St.Gallen" .
+
+_:org-adapt-centre-trinity-college-dublin a foaf:Organization ;
+    foaf:name "ADAPT Centre, Trinity College Dublin" .
+
+_:b9f2653c26d8b5f2f85c60aa23709f996 a schema:WebPage ;
+    schema:name "Open Source AI Index" ;
+    schema:url "https://osai-index.eu/osai-definitions" .
+
+_:ba8cd495b598d25d3dcc2932f36e734cf a schema:WebPage ;
+    schema:name "Open Source AI Definition" ;
+    schema:url "https://opensource.org/ai/open-source-ai-definition" .
+
+_:bf210b1e18e3c73e410c1f88b849590a4 a schema:WebPage ;
+    schema:name "Model Openness Framewor" ;
+    schema:url "https://isitopen.ai/" .
+
+_:person-arthit-suriyawongkul a dct:Agent,
+        foaf:Person ;
+    scoro:hasORCID "0000-0002-9698-1899" ;
+    org:memberOf _:org-adapt-centre-trinity-college-dublin ;
+    foaf:name "Arthit Suriyawongkul" .
+
+_:person-dick-blankvoort a dct:Agent,
+        foaf:Person ;
+    org:memberOf _:org-university-of-st-gallen ;
+    foaf:name "Dick Blankvoort" .
+
+_:person-harshvardhan-j-pandit a dct:Agent,
+        foaf:Person ;
+    scoro:hasORCID "0000-0002-5068-3714" ;
+    org:memberOf _:org-ai-accountability-lab-aial-trinity-college-dublin ;
+    foaf:homepage "https://harshp.com/" ;
+    foaf:name "Harshvardhan J. Pandit" .
+

@@ -630,6 +630,8 @@
   <span><a href="https://orcid.org/0000-0002-1208-186X"><b>Delaram Golpayegani</b></a>
   </span>
   <small><i>(ADAPT Centre, Trinity College Dublin)</i></small>, 
+  <span><b>Dick Blankvoort</b>  </span>
+  <small><i>(University of St.Gallen)</i></small>, 
   <span><a href="https://www.linkedin.com/in/georg-philip-krog-a2a278104/"><b>Georg P. Krog</b></a>
   </span>
   <small><i>(Signatu AS)</i></small>, 
@@ -2803,6 +2805,181 @@
     <aside class="issue" data-number="514"></aside>
     <aside class="issue" data-number="515"></aside>
     <aside class="issue" data-number="516"></aside>
+  </section>
+
+  <section id="vocab-openness">
+    <h2>AI/Model Openness</h2>
+    <p>Model openness is represented as a status using the concept [=ModelOpennessStatus=] and associated with models using the relation <a href='https://w3id.org/dpv#hasStatus'><code>dpv:hasStatus</code></a>
+. [=ModelStatusOpen=] and [=ModelStatusClosed=] represent a model is open and closed respectively in a generic way without establishing the specific determining criteria. Open models are further distinguished as [=ModelStatusOpenSource=] and [=ModelStatusOpenWeight=] based on commonly used labels but without clarifications, such as what 'open source' exactly means.</p>
+    <p>[=ModelStatusMOF=] represents model opennesses statuses based on <a href="https://isitopen.ai/">Model Openness Framework (MOF)</a> where models are categorised into one of the three classes represented by: [=ModelStatusMOFClassI=] as open science models, [=ModelStatusMOFClassII=] as open tooling models, and [=ModelStatusMOFClassIII=] as open models.</p>
+    <p>[=ModelStatusOSAI=] represents model openneses status based on criteria defined by the <a href="https://osai-index.eu/osai-definitions">Open Source AI Index (OSAI)</a>, which provides a binary classification of [=ModelStatusOSAIOpen=] and [=ModelStatusOSAINotOpen=].</p>
+    <p>[=OSAIDConformityStatus=] represents the criteria established by the <a href="https://opensource.org/ai/open-source-ai-definition">Open Source AI Definition (OSAID)</a>, which also results in a binary classification of AI systems as [=OSAIDConformant=] and [=OSAIDNonConformant=].</p>
+    <aside class="note" title="Determining openness based on criteria">
+      <p>The concepts described here only represent the status of whether the model or AI system meets the specified criteria. It does not describe how that criteria is assessed, or provides additional concepts or information necessary to perform the assessment. For example, some criteria depend on availability of the code used to train the model, while others specify a research paper presumably describing certain details. Currently, there are no concepts to represent these, which in turn means that these statuses are unlikely to be determined solely through the concepts provided here. We welcome proposals to address this in future versions.</p>
+      <p>Further information on proposed concepts and discussions is available in <a href="https://github.com/w3c-cg/dpv/issues/517">Issue 517</a>.</p>
+    </aside>
+    <div class="list-hierarchy"><ul class="concept-list">
+  <li>
+    <strong>ai:ModelOpennessStatus</strong>: Status indicating the degree to which the model is considered open or closed
+      <small><a href="https://w3id.org/dpv/ai#ModelOpennessStatus" class="local-link">go to full definition</a></small>
+      <ul class="concept-list">
+  <li>
+    <strong>ai:ModelStatusClosed</strong>: Status indicating the model is considered closed (without strictly defining according to what criteria)
+      <small><a href="https://w3id.org/dpv/ai#ModelStatusClosed" class="local-link">go to full definition</a></small>
+      <ul class="concept-list">
+  <li>
+    <strong>ai:ModelStatusMOFNone</strong>: Status indicating the model does not meet the criteria for any of the MOF Classes I-III
+      <small><a href="https://w3id.org/dpv/ai#ModelStatusMOFNone" class="local-link">go to full definition</a></small>
+      
+  </li>
+  <li>
+    <strong>ai:ModelStatusOSAINotOpen</strong>: Status indicating the model does not meet the criteria for open source defined by the Open Source AI Index (OSAI) where one or more of Model Weights, Training Code, Training Pipeline, Training Data, and Data Composition are not fully disclosed or shared
+      <small><a href="https://w3id.org/dpv/ai#ModelStatusOSAINotOpen" class="local-link">go to full definition</a></small>
+      
+  </li>
+</ul>
+  </li>
+  <li>
+    <strong>ai:ModelStatusMOF</strong>: Status indicating the model meets the criteria for openness under one of the Model Openness Framework (MOF) classes
+      <small><a href="https://w3id.org/dpv/ai#ModelStatusMOF" class="local-link">go to full definition</a></small>
+      <ul class="concept-list">
+  <li>
+    <strong>ai:ModelStatusMOFClassI</strong>: Status indicating the model meets the criteria for Model Openness Framework (MOF) Class I i.e. it meets all Class II and Class III requirements and additionally also provides Research Paper, Datasets, Data Preprocessing Code, Intermediate Model Parameters, and optionally Model Metadata
+      <small><a href="https://w3id.org/dpv/ai#ModelStatusMOFClassI" class="local-link">go to full definition</a></small>
+      
+  </li>
+  <li>
+    <strong>ai:ModelStatusMOFClassII</strong>: Status indicating the model meets the criteria for Model Openness Framework (MOF) Class II i.e. it meets all Class III requirements and additionally also provides Training, Validation, and Testing Code, Inference Code, Evaluation Code, Evaluation Data, Supporting Libraries, and Tools
+      <small><a href="https://w3id.org/dpv/ai#ModelStatusMOFClassII" class="local-link">go to full definition</a></small>
+      
+  </li>
+  <li>
+    <strong>ai:ModelStatusMOFClassIII</strong>: Status indicating the model meets the criteria for Model Openness Framework (MOF) Class I i.e. it provides  Model Architecture, Final Model Parameters, Technical Report or Research Paper, Evaluation Results, Model Card, Data Card, and optionally Sample Model Outputs
+      <small><a href="https://w3id.org/dpv/ai#ModelStatusMOFClassIII" class="local-link">go to full definition</a></small>
+      
+  </li>
+  <li>
+    <strong>ai:ModelStatusMOFNone</strong>: Status indicating the model does not meet the criteria for any of the MOF Classes I-III
+      <small><a href="https://w3id.org/dpv/ai#ModelStatusMOFNone" class="local-link">go to full definition</a></small>
+      
+  </li>
+</ul>
+  </li>
+  <li>
+    <strong>ai:ModelStatusOpen</strong>: Status indicating the model is considered open (without strictly defining according to what criteria)
+      <small><a href="https://w3id.org/dpv/ai#ModelStatusOpen" class="local-link">go to full definition</a></small>
+      <ul class="concept-list">
+  <li>
+    <strong>ai:ModelStatusOpenSource</strong>: Status indicating a model is &#39;open source&#39; i.e. the code or source for the model is available along with its weights
+      <small><a href="https://w3id.org/dpv/ai#ModelStatusOpenSource" class="local-link">go to full definition</a></small>
+      <ul class="concept-list">
+  <li>
+    <strong>ai:ModelStatusMOFClassI</strong>: Status indicating the model meets the criteria for Model Openness Framework (MOF) Class I i.e. it meets all Class II and Class III requirements and additionally also provides Research Paper, Datasets, Data Preprocessing Code, Intermediate Model Parameters, and optionally Model Metadata
+      <small><a href="https://w3id.org/dpv/ai#ModelStatusMOFClassI" class="local-link">go to full definition</a></small>
+      
+  </li>
+  <li>
+    <strong>ai:ModelStatusMOFClassII</strong>: Status indicating the model meets the criteria for Model Openness Framework (MOF) Class II i.e. it meets all Class III requirements and additionally also provides Training, Validation, and Testing Code, Inference Code, Evaluation Code, Evaluation Data, Supporting Libraries, and Tools
+      <small><a href="https://w3id.org/dpv/ai#ModelStatusMOFClassII" class="local-link">go to full definition</a></small>
+      
+  </li>
+  <li>
+    <strong>ai:ModelStatusOSAIOpen</strong>: Status indicating the model meets the criteria for open source defined by the Open Source AI Index (OSAI) where Model Weights, Training Code, Training Pipeline, Training Data, and Data Composition are fully disclosed or shared
+      <small><a href="https://w3id.org/dpv/ai#ModelStatusOSAIOpen" class="local-link">go to full definition</a></small>
+      
+  </li>
+</ul>
+  </li>
+  <li>
+    <strong>ai:ModelStatusOpenWeight</strong>: Status indicating a model is &#39;open weights&#39; i.e. the code or source for the model is not available but its weights are available
+      <small><a href="https://w3id.org/dpv/ai#ModelStatusOpenWeight" class="local-link">go to full definition</a></small>
+      <ul class="concept-list">
+  <li>
+    <strong>ai:ModelStatusMOFClassIII</strong>: Status indicating the model meets the criteria for Model Openness Framework (MOF) Class I i.e. it provides  Model Architecture, Final Model Parameters, Technical Report or Research Paper, Evaluation Results, Model Card, Data Card, and optionally Sample Model Outputs
+      <small><a href="https://w3id.org/dpv/ai#ModelStatusMOFClassIII" class="local-link">go to full definition</a></small>
+      
+  </li>
+</ul>
+  </li>
+</ul>
+  </li>
+  <li>
+    <strong>ai:ModelStatusOpennessUnknown</strong>: Status indicating the status of model being open or closed is currently unknown
+      <small><a href="https://w3id.org/dpv/ai#ModelStatusOpennessUnknown" class="local-link">go to full definition</a></small>
+      
+  </li>
+  <li>
+    <strong>ai:ModelStatusOpenSource</strong>: Status indicating a model is &#39;open source&#39; i.e. the code or source for the model is available along with its weights
+      <small><a href="https://w3id.org/dpv/ai#ModelStatusOpenSource" class="local-link">go to full definition</a></small>
+      <ul class="concept-list">
+  <li>
+    <strong>ai:ModelStatusMOFClassI</strong>: Status indicating the model meets the criteria for Model Openness Framework (MOF) Class I i.e. it meets all Class II and Class III requirements and additionally also provides Research Paper, Datasets, Data Preprocessing Code, Intermediate Model Parameters, and optionally Model Metadata
+      <small><a href="https://w3id.org/dpv/ai#ModelStatusMOFClassI" class="local-link">go to full definition</a></small>
+      
+  </li>
+  <li>
+    <strong>ai:ModelStatusMOFClassII</strong>: Status indicating the model meets the criteria for Model Openness Framework (MOF) Class II i.e. it meets all Class III requirements and additionally also provides Training, Validation, and Testing Code, Inference Code, Evaluation Code, Evaluation Data, Supporting Libraries, and Tools
+      <small><a href="https://w3id.org/dpv/ai#ModelStatusMOFClassII" class="local-link">go to full definition</a></small>
+      
+  </li>
+  <li>
+    <strong>ai:ModelStatusOSAIOpen</strong>: Status indicating the model meets the criteria for open source defined by the Open Source AI Index (OSAI) where Model Weights, Training Code, Training Pipeline, Training Data, and Data Composition are fully disclosed or shared
+      <small><a href="https://w3id.org/dpv/ai#ModelStatusOSAIOpen" class="local-link">go to full definition</a></small>
+      
+  </li>
+</ul>
+  </li>
+  <li>
+    <strong>ai:ModelStatusOpenWeight</strong>: Status indicating a model is &#39;open weights&#39; i.e. the code or source for the model is not available but its weights are available
+      <small><a href="https://w3id.org/dpv/ai#ModelStatusOpenWeight" class="local-link">go to full definition</a></small>
+      <ul class="concept-list">
+  <li>
+    <strong>ai:ModelStatusMOFClassIII</strong>: Status indicating the model meets the criteria for Model Openness Framework (MOF) Class I i.e. it provides  Model Architecture, Final Model Parameters, Technical Report or Research Paper, Evaluation Results, Model Card, Data Card, and optionally Sample Model Outputs
+      <small><a href="https://w3id.org/dpv/ai#ModelStatusMOFClassIII" class="local-link">go to full definition</a></small>
+      
+  </li>
+</ul>
+  </li>
+  <li>
+    <strong>ai:ModelStatusOSAI</strong>: Status indicating whether the model meets the criteria for open source as defined by the Open Source AI Index (OSAI)
+      <small><a href="https://w3id.org/dpv/ai#ModelStatusOSAI" class="local-link">go to full definition</a></small>
+      <ul class="concept-list">
+  <li>
+    <strong>ai:ModelStatusOSAINotOpen</strong>: Status indicating the model does not meet the criteria for open source defined by the Open Source AI Index (OSAI) where one or more of Model Weights, Training Code, Training Pipeline, Training Data, and Data Composition are not fully disclosed or shared
+      <small><a href="https://w3id.org/dpv/ai#ModelStatusOSAINotOpen" class="local-link">go to full definition</a></small>
+      
+  </li>
+  <li>
+    <strong>ai:ModelStatusOSAIOpen</strong>: Status indicating the model meets the criteria for open source defined by the Open Source AI Index (OSAI) where Model Weights, Training Code, Training Pipeline, Training Data, and Data Composition are fully disclosed or shared
+      <small><a href="https://w3id.org/dpv/ai#ModelStatusOSAIOpen" class="local-link">go to full definition</a></small>
+      
+  </li>
+</ul>
+  </li>
+</ul>
+  </li>
+  <li>
+    <strong>ai:OSAIDConformityStatus</strong>: Status indicating conformity with the Open Source AI Definition (OSAID)
+      <small><a href="https://w3id.org/dpv/ai#OSAIDConformityStatus" class="local-link">go to full definition</a></small>
+      <ul class="concept-list">
+  <li>
+    <strong>ai:OSAIDConformant</strong>: Status indicating an AI system meets the requirements for Open Source AI as defined by the OSAID where the AI system is made freely available with all necessary code, data and parameters under legal terms approved by the Open Source Initiative
+      <small><a href="https://w3id.org/dpv/ai#OSAIDConformant" class="local-link">go to full definition</a></small>
+      
+  </li>
+  <li>
+    <strong>ai:OSAIDNonConformant</strong>: Status indicating an AI system does not meets the requirements for Open Source AI as defined by the OSAID
+      <small><a href="https://w3id.org/dpv/ai#OSAIDNonConformant" class="local-link">go to full definition</a></small>
+      
+  </li>
+  <li>
+    <strong>ai:OSAIDUknownConformity</strong>: Status indicating whether an AI system meets the requirements for Open Source AI as defined by the OSAID is currently unknown
+      <small><a href="https://w3id.org/dpv/ai#OSAIDUknownConformity" class="local-link">go to full definition</a></small>
+      
+  </li>
+</ul>
+  </li>
+</ul></div>
   </section>
   
 
@@ -14608,6 +14785,86 @@
         </tbody>
       </table>
     </section>
+     <section class="term-def" id="ModelOpennessStatus">
+      <h4>Model Openness Status</h4>
+      <table class="term-contents">
+      <tbody>
+        <tr>
+          <th>Term</th>
+          <td><dfn>ModelOpennessStatus</dfn></td>
+          <th>Prefix</th>
+          <td>ai</td>
+        </tr>
+        <tr>
+          <th>Label</th>
+          <td><i>Model Openness Status</i></td>
+        </tr>
+        <tr class="technical-detail">
+          <th>IRI</th>
+          <td><a href="https://w3id.org/dpv/ai#ModelOpennessStatus" class="local-link">https://w3id.org/dpv/ai#ModelOpennessStatus</a></td>
+        </tr>
+        
+        <tr class="table-separator"></tr>
+        
+        <tr class="technical-detail">
+          <th>Type</th>
+          <td><a href="http://www.w3.org/2000/01/rdf-schema#Class" class="local-link">rdfs:Class</a>, <a href="http://www.w3.org/2004/02/skos/core#Concept" class="local-link">skos:Concept</a></td>
+        </tr>
+       
+        <tr class="technical-detail">
+          <th>Broader/Parent types</th>
+          <td>            <a href="https://w3id.org/dpv#Status" class="local-link">dpv:Status</a>
+             →             <a href="https://w3id.org/dpv#Context" class="local-link">dpv:Context</a>
+                        </td>        </tr>      
+      
+       
+<tr>
+          <th>Object of relation</th>
+          <td>            <a href="https://w3id.org/dpv#hasContext" class="local-link">dpv:hasContext</a>, 
+            <a href="https://w3id.org/dpv#hasStatus" class="local-link">dpv:hasStatus</a>
+</td>
+        </tr>
+        
+        
+        
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Definition</th>
+          <td><i>Status indicating the degree to which the model is considered open or closed</i></td>
+        </tr>        
+       
+       
+
+        <tr class="table-separator"></tr>
+        
+<tr>
+          <th>Source</th>
+          <td><i>[[AIAct]] Article 2(12)</i></td>
+        </tr>       
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Date Created</th>
+          <td><i>2026-12-31</i></td>
+        </tr>        
+       
+<tr>
+          <th>Contributors</th>
+          <td><i>Arthit Suriyawongkul, Dick Blankvoort, Harshvardhan J. Pandit</i></td>
+        </tr>
+        <tr class="table-separator"></tr>
+       
+        <tr>
+          <th>See More:</th>
+          <td>              section <a href="#vocab-openness"> OPENNESS</a> in <a href="https://w3id.org/dpv/ai#">AI</a>
+                      </td>
+        </tr>
+        </tbody>
+      </table>
+    </section>
      <section class="term-def" id="ModelRisk">
       <h4>Model Risk</h4>
       <table class="term-contents">
@@ -14700,6 +14957,1071 @@
         <tr>
           <th>See More:</th>
           <td>              section <a href="#vocab-risks"> RISKS</a> in <a href="https://w3id.org/dpv/ai#">AI</a>
+                      </td>
+        </tr>
+        </tbody>
+      </table>
+    </section>
+     <section class="term-def" id="ModelStatusClosed">
+      <h4>Model Status - Closed</h4>
+      <table class="term-contents">
+      <tbody>
+        <tr>
+          <th>Term</th>
+          <td><dfn>ModelStatusClosed</dfn></td>
+          <th>Prefix</th>
+          <td>ai</td>
+        </tr>
+        <tr>
+          <th>Label</th>
+          <td><i>Model Status - Closed</i></td>
+        </tr>
+        <tr class="technical-detail">
+          <th>IRI</th>
+          <td><a href="https://w3id.org/dpv/ai#ModelStatusClosed" class="local-link">https://w3id.org/dpv/ai#ModelStatusClosed</a></td>
+        </tr>
+        
+        <tr class="table-separator"></tr>
+        
+        <tr class="technical-detail">
+          <th>Type</th>
+          <td><a href="http://www.w3.org/2000/01/rdf-schema#Class" class="local-link">rdfs:Class</a>, <a href="http://www.w3.org/2004/02/skos/core#Concept" class="local-link">skos:Concept</a>, <a href="https://w3id.org/dpv/ai#ModelOpennessStatus" class="local-link">ai:ModelOpennessStatus</a></td>
+        </tr>
+       
+        <tr class="technical-detail">
+          <th>Broader/Parent types</th>
+          <td>            <a href="#ModelOpennessStatus" class="local-link">ai:ModelOpennessStatus</a>
+             →             <a href="https://w3id.org/dpv#Status" class="local-link">dpv:Status</a>
+             →             <a href="https://w3id.org/dpv#Context" class="local-link">dpv:Context</a>
+                        </td>        </tr>      
+      
+       
+<tr>
+          <th>Object of relation</th>
+          <td>            <a href="https://w3id.org/dpv#hasContext" class="local-link">dpv:hasContext</a>, 
+            <a href="https://w3id.org/dpv#hasStatus" class="local-link">dpv:hasStatus</a>
+</td>
+        </tr>
+        
+        
+        
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Definition</th>
+          <td><i>Status indicating the model is considered closed (without strictly defining according to what criteria)</i></td>
+        </tr>        
+       
+       
+
+        <tr class="table-separator"></tr>
+        
+<tr>
+          <th>Source</th>
+          <td><i>[[AIAct]] Article 2(12)</i></td>
+        </tr>       
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Date Created</th>
+          <td><i>2026-12-31</i></td>
+        </tr>        
+       
+<tr>
+          <th>Contributors</th>
+          <td><i>Arthit Suriyawongkul, Dick Blankvoort, Harshvardhan J. Pandit</i></td>
+        </tr>
+        <tr class="table-separator"></tr>
+       
+        <tr>
+          <th>See More:</th>
+          <td>              section <a href="#vocab-openness"> OPENNESS</a> in <a href="https://w3id.org/dpv/ai#">AI</a>
+                      </td>
+        </tr>
+        </tbody>
+      </table>
+    </section>
+     <section class="term-def" id="ModelStatusMOF">
+      <h4>Model Status per MOF</h4>
+      <table class="term-contents">
+      <tbody>
+        <tr>
+          <th>Term</th>
+          <td><dfn>ModelStatusMOF</dfn></td>
+          <th>Prefix</th>
+          <td>ai</td>
+        </tr>
+        <tr>
+          <th>Label</th>
+          <td><i>Model Status per MOF</i></td>
+        </tr>
+        <tr class="technical-detail">
+          <th>IRI</th>
+          <td><a href="https://w3id.org/dpv/ai#ModelStatusMOF" class="local-link">https://w3id.org/dpv/ai#ModelStatusMOF</a></td>
+        </tr>
+        
+        <tr class="table-separator"></tr>
+        
+        <tr class="technical-detail">
+          <th>Type</th>
+          <td><a href="http://www.w3.org/2000/01/rdf-schema#Class" class="local-link">rdfs:Class</a>, <a href="http://www.w3.org/2004/02/skos/core#Concept" class="local-link">skos:Concept</a></td>
+        </tr>
+       
+        <tr class="technical-detail">
+          <th>Broader/Parent types</th>
+          <td>            <a href="#ModelOpennessStatus" class="local-link">ai:ModelOpennessStatus</a>
+             →             <a href="https://w3id.org/dpv#Status" class="local-link">dpv:Status</a>
+             →             <a href="https://w3id.org/dpv#Context" class="local-link">dpv:Context</a>
+                        </td>        </tr>      
+      
+       
+<tr>
+          <th>Object of relation</th>
+          <td>            <a href="https://w3id.org/dpv#hasContext" class="local-link">dpv:hasContext</a>, 
+            <a href="https://w3id.org/dpv#hasStatus" class="local-link">dpv:hasStatus</a>
+</td>
+        </tr>
+        
+        
+        
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Definition</th>
+          <td><i>Status indicating the model meets the criteria for openness under one of the Model Openness Framework (MOF) classes</i></td>
+        </tr>        
+<tr>
+          <th>Usage Note</th>
+          <td><i>This is a broad concept representing all MOF open classes. See the specific concepts representing each of the MOF classes provided in this vocabulary</i></td>
+        </tr>       
+       
+
+        <tr class="table-separator"></tr>
+        
+<tr>
+          <th>Source</th>
+          <td><i><a href="https://isitopen.ai/">Model Openness Framewor</a></i></td>
+        </tr>       
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Date Created</th>
+          <td><i>2026-12-31</i></td>
+        </tr>        
+       
+<tr>
+          <th>Contributors</th>
+          <td><i>Arthit Suriyawongkul, Dick Blankvoort, Harshvardhan J. Pandit</i></td>
+        </tr>
+        <tr class="table-separator"></tr>
+       
+        <tr>
+          <th>See More:</th>
+          <td>              section <a href="#vocab-openness"> OPENNESS</a> in <a href="https://w3id.org/dpv/ai#">AI</a>
+                      </td>
+        </tr>
+        </tbody>
+      </table>
+    </section>
+     <section class="term-def" id="ModelStatusMOFClassI">
+      <h4>Model Status MOF Class I - Open Science</h4>
+      <table class="term-contents">
+      <tbody>
+        <tr>
+          <th>Term</th>
+          <td><dfn>ModelStatusMOFClassI</dfn></td>
+          <th>Prefix</th>
+          <td>ai</td>
+        </tr>
+        <tr>
+          <th>Label</th>
+          <td><i>Model Status MOF Class I - Open Science</i></td>
+        </tr>
+        <tr class="technical-detail">
+          <th>IRI</th>
+          <td><a href="https://w3id.org/dpv/ai#ModelStatusMOFClassI" class="local-link">https://w3id.org/dpv/ai#ModelStatusMOFClassI</a></td>
+        </tr>
+        
+        <tr class="table-separator"></tr>
+        
+        <tr class="technical-detail">
+          <th>Type</th>
+          <td><a href="http://www.w3.org/2000/01/rdf-schema#Class" class="local-link">rdfs:Class</a>, <a href="http://www.w3.org/2004/02/skos/core#Concept" class="local-link">skos:Concept</a>, <a href="https://w3id.org/dpv/ai#ModelStatusMOF" class="local-link">ai:ModelStatusMOF</a></td>
+        </tr>
+       
+        <tr class="technical-detail">
+          <th>Broader/Parent types</th>
+          <td>            <a href="#ModelStatusOpenSource" class="local-link">ai:ModelStatusOpenSource</a>
+             →             <a href="#ModelStatusOpen" class="local-link">ai:ModelStatusOpen</a>
+             →             <a href="#ModelOpennessStatus" class="local-link">ai:ModelOpennessStatus</a>
+             →             <a href="https://w3id.org/dpv#Status" class="local-link">dpv:Status</a>
+             →             <a href="https://w3id.org/dpv#Context" class="local-link">dpv:Context</a>
+                        </td>        </tr>      
+      
+       
+<tr>
+          <th>Object of relation</th>
+          <td>            <a href="https://w3id.org/dpv#hasContext" class="local-link">dpv:hasContext</a>, 
+            <a href="https://w3id.org/dpv#hasStatus" class="local-link">dpv:hasStatus</a>
+</td>
+        </tr>
+        
+        
+        
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Definition</th>
+          <td><i>Status indicating the model meets the criteria for Model Openness Framework (MOF) Class I i.e. it meets all Class II and Class III requirements and additionally also provides Research Paper, Datasets, Data Preprocessing Code, Intermediate Model Parameters, and optionally Model Metadata</i></td>
+        </tr>        
+       
+       
+
+        <tr class="table-separator"></tr>
+        
+<tr>
+          <th>Source</th>
+          <td><i><a href="https://isitopen.ai/">Model Openness Framewor</a></i></td>
+        </tr>       
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Date Created</th>
+          <td><i>2026-12-31</i></td>
+        </tr>        
+       
+<tr>
+          <th>Contributors</th>
+          <td><i>Arthit Suriyawongkul, Dick Blankvoort, Harshvardhan J. Pandit</i></td>
+        </tr>
+        <tr class="table-separator"></tr>
+       
+        <tr>
+          <th>See More:</th>
+          <td>              section <a href="#vocab-openness"> OPENNESS</a> in <a href="https://w3id.org/dpv/ai#">AI</a>
+                      </td>
+        </tr>
+        </tbody>
+      </table>
+    </section>
+     <section class="term-def" id="ModelStatusMOFClassII">
+      <h4>Model Status MOF Class II - Open Tooling</h4>
+      <table class="term-contents">
+      <tbody>
+        <tr>
+          <th>Term</th>
+          <td><dfn>ModelStatusMOFClassII</dfn></td>
+          <th>Prefix</th>
+          <td>ai</td>
+        </tr>
+        <tr>
+          <th>Label</th>
+          <td><i>Model Status MOF Class II - Open Tooling</i></td>
+        </tr>
+        <tr class="technical-detail">
+          <th>IRI</th>
+          <td><a href="https://w3id.org/dpv/ai#ModelStatusMOFClassII" class="local-link">https://w3id.org/dpv/ai#ModelStatusMOFClassII</a></td>
+        </tr>
+        
+        <tr class="table-separator"></tr>
+        
+        <tr class="technical-detail">
+          <th>Type</th>
+          <td><a href="http://www.w3.org/2000/01/rdf-schema#Class" class="local-link">rdfs:Class</a>, <a href="http://www.w3.org/2004/02/skos/core#Concept" class="local-link">skos:Concept</a>, <a href="https://w3id.org/dpv/ai#ModelStatusMOF" class="local-link">ai:ModelStatusMOF</a></td>
+        </tr>
+       
+        <tr class="technical-detail">
+          <th>Broader/Parent types</th>
+          <td>            <a href="#ModelStatusOpenSource" class="local-link">ai:ModelStatusOpenSource</a>
+             →             <a href="#ModelStatusOpen" class="local-link">ai:ModelStatusOpen</a>
+             →             <a href="#ModelOpennessStatus" class="local-link">ai:ModelOpennessStatus</a>
+             →             <a href="https://w3id.org/dpv#Status" class="local-link">dpv:Status</a>
+             →             <a href="https://w3id.org/dpv#Context" class="local-link">dpv:Context</a>
+                        </td>        </tr>      
+      
+       
+<tr>
+          <th>Object of relation</th>
+          <td>            <a href="https://w3id.org/dpv#hasContext" class="local-link">dpv:hasContext</a>, 
+            <a href="https://w3id.org/dpv#hasStatus" class="local-link">dpv:hasStatus</a>
+</td>
+        </tr>
+        
+        
+        
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Definition</th>
+          <td><i>Status indicating the model meets the criteria for Model Openness Framework (MOF) Class II i.e. it meets all Class III requirements and additionally also provides Training, Validation, and Testing Code, Inference Code, Evaluation Code, Evaluation Data, Supporting Libraries, and Tools</i></td>
+        </tr>        
+       
+       
+
+        <tr class="table-separator"></tr>
+        
+<tr>
+          <th>Source</th>
+          <td><i><a href="https://isitopen.ai/">Model Openness Framewor</a></i></td>
+        </tr>       
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Date Created</th>
+          <td><i>2026-12-31</i></td>
+        </tr>        
+       
+<tr>
+          <th>Contributors</th>
+          <td><i>Arthit Suriyawongkul, Dick Blankvoort, Harshvardhan J. Pandit</i></td>
+        </tr>
+        <tr class="table-separator"></tr>
+       
+        <tr>
+          <th>See More:</th>
+          <td>              section <a href="#vocab-openness"> OPENNESS</a> in <a href="https://w3id.org/dpv/ai#">AI</a>
+                      </td>
+        </tr>
+        </tbody>
+      </table>
+    </section>
+     <section class="term-def" id="ModelStatusMOFClassIII">
+      <h4>Model Status MOF Class-III - Open Model</h4>
+      <table class="term-contents">
+      <tbody>
+        <tr>
+          <th>Term</th>
+          <td><dfn>ModelStatusMOFClassIII</dfn></td>
+          <th>Prefix</th>
+          <td>ai</td>
+        </tr>
+        <tr>
+          <th>Label</th>
+          <td><i>Model Status MOF Class-III - Open Model</i></td>
+        </tr>
+        <tr class="technical-detail">
+          <th>IRI</th>
+          <td><a href="https://w3id.org/dpv/ai#ModelStatusMOFClassIII" class="local-link">https://w3id.org/dpv/ai#ModelStatusMOFClassIII</a></td>
+        </tr>
+        
+        <tr class="table-separator"></tr>
+        
+        <tr class="technical-detail">
+          <th>Type</th>
+          <td><a href="http://www.w3.org/2000/01/rdf-schema#Class" class="local-link">rdfs:Class</a>, <a href="http://www.w3.org/2004/02/skos/core#Concept" class="local-link">skos:Concept</a>, <a href="https://w3id.org/dpv/ai#ModelStatusMOF" class="local-link">ai:ModelStatusMOF</a></td>
+        </tr>
+       
+        <tr class="technical-detail">
+          <th>Broader/Parent types</th>
+          <td>            <a href="#ModelStatusOpenWeight" class="local-link">ai:ModelStatusOpenWeight</a>
+             →             <a href="#ModelStatusOpen" class="local-link">ai:ModelStatusOpen</a>
+             →             <a href="#ModelOpennessStatus" class="local-link">ai:ModelOpennessStatus</a>
+             →             <a href="https://w3id.org/dpv#Status" class="local-link">dpv:Status</a>
+             →             <a href="https://w3id.org/dpv#Context" class="local-link">dpv:Context</a>
+                        </td>        </tr>      
+      
+       
+<tr>
+          <th>Object of relation</th>
+          <td>            <a href="https://w3id.org/dpv#hasContext" class="local-link">dpv:hasContext</a>, 
+            <a href="https://w3id.org/dpv#hasStatus" class="local-link">dpv:hasStatus</a>
+</td>
+        </tr>
+        
+        
+        
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Definition</th>
+          <td><i>Status indicating the model meets the criteria for Model Openness Framework (MOF) Class I i.e. it provides  Model Architecture, Final Model Parameters, Technical Report or Research Paper, Evaluation Results, Model Card, Data Card, and optionally Sample Model Outputs</i></td>
+        </tr>        
+       
+       
+
+        <tr class="table-separator"></tr>
+        
+<tr>
+          <th>Source</th>
+          <td><i><a href="https://isitopen.ai/">Model Openness Framewor</a></i></td>
+        </tr>       
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Date Created</th>
+          <td><i>2026-12-31</i></td>
+        </tr>        
+       
+<tr>
+          <th>Contributors</th>
+          <td><i>Arthit Suriyawongkul, Dick Blankvoort, Harshvardhan J. Pandit</i></td>
+        </tr>
+        <tr class="table-separator"></tr>
+       
+        <tr>
+          <th>See More:</th>
+          <td>              section <a href="#vocab-openness"> OPENNESS</a> in <a href="https://w3id.org/dpv/ai#">AI</a>
+                      </td>
+        </tr>
+        </tbody>
+      </table>
+    </section>
+     <section class="term-def" id="ModelStatusMOFNone">
+      <h4>Model Status MOF None</h4>
+      <table class="term-contents">
+      <tbody>
+        <tr>
+          <th>Term</th>
+          <td><dfn>ModelStatusMOFNone</dfn></td>
+          <th>Prefix</th>
+          <td>ai</td>
+        </tr>
+        <tr>
+          <th>Label</th>
+          <td><i>Model Status MOF None</i></td>
+        </tr>
+        <tr class="technical-detail">
+          <th>IRI</th>
+          <td><a href="https://w3id.org/dpv/ai#ModelStatusMOFNone" class="local-link">https://w3id.org/dpv/ai#ModelStatusMOFNone</a></td>
+        </tr>
+        
+        <tr class="table-separator"></tr>
+        
+        <tr class="technical-detail">
+          <th>Type</th>
+          <td><a href="http://www.w3.org/2000/01/rdf-schema#Class" class="local-link">rdfs:Class</a>, <a href="http://www.w3.org/2004/02/skos/core#Concept" class="local-link">skos:Concept</a>, <a href="https://w3id.org/dpv/ai#ModelStatusMOF" class="local-link">ai:ModelStatusMOF</a></td>
+        </tr>
+       
+        <tr class="technical-detail">
+          <th>Broader/Parent types</th>
+          <td>            <a href="#ModelStatusClosed" class="local-link">ai:ModelStatusClosed</a>
+             →             <a href="#ModelOpennessStatus" class="local-link">ai:ModelOpennessStatus</a>
+             →             <a href="https://w3id.org/dpv#Status" class="local-link">dpv:Status</a>
+             →             <a href="https://w3id.org/dpv#Context" class="local-link">dpv:Context</a>
+                        </td>        </tr>      
+      
+       
+<tr>
+          <th>Object of relation</th>
+          <td>            <a href="https://w3id.org/dpv#hasContext" class="local-link">dpv:hasContext</a>, 
+            <a href="https://w3id.org/dpv#hasStatus" class="local-link">dpv:hasStatus</a>
+</td>
+        </tr>
+        
+        
+        
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Definition</th>
+          <td><i>Status indicating the model does not meet the criteria for any of the MOF Classes I-III</i></td>
+        </tr>        
+       
+       
+
+        <tr class="table-separator"></tr>
+        
+<tr>
+          <th>Source</th>
+          <td><i><a href="https://isitopen.ai/">Model Openness Framewor</a></i></td>
+        </tr>       
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Date Created</th>
+          <td><i>2026-12-31</i></td>
+        </tr>        
+       
+<tr>
+          <th>Contributors</th>
+          <td><i>Arthit Suriyawongkul, Dick Blankvoort, Harshvardhan J. Pandit</i></td>
+        </tr>
+        <tr class="table-separator"></tr>
+       
+        <tr>
+          <th>See More:</th>
+          <td>              section <a href="#vocab-openness"> OPENNESS</a> in <a href="https://w3id.org/dpv/ai#">AI</a>
+                      </td>
+        </tr>
+        </tbody>
+      </table>
+    </section>
+     <section class="term-def" id="ModelStatusOpen">
+      <h4>Model Status - Open</h4>
+      <table class="term-contents">
+      <tbody>
+        <tr>
+          <th>Term</th>
+          <td><dfn>ModelStatusOpen</dfn></td>
+          <th>Prefix</th>
+          <td>ai</td>
+        </tr>
+        <tr>
+          <th>Label</th>
+          <td><i>Model Status - Open</i></td>
+        </tr>
+        <tr class="technical-detail">
+          <th>IRI</th>
+          <td><a href="https://w3id.org/dpv/ai#ModelStatusOpen" class="local-link">https://w3id.org/dpv/ai#ModelStatusOpen</a></td>
+        </tr>
+        
+        <tr class="table-separator"></tr>
+        
+        <tr class="technical-detail">
+          <th>Type</th>
+          <td><a href="http://www.w3.org/2000/01/rdf-schema#Class" class="local-link">rdfs:Class</a>, <a href="http://www.w3.org/2004/02/skos/core#Concept" class="local-link">skos:Concept</a>, <a href="https://w3id.org/dpv/ai#ModelOpennessStatus" class="local-link">ai:ModelOpennessStatus</a></td>
+        </tr>
+       
+        <tr class="technical-detail">
+          <th>Broader/Parent types</th>
+          <td>            <a href="#ModelOpennessStatus" class="local-link">ai:ModelOpennessStatus</a>
+             →             <a href="https://w3id.org/dpv#Status" class="local-link">dpv:Status</a>
+             →             <a href="https://w3id.org/dpv#Context" class="local-link">dpv:Context</a>
+                        </td>        </tr>      
+      
+       
+<tr>
+          <th>Object of relation</th>
+          <td>            <a href="https://w3id.org/dpv#hasContext" class="local-link">dpv:hasContext</a>, 
+            <a href="https://w3id.org/dpv#hasStatus" class="local-link">dpv:hasStatus</a>
+</td>
+        </tr>
+        
+        
+        
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Definition</th>
+          <td><i>Status indicating the model is considered open (without strictly defining according to what criteria)</i></td>
+        </tr>        
+<tr>
+          <th>Usage Note</th>
+          <td><i>Openness is a concept with several definitions across groups and jurisdictions, including as open source and open weights. This concept only represents the general notion of being open without specifying according to what criteria. To represent openness based on specific criteria, this concept should be expended. See provided concepts in this extention for specific forms of openness</i></td>
+        </tr>       
+       
+
+        <tr class="table-separator"></tr>
+        
+<tr>
+          <th>Source</th>
+          <td><i>[[AIAct]] Article 2(12)</i></td>
+        </tr>       
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Date Created</th>
+          <td><i>2026-12-31</i></td>
+        </tr>        
+       
+<tr>
+          <th>Contributors</th>
+          <td><i>Arthit Suriyawongkul, Dick Blankvoort, Harshvardhan J. Pandit</i></td>
+        </tr>
+        <tr class="table-separator"></tr>
+       
+        <tr>
+          <th>See More:</th>
+          <td>              section <a href="#vocab-openness"> OPENNESS</a> in <a href="https://w3id.org/dpv/ai#">AI</a>
+                      </td>
+        </tr>
+        </tbody>
+      </table>
+    </section>
+     <section class="term-def" id="ModelStatusOpennessUnknown">
+      <h4>Model Status - Openness Unknown</h4>
+      <table class="term-contents">
+      <tbody>
+        <tr>
+          <th>Term</th>
+          <td><dfn>ModelStatusOpennessUnknown</dfn></td>
+          <th>Prefix</th>
+          <td>ai</td>
+        </tr>
+        <tr>
+          <th>Label</th>
+          <td><i>Model Status - Openness Unknown</i></td>
+        </tr>
+        <tr class="technical-detail">
+          <th>IRI</th>
+          <td><a href="https://w3id.org/dpv/ai#ModelStatusOpennessUnknown" class="local-link">https://w3id.org/dpv/ai#ModelStatusOpennessUnknown</a></td>
+        </tr>
+        
+        <tr class="table-separator"></tr>
+        
+        <tr class="technical-detail">
+          <th>Type</th>
+          <td><a href="http://www.w3.org/2000/01/rdf-schema#Class" class="local-link">rdfs:Class</a>, <a href="http://www.w3.org/2004/02/skos/core#Concept" class="local-link">skos:Concept</a>, <a href="https://w3id.org/dpv/ai#ModelOpennessStatus" class="local-link">ai:ModelOpennessStatus</a></td>
+        </tr>
+       
+        <tr class="technical-detail">
+          <th>Broader/Parent types</th>
+          <td>            <a href="#ModelOpennessStatus" class="local-link">ai:ModelOpennessStatus</a>
+             →             <a href="https://w3id.org/dpv#Status" class="local-link">dpv:Status</a>
+             →             <a href="https://w3id.org/dpv#Context" class="local-link">dpv:Context</a>
+                        </td>        </tr>      
+      
+       
+<tr>
+          <th>Object of relation</th>
+          <td>            <a href="https://w3id.org/dpv#hasContext" class="local-link">dpv:hasContext</a>, 
+            <a href="https://w3id.org/dpv#hasStatus" class="local-link">dpv:hasStatus</a>
+</td>
+        </tr>
+        
+        
+        
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Definition</th>
+          <td><i>Status indicating the status of model being open or closed is currently unknown</i></td>
+        </tr>        
+       
+       
+
+        <tr class="table-separator"></tr>
+        
+<tr>
+          <th>Source</th>
+          <td><i>[[AIAct]] Article 2(12)</i></td>
+        </tr>       
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Date Created</th>
+          <td><i>2026-12-31</i></td>
+        </tr>        
+       
+<tr>
+          <th>Contributors</th>
+          <td><i>Arthit Suriyawongkul, Dick Blankvoort, Harshvardhan J. Pandit</i></td>
+        </tr>
+        <tr class="table-separator"></tr>
+       
+        <tr>
+          <th>See More:</th>
+          <td>              section <a href="#vocab-openness"> OPENNESS</a> in <a href="https://w3id.org/dpv/ai#">AI</a>
+                      </td>
+        </tr>
+        </tbody>
+      </table>
+    </section>
+     <section class="term-def" id="ModelStatusOpenSource">
+      <h4>Model Status - Open Source</h4>
+      <table class="term-contents">
+      <tbody>
+        <tr>
+          <th>Term</th>
+          <td><dfn>ModelStatusOpenSource</dfn></td>
+          <th>Prefix</th>
+          <td>ai</td>
+        </tr>
+        <tr>
+          <th>Label</th>
+          <td><i>Model Status - Open Source</i></td>
+        </tr>
+        <tr class="technical-detail">
+          <th>IRI</th>
+          <td><a href="https://w3id.org/dpv/ai#ModelStatusOpenSource" class="local-link">https://w3id.org/dpv/ai#ModelStatusOpenSource</a></td>
+        </tr>
+        
+        <tr class="table-separator"></tr>
+        
+        <tr class="technical-detail">
+          <th>Type</th>
+          <td><a href="http://www.w3.org/2000/01/rdf-schema#Class" class="local-link">rdfs:Class</a>, <a href="http://www.w3.org/2004/02/skos/core#Concept" class="local-link">skos:Concept</a>, <a href="https://w3id.org/dpv/ai#ModelOpennessStatus" class="local-link">ai:ModelOpennessStatus</a></td>
+        </tr>
+       
+        <tr class="technical-detail">
+          <th>Broader/Parent types</th>
+          <td>            <a href="#ModelStatusOpen" class="local-link">ai:ModelStatusOpen</a>
+             →             <a href="#ModelOpennessStatus" class="local-link">ai:ModelOpennessStatus</a>
+             →             <a href="https://w3id.org/dpv#Status" class="local-link">dpv:Status</a>
+             →             <a href="https://w3id.org/dpv#Context" class="local-link">dpv:Context</a>
+                        </td>        </tr>      
+      
+       
+<tr>
+          <th>Object of relation</th>
+          <td>            <a href="https://w3id.org/dpv#hasContext" class="local-link">dpv:hasContext</a>, 
+            <a href="https://w3id.org/dpv#hasStatus" class="local-link">dpv:hasStatus</a>
+</td>
+        </tr>
+        
+        
+        
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Definition</th>
+          <td><i>Status indicating a model is &#39;open source&#39; i.e. the code or source for the model is available along with its weights</i></td>
+        </tr>        
+       
+       
+
+        <tr class="table-separator"></tr>
+        
+       
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Date Created</th>
+          <td><i>2026-12-31</i></td>
+        </tr>        
+       
+<tr>
+          <th>Contributors</th>
+          <td><i>Arthit Suriyawongkul, Dick Blankvoort, Harshvardhan J. Pandit</i></td>
+        </tr>
+        <tr class="table-separator"></tr>
+       
+        <tr>
+          <th>See More:</th>
+          <td>              section <a href="#vocab-openness"> OPENNESS</a> in <a href="https://w3id.org/dpv/ai#">AI</a>
+                      </td>
+        </tr>
+        </tbody>
+      </table>
+    </section>
+     <section class="term-def" id="ModelStatusOpenWeight">
+      <h4>Model Status - Open Weight</h4>
+      <table class="term-contents">
+      <tbody>
+        <tr>
+          <th>Term</th>
+          <td><dfn>ModelStatusOpenWeight</dfn></td>
+          <th>Prefix</th>
+          <td>ai</td>
+        </tr>
+        <tr>
+          <th>Label</th>
+          <td><i>Model Status - Open Weight</i></td>
+        </tr>
+        <tr class="technical-detail">
+          <th>IRI</th>
+          <td><a href="https://w3id.org/dpv/ai#ModelStatusOpenWeight" class="local-link">https://w3id.org/dpv/ai#ModelStatusOpenWeight</a></td>
+        </tr>
+        
+        <tr class="table-separator"></tr>
+        
+        <tr class="technical-detail">
+          <th>Type</th>
+          <td><a href="http://www.w3.org/2000/01/rdf-schema#Class" class="local-link">rdfs:Class</a>, <a href="http://www.w3.org/2004/02/skos/core#Concept" class="local-link">skos:Concept</a>, <a href="https://w3id.org/dpv/ai#ModelOpennessStatus" class="local-link">ai:ModelOpennessStatus</a></td>
+        </tr>
+       
+        <tr class="technical-detail">
+          <th>Broader/Parent types</th>
+          <td>            <a href="#ModelStatusOpen" class="local-link">ai:ModelStatusOpen</a>
+             →             <a href="#ModelOpennessStatus" class="local-link">ai:ModelOpennessStatus</a>
+             →             <a href="https://w3id.org/dpv#Status" class="local-link">dpv:Status</a>
+             →             <a href="https://w3id.org/dpv#Context" class="local-link">dpv:Context</a>
+                        </td>        </tr>      
+      
+       
+<tr>
+          <th>Object of relation</th>
+          <td>            <a href="https://w3id.org/dpv#hasContext" class="local-link">dpv:hasContext</a>, 
+            <a href="https://w3id.org/dpv#hasStatus" class="local-link">dpv:hasStatus</a>
+</td>
+        </tr>
+        
+        
+        
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Definition</th>
+          <td><i>Status indicating a model is &#39;open weights&#39; i.e. the code or source for the model is not available but its weights are available</i></td>
+        </tr>        
+       
+       
+
+        <tr class="table-separator"></tr>
+        
+       
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Date Created</th>
+          <td><i>2026-12-31</i></td>
+        </tr>        
+       
+<tr>
+          <th>Contributors</th>
+          <td><i>Arthit Suriyawongkul, Dick Blankvoort, Harshvardhan J. Pandit</i></td>
+        </tr>
+        <tr class="table-separator"></tr>
+       
+        <tr>
+          <th>See More:</th>
+          <td>              section <a href="#vocab-openness"> OPENNESS</a> in <a href="https://w3id.org/dpv/ai#">AI</a>
+                      </td>
+        </tr>
+        </tbody>
+      </table>
+    </section>
+     <section class="term-def" id="ModelStatusOSAI">
+      <h4>Model Status per OSAI</h4>
+      <table class="term-contents">
+      <tbody>
+        <tr>
+          <th>Term</th>
+          <td><dfn>ModelStatusOSAI</dfn></td>
+          <th>Prefix</th>
+          <td>ai</td>
+        </tr>
+        <tr>
+          <th>Label</th>
+          <td><i>Model Status per OSAI</i></td>
+        </tr>
+        <tr class="technical-detail">
+          <th>IRI</th>
+          <td><a href="https://w3id.org/dpv/ai#ModelStatusOSAI" class="local-link">https://w3id.org/dpv/ai#ModelStatusOSAI</a></td>
+        </tr>
+        
+        <tr class="table-separator"></tr>
+        
+        <tr class="technical-detail">
+          <th>Type</th>
+          <td><a href="http://www.w3.org/2000/01/rdf-schema#Class" class="local-link">rdfs:Class</a>, <a href="http://www.w3.org/2004/02/skos/core#Concept" class="local-link">skos:Concept</a></td>
+        </tr>
+       
+        <tr class="technical-detail">
+          <th>Broader/Parent types</th>
+          <td>            <a href="#ModelOpennessStatus" class="local-link">ai:ModelOpennessStatus</a>
+             →             <a href="https://w3id.org/dpv#Status" class="local-link">dpv:Status</a>
+             →             <a href="https://w3id.org/dpv#Context" class="local-link">dpv:Context</a>
+                        </td>        </tr>      
+      
+       
+<tr>
+          <th>Object of relation</th>
+          <td>            <a href="https://w3id.org/dpv#hasContext" class="local-link">dpv:hasContext</a>, 
+            <a href="https://w3id.org/dpv#hasStatus" class="local-link">dpv:hasStatus</a>
+</td>
+        </tr>
+        
+        
+        
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Definition</th>
+          <td><i>Status indicating whether the model meets the criteria for open source as defined by the Open Source AI Index (OSAI)</i></td>
+        </tr>        
+       
+       
+
+        <tr class="table-separator"></tr>
+        
+<tr>
+          <th>Source</th>
+          <td><i><a href="https://osai-index.eu/osai-definitions">Open Source AI Index</a></i></td>
+        </tr>       
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Date Created</th>
+          <td><i>2026-12-31</i></td>
+        </tr>        
+       
+<tr>
+          <th>Contributors</th>
+          <td><i>Arthit Suriyawongkul, Dick Blankvoort, Harshvardhan J. Pandit</i></td>
+        </tr>
+        <tr class="table-separator"></tr>
+       
+        <tr>
+          <th>See More:</th>
+          <td>              section <a href="#vocab-openness"> OPENNESS</a> in <a href="https://w3id.org/dpv/ai#">AI</a>
+                      </td>
+        </tr>
+        </tbody>
+      </table>
+    </section>
+     <section class="term-def" id="ModelStatusOSAINotOpen">
+      <h4>Model Status OSAI Not Open</h4>
+      <table class="term-contents">
+      <tbody>
+        <tr>
+          <th>Term</th>
+          <td><dfn>ModelStatusOSAINotOpen</dfn></td>
+          <th>Prefix</th>
+          <td>ai</td>
+        </tr>
+        <tr>
+          <th>Label</th>
+          <td><i>Model Status OSAI Not Open</i></td>
+        </tr>
+        <tr class="technical-detail">
+          <th>IRI</th>
+          <td><a href="https://w3id.org/dpv/ai#ModelStatusOSAINotOpen" class="local-link">https://w3id.org/dpv/ai#ModelStatusOSAINotOpen</a></td>
+        </tr>
+        
+        <tr class="table-separator"></tr>
+        
+        <tr class="technical-detail">
+          <th>Type</th>
+          <td><a href="http://www.w3.org/2000/01/rdf-schema#Class" class="local-link">rdfs:Class</a>, <a href="http://www.w3.org/2004/02/skos/core#Concept" class="local-link">skos:Concept</a>, <a href="https://w3id.org/dpv/ai#ModelStatusOSAI" class="local-link">ai:ModelStatusOSAI</a></td>
+        </tr>
+       
+        <tr class="technical-detail">
+          <th>Broader/Parent types</th>
+          <td>            <a href="#ModelStatusClosed" class="local-link">ai:ModelStatusClosed</a>
+             →             <a href="#ModelOpennessStatus" class="local-link">ai:ModelOpennessStatus</a>
+             →             <a href="https://w3id.org/dpv#Status" class="local-link">dpv:Status</a>
+             →             <a href="https://w3id.org/dpv#Context" class="local-link">dpv:Context</a>
+                        </td>        </tr>      
+      
+       
+<tr>
+          <th>Object of relation</th>
+          <td>            <a href="https://w3id.org/dpv#hasContext" class="local-link">dpv:hasContext</a>, 
+            <a href="https://w3id.org/dpv#hasStatus" class="local-link">dpv:hasStatus</a>
+</td>
+        </tr>
+        
+        
+        
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Definition</th>
+          <td><i>Status indicating the model does not meet the criteria for open source defined by the Open Source AI Index (OSAI) where one or more of Model Weights, Training Code, Training Pipeline, Training Data, and Data Composition are not fully disclosed or shared</i></td>
+        </tr>        
+       
+       
+
+        <tr class="table-separator"></tr>
+        
+<tr>
+          <th>Source</th>
+          <td><i><a href="https://osai-index.eu/osai-definitions">Open Source AI Index</a></i></td>
+        </tr>       
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Date Created</th>
+          <td><i>2026-12-31</i></td>
+        </tr>        
+       
+<tr>
+          <th>Contributors</th>
+          <td><i>Arthit Suriyawongkul, Dick Blankvoort, Harshvardhan J. Pandit</i></td>
+        </tr>
+        <tr class="table-separator"></tr>
+       
+        <tr>
+          <th>See More:</th>
+          <td>              section <a href="#vocab-openness"> OPENNESS</a> in <a href="https://w3id.org/dpv/ai#">AI</a>
+                      </td>
+        </tr>
+        </tbody>
+      </table>
+    </section>
+     <section class="term-def" id="ModelStatusOSAIOpen">
+      <h4>Model Status OSAI Open</h4>
+      <table class="term-contents">
+      <tbody>
+        <tr>
+          <th>Term</th>
+          <td><dfn>ModelStatusOSAIOpen</dfn></td>
+          <th>Prefix</th>
+          <td>ai</td>
+        </tr>
+        <tr>
+          <th>Label</th>
+          <td><i>Model Status OSAI Open</i></td>
+        </tr>
+        <tr class="technical-detail">
+          <th>IRI</th>
+          <td><a href="https://w3id.org/dpv/ai#ModelStatusOSAIOpen" class="local-link">https://w3id.org/dpv/ai#ModelStatusOSAIOpen</a></td>
+        </tr>
+        
+        <tr class="table-separator"></tr>
+        
+        <tr class="technical-detail">
+          <th>Type</th>
+          <td><a href="http://www.w3.org/2000/01/rdf-schema#Class" class="local-link">rdfs:Class</a>, <a href="http://www.w3.org/2004/02/skos/core#Concept" class="local-link">skos:Concept</a>, <a href="https://w3id.org/dpv/ai#ModelStatusOSAI" class="local-link">ai:ModelStatusOSAI</a></td>
+        </tr>
+       
+        <tr class="technical-detail">
+          <th>Broader/Parent types</th>
+          <td>            <a href="#ModelStatusOpenSource" class="local-link">ai:ModelStatusOpenSource</a>
+             →             <a href="#ModelStatusOpen" class="local-link">ai:ModelStatusOpen</a>
+             →             <a href="#ModelOpennessStatus" class="local-link">ai:ModelOpennessStatus</a>
+             →             <a href="https://w3id.org/dpv#Status" class="local-link">dpv:Status</a>
+             →             <a href="https://w3id.org/dpv#Context" class="local-link">dpv:Context</a>
+                        </td>        </tr>      
+      
+       
+<tr>
+          <th>Object of relation</th>
+          <td>            <a href="https://w3id.org/dpv#hasContext" class="local-link">dpv:hasContext</a>, 
+            <a href="https://w3id.org/dpv#hasStatus" class="local-link">dpv:hasStatus</a>
+</td>
+        </tr>
+        
+        
+        
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Definition</th>
+          <td><i>Status indicating the model meets the criteria for open source defined by the Open Source AI Index (OSAI) where Model Weights, Training Code, Training Pipeline, Training Data, and Data Composition are fully disclosed or shared</i></td>
+        </tr>        
+       
+       
+
+        <tr class="table-separator"></tr>
+        
+<tr>
+          <th>Source</th>
+          <td><i><a href="https://osai-index.eu/osai-definitions">Open Source AI Index</a></i></td>
+        </tr>       
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Date Created</th>
+          <td><i>2026-12-31</i></td>
+        </tr>        
+       
+<tr>
+          <th>Contributors</th>
+          <td><i>Arthit Suriyawongkul, Dick Blankvoort, Harshvardhan J. Pandit</i></td>
+        </tr>
+        <tr class="table-separator"></tr>
+       
+        <tr>
+          <th>See More:</th>
+          <td>              section <a href="#vocab-openness"> OPENNESS</a> in <a href="https://w3id.org/dpv/ai#">AI</a>
                       </td>
         </tr>
         </tbody>
@@ -15729,7 +17051,7 @@
         </tbody>
       </table>
     </section>
-     <section class="term-def" id="OperationStage">
+      <section class="term-def" id="OperationStage">
       <h4>Operation Stage</h4>
       <table class="term-contents">
       <tbody>
@@ -15883,6 +17205,329 @@
         <tr>
           <th>See More:</th>
           <td>              section <a href="#vocab-techniques"> TECHNIQUES</a> in <a href="https://w3id.org/dpv/ai#">AI</a>
+                      </td>
+        </tr>
+        </tbody>
+      </table>
+    </section>
+     <section class="term-def" id="OSAIDConformant">
+      <h4>OSAID Conformant</h4>
+      <table class="term-contents">
+      <tbody>
+        <tr>
+          <th>Term</th>
+          <td><dfn>OSAIDConformant</dfn></td>
+          <th>Prefix</th>
+          <td>ai</td>
+        </tr>
+        <tr>
+          <th>Label</th>
+          <td><i>OSAID Conformant</i></td>
+        </tr>
+        <tr class="technical-detail">
+          <th>IRI</th>
+          <td><a href="https://w3id.org/dpv/ai#OSAIDConformant" class="local-link">https://w3id.org/dpv/ai#OSAIDConformant</a></td>
+        </tr>
+        
+        <tr class="table-separator"></tr>
+        
+        <tr class="technical-detail">
+          <th>Type</th>
+          <td><a href="http://www.w3.org/2000/01/rdf-schema#Class" class="local-link">rdfs:Class</a>, <a href="http://www.w3.org/2004/02/skos/core#Concept" class="local-link">skos:Concept</a>, <a href="https://w3id.org/dpv/ai#OSAIDConformityStatus" class="local-link">ai:OSAIDConformityStatus</a></td>
+        </tr>
+       
+        <tr class="technical-detail">
+          <th>Broader/Parent types</th>
+          <td>            <a href="#OSAIDConformityStatus" class="local-link">ai:OSAIDConformityStatus</a>
+             →             <a href="https://w3id.org/dpv#Status" class="local-link">dpv:Status</a>
+             →             <a href="https://w3id.org/dpv#Context" class="local-link">dpv:Context</a>
+                        </td>        </tr>      
+      
+       
+<tr>
+          <th>Object of relation</th>
+          <td>            <a href="https://w3id.org/dpv#hasContext" class="local-link">dpv:hasContext</a>, 
+            <a href="https://w3id.org/dpv#hasStatus" class="local-link">dpv:hasStatus</a>
+</td>
+        </tr>
+        
+        
+        
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Definition</th>
+          <td><i>Status indicating an AI system meets the requirements for Open Source AI as defined by the OSAID where the AI system is made freely available with all necessary code, data and parameters under legal terms approved by the Open Source Initiative</i></td>
+        </tr>        
+       
+       
+
+        <tr class="table-separator"></tr>
+        
+<tr>
+          <th>Source</th>
+          <td><i><a href="https://opensource.org/ai/open-source-ai-definition">Open Source AI Definition</a></i></td>
+        </tr>       
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Date Created</th>
+          <td><i>2026-12-31</i></td>
+        </tr>        
+       
+<tr>
+          <th>Contributors</th>
+          <td><i>Arthit Suriyawongkul, Dick Blankvoort, Harshvardhan J. Pandit</i></td>
+        </tr>
+        <tr class="table-separator"></tr>
+       
+        <tr>
+          <th>See More:</th>
+          <td>              section <a href="#vocab-openness"> OPENNESS</a> in <a href="https://w3id.org/dpv/ai#">AI</a>
+                      </td>
+        </tr>
+        </tbody>
+      </table>
+    </section>
+     <section class="term-def" id="OSAIDConformityStatus">
+      <h4>OSAID Conformity Status</h4>
+      <table class="term-contents">
+      <tbody>
+        <tr>
+          <th>Term</th>
+          <td><dfn>OSAIDConformityStatus</dfn></td>
+          <th>Prefix</th>
+          <td>ai</td>
+        </tr>
+        <tr>
+          <th>Label</th>
+          <td><i>OSAID Conformity Status</i></td>
+        </tr>
+        <tr class="technical-detail">
+          <th>IRI</th>
+          <td><a href="https://w3id.org/dpv/ai#OSAIDConformityStatus" class="local-link">https://w3id.org/dpv/ai#OSAIDConformityStatus</a></td>
+        </tr>
+        
+        <tr class="table-separator"></tr>
+        
+        <tr class="technical-detail">
+          <th>Type</th>
+          <td><a href="http://www.w3.org/2000/01/rdf-schema#Class" class="local-link">rdfs:Class</a>, <a href="http://www.w3.org/2004/02/skos/core#Concept" class="local-link">skos:Concept</a></td>
+        </tr>
+       
+        <tr class="technical-detail">
+          <th>Broader/Parent types</th>
+          <td>            <a href="https://w3id.org/dpv#Status" class="local-link">dpv:Status</a>
+             →             <a href="https://w3id.org/dpv#Context" class="local-link">dpv:Context</a>
+                        </td>        </tr>      
+      
+       
+<tr>
+          <th>Object of relation</th>
+          <td>            <a href="https://w3id.org/dpv#hasContext" class="local-link">dpv:hasContext</a>, 
+            <a href="https://w3id.org/dpv#hasStatus" class="local-link">dpv:hasStatus</a>
+</td>
+        </tr>
+        
+        
+        
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Definition</th>
+          <td><i>Status indicating conformity with the Open Source AI Definition (OSAID)</i></td>
+        </tr>        
+       
+       
+
+        <tr class="table-separator"></tr>
+        
+<tr>
+          <th>Source</th>
+          <td><i><a href="https://opensource.org/ai/open-source-ai-definition">Open Source AI Definition</a></i></td>
+        </tr>       
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Date Created</th>
+          <td><i>2026-12-31</i></td>
+        </tr>        
+       
+<tr>
+          <th>Contributors</th>
+          <td><i>Arthit Suriyawongkul, Dick Blankvoort, Harshvardhan J. Pandit</i></td>
+        </tr>
+        <tr class="table-separator"></tr>
+       
+        <tr>
+          <th>See More:</th>
+          <td>              section <a href="#vocab-openness"> OPENNESS</a> in <a href="https://w3id.org/dpv/ai#">AI</a>
+                      </td>
+        </tr>
+        </tbody>
+      </table>
+    </section>
+     <section class="term-def" id="OSAIDNonConformant">
+      <h4>OSAID Non-Conformant</h4>
+      <table class="term-contents">
+      <tbody>
+        <tr>
+          <th>Term</th>
+          <td><dfn>OSAIDNonConformant</dfn></td>
+          <th>Prefix</th>
+          <td>ai</td>
+        </tr>
+        <tr>
+          <th>Label</th>
+          <td><i>OSAID Non-Conformant</i></td>
+        </tr>
+        <tr class="technical-detail">
+          <th>IRI</th>
+          <td><a href="https://w3id.org/dpv/ai#OSAIDNonConformant" class="local-link">https://w3id.org/dpv/ai#OSAIDNonConformant</a></td>
+        </tr>
+        
+        <tr class="table-separator"></tr>
+        
+        <tr class="technical-detail">
+          <th>Type</th>
+          <td><a href="http://www.w3.org/2000/01/rdf-schema#Class" class="local-link">rdfs:Class</a>, <a href="http://www.w3.org/2004/02/skos/core#Concept" class="local-link">skos:Concept</a>, <a href="https://w3id.org/dpv/ai#OSAIDConformityStatus" class="local-link">ai:OSAIDConformityStatus</a></td>
+        </tr>
+       
+        <tr class="technical-detail">
+          <th>Broader/Parent types</th>
+          <td>            <a href="#OSAIDConformityStatus" class="local-link">ai:OSAIDConformityStatus</a>
+             →             <a href="https://w3id.org/dpv#Status" class="local-link">dpv:Status</a>
+             →             <a href="https://w3id.org/dpv#Context" class="local-link">dpv:Context</a>
+                        </td>        </tr>      
+      
+       
+<tr>
+          <th>Object of relation</th>
+          <td>            <a href="https://w3id.org/dpv#hasContext" class="local-link">dpv:hasContext</a>, 
+            <a href="https://w3id.org/dpv#hasStatus" class="local-link">dpv:hasStatus</a>
+</td>
+        </tr>
+        
+        
+        
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Definition</th>
+          <td><i>Status indicating an AI system does not meets the requirements for Open Source AI as defined by the OSAID</i></td>
+        </tr>        
+       
+       
+
+        <tr class="table-separator"></tr>
+        
+<tr>
+          <th>Source</th>
+          <td><i><a href="https://opensource.org/ai/open-source-ai-definition">Open Source AI Definition</a></i></td>
+        </tr>       
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Date Created</th>
+          <td><i>2026-12-31</i></td>
+        </tr>        
+       
+<tr>
+          <th>Contributors</th>
+          <td><i>Arthit Suriyawongkul, Dick Blankvoort, Harshvardhan J. Pandit</i></td>
+        </tr>
+        <tr class="table-separator"></tr>
+       
+        <tr>
+          <th>See More:</th>
+          <td>              section <a href="#vocab-openness"> OPENNESS</a> in <a href="https://w3id.org/dpv/ai#">AI</a>
+                      </td>
+        </tr>
+        </tbody>
+      </table>
+    </section>
+     <section class="term-def" id="OSAIDUknownConformity">
+      <h4>OSAID Unknown Conformity</h4>
+      <table class="term-contents">
+      <tbody>
+        <tr>
+          <th>Term</th>
+          <td><dfn>OSAIDUknownConformity</dfn></td>
+          <th>Prefix</th>
+          <td>ai</td>
+        </tr>
+        <tr>
+          <th>Label</th>
+          <td><i>OSAID Unknown Conformity</i></td>
+        </tr>
+        <tr class="technical-detail">
+          <th>IRI</th>
+          <td><a href="https://w3id.org/dpv/ai#OSAIDUknownConformity" class="local-link">https://w3id.org/dpv/ai#OSAIDUknownConformity</a></td>
+        </tr>
+        
+        <tr class="table-separator"></tr>
+        
+        <tr class="technical-detail">
+          <th>Type</th>
+          <td><a href="http://www.w3.org/2000/01/rdf-schema#Class" class="local-link">rdfs:Class</a>, <a href="http://www.w3.org/2004/02/skos/core#Concept" class="local-link">skos:Concept</a>, <a href="https://w3id.org/dpv/ai#OSAIDConformityStatus" class="local-link">ai:OSAIDConformityStatus</a></td>
+        </tr>
+       
+        <tr class="technical-detail">
+          <th>Broader/Parent types</th>
+          <td>            <a href="#OSAIDConformityStatus" class="local-link">ai:OSAIDConformityStatus</a>
+             →             <a href="https://w3id.org/dpv#Status" class="local-link">dpv:Status</a>
+             →             <a href="https://w3id.org/dpv#Context" class="local-link">dpv:Context</a>
+                        </td>        </tr>      
+      
+       
+<tr>
+          <th>Object of relation</th>
+          <td>            <a href="https://w3id.org/dpv#hasContext" class="local-link">dpv:hasContext</a>, 
+            <a href="https://w3id.org/dpv#hasStatus" class="local-link">dpv:hasStatus</a>
+</td>
+        </tr>
+        
+        
+        
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Definition</th>
+          <td><i>Status indicating whether an AI system meets the requirements for Open Source AI as defined by the OSAID is currently unknown</i></td>
+        </tr>        
+       
+       
+
+        <tr class="table-separator"></tr>
+        
+<tr>
+          <th>Source</th>
+          <td><i><a href="https://opensource.org/ai/open-source-ai-definition">Open Source AI Definition</a></i></td>
+        </tr>       
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Date Created</th>
+          <td><i>2026-12-31</i></td>
+        </tr>        
+       
+<tr>
+          <th>Contributors</th>
+          <td><i>Arthit Suriyawongkul, Dick Blankvoort, Harshvardhan J. Pandit</i></td>
+        </tr>
+        <tr class="table-separator"></tr>
+       
+        <tr>
+          <th>See More:</th>
+          <td>              section <a href="#vocab-openness"> OPENNESS</a> in <a href="https://w3id.org/dpv/ai#">AI</a>
                       </td>
         </tr>
         </tbody>
@@ -24552,7 +26197,7 @@
         </tbody>
       </table>
     </section>
-     
+      
   </section>
   <section id="external-concepts">
     <p>DPV uses the following terms from [[RDF]] and [[RDFS]] with their defined meanings:</p>
@@ -24563,7 +26208,7 @@
       <li id="rdf:Property"><dfn>rdf:Property</dfn> to denote a concept is a property or a relation</li>
       </ul>
     <p>The following external concepts are re-used within DPV:</p>
-    <h3>External</h3>                                                                                                                                                                                                                                                                                                     
+    <h3>External</h3>                                                                                                                                                                                                                                                                                                                              
   </section>
 </section>
   
@@ -24578,6 +26223,8 @@
   <aside class="issue" data-number="315"></aside>
   <aside class="issue" data-number="385"></aside>
   <aside class="issue" data-number="388"></aside>
+
+  <aside class="issue" data-number="517"></aside>
 </section>
 
 <section id="funding-acknowledgements" class="notoc">

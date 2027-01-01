@@ -318,6 +318,19 @@
     <aside class="issue" data-number="515"></aside>
     <aside class="issue" data-number="516"></aside>
   </section>
+
+  <section id="vocab-openness">
+    <h2>AI/Model Openness</h2>
+    <p>Model openness is represented as a status using the concept [=ModelOpennessStatus=] and associated with models using the relation {{ anchor('dpv:hasStatus') }}. [=ModelStatusOpen=] and [=ModelStatusClosed=] represent a model is open and closed respectively in a generic way without establishing the specific determining criteria. Open models are further distinguished as [=ModelStatusOpenSource=] and [=ModelStatusOpenWeight=] based on commonly used labels but without clarifications, such as what 'open source' exactly means.</p>
+    <p>[=ModelStatusMOF=] represents model opennesses statuses based on <a href="https://isitopen.ai/">Model Openness Framework (MOF)</a> where models are categorised into one of the three classes represented by: [=ModelStatusMOFClassI=] as open science models, [=ModelStatusMOFClassII=] as open tooling models, and [=ModelStatusMOFClassIII=] as open models.</p>
+    <p>[=ModelStatusOSAI=] represents model openneses status based on criteria defined by the <a href="https://osai-index.eu/osai-definitions">Open Source AI Index (OSAI)</a>, which provides a binary classification of [=ModelStatusOSAIOpen=] and [=ModelStatusOSAINotOpen=].</p>
+    <p>[=OSAIDConformityStatus=] represents the criteria established by the <a href="https://opensource.org/ai/open-source-ai-definition">Open Source AI Definition (OSAID)</a>, which also results in a binary classification of AI systems as [=OSAIDConformant=] and [=OSAIDNonConformant=].</p>
+    <aside class="note" title="Determining openness based on criteria">
+      <p>The concepts described here only represent the status of whether the model or AI system meets the specified criteria. It does not describe how that criteria is assessed, or provides additional concepts or information necessary to perform the assessment. For example, some criteria depend on availability of the code used to train the model, while others specify a research paper presumably describing certain details. Currently, there are no concepts to represent these, which in turn means that these statuses are unlikely to be determined solely through the concepts provided here. We welcome proposals to address this in future versions.</p>
+      <p>Further information on proposed concepts and discussions is available in <a href="https://github.com/w3c-cg/dpv/issues/517">Issue 517</a>.</p>
+    </aside>
+    {{ list_hierarchy(modules['openness']['classes'], mode='taxonomy') }}
+  </section>
   
 
   <section id="vocabulary">
@@ -361,6 +374,8 @@
   <aside class="issue" data-number="315"></aside>
   <aside class="issue" data-number="385"></aside>
   <aside class="issue" data-number="388"></aside>
+
+  <aside class="issue" data-number="517"></aside>
 </section>
 
 {% block ACKNOWLEDGEMENTS %}
