@@ -1003,9 +1003,6 @@ ex:PDH2 a dpv:Process ;
       <li>Assessing whether processing is carried out in conformance with the DPIA, with the outcome being denoted using [=DPIAConformity=]</li>
     </ol>
     <p>In addition to DPV's concepts for representing information about processing of personal data, EU-GDPR also recommends using [[[DCT]]] concepts to represent <a href="#external-concepts">relevant metadata</a>, such as dates, identifiers, validity, etc.</p>
-    <div class="note" title="Guidance on documenting DPIAs using DPV and EU-GDPR">
-      <p>The DPVCG is working on updating the [[[GUIDE-GDPR-DPIA]]] based on recent updates in DPV and EU-GDPR. In addition to these, we are also working on providing concepts for expressing impacts and risk management within [[[RISK]]].</p>
-    </div>
     {{ list_hierarchy(modules['dpia']['classes']) }}
     <p>The following existing properties can be reused for DPIAs:</p>
     <ul>
@@ -1026,7 +1023,12 @@ ex:PDH2 a dpv:Process ;
       <li>{{anchor('dct:hasPart')}}: For expressing something contains a DPIA document or process contains as a part. For example, as some dpv:DPIA dct:hasPart DPIANecessityAssessment</li>
       <li>{{anchor('dct:isPartOf')}}: For expressing a DPIA document or process is part of another. For example, as some DPIANecessityAssessment dct:isPartOf some dpv:DPIA</li>
     </ul>
-    <aside class="issue" data-number="183"></aside>
+    <aside class="note" title="Guidance on documenting DPIAs using DPV and EU-GDPR">
+      <p>The DPVCG is working on updating the [[[GUIDE-GDPR-DPIA]]] based on recent updates in DPV and EU-GDPR. In addition to these, we are also working on providing concepts for expressing impacts and risk management within [[[RISK]]].</p>
+    </aside>
+    <aside class="note" title="Proposal to add conditions for a DPIA is required/not-required">
+      <p>The DPVCG is discussing a proposal to represent conditions for when a DPIA would be required or not required, as defined in the GDPR, EDPB guidelines, and in national Member State lists. See <a href="https://github.com/w3c-cg/dpv/issues/288">Issue#288</a> and <a href="https://dev.dpvcg.org/proposals/003-impacto-hapt-fria-dpia/">Proposal 003 IMPACTO/HAPT</a>.</p>
+    </aside>
   </section>
 
   <section id="vocab-data-breach">
