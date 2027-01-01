@@ -234,9 +234,9 @@ def construct_value(item, data, namespace, header):
     item, datatype = item.split(',')
     datatype_namespace, datatype_type = datatype.split(':')
     datatype = NAMESPACES[datatype_namespace][datatype_type]
-    DEBUG(f'{datatype=}')
+    # DEBUG(f'{datatype=}')
     triples.append((term, RDF.value, Literal(item.strip(), datatype=datatype)))
-    DEBUG(f'{triples=}')
+    # DEBUG(f'{triples=}')
     return triples
 
 

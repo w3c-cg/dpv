@@ -600,12 +600,25 @@
   <p><strong>Contributors:</strong> (ordered alphabetically)   <span><a href="https://w3id.org/people/besteves"><b>Beatriz Esteves</b></a>
   </span>
   <small><i>(IDLab, IMEC, Ghent University)</i></small>, 
+  <span><a href="https://orcid.org/0000-0001-8835-4548"><b>Christian Draeger</b></a>
+  </span>
+  <small><i>(University of Leipzig)</i></small>, 
+  <span><b>Gabriela Kurteva</b>  </span>
+  <small><i>(ADAPT Centre, Trinity College Dublin)</i></small>, 
   <span><a href="https://www.linkedin.com/in/georg-philip-krog-a2a278104/"><b>Georg P. Krog</b></a>
   </span>
   <small><i>(Signatu AS)</i></small>, 
   <span><a href="https://harshp.com/"><b>Harshvardhan J. Pandit</b></a>
   </span>
-  <small><i>(AI Accountability Lab (AIAL), Trinity College Dublin)</i></small>.
+  <small><i>(AI Accountability Lab (AIAL), Trinity College Dublin)</i></small>, 
+  <span><a href="https://orcid.org/0009-0006-4623-1463"><b>Julian Flake</b></a>
+  </span>
+  <small><i>(University of Koblenz)</i></small>, 
+  <span><b>Marlin Kisia</b>  </span>
+  <small><i>(IDLab, IMEC, Ghent University)</i></small>, 
+  <span><a href="https://orcid.org/0000-0002-2344-0426"><b>Matthias Löbe</b></a>
+  </span>
+  <small><i>(University of Leipzig)</i></small>.
 <small>NOTE: The affiliations are informative, do not represent formal endorsements, and may be outdated as this list is generated automatically from existing data.</small></p>
   <section id="abstract">
     <p>The EU-DGA extension extends the [[[DPV]]] to provide concepts such as entities, rights, and other relevant concepts based on the [[[DGA]]]. The canonical URL for the EU-DGA extension is <a href="https://w3id.org/dpv/legal/eu/dga">https://w3id.org/dpv/legal/eu/dga</a>, the namespace for EU-DGA terms is <a href="https://w3id.org/dpv/legal/eu/dga#"><code>https://w3id.org/dpv/legal/eu/dga#</code></a>, the suggested prefix is <code>eu-dga</code>, and this document along with source and releases are available at <a href="https://github.com/w3c/dpv">https://github.com/w3c/dpv</a>.</p>
@@ -3264,7 +3277,8 @@ ex:PDH2 a dpv:Process ;
        
         <tr class="technical-detail">
           <th>Broader/Parent types</th>
-          <td>            <a href="https://w3id.org/dpv#LegalEntity" class="local-link">dpv:LegalEntity</a>
+          <td>            <a href="https://w3id.org/dpv#DataHolder" class="local-link">dpv:DataHolder</a>
+             →             <a href="https://w3id.org/dpv#LegalEntity" class="local-link">dpv:LegalEntity</a>
              →             <a href="https://w3id.org/dpv#Entity" class="local-link">dpv:Entity</a>
                         </td>        </tr>      
       
@@ -3272,6 +3286,7 @@ ex:PDH2 a dpv:Process ;
 <tr>
           <th>Object of relation</th>
           <td>            <a href="https://w3id.org/dpv#hasActiveEntity" class="local-link">dpv:hasActiveEntity</a>, 
+            <a href="https://w3id.org/dpv#hasDataHolder" class="local-link">dpv:hasDataHolder</a>, 
             <a href="https://w3id.org/dpv#hasEntity" class="local-link">dpv:hasEntity</a>, 
             <a href="https://w3id.org/dpv#hasNonInvolvedEntity" class="local-link">dpv:hasNonInvolvedEntity</a>, 
             <a href="https://w3id.org/dpv#hasParty" class="local-link">dpv:hasParty</a>, 
@@ -3285,7 +3300,8 @@ ex:PDH2 a dpv:Process ;
             <a href="#hasDataHolder" class="local-link">eu-dga:hasDataHolder</a>, 
             <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
             <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>, 
+            <a href="https://w3id.org/dpv/sector/health#hasDataHolder" class="local-link">sector-health:hasDataHolder</a>
 </td>
         </tr>
         
@@ -3314,10 +3330,13 @@ ex:PDH2 a dpv:Process ;
           <th>Date Created</th>
           <td><i>2024-02-14</i></td>
         </tr>        
-       
+<tr>
+          <th>Date Modified</th>
+          <td><i>2026-12-21</i></td>
+        </tr>       
 <tr>
           <th>Contributors</th>
-          <td><i>Beatriz Esteves</i></td>
+          <td><i>Beatriz Esteves, Christian Draeger, Gabriela Kurteva, Julian Flake, Marlin Kisia, Matthias Löbe</i></td>
         </tr>
         <tr class="table-separator"></tr>
        
@@ -3947,7 +3966,8 @@ ex:PDH2 a dpv:Process ;
        
         <tr class="technical-detail">
           <th>Broader/Parent types</th>
-          <td>            <a href="https://w3id.org/dpv#LegalEntity" class="local-link">dpv:LegalEntity</a>
+          <td>            <a href="https://w3id.org/dpv#DataUser" class="local-link">dpv:DataUser</a>
+             →             <a href="https://w3id.org/dpv#LegalEntity" class="local-link">dpv:LegalEntity</a>
              →             <a href="https://w3id.org/dpv#Entity" class="local-link">dpv:Entity</a>
                         </td>        </tr>      
       
@@ -3955,6 +3975,7 @@ ex:PDH2 a dpv:Process ;
 <tr>
           <th>Object of relation</th>
           <td>            <a href="https://w3id.org/dpv#hasActiveEntity" class="local-link">dpv:hasActiveEntity</a>, 
+            <a href="https://w3id.org/dpv#hasDataUser" class="local-link">dpv:hasDataUser</a>, 
             <a href="https://w3id.org/dpv#hasEntity" class="local-link">dpv:hasEntity</a>, 
             <a href="https://w3id.org/dpv#hasNonInvolvedEntity" class="local-link">dpv:hasNonInvolvedEntity</a>, 
             <a href="https://w3id.org/dpv#hasParty" class="local-link">dpv:hasParty</a>, 
@@ -3968,7 +3989,8 @@ ex:PDH2 a dpv:Process ;
             <a href="#hasDataUser" class="local-link">eu-dga:hasDataUser</a>, 
             <a href="https://w3id.org/dpv/legal/eu/gdpr#hasEstablishment" class="local-link">eu-gdpr:hasEstablishment</a>, 
             <a href="https://w3id.org/dpv/legal/eu/gdpr#hasMainEstablishment" class="local-link">eu-gdpr:hasMainEstablishment</a>, 
-            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>
+            <a href="https://w3id.org/dpv/legal/eu/gdpr#isMainEstablishmentFor" class="local-link">eu-gdpr:isMainEstablishmentFor</a>, 
+            <a href="https://w3id.org/dpv/sector/health#hasDataUser" class="local-link">sector-health:hasDataUser</a>
 </td>
         </tr>
         
@@ -3997,10 +4019,13 @@ ex:PDH2 a dpv:Process ;
           <th>Date Created</th>
           <td><i>2024-02-14</i></td>
         </tr>        
-       
+<tr>
+          <th>Date Modified</th>
+          <td><i>2026-12-21</i></td>
+        </tr>       
 <tr>
           <th>Contributors</th>
-          <td><i>Beatriz Esteves</i></td>
+          <td><i>Beatriz Esteves, Christian Draeger, Gabriela Kurteva, Julian Flake, Marlin Kisia, Matthias Löbe</i></td>
         </tr>
         <tr class="table-separator"></tr>
        
@@ -6476,13 +6501,14 @@ ex:PDH2 a dpv:Process ;
        
         <tr class="technical-detail">
           <th>Broader/Parent types</th>
-          <td>            <a href="https://w3id.org/dpv#hasEntity" class="local-link">dpv:hasEntity</a>
+          <td>            <a href="https://w3id.org/dpv#hasDataHolder" class="local-link">dpv:hasDataHolder</a>
+             →             <a href="https://w3id.org/dpv#hasEntity" class="local-link">dpv:hasEntity</a>
                         </td>        </tr>      
       
 
 <tr class="technical-detail">
           <th>Sub-property of</th>
-          <td>            <a href="https://w3id.org/dpv#hasEntity" class="local-link">dpv:hasEntity</a>
+          <td>            <a href="https://w3id.org/dpv#hasDataHolder" class="local-link">dpv:hasDataHolder</a>
                         </td>
         </tr>        
         
@@ -6511,10 +6537,13 @@ ex:PDH2 a dpv:Process ;
           <th>Date Created</th>
           <td><i>2024-02-14</i></td>
         </tr>        
-       
+<tr>
+          <th>Date Modified</th>
+          <td><i>2026-12-21</i></td>
+        </tr>       
 <tr>
           <th>Contributors</th>
-          <td><i>Beatriz Esteves, Harshvardhan J. Pandit</i></td>
+          <td><i>Beatriz Esteves, Christian Draeger, Gabriela Kurteva, Julian Flake, Marlin Kisia, Matthias Löbe</i></td>
         </tr>
         <tr class="table-separator"></tr>
        
@@ -6635,13 +6664,14 @@ ex:PDH2 a dpv:Process ;
        
         <tr class="technical-detail">
           <th>Broader/Parent types</th>
-          <td>            <a href="https://w3id.org/dpv#hasEntity" class="local-link">dpv:hasEntity</a>
+          <td>            <a href="https://w3id.org/dpv#hasDataUser" class="local-link">dpv:hasDataUser</a>
+             →             <a href="https://w3id.org/dpv#hasEntity" class="local-link">dpv:hasEntity</a>
                         </td>        </tr>      
       
 
 <tr class="technical-detail">
           <th>Sub-property of</th>
-          <td>            <a href="https://w3id.org/dpv#hasEntity" class="local-link">dpv:hasEntity</a>
+          <td>            <a href="https://w3id.org/dpv#hasDataUser" class="local-link">dpv:hasDataUser</a>
                         </td>
         </tr>        
         
@@ -6670,10 +6700,13 @@ ex:PDH2 a dpv:Process ;
           <th>Date Created</th>
           <td><i>2024-02-14</i></td>
         </tr>        
-       
+<tr>
+          <th>Date Modified</th>
+          <td><i>2026-12-21</i></td>
+        </tr>       
 <tr>
           <th>Contributors</th>
-          <td><i>Beatriz Esteves, Harshvardhan J. Pandit</i></td>
+          <td><i>Beatriz Esteves, Christian Draeger, Gabriela Kurteva, Julian Flake, Marlin Kisia, Matthias Löbe</i></td>
         </tr>
         <tr class="table-separator"></tr>
        
@@ -6774,7 +6807,7 @@ ex:PDH2 a dpv:Process ;
       <li id="rdf:Property"><dfn>rdf:Property</dfn> to denote a concept is a property or a relation</li>
       </ul>
     <p>The following external concepts are re-used within DPV:</p>
-    <h3>External</h3>                                                                                                        
+    <h3>External</h3>                                                                                                                
   </section>
 </section>
 

@@ -1,6 +1,6 @@
 Term,Label,Definition,ParentTerm,ParentType,Value,RelatedTerms,Relation,Usage,Source,Created,Modified,Status,Contributors,Resolution
-HealthDataHolder,Health Data Holder,Entity that has the authority to use and make available health data (draft definition),dpv:Entity,sc,,,,,,2026-02-06,,accepted,Julian Flake,,,,,,,,,,,,,,,,,,
-HealthDataUser,Health Data User,Entity that has requested or obtained access to use health data (draft definition),dpv:Entity,sc,,,,,,2026-02-06,,accepted,Julian Flake,,,,,,,,,,,,,,,,,,
+HealthDataHolder,Health Data Holder,Entity that has the authority to use and make available health data (draft definition),dpv:DataHolder,sc,,,,,,2026-02-06,2026-12-21,modified,"Beatriz Esteves, Marlin Kisia, Gabriela Kurteva, Julian Flake, Christian Draeger, Matthias Löbe",,,,,,,,,,,,,,,,,,
+HealthDataUser,Health Data User,Entity that has requested or obtained access to use health data (draft definition),dpv:DataUser,sc,,,,,,2026-02-06,2026-12-21,modified,"Beatriz Esteves, Marlin Kisia, Gabriela Kurteva, Julian Flake, Christian Draeger, Matthias Löbe",,,,,,,,,,,,,,,,,,
 HealthProfessional,Health Professional,An entity that works as a health professional,dpv:Entity,,,,,,,2026-02-04,,accepted,Beatriz Esteves,,,,,,,,,,,,,,,,,,
 HealthcareProvider,Healthcare Provider,An entity that provides healthcare-related services,dpv:Entity,,,,,,,2026-02-04,,accepted,Beatriz Esteves,,,,,,,,,,,,,,,,,,
 HealthDataAccessBody,Health Data Access Body,An entity responsible for granting access to electronic health data for secondary use,dpv:LegalEntity,,,,,,,2026-02-04,,accepted,Beatriz Esteves,,,,,,,,,,,,,,,,,,
@@ -13,3 +13,4 @@ WellnessAppSupplier,Wellness App Supplier,Actor that supplies wellness apps,tech
 WellnessAppDistributor,Wellness App Distributor,Actor that distributes wellness apps,tech:Distributor,tech:Actor,,,,,EHDS Art.47.9,2026-02-04,,accepted,Beatriz Esteves,,,,,,,,,,,,,,,,,,
 DigitalHealthAuthority,Digital Health Authority,An authority tasked with overseeing the implementation and enforcement of primary use provisions,dpv:Authority,dpv:LegalEntity,,,,,EHDS Art.19,2026-02-04,,accepted,Beatriz Esteves,,,,,,,,,,,,,,,,,,
 MedicalDeviceManufacturer,Medical Device Manufacturer,Actor that manufactures medical devices,tech:Manufacturer,dpv:LegalEntity,,,,,EHDS Art.27.1,2026-02-04,,accepted,Beatriz Esteves,,,,,,,,,,,,,,,,,,
+HealthInstitution,Health Institution,An organisation of which the primary purpose is the care or treatment of patients or the promotion of public health,sector-health:HealthDataHolder,dpv:LegalEntity,,,,,EHDS Art.2.1(e),2026-12-16,,accepted,"Beatriz Esteves, Marlin Kisia, Gabriela Kurteva, Julian Flake, Christian Draeger, Matthias Löbe",,,,,,,,,,,,,,,,,,

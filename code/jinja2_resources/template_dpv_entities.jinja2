@@ -152,6 +152,16 @@
         {{ example_aside('dex:E0035') }}
     </section>
 
+    <section id="desc-data-holder-user">
+        <h3>Data Holder/User</h3>
+        <p>[=DataHolder=] represents an entity that has legal control to authorise (i.e. it can lawfully authorise or permit) processing of data by a [=DataUser=]. Conversely, a [=DataUser=] is an entity that has been legally authorised to process data by a [=DataHolder=]. This data can be personal or non-personal, and the data holder may or may not be the 'source' or 'originator' of data. As such the rights of the data holder are not necessarily the same as those associated with specific roles, such as IP/copyright holder or a data subject. This also makes this concept distinct from other legal roles such as controller and processor, and only expresses the direction of authorisation to process data between entities - similar to a service provider and consumer.</p>
+        <p>To express data holders and users in a relevant context, the relations [=hasDataHolder=] and [=hasDataUser=] are provided. Note that the range of these is recommended to be a 'legal entity' given that these as legal roles, but this is not strictly enforced as the relations use the 'range includes' assertion to permit other possible uses.</p>
+        <aside class="note" title="Clarifications on Data Holders/Users">
+          <p>Note, the phrase 'holder' refers to 'legal control' and does not necessarily require the entity to actually possess or have the data in some form. For example, an entity that uses a cloud service to store its data but retains the ability to control access to it can sufficiently act as a data holder. The holder and user concepts also do not imply further subsequent obligations, such as a necessity to make the data available, or relevant lawful processing necessities such as the consent of the data subject (where applicable).</p>
+          <p>One way to compare and distinguish data holders/users from controllers/processors is based on the criteria for how the roles are assigned. Data holders/users are based on the ability to authoritse processing of (any) data, whereas controllers/processors are based on who decides the purposes and means of processing (personal) data. These two relations may thus be complimentary e.g., a controller may act as a data holder and vice-versa. The DPV concepts make assumptions regarding such possibilities.</p>
+        </aside>
+    </section>
+
   </section>
 
   <section id="vocab-entities-authority">

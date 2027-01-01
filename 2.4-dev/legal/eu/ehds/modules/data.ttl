@@ -22,11 +22,12 @@ eu-ehds:BehaviouralHealthDeterminant a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2026-02-04"^^xsd:date ;
-    dct:modified "2026-12-28"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     dct:source "EHDS Art.51.1(b)"@en ;
     rdfs:isDefinedBy eu-ehds: ;
-    sw:term_status "accepted"@en ;
-    skos:broader sector-health:BehaviouralHealthDeterminant ;
+    sw:term_status "modified"@en ;
+    skos:broader eu-ehds:PersonalElectronicHealthData,
+        sector-health:BehaviouralHealthDeterminant ;
     skos:definition "Information about behavioural data impacting on health"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Behavioural Health Determinant"@en .
@@ -36,11 +37,12 @@ eu-ehds:BiobankData a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2024-12-01"^^xsd:date ;
-    dct:modified "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     dct:source "EHDS Art.51.1(q)"@en ;
     rdfs:isDefinedBy eu-ehds: ;
     sw:term_status "modified"@en ;
-    skos:broader sector-health:BiobankData ;
+    skos:broader eu-ehds:PersonalElectronicHealthData,
+        sector-health:BiobankData ;
     skos:definition "Information about electronic health data from biobanks and associated databases"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Biobank Data"@en .
@@ -103,10 +105,12 @@ eu-ehds:DischargeReport a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2025-10-28"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     dct:source "EHDS Art.14.1(f)"@en ;
     rdfs:isDefinedBy eu-ehds: ;
-    sw:term_status "accepted"@en ;
-    skos:broader sector-health:DischargeReport ;
+    sw:term_status "modified"@en ;
+    skos:broader eu-ehds:PersonalElectronicHealthData,
+        sector-health:DischargeReport ;
     skos:definition "Information about discharge reports"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Discharge Report"@en .
@@ -158,9 +162,10 @@ eu-ehds:EHRData a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     dct:source "EHDS Art.51.1(a)"@en ;
     rdfs:isDefinedBy eu-ehds: ;
-    sw:term_status "accepted"@en ;
+    sw:term_status "modified"@en ;
     skos:broader sector-health:EHRData ;
     skos:definition "Information about data from electronic health records"@en ;
     skos:inScheme eu-ehds:data-classes ;
@@ -172,10 +177,12 @@ eu-ehds:ElectronicDispensation a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2025-10-28"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     dct:source "EHDS Art.14.1(c)"@en ;
     rdfs:isDefinedBy eu-ehds: ;
-    sw:term_status "accepted"@en ;
-    skos:broader sector-health:ElectronicDispensation ;
+    sw:term_status "modified"@en ;
+    skos:broader eu-ehds:PersonalElectronicHealthData,
+        sector-health:ElectronicDispensation ;
     skos:definition "Information about electronic dispensations"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Electronic Dispensation"@en .
@@ -198,10 +205,12 @@ eu-ehds:ElectronicPrescription a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2025-10-28"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     dct:source "EHDS Art.14.1(b)"@en ;
     rdfs:isDefinedBy eu-ehds: ;
-    sw:term_status "accepted"@en ;
-    skos:broader sector-health:ElectronicPrescription ;
+    sw:term_status "modified"@en ;
+    skos:broader eu-ehds:PersonalElectronicHealthData,
+        sector-health:ElectronicPrescription ;
     skos:definition "Information about electronic prescriptions"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Electronic Prescription"@en .
@@ -211,10 +220,12 @@ eu-ehds:EnvironmentalHealthDeterminant a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     dct:source "EHDS Art.51.1(b)"@en ;
     rdfs:isDefinedBy eu-ehds: ;
-    sw:term_status "accepted"@en ;
-    skos:broader sector-health:EnvironmentalHealthDeterminant ;
+    sw:term_status "modified"@en ;
+    skos:broader eu-ehds:PersonalElectronicHealthData,
+        sector-health:EnvironmentalHealthDeterminant ;
     skos:definition "Information about environmental data impacting on health"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Environmental Health Determinant"@en .
@@ -224,10 +235,12 @@ eu-ehds:EpigenomicData a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     dct:source "EHDS Art.51.1(f)"@en ;
     rdfs:isDefinedBy eu-ehds: ;
-    sw:term_status "accepted"@en ;
-    skos:broader sector-health:EpigenomicData ;
+    sw:term_status "modified"@en ;
+    skos:broader eu-ehds:PersonalElectronicHealthData,
+        sector-health:EpigenomicData ;
     skos:definition "Information about epigenomic data"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Epigenomic Data"@en .
@@ -237,11 +250,12 @@ eu-ehds:GenomicData a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2024-12-01"^^xsd:date ;
-    dct:modified "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     dct:source "EHDS Art.51.1(f)"@en ;
     rdfs:isDefinedBy eu-ehds: ;
     sw:term_status "modified"@en ;
-    skos:broader sector-health:GenomicData ;
+    skos:broader eu-ehds:PersonalElectronicHealthData,
+        sector-health:GenomicData ;
     skos:definition "Information about genomic data"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Genomic Data"@en .
@@ -251,11 +265,12 @@ eu-ehds:HealthAdminData a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2024-12-01"^^xsd:date ;
-    dct:modified "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     dct:source "EHDS Art.51.1(e)"@en ;
     rdfs:isDefinedBy eu-ehds: ;
     sw:term_status "modified"@en ;
-    skos:broader sector-health:HealthAdminData ;
+    skos:broader eu-ehds:PersonalElectronicHealthData,
+        sector-health:HealthAdminData ;
     skos:definition "Information about health-related administrative data"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Health-related Administrative Data"@en .
@@ -265,11 +280,12 @@ eu-ehds:HealthProfessionalData a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2024-12-01"^^xsd:date ;
-    dct:modified "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     dct:source "EHDS Art.51.1(j)"@en ;
     rdfs:isDefinedBy eu-ehds: ;
     sw:term_status "modified"@en ;
-    skos:broader sector-health:HealthProfessionalData ;
+    skos:broader eu-ehds:PersonalElectronicHealthData,
+        sector-health:HealthProfessionalData ;
     skos:definition "Information about the status of the health professionals involved in the treatment of the person, including information on their specialisation and institution"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Health Professional Data"@en .
@@ -367,11 +383,12 @@ eu-ehds:InferredHealthData a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2024-12-01"^^xsd:date ;
-    dct:modified "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     dct:source "EHDS Recital 6"@en ;
     rdfs:isDefinedBy eu-ehds: ;
     sw:term_status "modified"@en ;
-    skos:broader sector-health:InferredHealthData ;
+    skos:broader eu-ehds:PersonalElectronicHealthData,
+        sector-health:InferredHealthData ;
     skos:definition "Information about inferred health data, including improvements such as correction, annotation, or enrichment based on authorised processing operations"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Inferred Health Data"@en .
@@ -381,10 +398,12 @@ eu-ehds:LipidomicData a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     dct:source "EHDS Art.51.1(g)"@en ;
     rdfs:isDefinedBy eu-ehds: ;
-    sw:term_status "accepted"@en ;
-    skos:broader sector-health:LipidomicData ;
+    sw:term_status "modified"@en ;
+    skos:broader eu-ehds:PersonalElectronicHealthData,
+        sector-health:LipidomicData ;
     skos:definition "Information about lipidomic data"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Lipidomic Data"@en .
@@ -398,7 +417,8 @@ eu-ehds:MedicalDevicesData a rdfs:Class,
     dct:source "EHDS Art.51.1(n)"@en ;
     rdfs:isDefinedBy eu-ehds: ;
     sw:term_status "modified"@en ;
-    skos:broader sector-health:MedicalDevicesData ;
+    skos:broader eu-ehds:PersonalElectronicHealthData,
+        sector-health:MedicalDevicesData ;
     skos:definition "Information about electronic health data from medical devices"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Medical Devices Data"@en .
@@ -422,10 +442,12 @@ eu-ehds:MedicalImaging a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2025-10-28"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     dct:source "EHDS Art.14.1(d)"@en ;
     rdfs:isDefinedBy eu-ehds: ;
-    sw:term_status "accepted"@en ;
-    skos:broader sector-health:MedicalImaging ;
+    sw:term_status "modified"@en ;
+    skos:broader eu-ehds:PersonalElectronicHealthData,
+        sector-health:MedicalImaging ;
     skos:definition "Information about medical imaging studies and related imaging reports"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Medical Imaging"@en .
@@ -449,10 +471,12 @@ eu-ehds:MedicalTestResult a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2025-10-28"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     dct:source "EHDS Art.14.1(e)"@en ;
     rdfs:isDefinedBy eu-ehds: ;
-    sw:term_status "accepted"@en ;
-    skos:broader sector-health:MedicalTestResult ;
+    sw:term_status "modified"@en ;
+    skos:broader eu-ehds:PersonalElectronicHealthData,
+        sector-health:MedicalTestResult ;
     skos:definition "Information about medical test results"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Medical Test Result"@en .
@@ -476,10 +500,12 @@ eu-ehds:MetabolomicData a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     dct:source "EHDS Art.51.1(g)"@en ;
     rdfs:isDefinedBy eu-ehds: ;
-    sw:term_status "accepted"@en ;
-    skos:broader sector-health:MetabolomicData ;
+    sw:term_status "modified"@en ;
+    skos:broader eu-ehds:PersonalElectronicHealthData,
+        sector-health:MetabolomicData ;
     skos:definition "Information about metabolomic data"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Metabolomic Data"@en .
@@ -502,10 +528,12 @@ eu-ehds:NonPersonalElectronicHealthData a rdfs:Class,
         dpv:NonPersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2025-10-28"^^xsd:date ;
+    dct:modified "2026-12-31"^^xsd:date ;
     dct:source "EHDS Art.2.2(b)"@en ;
     rdfs:isDefinedBy eu-ehds: ;
-    sw:term_status "accepted"@en ;
-    skos:broader sector-health:NonPersonalElectronicHealthData ;
+    sw:term_status "modified"@en ;
+    skos:broader eu-ehds:ElectronicHealthData,
+        sector-health:NonPersonalElectronicHealthData ;
     skos:definition "Information about electronic health data that is not personal data, including anonymised data"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Non-Personal Electronic Health Data"@en .
@@ -528,10 +556,12 @@ eu-ehds:PatientSummary a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2025-10-28"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     dct:source "EHDS Art.14.1(a)"@en ;
     rdfs:isDefinedBy eu-ehds: ;
-    sw:term_status "accepted"@en ;
-    skos:broader sector-health:PatientSummary ;
+    sw:term_status "modified"@en ;
+    skos:broader eu-ehds:PersonalElectronicHealthData,
+        sector-health:PatientSummary ;
     skos:definition "Information about patient summaries"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Patient Summary"@en .
@@ -583,10 +613,12 @@ eu-ehds:PersonalElectronicHealthData a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2025-10-28"^^xsd:date ;
+    dct:modified "2026-12-31"^^xsd:date ;
     dct:source "EHDS Art.2.2(a)"@en ;
     rdfs:isDefinedBy eu-ehds: ;
-    sw:term_status "accepted"@en ;
-    skos:broader sector-health:PersonalElectronicHealthData ;
+    sw:term_status "modified"@en ;
+    skos:broader eu-ehds:ElectronicHealthData,
+        sector-health:PersonalElectronicHealthData ;
     skos:definition "Information about personal health data, including genetic data, processed in an electronic form"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Personal Electronic Health Data"@en .
@@ -596,11 +628,12 @@ eu-ehds:ProteomicData a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2024-12-01"^^xsd:date ;
-    dct:modified "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     dct:source "EHDS Art.51.1(g)"@en ;
     rdfs:isDefinedBy eu-ehds: ;
     sw:term_status "modified"@en ;
-    skos:broader sector-health:ProteomicData ;
+    skos:broader eu-ehds:PersonalElectronicHealthData,
+        sector-health:ProteomicData ;
     skos:definition "Information about proteomic data"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Proteomic Data"@en .
@@ -651,10 +684,12 @@ eu-ehds:SocioeconomicHealthDeterminant a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     dct:source "EHDS Art.51.1(b)"@en ;
     rdfs:isDefinedBy eu-ehds: ;
-    sw:term_status "accepted"@en ;
-    skos:broader sector-health:SocioeconomicHealthDeterminant ;
+    sw:term_status "modified"@en ;
+    skos:broader eu-ehds:PersonalElectronicHealthData,
+        sector-health:SocioeconomicHealthDeterminant ;
     skos:definition "Information about socioeconomic data impacting on health"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Socioeconomic Health Determinant"@en .
@@ -664,10 +699,12 @@ eu-ehds:TranscriptomicData a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     dct:source "EHDS Art.51.1(g)"@en ;
     rdfs:isDefinedBy eu-ehds: ;
-    sw:term_status "accepted"@en ;
-    skos:broader sector-health:TranscriptomicData ;
+    sw:term_status "modified"@en ;
+    skos:broader eu-ehds:PersonalElectronicHealthData,
+        sector-health:TranscriptomicData ;
     skos:definition "Information about transcriptomic data"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Transcriptomic Data"@en .

@@ -81,19 +81,7 @@ eu-ehds:ReuseCompatibilityUnknown a rdfs:Class,
     skos:inScheme eu-ehds:purpose-compatibility-classes ;
     skos:prefLabel "Reuse Compatibility Unknown"@en .
 
-eu-ehds:ReuseIncompatible a rdfs:Class,
-        skos:Concept,
-        eu-ehds:ReuseCompatibility ;
-    dct:contributor _:person-harshvardhan-j-pandit ;
-    dct:created "2026-12-31"^^xsd:date ;
-    rdfs:isDefinedBy eu-ehds: ;
-    sw:term_status "accepted"@en ;
-    skos:broader sector-health:SecondaryUse ;
-    skos:definition "Status indicating the reuse of health is incompatible with both the original purpose or use as well as the approved secondary uses within the EHDS"@en ;
-    skos:inScheme eu-ehds:purpose-compatibility-classes ;
-    skos:prefLabel "Reuse Incompatible"@en .
-
-eu-ehds:SecondaryUse a rdfs:Class,
+eu-ehds:SecondaryUsePermitted a rdfs:Class,
         skos:Concept,
         eu-ehds:ReuseCompatibility ;
     dct:contributor _:person-arthit-suriyawongkul,
@@ -111,8 +99,22 @@ eu-ehds:SecondaryUse a rdfs:Class,
     skos:broader sector-health:SecondaryUse ;
     skos:definition "Status indicating the reuse of health is incompatible with the original purpose or use, but where the reuse meets one of the approved criteria i.e. it is considered as 'Secondary Use' within the EHDS"@en ;
     skos:inScheme eu-ehds:purpose-compatibility-classes ;
-    skos:prefLabel "Secondary Use"@en ;
+    skos:prefLabel "Secondary Use Permitted"@en ;
     skos:scopeNote "The status 'secondary use' only represents the (in)compatibility between purposes. It should not be used to represent other concepts, such as the Article 75 defined HealthData@EU or EHDS2, which concern data and infrastructure based on secondary uses"@en .
+
+eu-ehds:SecondaryUseProhibited a rdfs:Class,
+        skos:Concept,
+        eu-ehds:ReuseCompatibility ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-harshvardhan-j-pandit ;
+    dct:created "2026-12-31"^^xsd:date ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader sector-health:SecondaryUse ;
+    skos:definition "Status indicating the reuse of health is incompatible with both the original purpose or use as well as the approved secondary uses within the EHDS i.e. it is prohibited"@en ;
+    skos:inScheme eu-ehds:purpose-compatibility-classes ;
+    skos:prefLabel "Secondary Use Prohibited"@en ;
+    skos:scopeNote "The prohibited secondary uses as a status can be applied to the list provided in EHDS Article 54 as well as broadly all secondary uses that are not permitted under the EHDS"@en .
 
 <https://w3id.org/dpv/legal/eu/ehds> a owl:Ontology,
         profile:Profile ;

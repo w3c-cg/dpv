@@ -116,7 +116,7 @@
 
   <section>
     <h2 id="vocab-purpose-compatibility">Primary/Secondary Uses</h2>
-    <p>This section contains concepts indicating the status of compatibility between purposes, where compatible purposes are considered [=PrimaryUse=] as per EHDS Art.2-2d. Incompatible purposes are considered [=SecondaryUse=] as per EHDS Art.2-2e but only for the purposes set out in EHDS Chapter IV. Other uses are considered [=ReuseIncompatible=] i.e. neither primary nor secondary (approved) uses. If the status of compatibility is unknown, it is represented using [=ReuseCompatibilityUnknown=]. The concept [=ReuseCompatibilityAssessment=] represents the assessment done to determine the reuse compatibility.</p>
+    <p>This section contains concepts indicating the status of compatibility between purposes, where compatible purposes are considered [=PrimaryUse=] as per EHDS Art.2-2d. Incompatible purposes are considered [=SecondaryUsePermitted=] as per EHDS Art.2-2e but only for the purposes set out in EHDS Chapter IV. Other uses are considered [=SecondaryUseProhibited=] when they meet the criteria in Article 54 or when they are neither primary nor secondary (approved) uses. If the status of compatibility is unknown, it is represented using [=ReuseCompatibilityUnknown=]. The concept [=ReuseCompatibilityAssessment=] represents the assessment done to determine the reuse compatibility.</p>
     {{ list_hierarchy(modules['purpose-compatibility']['classes'], mode='taxonomy') }}
   </section>
 
@@ -142,6 +142,35 @@
     <h2>Tech/Org Measures</h2>
     <p>This section contains concepts regarding the technical and organisational measures mentioned in the EHDS regulation. These will be changed in future versions of the extension. Concepts are also provided in [[DPV]] (generic) and [[SECTOR-HEALTH]] (health-specific). In this context, the DPVCG is interested in providing guidelines on how to express information related to activities reported by a digital health authority, documentation of EHR systems or databases of EHR systems and wellness applications.</p>
     {{ list_hierarchy(modules['TOM']['classes']) }}
+  </section>
+
+  <section id="vocab-status">
+    <h2>Statuses</h2>
+    <p>This section contains concepts regarding market placement, market availability, and service supply statuses associated with EHR systems under the EHDS.</p>
+    {{ list_hierarchy(modules['status']['classes']) }}
+  </section>
+
+  <section id="vocab-risk">
+    <h2>Risks/Incidents</h2>
+    <p>This section contains concepts regarding risks and incidents mentioned within the EHDS. These are provided in addition to the [[RISK]] extension as their interpretation is specific to the EHDS.</p>
+    {{ list_hierarchy(modules['risk']['classes']) }}
+  </section>
+
+  <section id="vocab-compliance">
+    <h2>Compliance</h2>
+    <p>The concepts in this section reflect the status of processing operations being in <i>compliance with EHDS</i>, by extending the <code>ComplianceStatus</code> from DPV. To indicate these, the relation <code>dpv:hasLawfulness</code> can be used. It does not define the requirements for compliance itself.</p>
+    <aside class="example" title="Indicating status of EHDS lawfulness">
+      <p>This example shows the use of EU-EHDS to indicate the state of GDPR lawfulness associated with two processes. The first is asserted to be compliant, while the compliance status for the second is unknown at the moment. Both processes assert the applicability of EHDS for brevity.</p>
+      <pre class="nohighlight"><code>ex:PDH1 a dpv:Process ;
+  dpv:hasApplicableLaw legal-eu:EHDS ;
+  dpv:hasLawfulness eu-ehds:EHDSCompliant .
+
+ex:PDH2 a dpv:Process ;
+  dpv:hasApplicableLaw legal-eu:EHDS ;
+  dpv:hasLawfulness eu-ehds:EHDSComplianceUnknown .
+      </code></pre>
+    </aside>
+    {{ list_hierarchy(modules['compliance']['classes']) }}
   </section>
 
 <section id="vocabulary">

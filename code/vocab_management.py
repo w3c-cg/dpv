@@ -407,6 +407,7 @@ CSVFILES = {
         },
         'entities': {
             'taxonomy': f'{IMPORT_CSV_PATH}/Entities_Healthcare.csv',
+            'properties': f'{IMPORT_CSV_PATH}/Entities_Healthcare_properties.csv',
         },
         'status': {
             'taxonomy': f'{IMPORT_CSV_PATH}/Sector_Health_Status.csv',
@@ -808,6 +809,7 @@ CSVFILES = {
         },
         'entities': {
             'taxonomy': f'{IMPORT_CSV_PATH}/EHDS_Entities.csv',
+            'properties': f'{IMPORT_CSV_PATH}/EHDS_Entities_properties.csv',
         },
         'process': {
             'taxonomy': f'{IMPORT_CSV_PATH}/EHDS_Process.csv',
@@ -824,6 +826,18 @@ CSVFILES = {
         'purpose-compatibility': {
             'taxonomy': f'{IMPORT_CSV_PATH}/EHDS_Purpose_Compatibility.csv',
         },
+        'compliance': {
+            'taxonomy': f'{IMPORT_CSV_PATH}/EHDS_compliance.csv',
+        },
+        'risk': {
+            'taxonomy-risk': f'{IMPORT_CSV_PATH}/EHDS_risk.csv',
+        },
+        'status': {
+            'taxonomy': f'{IMPORT_CSV_PATH}/EHDS_status.csv',
+        },
+        # 'prohibitions': {
+        #     'taxonomy': f'{IMPORT_CSV_PATH}/EHDS_Prohibitions.csv',
+        # },
     },
     'eu-rights': {
         'fundamental': {
@@ -2237,6 +2251,10 @@ RDF_VOCABS = {
             'rights': f'{IMPORT_PATH}/legal/eu/ehds/modules/rights.ttl',
             'TOM': f'{IMPORT_PATH}/legal/eu/ehds/modules/TOM.ttl',
             'purpose-compatibility': f'{IMPORT_PATH}/legal/eu/ehds/modules/purpose-compatibility.ttl',
+            'compliance': f'{IMPORT_PATH}/legal/eu/ehds/modules/compliance.ttl',
+            'risk': f'{IMPORT_PATH}/legal/eu/ehds/modules/risk.ttl',
+            'status': f'{IMPORT_PATH}/legal/eu/ehds/modules/status.ttl',
+            # 'prohibitions': f'{IMPORT_PATH}/legal/eu/ehds/modules/prohibitions.ttl',
         },
         'metadata': {
             "dct:title": "EU European Health Data Spaces (EHDS)",

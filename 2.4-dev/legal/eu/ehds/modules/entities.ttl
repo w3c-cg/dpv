@@ -1,4 +1,5 @@
 @prefix bibo: <http://purl.org/ontology/bibo/> .
+@prefix dcam: <http://purl.org/dc/dcam/> .
 @prefix dct: <http://purl.org/dc/terms/> .
 @prefix dpv: <https://w3id.org/dpv#> .
 @prefix eu-ehds: <https://w3id.org/dpv/legal/eu/ehds#> .
@@ -6,6 +7,7 @@
 @prefix org: <http://www.w3.org/ns/org#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix profile: <http://www.w3.org/ns/dx/prof/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix role: <http://www.w3.org/ns/dx/prof/role/> .
 @prefix schema: <https://schema.org/> .
@@ -56,6 +58,24 @@ eu-ehds:HealthDataAccessBody a rdfs:Class,
     skos:inScheme eu-ehds:entities-classes ;
     skos:prefLabel "Health Data Access Body"@en .
 
+eu-ehds:HealthDataEUSteeringGroup a rdfs:Class,
+        skos:Concept,
+        dpv:LegalEntity ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-christian-draeger,
+        _:person-gabriela-kurteva,
+        _:person-julian-flake,
+        _:person-marlin-kisia,
+        _:person-matthias-lobe ;
+    dct:created "2026-12-16"^^xsd:date ;
+    dct:source "EHDS Art. 95"@en ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader dpv:LegalEntity ;
+    skos:definition "Entity responsible for taking operational decisions concerning the development and operation of HealthData@EU, composed of one representative per Member State appointed from the relevant national contact points"@en ;
+    skos:inScheme eu-ehds:entities-classes ;
+    skos:prefLabel "HealthData@EU steering group"@en .
+
 eu-ehds:HealthDataHolder a rdfs:Class,
         skos:Concept,
         dpv:LegalEntity ;
@@ -82,6 +102,60 @@ eu-ehds:HealthDataUser a rdfs:Class,
     skos:inScheme eu-ehds:entities-classes ;
     skos:prefLabel "Health Data User"@en .
 
+eu-ehds:HealthInstitution a rdfs:Class,
+        skos:Concept,
+        dpv:LegalEntity ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-christian-draeger,
+        _:person-gabriela-kurteva,
+        _:person-julian-flake,
+        _:person-marlin-kisia,
+        _:person-matthias-lobe ;
+    dct:created "2026-12-16"^^xsd:date ;
+    dct:source "EHDS Art.2.1(e)"@en ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader sector-health:HealthDataHolder ;
+    skos:definition "An organisation of which the primary purpose is the care or treatment of patients or the promotion of public health"@en ;
+    skos:inScheme eu-ehds:entities-classes ;
+    skos:prefLabel "Health Institution"@en .
+
+eu-ehds:MyHealthEUSteeringGroup a rdfs:Class,
+        skos:Concept,
+        dpv:Entity ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-christian-draeger,
+        _:person-gabriela-kurteva,
+        _:person-julian-flake,
+        _:person-marlin-kisia,
+        _:person-matthias-lobe ;
+    dct:created "2026-12-16"^^xsd:date ;
+    dct:source "EHDS Art. 95"@en ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader dpv:Entity ;
+    skos:definition "Entity responsible for taking operational decisions concerning the development and operation of MyHealth@EU, composed of one representative per Member State appointed from the relevant national contact points."@en ;
+    skos:inScheme eu-ehds:entities-classes ;
+    skos:prefLabel "MyHealth@EU steering group"@en .
+
+eu-ehds:StakeholderForum a rdfs:Class,
+        skos:Concept,
+        dpv:Entity ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-christian-draeger,
+        _:person-gabriela-kurteva,
+        _:person-julian-flake,
+        _:person-marlin-kisia,
+        _:person-matthias-lobe ;
+    dct:created "2026-12-16"^^xsd:date ;
+    dct:source "EHDS Art. 93"@en ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader dpv:Entity ;
+    skos:definition "Entity established for the purpose of facilitating the exchange of information and promoting cooperation among stakeholders in relation to the implementation of the EHDS Regulation, composed by representatives of patient organisations, health professionals, industry (including large companies, small and medium-sized enterprises and start-ups), consumer organisations, scientific researchers and academia, which are appointed by the European Commission following a public call for interest and a transparent selection procedure"@en ;
+    skos:inScheme eu-ehds:entities-classes ;
+    skos:prefLabel "Stakeholder Forum"@en .
+
 eu-ehds:TrustedHealthDataHolder a rdfs:Class,
         skos:Concept,
         dpv:LegalEntity ;
@@ -101,7 +175,12 @@ eu-ehds:TrustedHealthDataHolder a rdfs:Class,
     dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
     dct:conformsTo <http://www.w3.org/2000/01/rdf-schema>,
         <http://www.w3.org/2004/02/skos/core> ;
-    dct:contributor _:person-beatriz-esteves ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-christian-draeger,
+        _:person-gabriela-kurteva,
+        _:person-julian-flake,
+        _:person-marlin-kisia,
+        _:person-matthias-lobe ;
     dct:created "2024-12-01"^^xsd:date ;
     dct:creator _:person-beatriz-esteves,
         [ a dct:Agent,
@@ -135,6 +214,62 @@ eu-ehds:TrustedHealthDataHolder a rdfs:Class,
         <https://w3id.org/dpv> ;
     foaf:logo <https://w3id.org/dpv/media/logo.png> ;
     schema:version "2.4-dev" .
+
+eu-ehds:hasDataHolder a rdf:Property,
+        skos:Concept ;
+    dcam:rangeIncludes sector-health:DataHolder ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-christian-draeger,
+        _:person-gabriela-kurteva,
+        _:person-julian-flake,
+        _:person-marlin-kisia,
+        _:person-matthias-lobe ;
+    dct:created "2026-12-21"^^xsd:date ;
+    rdfs:isDefinedBy eu-ehds: ;
+    rdfs:subPropertyOf sector-health:hasDataHolder ;
+    sw:term_status "accepted"@en ;
+    skos:broader sector-health:hasDataHolder ;
+    skos:definition "Indicates association with data holder"@en ;
+    skos:inScheme eu-ehds:entities-properties ;
+    skos:prefLabel "has data holder"@en ;
+    schema:rangeIncludes sector-health:DataHolder .
+
+eu-ehds:hasDataUser a rdf:Property,
+        skos:Concept ;
+    dcam:rangeIncludes sector-health:DataUser ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-christian-draeger,
+        _:person-gabriela-kurteva,
+        _:person-julian-flake,
+        _:person-marlin-kisia,
+        _:person-matthias-lobe ;
+    dct:created "2026-12-21"^^xsd:date ;
+    rdfs:isDefinedBy eu-ehds: ;
+    rdfs:subPropertyOf sector-health:hasDataUser ;
+    sw:term_status "accepted"@en ;
+    skos:broader sector-health:hasDataUser ;
+    skos:definition "Indicates association with data user"@en ;
+    skos:inScheme eu-ehds:entities-properties ;
+    skos:prefLabel "has data user"@en ;
+    schema:rangeIncludes sector-health:DataUser .
+
+eu-ehds:hasHDAB a rdf:Property,
+        skos:Concept ;
+    dcam:domainIncludes dpv:hasEntity ;
+    dcam:rangeIncludes eu-ehds:HealthDataAccessBody ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-christian-draeger,
+        _:person-gabriela-kurteva,
+        _:person-julian-flake,
+        _:person-marlin-kisia,
+        _:person-matthias-lobe ;
+    dct:created "2026-12-16"^^xsd:date ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:inScheme eu-ehds:entities-properties ;
+    skos:prefLabel "has health data access body"@en ;
+    schema:domainIncludes dpv:hasEntity ;
+    schema:rangeIncludes eu-ehds:HealthDataAccessBody .
 
 eu-ehds:serialisation-html a profile:ResourceDescriptor ;
     dct:conformsTo <https://www.w3.org/TR/html/> ;
@@ -171,10 +306,49 @@ eu-ehds:serialisation-ttl a profile:ResourceDescriptor ;
     profile:hasArtifact <https://w3id.org/dpv/primer> ;
     profile:hasRole role:guidance .
 
+eu-ehds:entities-properties a skos:ConceptScheme .
+
 eu-ehds:entities-classes a skos:ConceptScheme .
+
+_:org-adapt-centre-trinity-college-dublin a foaf:Organization ;
+    foaf:name "ADAPT Centre, Trinity College Dublin" .
+
+_:org-university-of-koblenz a foaf:Organization ;
+    foaf:name "University of Koblenz" .
 
 _:org-idlab-imec-ghent-university a foaf:Organization ;
     foaf:name "IDLab, IMEC, Ghent University" .
+
+_:org-university-of-leipzig a foaf:Organization ;
+    foaf:name "University of Leipzig" .
+
+_:person-christian-draeger a dct:Agent,
+        foaf:Person ;
+    scoro:hasORCID "0000-0001-8835-4548" ;
+    org:memberOf _:org-university-of-leipzig ;
+    foaf:name "Christian Draeger" .
+
+_:person-gabriela-kurteva a dct:Agent,
+        foaf:Person ;
+    org:memberOf _:org-adapt-centre-trinity-college-dublin ;
+    foaf:name "Gabriela Kurteva" .
+
+_:person-julian-flake a dct:Agent,
+        foaf:Person ;
+    scoro:hasORCID "0009-0006-4623-1463" ;
+    org:memberOf _:org-university-of-koblenz ;
+    foaf:name "Julian Flake" .
+
+_:person-marlin-kisia a dct:Agent,
+        foaf:Person ;
+    org:memberOf _:org-idlab-imec-ghent-university ;
+    foaf:name "Marlin Kisia" .
+
+_:person-matthias-lobe a dct:Agent,
+        foaf:Person ;
+    scoro:hasORCID "0000-0002-2344-0426" ;
+    org:memberOf _:org-university-of-leipzig ;
+    foaf:name "Matthias Löbe" .
 
 _:person-beatriz-esteves a dct:Agent,
         foaf:Person ;

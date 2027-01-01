@@ -10,6 +10,7 @@
 @prefix role: <http://www.w3.org/ns/dx/prof/role/> .
 @prefix schema: <https://schema.org/> .
 @prefix scoro: <http://purl.org/spar/scoro/> .
+@prefix sector: <https://w3id.org/dpv/sector#> .
 @prefix sector-health: <https://w3id.org/dpv/sector/health#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix sw: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
@@ -21,9 +22,10 @@ sector-health:BehaviouralHealthDeterminant a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     rdfs:isDefinedBy sector-health: ;
-    sw:term_status "accepted"@en ;
-    skos:broader pd:Health ;
+    sw:term_status "modified"@en ;
+    skos:broader sector:PersonalElectronicHealthData ;
     skos:definition "Information about behavioural data impacting on health"@en ;
     skos:inScheme sector-health:data-classes ;
     skos:prefLabel "Behavioural Health Determinant"@en .
@@ -33,9 +35,10 @@ sector-health:BiobankData a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     rdfs:isDefinedBy sector-health: ;
-    sw:term_status "accepted"@en ;
-    skos:broader pd:MedicalHealth ;
+    sw:term_status "modified"@en ;
+    skos:broader sector:PersonalElectronicHealthData ;
     skos:definition "Information about electronic health data from biobanks and associated databases"@en ;
     skos:inScheme sector-health:data-classes ;
     skos:prefLabel "Biobank Data"@en .
@@ -93,9 +96,10 @@ sector-health:DischargeReport a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2025-10-28"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     rdfs:isDefinedBy sector-health: ;
-    sw:term_status "accepted"@en ;
-    skos:broader pd:HealthRecord ;
+    sw:term_status "modified"@en ;
+    skos:broader sector:PersonalElectronicHealthData ;
     skos:definition "Information about discharge reports"@en ;
     skos:inScheme sector-health:data-classes ;
     skos:prefLabel "Discharge Report"@en .
@@ -126,24 +130,27 @@ sector-health:DispensationAdminData a rdfs:Class,
 
 sector-health:EHRData a rdfs:Class,
         skos:Concept,
-        dpv:PersonalData ;
+        dpv:Data ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     rdfs:isDefinedBy sector-health: ;
-    sw:term_status "accepted"@en ;
-    skos:broader pd:HealthRecord ;
+    sw:term_status "modified"@en ;
+    skos:broader dpv:Data ;
     skos:definition "Information about electronic health record data"@en ;
     skos:inScheme sector-health:data-classes ;
-    skos:prefLabel "Electronic Health Record (EHR) Data"@en .
+    skos:prefLabel "Electronic Health Record (EHR) Data"@en ;
+    skos:scopeNote "This concept was expanded in v2.4 to include both personal and non-personal data"@en .
 
 sector-health:ElectronicDispensation a rdfs:Class,
         skos:Concept,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2025-10-28"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     rdfs:isDefinedBy sector-health: ;
-    sw:term_status "accepted"@en ;
-    skos:broader pd:HealthRecord ;
+    sw:term_status "modified"@en ;
+    skos:broader sector:PersonalElectronicHealthData ;
     skos:definition "Information about electronic dispensations"@en ;
     skos:inScheme sector-health:data-classes ;
     skos:prefLabel "Electronic Dispensation"@en .
@@ -153,9 +160,10 @@ sector-health:ElectronicHealthData a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2025-10-28"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     rdfs:isDefinedBy sector-health: ;
-    sw:term_status "accepted"@en ;
-    skos:broader dpv:PersonalData ;
+    sw:term_status "modified"@en ;
+    skos:broader sector:PersonalElectronicHealthData ;
     skos:definition "Information about electronic health data, including personal and non-personal data"@en ;
     skos:inScheme sector-health:data-classes ;
     skos:prefLabel "Electronic Health Data"@en .
@@ -165,9 +173,10 @@ sector-health:ElectronicPrescription a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2025-10-28"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     rdfs:isDefinedBy sector-health: ;
-    sw:term_status "accepted"@en ;
-    skos:broader pd:HealthRecord ;
+    sw:term_status "modified"@en ;
+    skos:broader sector:PersonalElectronicHealthData ;
     skos:definition "Information about electronic prescriptions"@en ;
     skos:inScheme sector-health:data-classes ;
     skos:prefLabel "Electronic Prescription"@en .
@@ -177,9 +186,10 @@ sector-health:EnvironmentalHealthDeterminant a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     rdfs:isDefinedBy sector-health: ;
-    sw:term_status "accepted"@en ;
-    skos:broader pd:Health ;
+    sw:term_status "modified"@en ;
+    skos:broader sector:PersonalElectronicHealthData ;
     skos:definition "Information about environmental data impacting on health"@en ;
     skos:inScheme sector-health:data-classes ;
     skos:prefLabel "Environmental Health Determinant"@en .
@@ -189,9 +199,11 @@ sector-health:EpigenomicData a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     rdfs:isDefinedBy sector-health: ;
-    sw:term_status "accepted"@en ;
-    skos:broader pd:Genetic ;
+    sw:term_status "modified"@en ;
+    skos:broader pd:Genetic,
+        sector:PersonalElectronicHealthData ;
     skos:definition "Information about epigenomic data"@en ;
     skos:inScheme sector-health:data-classes ;
     skos:prefLabel "Epigenomic Data"@en .
@@ -201,9 +213,11 @@ sector-health:GenomicData a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     rdfs:isDefinedBy sector-health: ;
-    sw:term_status "accepted"@en ;
-    skos:broader pd:Genetic ;
+    sw:term_status "modified"@en ;
+    skos:broader pd:Genetic,
+        sector:PersonalElectronicHealthData ;
     skos:definition "Information about genomic data"@en ;
     skos:inScheme sector-health:data-classes ;
     skos:prefLabel "Genomic Data"@en .
@@ -213,9 +227,10 @@ sector-health:HealthAdminData a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     rdfs:isDefinedBy sector-health: ;
-    sw:term_status "accepted"@en ;
-    skos:broader pd:MedicalHealth ;
+    sw:term_status "modified"@en ;
+    skos:broader sector:PersonalElectronicHealthData ;
     skos:definition "Information about health-related administrative data"@en ;
     skos:inScheme sector-health:data-classes ;
     skos:prefLabel "Health-related Administrative Data"@en .
@@ -226,10 +241,10 @@ sector-health:HealthAggregatedData a rdfs:Class,
     dct:contributor _:person-beatriz-esteves,
         _:person-harshvardhan-j-pandit ;
     dct:created "2026-02-04"^^xsd:date ;
-    dct:modified "2026-12-28"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     rdfs:isDefinedBy sector-health: ;
     sw:term_status "modified"@en ;
-    skos:broader pd:Health ;
+    skos:broader sector:PersonalElectronicHealthData ;
     skos:definition "Information about aggregated data related to health and healthcare"@en ;
     skos:inScheme sector-health:data-classes ;
     skos:prefLabel "Health Aggregated Data"@en .
@@ -239,9 +254,11 @@ sector-health:HealthProfessionalData a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     rdfs:isDefinedBy sector-health: ;
-    sw:term_status "accepted"@en ;
-    skos:broader pd:HealthRecord ;
+    sw:term_status "modified"@en ;
+    skos:broader pd:HealthRecord,
+        sector:PersonalElectronicHealthData ;
     skos:definition "Information about the status of the health professionals involved in the treatment of the person, including information on their specialisation and institution"@en ;
     skos:inScheme sector-health:data-classes ;
     skos:prefLabel "Health Professional Data"@en .
@@ -263,9 +280,10 @@ sector-health:HealthRegistryData a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     rdfs:isDefinedBy sector-health: ;
-    sw:term_status "accepted"@en ;
-    skos:broader pd:MedicalHealth ;
+    sw:term_status "modified"@en ;
+    skos:broader sector:PersonalElectronicHealthData ;
     skos:definition "Information about registries of health data"@en ;
     skos:inScheme sector-health:data-classes ;
     skos:prefLabel "Health Registry Data"@en .
@@ -287,9 +305,11 @@ sector-health:InferredHealthData a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     rdfs:isDefinedBy sector-health: ;
-    sw:term_status "accepted"@en ;
-    skos:broader dpv:InferredPersonalData ;
+    sw:term_status "modified"@en ;
+    skos:broader dpv:InferredPersonalData,
+        sector:PersonalElectronicHealthData ;
     skos:definition "Information about inferred health data, including improvements such as correction, annotation, or enrichment based on authorised processing operations"@en ;
     skos:inScheme sector-health:data-classes ;
     skos:prefLabel "Inferred Health Data"@en .
@@ -299,9 +319,11 @@ sector-health:LifestyleData a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     rdfs:isDefinedBy sector-health: ;
-    sw:term_status "accepted"@en ;
-    skos:broader pd:Behavioural ;
+    sw:term_status "modified"@en ;
+    skos:broader pd:Behavioural,
+        sector:PersonalElectronicHealthData ;
     skos:definition "Information about lifestyle"@en ;
     skos:inScheme sector-health:data-classes ;
     skos:prefLabel "Lifestyle Data"@en .
@@ -311,9 +333,10 @@ sector-health:LipidomicData a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     rdfs:isDefinedBy sector-health: ;
-    sw:term_status "accepted"@en ;
-    skos:broader pd:Health ;
+    sw:term_status "modified"@en ;
+    skos:broader sector:PersonalElectronicHealthData ;
     skos:definition "Information about lipidomic data"@en ;
     skos:inScheme sector-health:data-classes ;
     skos:prefLabel "Lipidomic Data"@en .
@@ -323,9 +346,10 @@ sector-health:MedicalDevicesData a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     rdfs:isDefinedBy sector-health: ;
-    sw:term_status "accepted"@en ;
-    skos:broader pd:MedicalHealth ;
+    sw:term_status "modified"@en ;
+    skos:broader sector:PersonalElectronicHealthData ;
     skos:definition "Information about electronic health data from medical devices"@en ;
     skos:inScheme sector-health:data-classes ;
     skos:prefLabel "Medical Devices Data"@en .
@@ -347,9 +371,11 @@ sector-health:MedicalImaging a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2025-10-28"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     rdfs:isDefinedBy sector-health: ;
-    sw:term_status "accepted"@en ;
-    skos:broader pd:HealthRecord ;
+    sw:term_status "modified"@en ;
+    skos:broader pd:HealthRecord,
+        sector:PersonalElectronicHealthData ;
     skos:definition "Information about medical imaging studies and related imaging reports"@en ;
     skos:inScheme sector-health:data-classes ;
     skos:prefLabel "Medical Imaging"@en .
@@ -371,9 +397,11 @@ sector-health:MedicalTestResult a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2025-10-28"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     rdfs:isDefinedBy sector-health: ;
-    sw:term_status "accepted"@en ;
-    skos:broader pd:HealthRecord ;
+    sw:term_status "modified"@en ;
+    skos:broader pd:HealthRecord,
+        sector:PersonalElectronicHealthData ;
     skos:definition "Information about medical test results"@en ;
     skos:inScheme sector-health:data-classes ;
     skos:prefLabel "Medical Test Result"@en .
@@ -395,9 +423,10 @@ sector-health:MetabolomicData a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     rdfs:isDefinedBy sector-health: ;
-    sw:term_status "accepted"@en ;
-    skos:broader pd:Health ;
+    sw:term_status "modified"@en ;
+    skos:broader sector:PersonalElectronicHealthData ;
     skos:definition "Information about metabolomic data"@en ;
     skos:inScheme sector-health:data-classes ;
     skos:prefLabel "Metabolomic Data"@en .
@@ -414,26 +443,15 @@ sector-health:MortalityRegistryData a rdfs:Class,
     skos:inScheme sector-health:data-classes ;
     skos:prefLabel "Mortality Registry Data"@en .
 
-sector-health:NonPersonalElectronicHealthData a rdfs:Class,
-        skos:Concept,
-        dpv:NonPersonalData ;
-    dct:contributor _:person-beatriz-esteves ;
-    dct:created "2025-10-28"^^xsd:date ;
-    rdfs:isDefinedBy sector-health: ;
-    sw:term_status "accepted"@en ;
-    skos:broader sector-health:ElectronicHealthData ;
-    skos:definition "Information about electronic health data that is not personal data, including anonymised data"@en ;
-    skos:inScheme sector-health:data-classes ;
-    skos:prefLabel "Non-Personal Electronic Health Data"@en .
-
 sector-health:PathogenData a rdfs:Class,
         skos:Concept,
         dpv:NonPersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     rdfs:isDefinedBy sector-health: ;
-    sw:term_status "accepted"@en ;
-    skos:broader dpv:NonPersonalData ;
+    sw:term_status "modified"@en ;
+    skos:broader sector:NonPersonalElectronicHealthData ;
     skos:definition "Information about relevant pathogen data, impacting on human health"@en ;
     skos:inScheme sector-health:data-classes ;
     skos:prefLabel "Pathogen Data"@en .
@@ -443,9 +461,11 @@ sector-health:PatientSummary a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2025-10-28"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     rdfs:isDefinedBy sector-health: ;
-    sw:term_status "accepted"@en ;
-    skos:broader pd:HealthRecord ;
+    sw:term_status "modified"@en ;
+    skos:broader pd:HealthRecord,
+        sector:PersonalElectronicHealthData ;
     skos:definition "Information about patient summaries"@en ;
     skos:inScheme sector-health:data-classes ;
     skos:prefLabel "Patient Summary"@en .
@@ -479,9 +499,10 @@ sector-health:PersonGeneratedHealthData a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     rdfs:isDefinedBy sector-health: ;
-    sw:term_status "accepted"@en ;
-    skos:broader pd:MedicalHealth ;
+    sw:term_status "modified"@en ;
+    skos:broader sector:PersonalElectronicHealthData ;
     skos:definition "Information about person generated electronic health data"@en ;
     skos:inScheme sector-health:data-classes ;
     skos:prefLabel "Person Generated Health Data"@en .
@@ -503,33 +524,23 @@ sector-health:PersonGeneratedWellnessAppData a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-31"^^xsd:date ;
     rdfs:isDefinedBy sector-health: ;
-    sw:term_status "accepted"@en ;
-    skos:broader sector-health:PersonGeneratedHealthAppData ;
+    sw:term_status "modified"@en ;
+    skos:broader sector-health:PersonGeneratedHealthData ;
     skos:definition "Information about person generated wellness applications data"@en ;
     skos:inScheme sector-health:data-classes ;
     skos:prefLabel "Person Generated Wellness Application Data"@en .
-
-sector-health:PersonalElectronicHealthData a rdfs:Class,
-        skos:Concept,
-        dpv:PersonalData ;
-    dct:contributor _:person-beatriz-esteves ;
-    dct:created "2025-10-28"^^xsd:date ;
-    rdfs:isDefinedBy sector-health: ;
-    sw:term_status "accepted"@en ;
-    skos:broader sector-health:ElectronicHealthData ;
-    skos:definition "Information about personal health data, including genetic data, processed in an electronic form"@en ;
-    skos:inScheme sector-health:data-classes ;
-    skos:prefLabel "Personal Electronic Health Data"@en .
 
 sector-health:ProteomicData a rdfs:Class,
         skos:Concept,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     rdfs:isDefinedBy sector-health: ;
-    sw:term_status "accepted"@en ;
-    skos:broader pd:Health ;
+    sw:term_status "modified"@en ;
+    skos:broader sector:PersonalElectronicHealthData ;
     skos:definition "Information about proteomic data"@en ;
     skos:inScheme sector-health:data-classes ;
     skos:prefLabel "Proteomic Data"@en .
@@ -575,9 +586,10 @@ sector-health:SocioeconomicHealthDeterminant a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     rdfs:isDefinedBy sector-health: ;
-    sw:term_status "accepted"@en ;
-    skos:broader pd:Health ;
+    sw:term_status "modified"@en ;
+    skos:broader sector:PersonalElectronicHealthData ;
     skos:definition "Information about socioeconomic data impacting on health"@en ;
     skos:inScheme sector-health:data-classes ;
     skos:prefLabel "Socioeconomic Health Determinant"@en .
@@ -587,9 +599,10 @@ sector-health:StudyData a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     rdfs:isDefinedBy sector-health: ;
-    sw:term_status "accepted"@en ;
-    skos:broader pd:MedicalHealth ;
+    sw:term_status "modified"@en ;
+    skos:broader sector:PersonalElectronicHealthData ;
     skos:definition "Information about health data from studies, e.g. clinical trials, research cohorts, ..."@en ;
     skos:inScheme sector-health:data-classes ;
     skos:prefLabel "Study Data"@en .
@@ -599,9 +612,10 @@ sector-health:TranscriptomicData a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     rdfs:isDefinedBy sector-health: ;
-    sw:term_status "accepted"@en ;
-    skos:broader pd:Health ;
+    sw:term_status "modified"@en ;
+    skos:broader sector:PersonalElectronicHealthData ;
     skos:definition "Information about transcriptomic data"@en ;
     skos:inScheme sector-health:data-classes ;
     skos:prefLabel "Transcriptomic Data"@en .
@@ -611,9 +625,11 @@ sector-health:WellnessData a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     rdfs:isDefinedBy sector-health: ;
-    sw:term_status "accepted"@en ;
-    skos:broader pd:Behavioural ;
+    sw:term_status "modified"@en ;
+    skos:broader pd:Behavioural,
+        sector:PersonalElectronicHealthData ;
     skos:definition "Information about wellness"@en ;
     skos:inScheme sector-health:data-classes ;
     skos:prefLabel "Wellness Data"@en .
