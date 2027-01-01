@@ -830,7 +830,7 @@ CSVFILES = {
             'taxonomy': f'{IMPORT_CSV_PATH}/EHDS_compliance.csv',
         },
         'risk': {
-            'taxonomy': f'{IMPORT_CSV_PATH}/EHDS_risk.csv',
+            'taxonomy-risk': f'{IMPORT_CSV_PATH}/EHDS_risk.csv',
         },
         'status': {
             'taxonomy': f'{IMPORT_CSV_PATH}/EHDS_status.csv',

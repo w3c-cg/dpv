@@ -1,10 +1,12 @@
 @prefix bibo: <http://purl.org/ontology/bibo/> .
+@prefix dcam: <http://purl.org/dc/dcam/> .
 @prefix dct: <http://purl.org/dc/terms/> .
 @prefix dpv: <https://w3id.org/dpv#> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix org: <http://www.w3.org/ns/org#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix profile: <http://www.w3.org/ns/dx/prof/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix role: <http://www.w3.org/ns/dx/prof/role/> .
 @prefix schema: <https://schema.org/> .
@@ -91,27 +93,57 @@ sector-health:HealthDataAccessBody a rdfs:Class,
 
 sector-health:HealthDataHolder a rdfs:Class,
         skos:Concept ;
-    dct:contributor _:person-julian-flake ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-christian-draeger,
+        _:person-gabriela-kurteva,
+        _:person-julian-flake,
+        _:person-marlin-kisia,
+        _:person-matthias-lobe ;
     dct:created "2026-02-06"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     rdfs:isDefinedBy sector-health: ;
-    rdfs:subClassOf dpv:Entity ;
-    sw:term_status "accepted"@en ;
-    skos:broader dpv:Entity ;
+    rdfs:subClassOf dpv:DataHolder ;
+    sw:term_status "modified"@en ;
+    skos:broader dpv:DataHolder ;
     skos:definition "Entity that has the authority to use and make available health data (draft definition)"@en ;
     skos:inScheme sector-health:entities-classes ;
     skos:prefLabel "Health Data Holder"@en .
 
 sector-health:HealthDataUser a rdfs:Class,
         skos:Concept ;
-    dct:contributor _:person-julian-flake ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-christian-draeger,
+        _:person-gabriela-kurteva,
+        _:person-julian-flake,
+        _:person-marlin-kisia,
+        _:person-matthias-lobe ;
     dct:created "2026-02-06"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     rdfs:isDefinedBy sector-health: ;
-    rdfs:subClassOf dpv:Entity ;
-    sw:term_status "accepted"@en ;
-    skos:broader dpv:Entity ;
+    rdfs:subClassOf dpv:DataUser ;
+    sw:term_status "modified"@en ;
+    skos:broader dpv:DataUser ;
     skos:definition "Entity that has requested or obtained access to use health data (draft definition)"@en ;
     skos:inScheme sector-health:entities-classes ;
     skos:prefLabel "Health Data User"@en .
+
+sector-health:HealthInstitution a rdfs:Class,
+        skos:Concept,
+        dpv:LegalEntity ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-christian-draeger,
+        _:person-gabriela-kurteva,
+        _:person-julian-flake,
+        _:person-marlin-kisia,
+        _:person-matthias-lobe ;
+    dct:created "2026-12-16"^^xsd:date ;
+    dct:source "EHDS Art.2.1(e)"@en ;
+    rdfs:isDefinedBy sector-health: ;
+    sw:term_status "accepted"@en ;
+    skos:broader sector-health:HealthDataHolder ;
+    skos:definition "An organisation of which the primary purpose is the care or treatment of patients or the promotion of public health"@en ;
+    skos:inScheme sector-health:entities-classes ;
+    skos:prefLabel "Health Institution"@en .
 
 sector-health:HealthProfessional a rdfs:Class,
         skos:Concept ;
@@ -190,7 +222,11 @@ sector-health:WellnessAppSupplier a rdfs:Class,
     dct:conformsTo <http://www.w3.org/2000/01/rdf-schema>,
         <http://www.w3.org/2004/02/skos/core> ;
     dct:contributor _:person-beatriz-esteves,
-        _:person-julian-flake ;
+        _:person-christian-draeger,
+        _:person-gabriela-kurteva,
+        _:person-julian-flake,
+        _:person-marlin-kisia,
+        _:person-matthias-lobe ;
     dct:created "2024-12-01"^^xsd:date ;
     dct:creator _:person-beatriz-esteves,
         [ a dct:Agent,
@@ -225,6 +261,62 @@ sector-health:WellnessAppSupplier a rdfs:Class,
         <https://w3id.org/dpv> ;
     foaf:logo <https://w3id.org/dpv/media/logo.png> ;
     schema:version "2.4-dev" .
+
+sector-health:hasDataHolder a rdf:Property,
+        skos:Concept ;
+    dcam:rangeIncludes dpv:DataHolder ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-christian-draeger,
+        _:person-gabriela-kurteva,
+        _:person-julian-flake,
+        _:person-marlin-kisia,
+        _:person-matthias-lobe ;
+    dct:created "2026-12-21"^^xsd:date ;
+    rdfs:isDefinedBy sector-health: ;
+    rdfs:subPropertyOf dpv:hasDataHolder ;
+    sw:term_status "accepted"@en ;
+    skos:broader dpv:hasDataHolder ;
+    skos:definition "Indicates association with data holder"@en ;
+    skos:inScheme sector-health:entities-properties ;
+    skos:prefLabel "has data holder"@en ;
+    schema:rangeIncludes dpv:DataHolder .
+
+sector-health:hasDataUser a rdf:Property,
+        skos:Concept ;
+    dcam:rangeIncludes dpv:DataUser ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-christian-draeger,
+        _:person-gabriela-kurteva,
+        _:person-julian-flake,
+        _:person-marlin-kisia,
+        _:person-matthias-lobe ;
+    dct:created "2026-12-21"^^xsd:date ;
+    rdfs:isDefinedBy sector-health: ;
+    rdfs:subPropertyOf dpv:hasDataUser ;
+    sw:term_status "accepted"@en ;
+    skos:broader dpv:hasDataUser ;
+    skos:definition "Indicates association with data user"@en ;
+    skos:inScheme sector-health:entities-properties ;
+    skos:prefLabel "has data user"@en ;
+    schema:rangeIncludes dpv:DataUser .
+
+sector-health:hasHDAB a rdf:Property,
+        skos:Concept ;
+    dcam:domainIncludes dpv:hasEntity ;
+    dcam:rangeIncludes sector-health:HealthDataAccessBody ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-christian-draeger,
+        _:person-gabriela-kurteva,
+        _:person-julian-flake,
+        _:person-marlin-kisia,
+        _:person-matthias-lobe ;
+    dct:created "2026-12-16"^^xsd:date ;
+    rdfs:isDefinedBy sector-health: ;
+    sw:term_status "accepted"@en ;
+    skos:inScheme sector-health:entities-properties ;
+    skos:prefLabel "has health data access body"@en ;
+    schema:domainIncludes dpv:hasEntity ;
+    schema:rangeIncludes sector-health:HealthDataAccessBody .
 
 sector-health:serialisation-html a profile:ResourceDescriptor ;
     dct:conformsTo <https://www.w3.org/TR/html/> ;
@@ -261,13 +353,43 @@ sector-health:serialisation-ttl a profile:ResourceDescriptor ;
     profile:hasArtifact <https://w3id.org/dpv/primer> ;
     profile:hasRole role:guidance .
 
+sector-health:entities-properties a skos:ConceptScheme .
+
 sector-health:entities-classes a skos:ConceptScheme .
+
+_:org-adapt-centre-trinity-college-dublin a foaf:Organization ;
+    foaf:name "ADAPT Centre, Trinity College Dublin" .
+
+_:org-university-of-koblenz a foaf:Organization ;
+    foaf:name "University of Koblenz" .
 
 _:org-idlab-imec-ghent-university a foaf:Organization ;
     foaf:name "IDLab, IMEC, Ghent University" .
 
-_:org-university-of-koblenz a foaf:Organization ;
-    foaf:name "University of Koblenz" .
+_:org-university-of-leipzig a foaf:Organization ;
+    foaf:name "University of Leipzig" .
+
+_:person-christian-draeger a dct:Agent,
+        foaf:Person ;
+    scoro:hasORCID "0000-0001-8835-4548" ;
+    org:memberOf _:org-university-of-leipzig ;
+    foaf:name "Christian Draeger" .
+
+_:person-gabriela-kurteva a dct:Agent,
+        foaf:Person ;
+    org:memberOf _:org-adapt-centre-trinity-college-dublin ;
+    foaf:name "Gabriela Kurteva" .
+
+_:person-marlin-kisia a dct:Agent,
+        foaf:Person ;
+    org:memberOf _:org-idlab-imec-ghent-university ;
+    foaf:name "Marlin Kisia" .
+
+_:person-matthias-lobe a dct:Agent,
+        foaf:Person ;
+    scoro:hasORCID "0000-0002-2344-0426" ;
+    org:memberOf _:org-university-of-leipzig ;
+    foaf:name "Matthias Löbe" .
 
 _:person-julian-flake a dct:Agent,
         foaf:Person ;

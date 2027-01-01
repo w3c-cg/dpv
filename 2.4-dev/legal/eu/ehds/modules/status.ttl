@@ -1,0 +1,303 @@
+@prefix bibo: <http://purl.org/ontology/bibo/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix eu-ehds: <https://w3id.org/dpv/legal/eu/ehds#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix org: <http://www.w3.org/ns/org#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix profile: <http://www.w3.org/ns/dx/prof/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix role: <http://www.w3.org/ns/dx/prof/role/> .
+@prefix schema: <https://schema.org/> .
+@prefix scoro: <http://purl.org/spar/scoro/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix sw: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix tech: <https://w3id.org/dpv/tech#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+eu-ehds:AvailableOnEUMarket a rdfs:Class,
+        skos:Concept,
+        eu-ehds:MarketAvailabilityStatus ;
+    dct:contributor _:person-delaram-golpayegani ;
+    dct:created "2024-05-17"^^xsd:date ;
+    dct:source "AIA (Art. 3(10))"@en ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader eu-ehds:AvailableOnMarket ;
+    skos:definition "Status associated with supply of an EHR System for distribution, consumption, or use on the Union market in the course of a commercial activity, whether in return for payment or free of charge"@en ;
+    skos:inScheme eu-ehds:status-classes ;
+    skos:prefLabel "Available on EU Market"@en .
+
+eu-ehds:AvailableOnMarket a rdfs:Class,
+        skos:Concept,
+        eu-ehds:MarketAvailabilityStatus ;
+    dct:contributor _:person-delaram-golpayegani ;
+    dct:created "2024-05-17"^^xsd:date ;
+    dct:source "AIA (Art. 3(10))"@en ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader eu-ehds:MarketAvailabilityStatus ;
+    skos:definition "Status associated with supply of an EHR System for distribution, consumption, or use on the market in the course of a commercial activity, whether in return for payment or free of charge"@en ;
+    skos:inScheme eu-ehds:status-classes ;
+    skos:prefLabel "Available on Market"@en .
+
+eu-ehds:AvailableOnNonEUMarket a rdfs:Class,
+        skos:Concept,
+        eu-ehds:MarketAvailabilityStatus ;
+    dct:contributor _:person-delaram-golpayegani ;
+    dct:created "2024-05-17"^^xsd:date ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader eu-ehds:AvailableOnMarket ;
+    skos:definition "Status associated with supply of an EHR System for distribution, consumption, or use in a non-Union market in the course of a commercial activity, whether in return for payment or free of charge"@en ;
+    skos:inScheme eu-ehds:status-classes ;
+    skos:prefLabel "Available on Non-EU Market"@en .
+
+eu-ehds:MarketAvailabilityStatus a rdfs:Class,
+        skos:Concept ;
+    dct:contributor _:person-delaram-golpayegani ;
+    dct:created "2024-05-17"^^xsd:date ;
+    rdfs:isDefinedBy eu-ehds: ;
+    rdfs:subClassOf tech:MarketAvailabilityStatus ;
+    sw:term_status "accepted"@en ;
+    skos:broader tech:MarketAvailabilityStatus ;
+    skos:definition "Status associated with whether the EHR System is available for distribution, consumption, or use on the market in the course of a commercial activity"@en ;
+    skos:inScheme eu-ehds:status-classes ;
+    skos:prefLabel "Market Availability Status"@en .
+
+eu-ehds:MarketPlacementStatus a rdfs:Class,
+        skos:Concept ;
+    dct:contributor _:person-delaram-golpayegani ;
+    dct:created "2024-05-17"^^xsd:date ;
+    rdfs:isDefinedBy eu-ehds: ;
+    rdfs:subClassOf tech:MarketAvailabilityStatus ;
+    sw:term_status "accepted"@en ;
+    skos:broader tech:MarketAvailabilityStatus ;
+    skos:definition "Status associated with whether the EHR System has been 'first' made available on the market"@en ;
+    skos:inScheme eu-ehds:status-classes ;
+    skos:prefLabel "Market Placement Status"@en .
+
+eu-ehds:NotAvailableOnMarket a rdfs:Class,
+        skos:Concept,
+        eu-ehds:MarketAvailabilityStatus ;
+    dct:contributor _:person-delaram-golpayegani ;
+    dct:created "2024-05-17"^^xsd:date ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader eu-ehds:MarketAvailabilityStatus ;
+    skos:definition "Status associated with the EHR System not being available for distribution, consumption, or use on any market in the EU or otherwise"@en ;
+    skos:inScheme eu-ehds:status-classes ;
+    skos:prefLabel "Not Available on Market"@en .
+
+eu-ehds:NotPutIntoService a rdfs:Class,
+        skos:Concept,
+        eu-ehds:ServiceSupplyStatus ;
+    dct:contributor _:person-delaram-golpayegani ;
+    dct:created "2024-05-17"^^xsd:date ;
+    dct:source "EHDS Art.28"@en ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader eu-ehds:ServiceSupplyStatus ;
+    skos:definition "Status associated with an EHR System that has not been put into service"@en ;
+    skos:inScheme eu-ehds:status-classes ;
+    skos:prefLabel "Not Put in to Service"@en .
+
+eu-ehds:NotPutIntoServiceInEU a rdfs:Class,
+        skos:Concept,
+        eu-ehds:ServiceSupplyStatus ;
+    dct:contributor _:person-delaram-golpayegani ;
+    dct:created "2024-05-17"^^xsd:date ;
+    dct:source "EHDS Art.30"@en ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader eu-ehds:NotPutIntoService ;
+    skos:definition "Status associated with an EHR System that has not been put into service in the European Union"@en ;
+    skos:inScheme eu-ehds:status-classes ;
+    skos:prefLabel "Not put in to Service In EU"@en .
+
+eu-ehds:PlacedOnEUMarket a rdfs:Class,
+        skos:Concept,
+        eu-ehds:MarketPlacementStatus ;
+    dct:contributor _:person-delaram-golpayegani ;
+    dct:created "2024-05-17"^^xsd:date ;
+    dct:source "AIA (Art. 3(9))"@en ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader eu-ehds:PlacedOnMarket ;
+    skos:definition "Status indicating the first making available of an EHR System on the Union market"@en ;
+    skos:inScheme eu-ehds:status-classes ;
+    skos:prefLabel "Placed on EU Market"@en .
+
+eu-ehds:PlacedOnMarket a rdfs:Class,
+        skos:Concept,
+        eu-ehds:MarketPlacementStatus ;
+    dct:contributor _:person-delaram-golpayegani ;
+    dct:created "2024-05-17"^^xsd:date ;
+    dct:source "AIA (Art. 3(9))"@en ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader eu-ehds:MarketPlacementStatus ;
+    skos:definition "Status indicating the first making available of an EHR System on the market"@en ;
+    skos:inScheme eu-ehds:status-classes ;
+    skos:prefLabel "Placed on Market"@en .
+
+eu-ehds:PutIntoService a rdfs:Class,
+        skos:Concept,
+        eu-ehds:ServiceSupplyStatus ;
+    dct:contributor _:person-delaram-golpayegani ;
+    dct:created "2024-05-17"^^xsd:date ;
+    dct:source "EHDS Art.27"@en ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader eu-ehds:ServiceSupplyStatus ;
+    skos:definition "Status associated with the supply of an EHR System for first use for its intended purpose"@en ;
+    skos:inScheme eu-ehds:status-classes ;
+    skos:prefLabel "Put in to Service"@en .
+
+eu-ehds:PutIntoServiceInEU a rdfs:Class,
+        skos:Concept,
+        eu-ehds:ServiceSupplyStatus ;
+    dct:contributor _:person-delaram-golpayegani ;
+    dct:created "2024-05-17"^^xsd:date ;
+    dct:source "EHDS Art.29"@en ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader eu-ehds:PutIntoService ;
+    skos:definition "Status associated with the supply of an EHR System for first use for its intended purpose in the European Union"@en ;
+    skos:inScheme eu-ehds:status-classes ;
+    skos:prefLabel "Put in to Service In EU"@en .
+
+eu-ehds:RecalledFromService a rdfs:Class,
+        skos:Concept,
+        eu-ehds:ServiceSupplyStatus ;
+    dct:contributor _:person-delaram-golpayegani ;
+    dct:created "2024-05-17"^^xsd:date ;
+    dct:source " EHDS Art.2.1(d)"@en,
+        "EHDS Art.30(j)"@en ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader eu-ehds:ServiceSupplyStatus ;
+    skos:definition "Status associated with an EHR system that is returned or taken out of service or use in the supply chain"@en ;
+    skos:inScheme eu-ehds:status-classes ;
+    skos:prefLabel "Recalled from Service"@en .
+
+eu-ehds:ServiceSupplyStatus a rdfs:Class,
+        skos:Concept ;
+    dct:contributor _:person-delaram-golpayegani ;
+    dct:created "2024-05-17"^^xsd:date ;
+    dct:source "EHDS Art.26"@en ;
+    rdfs:isDefinedBy eu-ehds: ;
+    rdfs:subClassOf tech:ProvisionStatus ;
+    sw:term_status "accepted"@en ;
+    skos:broader tech:ProvisionStatus ;
+    skos:definition "Status associated with whether the EHR System has been supplied for use or put in to service or been recalled or withdrawn"@en ;
+    skos:inScheme eu-ehds:status-classes ;
+    skos:prefLabel "Service Supply Status"@en .
+
+eu-ehds:WithdrawnFromService a rdfs:Class,
+        skos:Concept,
+        eu-ehds:ServiceSupplyStatus ;
+    dct:contributor _:person-delaram-golpayegani ;
+    dct:created "2024-05-17"^^xsd:date ;
+    dct:source " EHDS Art.2.1(d)"@en,
+        "EHDS Art.30(j)"@en ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader eu-ehds:ServiceSupplyStatus ;
+    skos:definition "Status associated with an EHR system that is prevented to be made available in the supply chain"@en ;
+    skos:inScheme eu-ehds:status-classes ;
+    skos:prefLabel "Withdrawn from Service"@en .
+
+<https://w3id.org/dpv/legal/eu/ehds> a owl:Ontology,
+        profile:Profile ;
+    rdfs:label "EU-EHDS"@en ;
+    dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
+    dct:conformsTo <http://www.w3.org/2000/01/rdf-schema>,
+        <http://www.w3.org/2004/02/skos/core> ;
+    dct:contributor _:person-delaram-golpayegani ;
+    dct:created "2024-12-01"^^xsd:date ;
+    dct:creator [ a dct:Agent,
+                foaf:Person ;
+            scoro:hasORCID "0000-0003-0259-7560" ;
+            org:memberOf [ a foaf:Organization ;
+                    foaf:name "IDLab, IMEC, Ghent University" ] ;
+            foaf:homepage "https://w3id.org/people/besteves" ;
+            foaf:name "Beatriz Esteves" ],
+        [ a dct:Agent,
+                foaf:Person ;
+            scoro:hasORCID "0000-0002-5068-3714" ;
+            org:memberOf [ a foaf:Organization ;
+                    foaf:name "AI Accountability Lab (AIAL), Trinity College Dublin" ] ;
+            foaf:homepage "https://harshp.com/" ;
+            foaf:name "Harshvardhan J. Pandit" ] ;
+    dct:description "Extension to the Data Privacy Vocabulary (DPV) providing concepts for representing information associated with EU Health Data Spaces (EHDS)"@en ;
+    dct:identifier "https://w3id.org/dpv/legal/eu/ehds" ;
+    dct:issued "2024-12-01"^^xsd:date ;
+    dct:license <https://www.w3.org/copyright/document-license-2023/> ;
+    dct:modified "2026-07-31"^^xsd:date ;
+    dct:publisher <https://www.w3.org/> ;
+    dct:source <https://www.w3.org/groups/cg/dpvcg/> ;
+    dct:title "EU European Health Data Spaces (EHDS)"@en ;
+    bibo:doi "10.5281/zenodo.12505841" ;
+    bibo:status "http://purl.org/ontology/bibo/status/draft" ;
+    vann:preferredNamespacePrefix "eu-ehds" ;
+    vann:preferredNamespaceUri "https://w3id.org/dpv/legal/eu/ehds#" ;
+    owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/eu/ehds> ;
+    owl:versionInfo "2.4-dev" ;
+    profile:hasResource <https://w3id.org/dpv/examples>,
+        <https://w3id.org/dpv/guides>,
+        eu-ehds:serialisation-html,
+        eu-ehds:serialisation-ttl,
+        <https://w3id.org/dpv/primer> ;
+    profile:isProfileOf rdfs:,
+        skos:,
+        <https://w3id.org/dpv> ;
+    foaf:logo <https://w3id.org/dpv/media/logo.png> ;
+    schema:version "2.4-dev" .
+
+eu-ehds:serialisation-html a profile:ResourceDescriptor ;
+    dct:conformsTo <https://www.w3.org/TR/html/> ;
+    dct:format <https://www.iana.org/assignments/media-types/text/html> ;
+    dct:title "EU European Health Data Spaces (EHDS) - HTML serialisation" ;
+    profile:hasArtifact <https://w3id.org/dpv/2.4-dev/legal/eu/ehds/eu-ehds.html> ;
+    profile:hasRole role:specification .
+
+eu-ehds:serialisation-ttl a profile:ResourceDescriptor ;
+    dct:conformsTo <https://www.w3.org/TR/turtle/> ;
+    dct:format <https://www.iana.org/assignments/media-types/text/turtle> ;
+    dct:title "EU European Health Data Spaces (EHDS) - Turtle serialisation" ;
+    profile:hasArtifact <https://w3id.org/dpv/2.4-dev/legal/eu/ehds/eu-ehds.ttl> ;
+    profile:hasRole role:vocabulary .
+
+<https://w3id.org/dpv/examples> a profile:ResourceDescriptor ;
+    dct:conformsTo <https://www.w3.org/TR/html/> ;
+    dct:format <https://www.iana.org/assignments/media-types/text/html> ;
+    dct:title "Examples" ;
+    profile:hasArtifact <https://w3id.org/dpv/examples> ;
+    profile:hasRole role:guidance .
+
+<https://w3id.org/dpv/guides> a profile:ResourceDescriptor ;
+    dct:conformsTo <https://www.w3.org/TR/html/> ;
+    dct:format <https://www.iana.org/assignments/media-types/text/html> ;
+    dct:title "Guides for Data Privacy Vocabulary" ;
+    profile:hasArtifact <https://w3id.org/dpv/guides> ;
+    profile:hasRole role:guidance .
+
+<https://w3id.org/dpv/primer> a profile:ResourceDescriptor ;
+    dct:conformsTo <https://www.w3.org/TR/html/> ;
+    dct:format <https://www.iana.org/assignments/media-types/text/html> ;
+    dct:title "Primer for Data Privacy Vocabulary" ;
+    profile:hasArtifact <https://w3id.org/dpv/primer> ;
+    profile:hasRole role:guidance .
+
+eu-ehds:status-classes a skos:ConceptScheme .
+
+_:org-adapt-centre-trinity-college-dublin a foaf:Organization ;
+    foaf:name "ADAPT Centre, Trinity College Dublin" .
+
+_:person-delaram-golpayegani a dct:Agent,
+        foaf:Person ;
+    scoro:hasORCID "0000-0002-1208-186X" ;
+    org:memberOf _:org-adapt-centre-trinity-college-dublin ;
+    foaf:name "Delaram Golpayegani" .
+

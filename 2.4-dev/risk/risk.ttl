@@ -1312,6 +1312,24 @@ risk:DataUnverified a rdfs:Class,
     skos:inScheme risk:risk-taxonomy-classes ;
     skos:prefLabel "Data Unverified"@en .
 
+risk:Death a rdfs:Class,
+        skos:Concept,
+        dpv:RiskConcept,
+        risk:PotentialConsequence,
+        risk:PotentialImpact,
+        risk:PotentialRisk ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-harshvardhan-j-pandit ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source "EHDS Art.2.2r"@en ;
+    rdfs:isDefinedBy risk: ;
+    sw:term_status "accepted"@en ;
+    skos:broader risk:PhysicalHealth,
+        risk:SeriousPhysicalHarm ;
+    skos:definition "Concept represent death of an individual"@en ;
+    skos:inScheme risk:risk-taxonomy-classes ;
+    skos:prefLabel "Death"@en .
+
 risk:Deception a rdfs:Class,
         skos:Concept,
         dpv:RiskConcept,
@@ -6481,6 +6499,24 @@ risk:SelectionBias a rdfs:Class,
     skos:inScheme risk:risk-taxonomy-classes ;
     skos:prefLabel "Selection Bias"@en .
 
+risk:SeriousPhysicalHarm a rdfs:Class,
+        skos:Concept,
+        dpv:RiskConcept,
+        risk:PotentialConsequence,
+        risk:PotentialImpact,
+        risk:PotentialRisk ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-harshvardhan-j-pandit ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source "EHDS Art.2.2r"@en ;
+    rdfs:isDefinedBy risk: ;
+    sw:term_status "accepted"@en ;
+    skos:broader risk:PhysicalHarm,
+        risk:PhysicalHealth ;
+    skos:definition "Concept representing physical harm to an individual or individual(s) to the extent that it is considered 'serious' i.e. not trivial or minor"@en ;
+    skos:inScheme risk:risk-taxonomy-classes ;
+    skos:prefLabel "Serious Physical Harm"@en .
+
 risk:ServiceAlternativeOffered a rdfs:Class,
         skos:Concept,
         dpv:RiskConcept,
@@ -7086,6 +7122,24 @@ risk:Terrorism a rdfs:Class,
     skos:definition "Concept representing Terrorism"@en ;
     skos:inScheme risk:risk-taxonomy-classes ;
     skos:prefLabel "Terrorism"@en .
+
+risk:ThirdCountryReidentification a rdfs:Class,
+        skos:Concept,
+        dpv:RiskConcept,
+        risk:ConfidentialityConcept,
+        risk:PotentialConsequence,
+        risk:PotentialRisk,
+        risk:PotentialRiskSource ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-harshvardhan-j-pandit ;
+    dct:created "2026-12-31"^^xsd:date ;
+    rdfs:isDefinedBy risk: ;
+    sw:term_status "accepted"@en ;
+    skos:broader risk:LegalRiskConcept,
+        risk:Reidentification ;
+    skos:definition "Concept representing re-identification occuring in context of a third country, such as through transfers or regarding other legal and jurisdictional concerns"@en ;
+    skos:inScheme risk:risk-taxonomy-classes ;
+    skos:prefLabel "Third Country Re-identification"@en .
 
 risk:Threat a rdfs:Class,
         skos:Concept ;
@@ -8561,13 +8615,6 @@ _:b65de0d403668931587d7f38d790f5adc a schema:WebPage ;
     schema:name "ENISA Threat Taxonomy 2016" ;
     schema:url "https://www.enisa.europa.eu/topics/threat-risk-management/threats-and-trends/enisa-threat-landscape/threat-taxonomy/view" .
 
-_:person-beatriz-esteves a dct:Agent,
-        foaf:Person ;
-    scoro:hasORCID "0000-0003-0259-7560" ;
-    org:memberOf _:org-idlab-imec-ghent-university ;
-    foaf:homepage "https://w3id.org/people/besteves" ;
-    foaf:name "Beatriz Esteves" .
-
 _:person-julian-flake a dct:Agent,
         foaf:Person ;
     scoro:hasORCID "0009-0006-4623-1463" ;
@@ -8583,6 +8630,13 @@ _:person-arthit-suriyawongkul a dct:Agent,
     scoro:hasORCID "0000-0002-9698-1899" ;
     org:memberOf _:org-adapt-centre-trinity-college-dublin ;
     foaf:name "Arthit Suriyawongkul" .
+
+_:person-beatriz-esteves a dct:Agent,
+        foaf:Person ;
+    scoro:hasORCID "0000-0003-0259-7560" ;
+    org:memberOf _:org-idlab-imec-ghent-university ;
+    foaf:homepage "https://w3id.org/people/besteves" ;
+    foaf:name "Beatriz Esteves" .
 
 _:person-georg-p-krog a dct:Agent,
         foaf:Person ;

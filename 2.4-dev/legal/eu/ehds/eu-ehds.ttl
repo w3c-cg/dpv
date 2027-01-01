@@ -1,4 +1,5 @@
 @prefix bibo: <http://purl.org/ontology/bibo/> .
+@prefix dcam: <http://purl.org/dc/dcam/> .
 @prefix dct: <http://purl.org/dc/terms/> .
 @prefix dpv: <https://w3id.org/dpv#> .
 @prefix eu-ehds: <https://w3id.org/dpv/legal/eu/ehds#> .
@@ -7,13 +8,16 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix pd: <https://w3id.org/dpv/pd#> .
 @prefix profile: <http://www.w3.org/ns/dx/prof/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix risk: <https://w3id.org/dpv/risk#> .
 @prefix role: <http://www.w3.org/ns/dx/prof/role/> .
 @prefix schema: <https://schema.org/> .
 @prefix scoro: <http://purl.org/spar/scoro/> .
 @prefix sector-health: <https://w3id.org/dpv/sector/health#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix sw: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix tech: <https://w3id.org/dpv/tech#> .
 @prefix vann: <http://purl.org/vocab/vann/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
@@ -199,16 +203,55 @@ eu-ehds:AuthorisedRepresentative a rdfs:Class,
     skos:inScheme eu-ehds:entities-classes ;
     skos:prefLabel "Authorised Representative"@en .
 
+eu-ehds:AvailableOnEUMarket a rdfs:Class,
+        skos:Concept,
+        eu-ehds:MarketAvailabilityStatus ;
+    dct:contributor _:person-delaram-golpayegani ;
+    dct:created "2024-05-17"^^xsd:date ;
+    dct:source "AIA (Art. 3(10))"@en ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader eu-ehds:AvailableOnMarket ;
+    skos:definition "Status associated with supply of an EHR System for distribution, consumption, or use on the Union market in the course of a commercial activity, whether in return for payment or free of charge"@en ;
+    skos:inScheme eu-ehds:status-classes ;
+    skos:prefLabel "Available on EU Market"@en .
+
+eu-ehds:AvailableOnMarket a rdfs:Class,
+        skos:Concept,
+        eu-ehds:MarketAvailabilityStatus ;
+    dct:contributor _:person-delaram-golpayegani ;
+    dct:created "2024-05-17"^^xsd:date ;
+    dct:source "AIA (Art. 3(10))"@en ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader eu-ehds:MarketAvailabilityStatus ;
+    skos:definition "Status associated with supply of an EHR System for distribution, consumption, or use on the market in the course of a commercial activity, whether in return for payment or free of charge"@en ;
+    skos:inScheme eu-ehds:status-classes ;
+    skos:prefLabel "Available on Market"@en .
+
+eu-ehds:AvailableOnNonEUMarket a rdfs:Class,
+        skos:Concept,
+        eu-ehds:MarketAvailabilityStatus ;
+    dct:contributor _:person-delaram-golpayegani ;
+    dct:created "2024-05-17"^^xsd:date ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader eu-ehds:AvailableOnMarket ;
+    skos:definition "Status associated with supply of an EHR System for distribution, consumption, or use in a non-Union market in the course of a commercial activity, whether in return for payment or free of charge"@en ;
+    skos:inScheme eu-ehds:status-classes ;
+    skos:prefLabel "Available on Non-EU Market"@en .
+
 eu-ehds:BehaviouralHealthDeterminant a rdfs:Class,
         skos:Concept,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2026-02-04"^^xsd:date ;
-    dct:modified "2026-12-28"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     dct:source "EHDS Art.51.1(b)"@en ;
     rdfs:isDefinedBy eu-ehds: ;
-    sw:term_status "accepted"@en ;
-    skos:broader sector-health:BehaviouralHealthDeterminant ;
+    sw:term_status "modified"@en ;
+    skos:broader eu-ehds:PersonalElectronicHealthData,
+        sector-health:BehaviouralHealthDeterminant ;
     skos:definition "Information about behavioural data impacting on health"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Behavioural Health Determinant"@en .
@@ -218,11 +261,12 @@ eu-ehds:BiobankData a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2024-12-01"^^xsd:date ;
-    dct:modified "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     dct:source "EHDS Art.51.1(q)"@en ;
     rdfs:isDefinedBy eu-ehds: ;
     sw:term_status "modified"@en ;
-    skos:broader sector-health:BiobankData ;
+    skos:broader eu-ehds:PersonalElectronicHealthData,
+        sector-health:BiobankData ;
     skos:definition "Information about electronic health data from biobanks and associated databases"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Biobank Data"@en .
@@ -326,10 +370,12 @@ eu-ehds:DischargeReport a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2025-10-28"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     dct:source "EHDS Art.14.1(f)"@en ;
     rdfs:isDefinedBy eu-ehds: ;
-    sw:term_status "accepted"@en ;
-    skos:broader sector-health:DischargeReport ;
+    sw:term_status "modified"@en ;
+    skos:broader eu-ehds:PersonalElectronicHealthData,
+        sector-health:DischargeReport ;
     skos:definition "Information about discharge reports"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Discharge Report"@en .
@@ -374,6 +420,58 @@ eu-ehds:EHDSBoard a rdfs:Class,
     skos:inScheme eu-ehds:entities-classes ;
     skos:prefLabel "European Health Data Space Board"@en .
 
+eu-ehds:EHDSComplianceUnknown a rdfs:Class,
+        skos:Concept,
+        dpv:Lawfulness ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-harshvardhan-j-pandit ;
+    dct:created "2026-12-21"^^xsd:date ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader eu-ehds:EHDSLawfulness ;
+    skos:definition "State where lawfulness or compliance with EHDS is unknown"@en ;
+    skos:inScheme eu-ehds:compliance-classes ;
+    skos:prefLabel "EHDS Compliance Unknown"@en .
+
+eu-ehds:EHDSCompliant a rdfs:Class,
+        skos:Concept,
+        dpv:Lawfulness ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-harshvardhan-j-pandit ;
+    dct:created "2026-12-21"^^xsd:date ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader eu-ehds:EHDSLawfulness ;
+    skos:definition "State of being lawful or legally compliant for EHDS"@en ;
+    skos:inScheme eu-ehds:compliance-classes ;
+    skos:prefLabel "EHDS Compliant"@en .
+
+eu-ehds:EHDSLawfulness a rdfs:Class,
+        skos:Concept,
+        dpv:Lawfulness ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-harshvardhan-j-pandit ;
+    dct:created "2026-12-21"^^xsd:date ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader dpv:Lawfulness ;
+    skos:definition "Status or state associated with being lawful or legally compliant regarding EHDS"@en ;
+    skos:inScheme eu-ehds:compliance-classes ;
+    skos:prefLabel "EHDS Lawfulness"@en .
+
+eu-ehds:EHDSNonCompliant a rdfs:Class,
+        skos:Concept,
+        dpv:Lawfulness ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-harshvardhan-j-pandit ;
+    dct:created "2026-12-21"^^xsd:date ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader eu-ehds:EHDSLawfulness ;
+    skos:definition "State of being unlawful or legally non-compliant for EHDS"@en ;
+    skos:inScheme eu-ehds:compliance-classes ;
+    skos:prefLabel "EHDS Non-compliant"@en .
+
 eu-ehds:EHR a rdfs:Class,
         skos:Concept,
         dpv:PersonalData ;
@@ -394,9 +492,10 @@ eu-ehds:EHRData a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     dct:source "EHDS Art.51.1(a)"@en ;
     rdfs:isDefinedBy eu-ehds: ;
-    sw:term_status "accepted"@en ;
+    sw:term_status "modified"@en ;
     skos:broader sector-health:EHRData ;
     skos:definition "Information about data from electronic health records"@en ;
     skos:inScheme eu-ehds:data-classes ;
@@ -486,10 +585,12 @@ eu-ehds:ElectronicDispensation a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2025-10-28"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     dct:source "EHDS Art.14.1(c)"@en ;
     rdfs:isDefinedBy eu-ehds: ;
-    sw:term_status "accepted"@en ;
-    skos:broader sector-health:ElectronicDispensation ;
+    sw:term_status "modified"@en ;
+    skos:broader eu-ehds:PersonalElectronicHealthData,
+        sector-health:ElectronicDispensation ;
     skos:definition "Information about electronic dispensations"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Electronic Dispensation"@en .
@@ -525,10 +626,12 @@ eu-ehds:ElectronicPrescription a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2025-10-28"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     dct:source "EHDS Art.14.1(b)"@en ;
     rdfs:isDefinedBy eu-ehds: ;
-    sw:term_status "accepted"@en ;
-    skos:broader sector-health:ElectronicPrescription ;
+    sw:term_status "modified"@en ;
+    skos:broader eu-ehds:PersonalElectronicHealthData,
+        sector-health:ElectronicPrescription ;
     skos:definition "Information about electronic prescriptions"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Electronic Prescription"@en .
@@ -580,10 +683,12 @@ eu-ehds:EnvironmentalHealthDeterminant a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     dct:source "EHDS Art.51.1(b)"@en ;
     rdfs:isDefinedBy eu-ehds: ;
-    sw:term_status "accepted"@en ;
-    skos:broader sector-health:EnvironmentalHealthDeterminant ;
+    sw:term_status "modified"@en ;
+    skos:broader eu-ehds:PersonalElectronicHealthData,
+        sector-health:EnvironmentalHealthDeterminant ;
     skos:definition "Information about environmental data impacting on health"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Environmental Health Determinant"@en .
@@ -593,10 +698,12 @@ eu-ehds:EpigenomicData a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     dct:source "EHDS Art.51.1(f)"@en ;
     rdfs:isDefinedBy eu-ehds: ;
-    sw:term_status "accepted"@en ;
-    skos:broader sector-health:EpigenomicData ;
+    sw:term_status "modified"@en ;
+    skos:broader eu-ehds:PersonalElectronicHealthData,
+        sector-health:EpigenomicData ;
     skos:definition "Information about epigenomic data"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Epigenomic Data"@en .
@@ -619,11 +726,12 @@ eu-ehds:GenomicData a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2024-12-01"^^xsd:date ;
-    dct:modified "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     dct:source "EHDS Art.51.1(f)"@en ;
     rdfs:isDefinedBy eu-ehds: ;
     sw:term_status "modified"@en ;
-    skos:broader sector-health:GenomicData ;
+    skos:broader eu-ehds:PersonalElectronicHealthData,
+        sector-health:GenomicData ;
     skos:definition "Information about genomic data"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Genomic Data"@en .
@@ -633,11 +741,12 @@ eu-ehds:HealthAdminData a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2024-12-01"^^xsd:date ;
-    dct:modified "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     dct:source "EHDS Art.51.1(e)"@en ;
     rdfs:isDefinedBy eu-ehds: ;
     sw:term_status "modified"@en ;
-    skos:broader sector-health:HealthAdminData ;
+    skos:broader eu-ehds:PersonalElectronicHealthData,
+        sector-health:HealthAdminData ;
     skos:definition "Information about health-related administrative data"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Health-related Administrative Data"@en .
@@ -666,6 +775,24 @@ eu-ehds:HealthDataAccessBody a rdfs:Class,
     skos:definition "An entity governed by public law responsible for granting access to electronic health data for secondary use"@en ;
     skos:inScheme eu-ehds:entities-classes ;
     skos:prefLabel "Health Data Access Body"@en .
+
+eu-ehds:HealthDataEUSteeringGroup a rdfs:Class,
+        skos:Concept,
+        dpv:LegalEntity ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-christian-draeger,
+        _:person-gabriela-kurteva,
+        _:person-julian-flake,
+        _:person-marlin-kisia,
+        _:person-matthias-lobe ;
+    dct:created "2026-12-16"^^xsd:date ;
+    dct:source "EHDS Art. 95"@en ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader dpv:LegalEntity ;
+    skos:definition "Entity responsible for taking operational decisions concerning the development and operation of HealthData@EU, composed of one representative per Member State appointed from the relevant national contact points"@en ;
+    skos:inScheme eu-ehds:entities-classes ;
+    skos:prefLabel "HealthData@EU steering group"@en .
 
 eu-ehds:HealthDataHolder a rdfs:Class,
         skos:Concept,
@@ -706,6 +833,24 @@ eu-ehds:HealthDataUser a rdfs:Class,
     skos:inScheme eu-ehds:entities-classes ;
     skos:prefLabel "Health Data User"@en .
 
+eu-ehds:HealthInstitution a rdfs:Class,
+        skos:Concept,
+        dpv:LegalEntity ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-christian-draeger,
+        _:person-gabriela-kurteva,
+        _:person-julian-flake,
+        _:person-marlin-kisia,
+        _:person-matthias-lobe ;
+    dct:created "2026-12-16"^^xsd:date ;
+    dct:source "EHDS Art.2.1(e)"@en ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader sector-health:HealthDataHolder ;
+    skos:definition "An organisation of which the primary purpose is the care or treatment of patients or the promotion of public health"@en ;
+    skos:inScheme eu-ehds:entities-classes ;
+    skos:prefLabel "Health Institution"@en .
+
 eu-ehds:HealthProfessionalAccessService a rdfs:Class,
         skos:Concept,
         dpv:Technology ;
@@ -724,11 +869,12 @@ eu-ehds:HealthProfessionalData a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2024-12-01"^^xsd:date ;
-    dct:modified "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     dct:source "EHDS Art.51.1(j)"@en ;
     rdfs:isDefinedBy eu-ehds: ;
     sw:term_status "modified"@en ;
-    skos:broader sector-health:HealthProfessionalData ;
+    skos:broader eu-ehds:PersonalElectronicHealthData,
+        sector-health:HealthProfessionalData ;
     skos:definition "Information about the status of the health professionals involved in the treatment of the person, including information on their specialisation and institution"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Health Professional Data"@en .
@@ -867,11 +1013,12 @@ eu-ehds:InferredHealthData a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2024-12-01"^^xsd:date ;
-    dct:modified "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     dct:source "EHDS Recital 6"@en ;
     rdfs:isDefinedBy eu-ehds: ;
     sw:term_status "modified"@en ;
-    skos:broader sector-health:InferredHealthData ;
+    skos:broader eu-ehds:PersonalElectronicHealthData,
+        sector-health:InferredHealthData ;
     skos:definition "Information about inferred health data, including improvements such as correction, annotation, or enrichment based on authorised processing operations"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Inferred Health Data"@en .
@@ -894,10 +1041,12 @@ eu-ehds:LipidomicData a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     dct:source "EHDS Art.51.1(g)"@en ;
     rdfs:isDefinedBy eu-ehds: ;
-    sw:term_status "accepted"@en ;
-    skos:broader sector-health:LipidomicData ;
+    sw:term_status "modified"@en ;
+    skos:broader eu-ehds:PersonalElectronicHealthData,
+        sector-health:LipidomicData ;
     skos:definition "Information about lipidomic data"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Lipidomic Data"@en .
@@ -915,6 +1064,30 @@ eu-ehds:LoggingSoftwareForEHRSystem a rdfs:Class,
     skos:inScheme eu-ehds:technology-classes ;
     skos:prefLabel "Logging Software for EHR System"@en .
 
+eu-ehds:MarketAvailabilityStatus a rdfs:Class,
+        skos:Concept ;
+    dct:contributor _:person-delaram-golpayegani ;
+    dct:created "2024-05-17"^^xsd:date ;
+    rdfs:isDefinedBy eu-ehds: ;
+    rdfs:subClassOf tech:MarketAvailabilityStatus ;
+    sw:term_status "accepted"@en ;
+    skos:broader tech:MarketAvailabilityStatus ;
+    skos:definition "Status associated with whether the EHR System is available for distribution, consumption, or use on the market in the course of a commercial activity"@en ;
+    skos:inScheme eu-ehds:status-classes ;
+    skos:prefLabel "Market Availability Status"@en .
+
+eu-ehds:MarketPlacementStatus a rdfs:Class,
+        skos:Concept ;
+    dct:contributor _:person-delaram-golpayegani ;
+    dct:created "2024-05-17"^^xsd:date ;
+    rdfs:isDefinedBy eu-ehds: ;
+    rdfs:subClassOf tech:MarketAvailabilityStatus ;
+    sw:term_status "accepted"@en ;
+    skos:broader tech:MarketAvailabilityStatus ;
+    skos:definition "Status associated with whether the EHR System has been 'first' made available on the market"@en ;
+    skos:inScheme eu-ehds:status-classes ;
+    skos:prefLabel "Market Placement Status"@en .
+
 eu-ehds:MedicalDevicesData a rdfs:Class,
         skos:Concept,
         dpv:PersonalData ;
@@ -924,7 +1097,8 @@ eu-ehds:MedicalDevicesData a rdfs:Class,
     dct:source "EHDS Art.51.1(n)"@en ;
     rdfs:isDefinedBy eu-ehds: ;
     sw:term_status "modified"@en ;
-    skos:broader sector-health:MedicalDevicesData ;
+    skos:broader eu-ehds:PersonalElectronicHealthData,
+        sector-health:MedicalDevicesData ;
     skos:definition "Information about electronic health data from medical devices"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Medical Devices Data"@en .
@@ -987,10 +1161,12 @@ eu-ehds:MedicalImaging a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2025-10-28"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     dct:source "EHDS Art.14.1(d)"@en ;
     rdfs:isDefinedBy eu-ehds: ;
-    sw:term_status "accepted"@en ;
-    skos:broader sector-health:MedicalImaging ;
+    sw:term_status "modified"@en ;
+    skos:broader eu-ehds:PersonalElectronicHealthData,
+        sector-health:MedicalImaging ;
     skos:definition "Information about medical imaging studies and related imaging reports"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Medical Imaging"@en .
@@ -1014,10 +1190,12 @@ eu-ehds:MedicalTestResult a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2025-10-28"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     dct:source "EHDS Art.14.1(e)"@en ;
     rdfs:isDefinedBy eu-ehds: ;
-    sw:term_status "accepted"@en ;
-    skos:broader sector-health:MedicalTestResult ;
+    sw:term_status "modified"@en ;
+    skos:broader eu-ehds:PersonalElectronicHealthData,
+        sector-health:MedicalTestResult ;
     skos:definition "Information about medical test results"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Medical Test Result"@en .
@@ -1080,10 +1258,12 @@ eu-ehds:MetabolomicData a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     dct:source "EHDS Art.51.1(g)"@en ;
     rdfs:isDefinedBy eu-ehds: ;
-    sw:term_status "accepted"@en ;
-    skos:broader sector-health:MetabolomicData ;
+    sw:term_status "modified"@en ;
+    skos:broader eu-ehds:PersonalElectronicHealthData,
+        sector-health:MetabolomicData ;
     skos:definition "Information about metabolomic data"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Metabolomic Data"@en .
@@ -1101,18 +1281,76 @@ eu-ehds:MortalityRegistryData a rdfs:Class,
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Mortality Registry Data"@en .
 
+eu-ehds:MyHealthEUSteeringGroup a rdfs:Class,
+        skos:Concept,
+        dpv:Entity ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-christian-draeger,
+        _:person-gabriela-kurteva,
+        _:person-julian-flake,
+        _:person-marlin-kisia,
+        _:person-matthias-lobe ;
+    dct:created "2026-12-16"^^xsd:date ;
+    dct:source "EHDS Art. 95"@en ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader dpv:Entity ;
+    skos:definition "Entity responsible for taking operational decisions concerning the development and operation of MyHealth@EU, composed of one representative per Member State appointed from the relevant national contact points."@en ;
+    skos:inScheme eu-ehds:entities-classes ;
+    skos:prefLabel "MyHealth@EU steering group"@en .
+
 eu-ehds:NonPersonalElectronicHealthData a rdfs:Class,
         skos:Concept,
         dpv:NonPersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2025-10-28"^^xsd:date ;
+    dct:modified "2026-12-31"^^xsd:date ;
     dct:source "EHDS Art.2.2(b)"@en ;
     rdfs:isDefinedBy eu-ehds: ;
-    sw:term_status "accepted"@en ;
-    skos:broader sector-health:NonPersonalElectronicHealthData ;
+    sw:term_status "modified"@en ;
+    skos:broader eu-ehds:ElectronicHealthData,
+        sector-health:NonPersonalElectronicHealthData ;
     skos:definition "Information about electronic health data that is not personal data, including anonymised data"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Non-Personal Electronic Health Data"@en .
+
+eu-ehds:NotAvailableOnMarket a rdfs:Class,
+        skos:Concept,
+        eu-ehds:MarketAvailabilityStatus ;
+    dct:contributor _:person-delaram-golpayegani ;
+    dct:created "2024-05-17"^^xsd:date ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader eu-ehds:MarketAvailabilityStatus ;
+    skos:definition "Status associated with the EHR System not being available for distribution, consumption, or use on any market in the EU or otherwise"@en ;
+    skos:inScheme eu-ehds:status-classes ;
+    skos:prefLabel "Not Available on Market"@en .
+
+eu-ehds:NotPutIntoService a rdfs:Class,
+        skos:Concept,
+        eu-ehds:ServiceSupplyStatus ;
+    dct:contributor _:person-delaram-golpayegani ;
+    dct:created "2024-05-17"^^xsd:date ;
+    dct:source "EHDS Art.28"@en ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader eu-ehds:ServiceSupplyStatus ;
+    skos:definition "Status associated with an EHR System that has not been put into service"@en ;
+    skos:inScheme eu-ehds:status-classes ;
+    skos:prefLabel "Not Put in to Service"@en .
+
+eu-ehds:NotPutIntoServiceInEU a rdfs:Class,
+        skos:Concept,
+        eu-ehds:ServiceSupplyStatus ;
+    dct:contributor _:person-delaram-golpayegani ;
+    dct:created "2024-05-17"^^xsd:date ;
+    dct:source "EHDS Art.30"@en ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader eu-ehds:NotPutIntoService ;
+    skos:definition "Status associated with an EHR System that has not been put into service in the European Union"@en ;
+    skos:inScheme eu-ehds:status-classes ;
+    skos:prefLabel "Not put in to Service In EU"@en .
 
 eu-ehds:PathogenData a rdfs:Class,
         skos:Concept,
@@ -1132,10 +1370,12 @@ eu-ehds:PatientSummary a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2025-10-28"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     dct:source "EHDS Art.14.1(a)"@en ;
     rdfs:isDefinedBy eu-ehds: ;
-    sw:term_status "accepted"@en ;
-    skos:broader sector-health:PatientSummary ;
+    sw:term_status "modified"@en ;
+    skos:broader eu-ehds:PersonalElectronicHealthData,
+        sector-health:PatientSummary ;
     skos:definition "Information about patient summaries"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Patient Summary"@en .
@@ -1187,13 +1427,41 @@ eu-ehds:PersonalElectronicHealthData a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2025-10-28"^^xsd:date ;
+    dct:modified "2026-12-31"^^xsd:date ;
     dct:source "EHDS Art.2.2(a)"@en ;
     rdfs:isDefinedBy eu-ehds: ;
-    sw:term_status "accepted"@en ;
-    skos:broader sector-health:PersonalElectronicHealthData ;
+    sw:term_status "modified"@en ;
+    skos:broader eu-ehds:ElectronicHealthData,
+        sector-health:PersonalElectronicHealthData ;
     skos:definition "Information about personal health data, including genetic data, processed in an electronic form"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Personal Electronic Health Data"@en .
+
+eu-ehds:PlacedOnEUMarket a rdfs:Class,
+        skos:Concept,
+        eu-ehds:MarketPlacementStatus ;
+    dct:contributor _:person-delaram-golpayegani ;
+    dct:created "2024-05-17"^^xsd:date ;
+    dct:source "AIA (Art. 3(9))"@en ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader eu-ehds:PlacedOnMarket ;
+    skos:definition "Status indicating the first making available of an EHR System on the Union market"@en ;
+    skos:inScheme eu-ehds:status-classes ;
+    skos:prefLabel "Placed on EU Market"@en .
+
+eu-ehds:PlacedOnMarket a rdfs:Class,
+        skos:Concept,
+        eu-ehds:MarketPlacementStatus ;
+    dct:contributor _:person-delaram-golpayegani ;
+    dct:created "2024-05-17"^^xsd:date ;
+    dct:source "AIA (Art. 3(9))"@en ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader eu-ehds:MarketPlacementStatus ;
+    skos:definition "Status indicating the first making available of an EHR System on the market"@en ;
+    skos:inScheme eu-ehds:status-classes ;
+    skos:prefLabel "Placed on Market"@en .
 
 eu-ehds:PrimaryUse a rdfs:Class,
         skos:Concept,
@@ -1235,11 +1503,12 @@ eu-ehds:ProteomicData a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2024-12-01"^^xsd:date ;
-    dct:modified "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     dct:source "EHDS Art.51.1(g)"@en ;
     rdfs:isDefinedBy eu-ehds: ;
     sw:term_status "modified"@en ;
-    skos:broader sector-health:ProteomicData ;
+    skos:broader eu-ehds:PersonalElectronicHealthData,
+        sector-health:ProteomicData ;
     skos:definition "Information about proteomic data"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Proteomic Data"@en .
@@ -1312,6 +1581,46 @@ eu-ehds:PublicPolicyMaking a rdfs:Class,
     skos:definition "Purposes associated with public policy making policymaking in the healthcare sector"@en ;
     skos:inScheme eu-ehds:purposes-classes ;
     skos:prefLabel "Public Policy Making"@en .
+
+eu-ehds:PutIntoService a rdfs:Class,
+        skos:Concept,
+        eu-ehds:ServiceSupplyStatus ;
+    dct:contributor _:person-delaram-golpayegani ;
+    dct:created "2024-05-17"^^xsd:date ;
+    dct:source "EHDS Art.27"@en ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader eu-ehds:ServiceSupplyStatus ;
+    skos:definition "Status associated with the supply of an EHR System for first use for its intended purpose"@en ;
+    skos:inScheme eu-ehds:status-classes ;
+    skos:prefLabel "Put in to Service"@en .
+
+eu-ehds:PutIntoServiceInEU a rdfs:Class,
+        skos:Concept,
+        eu-ehds:ServiceSupplyStatus ;
+    dct:contributor _:person-delaram-golpayegani ;
+    dct:created "2024-05-17"^^xsd:date ;
+    dct:source "EHDS Art.29"@en ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader eu-ehds:PutIntoService ;
+    skos:definition "Status associated with the supply of an EHR System for first use for its intended purpose in the European Union"@en ;
+    skos:inScheme eu-ehds:status-classes ;
+    skos:prefLabel "Put in to Service In EU"@en .
+
+eu-ehds:RecalledFromService a rdfs:Class,
+        skos:Concept,
+        eu-ehds:ServiceSupplyStatus ;
+    dct:contributor _:person-delaram-golpayegani ;
+    dct:created "2024-05-17"^^xsd:date ;
+    dct:source " EHDS Art.2.1(d)"@en,
+        "EHDS Art.30(j)"@en ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader eu-ehds:ServiceSupplyStatus ;
+    skos:definition "Status associated with an EHR system that is returned or taken out of service or use in the supply chain"@en ;
+    skos:inScheme eu-ehds:status-classes ;
+    skos:prefLabel "Recalled from Service"@en .
 
 eu-ehds:ReimbursementAdminData a rdfs:Class,
         skos:Concept,
@@ -1397,19 +1706,7 @@ eu-ehds:ReuseCompatibilityUnknown a rdfs:Class,
     skos:inScheme eu-ehds:purpose-compatibility-classes ;
     skos:prefLabel "Reuse Compatibility Unknown"@en .
 
-eu-ehds:ReuseIncompatible a rdfs:Class,
-        skos:Concept,
-        eu-ehds:ReuseCompatibility ;
-    dct:contributor _:person-harshvardhan-j-pandit ;
-    dct:created "2026-12-31"^^xsd:date ;
-    rdfs:isDefinedBy eu-ehds: ;
-    sw:term_status "accepted"@en ;
-    skos:broader sector-health:SecondaryUse ;
-    skos:definition "Status indicating the reuse of health is incompatible with both the original purpose or use as well as the approved secondary uses within the EHDS"@en ;
-    skos:inScheme eu-ehds:purpose-compatibility-classes ;
-    skos:prefLabel "Reuse Incompatible"@en .
-
-eu-ehds:SecondaryUse a rdfs:Class,
+eu-ehds:SecondaryUsePermitted a rdfs:Class,
         skos:Concept,
         eu-ehds:ReuseCompatibility ;
     dct:contributor _:person-arthit-suriyawongkul,
@@ -1427,8 +1724,73 @@ eu-ehds:SecondaryUse a rdfs:Class,
     skos:broader sector-health:SecondaryUse ;
     skos:definition "Status indicating the reuse of health is incompatible with the original purpose or use, but where the reuse meets one of the approved criteria i.e. it is considered as 'Secondary Use' within the EHDS"@en ;
     skos:inScheme eu-ehds:purpose-compatibility-classes ;
-    skos:prefLabel "Secondary Use"@en ;
+    skos:prefLabel "Secondary Use Permitted"@en ;
     skos:scopeNote "The status 'secondary use' only represents the (in)compatibility between purposes. It should not be used to represent other concepts, such as the Article 75 defined HealthData@EU or EHDS2, which concern data and infrastructure based on secondary uses"@en .
+
+eu-ehds:SecondaryUseProhibited a rdfs:Class,
+        skos:Concept,
+        eu-ehds:ReuseCompatibility ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-harshvardhan-j-pandit ;
+    dct:created "2026-12-31"^^xsd:date ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader sector-health:SecondaryUse ;
+    skos:definition "Status indicating the reuse of health is incompatible with both the original purpose or use as well as the approved secondary uses within the EHDS i.e. it is prohibited"@en ;
+    skos:inScheme eu-ehds:purpose-compatibility-classes ;
+    skos:prefLabel "Secondary Use Prohibited"@en ;
+    skos:scopeNote "The prohibited secondary uses as a status can be applied to the list provided in EHDS Article 54 as well as broadly all secondary uses that are not permitted under the EHDS"@en .
+
+eu-ehds:SeriousDisruptionCriticalInfrastructure a rdfs:Class,
+        skos:Concept,
+        dpv:RiskConcept,
+        risk:AvailabilityConcept,
+        risk:PotentialConsequence,
+        risk:PotentialImpact,
+        risk:PotentialRisk ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-harshvardhan-j-pandit ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source "EHDS Art.2.2(r)"@en ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader risk:HealthSafety,
+        risk:LegalRiskConcept ;
+    skos:definition "Concept representing \"serious disruption of the management and operation of critical infrastructure in the health sector\" as stated in the EHDS"@en ;
+    skos:inScheme eu-ehds:risk-classes ;
+    skos:scopeNote "The EHDS does not define exactly what is (i) critical infrastructure regarding health (ii) what categorises serious disruption; and (iii) what counts as management and operation. As these concepts are similar to those also occuring in NIS2 and AI Act that are also covered in DPV extensions, future versions may provide additional concepts and modelling to represent it accurately as interpretations become clear"@en .
+
+eu-ehds:SeriousPrejudiceNaturalPersonRights a rdfs:Class,
+        skos:Concept,
+        dpv:RiskConcept,
+        risk:PotentialConsequence,
+        risk:PotentialImpact,
+        risk:PotentialRisk ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-harshvardhan-j-pandit ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source "EHDS Art.2.2(r)"@en ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader risk:LegalRiskConcept,
+        risk:RightsImpact ;
+    skos:definition "Concept representing \"serious prejudice to a natural person’s rights\" as stated in the EHDS"@en ;
+    skos:inScheme eu-ehds:risk-classes ;
+    skos:prefLabel "Serious prejudice to a natural person's rights"@en ;
+    skos:scopeNote "This is provided as a separate concept from the other rights impact concepts in RISK extension as the qualifiers \"serious prejudice\", which are currently not known, may make its interpretation specific to the EHDS"@en .
+
+eu-ehds:ServiceSupplyStatus a rdfs:Class,
+        skos:Concept ;
+    dct:contributor _:person-delaram-golpayegani ;
+    dct:created "2024-05-17"^^xsd:date ;
+    dct:source "EHDS Art.26"@en ;
+    rdfs:isDefinedBy eu-ehds: ;
+    rdfs:subClassOf tech:ProvisionStatus ;
+    sw:term_status "accepted"@en ;
+    skos:broader tech:ProvisionStatus ;
+    skos:definition "Status associated with whether the EHR System has been supplied for use or put in to service or been recalled or withdrawn"@en ;
+    skos:inScheme eu-ehds:status-classes ;
+    skos:prefLabel "Service Supply Status"@en .
 
 eu-ehds:SocialServicesProvision a rdfs:Class,
         skos:Concept,
@@ -1448,13 +1810,33 @@ eu-ehds:SocioeconomicHealthDeterminant a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     dct:source "EHDS Art.51.1(b)"@en ;
     rdfs:isDefinedBy eu-ehds: ;
-    sw:term_status "accepted"@en ;
-    skos:broader sector-health:SocioeconomicHealthDeterminant ;
+    sw:term_status "modified"@en ;
+    skos:broader eu-ehds:PersonalElectronicHealthData,
+        sector-health:SocioeconomicHealthDeterminant ;
     skos:definition "Information about socioeconomic data impacting on health"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Socioeconomic Health Determinant"@en .
+
+eu-ehds:StakeholderForum a rdfs:Class,
+        skos:Concept,
+        dpv:Entity ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-christian-draeger,
+        _:person-gabriela-kurteva,
+        _:person-julian-flake,
+        _:person-marlin-kisia,
+        _:person-matthias-lobe ;
+    dct:created "2026-12-16"^^xsd:date ;
+    dct:source "EHDS Art. 93"@en ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader dpv:Entity ;
+    skos:definition "Entity established for the purpose of facilitating the exchange of information and promoting cooperation among stakeholders in relation to the implementation of the EHDS Regulation, composed by representatives of patient organisations, health professionals, industry (including large companies, small and medium-sized enterprises and start-ups), consumer organisations, scientific researchers and academia, which are appointed by the European Commission following a public call for interest and a transparent selection procedure"@en ;
+    skos:inScheme eu-ehds:entities-classes ;
+    skos:prefLabel "Stakeholder Forum"@en .
 
 eu-ehds:SupportAuthoritiesRegulatoryActivities a rdfs:Class,
         skos:Concept,
@@ -1469,6 +1851,26 @@ eu-ehds:SupportAuthoritiesRegulatoryActivities a rdfs:Class,
     skos:definition "Purposes associated with supporting authorities to carry out their regulatory tasks"@en ;
     skos:inScheme eu-ehds:purposes-classes ;
     skos:prefLabel "Support Authorities in Regulatory Activities"@en .
+
+eu-ehds:ThirdCountryNonPersonalDataReIdentification a rdfs:Class,
+        skos:Concept,
+        dpv:RiskConcept,
+        risk:ConfidentialityConcept,
+        risk:PotentialConsequence,
+        risk:PotentialRisk,
+        risk:PotentialRiskSource ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-harshvardhan-j-pandit ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source "EHDS Art.88.1"@en ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader risk:LegalRiskConcept,
+        risk:ThirdCountryReidentification ;
+    skos:definition "Risk of re-identification as specified in the EHDS Article 88 regarding non-personal electronic health data made available by health data access bodies to a health data user in a third country"@en ;
+    skos:inScheme eu-ehds:risk-classes ;
+    skos:prefLabel "Reidentification from third-country transfer of non-personal electronic data"@en ;
+    skos:scopeNote "The EHDS Article 88 specifies the risk of reidentification as being based on \"means going beyond those reasonably likely to be used, in particular in view of the limited number of natural persons to whom those data relate, the fact that they are geographically scattered or the technological developments expected in the near future\""@en .
 
 eu-ehds:TrainTestAndEvaluateAISystemsAlgorithms a rdfs:Class,
         skos:Concept,
@@ -1531,10 +1933,12 @@ eu-ehds:TranscriptomicData a rdfs:Class,
         dpv:PersonalData ;
     dct:contributor _:person-beatriz-esteves ;
     dct:created "2026-02-04"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     dct:source "EHDS Art.51.1(g)"@en ;
     rdfs:isDefinedBy eu-ehds: ;
-    sw:term_status "accepted"@en ;
-    skos:broader sector-health:TranscriptomicData ;
+    sw:term_status "modified"@en ;
+    skos:broader eu-ehds:PersonalElectronicHealthData,
+        sector-health:TranscriptomicData ;
     skos:definition "Information about transcriptomic data"@en ;
     skos:inScheme eu-ehds:data-classes ;
     skos:prefLabel "Transcriptomic Data"@en .
@@ -1578,6 +1982,20 @@ eu-ehds:WellnessApplicationLabel a rdfs:Class,
     skos:inScheme eu-ehds:TOM-classes ;
     skos:prefLabel "Wellness Application Label"@en .
 
+eu-ehds:WithdrawnFromService a rdfs:Class,
+        skos:Concept,
+        eu-ehds:ServiceSupplyStatus ;
+    dct:contributor _:person-delaram-golpayegani ;
+    dct:created "2024-05-17"^^xsd:date ;
+    dct:source " EHDS Art.2.1(d)"@en,
+        "EHDS Art.30(j)"@en ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:broader eu-ehds:ServiceSupplyStatus ;
+    skos:definition "Status associated with an EHR system that is prevented to be made available in the supply chain"@en ;
+    skos:inScheme eu-ehds:status-classes ;
+    skos:prefLabel "Withdrawn from Service"@en .
+
 <https://w3id.org/dpv/legal/eu/ehds> a owl:Ontology,
         profile:Profile ;
     rdfs:label "EU-EHDS"@en ;
@@ -1586,11 +2004,15 @@ eu-ehds:WellnessApplicationLabel a rdfs:Class,
         <http://www.w3.org/2004/02/skos/core> ;
     dct:contributor _:person-arthit-suriyawongkul,
         _:person-beatriz-esteves,
+        _:person-christian-draeger,
         _:person-delaram-golpayegani,
+        _:person-gabriela-kurteva,
         _:person-georg-p-krog,
         _:person-harshvardhan-j-pandit,
         _:person-julian-flake,
         _:person-julio-hernandez,
+        _:person-marlin-kisia,
+        _:person-matthias-lobe,
         _:person-paul-ryan ;
     dct:created "2024-12-01"^^xsd:date ;
     dct:creator _:person-beatriz-esteves,
@@ -1619,6 +2041,62 @@ eu-ehds:WellnessApplicationLabel a rdfs:Class,
         <https://w3id.org/dpv> ;
     foaf:logo <https://w3id.org/dpv/media/logo.png> ;
     schema:version "2.4-dev" .
+
+eu-ehds:hasDataHolder a rdf:Property,
+        skos:Concept ;
+    dcam:rangeIncludes sector-health:DataHolder ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-christian-draeger,
+        _:person-gabriela-kurteva,
+        _:person-julian-flake,
+        _:person-marlin-kisia,
+        _:person-matthias-lobe ;
+    dct:created "2026-12-21"^^xsd:date ;
+    rdfs:isDefinedBy eu-ehds: ;
+    rdfs:subPropertyOf sector-health:hasDataHolder ;
+    sw:term_status "accepted"@en ;
+    skos:broader sector-health:hasDataHolder ;
+    skos:definition "Indicates association with data holder"@en ;
+    skos:inScheme eu-ehds:entities-properties ;
+    skos:prefLabel "has data holder"@en ;
+    schema:rangeIncludes sector-health:DataHolder .
+
+eu-ehds:hasDataUser a rdf:Property,
+        skos:Concept ;
+    dcam:rangeIncludes sector-health:DataUser ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-christian-draeger,
+        _:person-gabriela-kurteva,
+        _:person-julian-flake,
+        _:person-marlin-kisia,
+        _:person-matthias-lobe ;
+    dct:created "2026-12-21"^^xsd:date ;
+    rdfs:isDefinedBy eu-ehds: ;
+    rdfs:subPropertyOf sector-health:hasDataUser ;
+    sw:term_status "accepted"@en ;
+    skos:broader sector-health:hasDataUser ;
+    skos:definition "Indicates association with data user"@en ;
+    skos:inScheme eu-ehds:entities-properties ;
+    skos:prefLabel "has data user"@en ;
+    schema:rangeIncludes sector-health:DataUser .
+
+eu-ehds:hasHDAB a rdf:Property,
+        skos:Concept ;
+    dcam:domainIncludes dpv:hasEntity ;
+    dcam:rangeIncludes eu-ehds:HealthDataAccessBody ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-christian-draeger,
+        _:person-gabriela-kurteva,
+        _:person-julian-flake,
+        _:person-marlin-kisia,
+        _:person-matthias-lobe ;
+    dct:created "2026-12-16"^^xsd:date ;
+    rdfs:isDefinedBy eu-ehds: ;
+    sw:term_status "accepted"@en ;
+    skos:inScheme eu-ehds:entities-properties ;
+    skos:prefLabel "has health data access body"@en ;
+    schema:domainIncludes dpv:hasEntity ;
+    schema:rangeIncludes eu-ehds:HealthDataAccessBody .
 
 eu-ehds:serialisation-html a profile:ResourceDescriptor ;
     dct:conformsTo <https://www.w3.org/TR/html/> ;
@@ -1655,9 +2133,13 @@ eu-ehds:serialisation-ttl a profile:ResourceDescriptor ;
     profile:hasArtifact <https://w3id.org/dpv/primer> ;
     profile:hasRole role:guidance .
 
+eu-ehds:entities-properties a skos:ConceptScheme .
+
 eu-ehds:process-classes a skos:ConceptScheme .
 
-eu-ehds:entities-classes a skos:ConceptScheme .
+eu-ehds:risk-classes a skos:ConceptScheme .
+
+eu-ehds:compliance-classes a skos:ConceptScheme .
 
 eu-ehds:purpose-compatibility-classes a skos:ConceptScheme .
 
@@ -1665,7 +2147,11 @@ eu-ehds:technology-classes a skos:ConceptScheme .
 
 eu-ehds:TOM-classes a skos:ConceptScheme .
 
+eu-ehds:entities-classes a skos:ConceptScheme .
+
 eu-ehds:rights-classes a skos:ConceptScheme .
+
+eu-ehds:status-classes a skos:ConceptScheme .
 
 eu-ehds:purposes-classes a skos:ConceptScheme .
 
@@ -1677,9 +2163,6 @@ _:org-ai-accountability-lab-aial-trinity-college-dublin a foaf:Organization ;
 _:org-dublin-city-university a foaf:Organization ;
     foaf:name "Dublin City University" .
 
-_:org-idlab-imec-ghent-university a foaf:Organization ;
-    foaf:name "IDLab, IMEC, Ghent University" .
-
 _:org-signatu-as a foaf:Organization ;
     foaf:name "Signatu AS" .
 
@@ -1689,26 +2172,20 @@ _:org-uniphar-plc a foaf:Organization ;
 _:org-university-of-koblenz a foaf:Organization ;
     foaf:name "University of Koblenz" .
 
+_:org-idlab-imec-ghent-university a foaf:Organization ;
+    foaf:name "IDLab, IMEC, Ghent University" .
+
+_:org-university-of-leipzig a foaf:Organization ;
+    foaf:name "University of Leipzig" .
+
 _:org-adapt-centre-trinity-college-dublin a foaf:Organization ;
     foaf:name "ADAPT Centre, Trinity College Dublin" .
-
-_:person-delaram-golpayegani a dct:Agent,
-        foaf:Person ;
-    scoro:hasORCID "0000-0002-1208-186X" ;
-    org:memberOf _:org-adapt-centre-trinity-college-dublin ;
-    foaf:name "Delaram Golpayegani" .
 
 _:person-georg-p-krog a dct:Agent,
         foaf:Person ;
     org:memberOf _:org-signatu-as ;
     foaf:homepage "https://www.linkedin.com/in/georg-philip-krog-a2a278104/" ;
     foaf:name "Georg P. Krog" .
-
-_:person-julian-flake a dct:Agent,
-        foaf:Person ;
-    scoro:hasORCID "0009-0006-4623-1463" ;
-    org:memberOf _:org-university-of-koblenz ;
-    foaf:name "Julian Flake" .
 
 _:person-julio-hernandez a dct:Agent,
         foaf:Person ;
@@ -1726,6 +2203,40 @@ _:person-arthit-suriyawongkul a dct:Agent,
     scoro:hasORCID "0000-0002-9698-1899" ;
     org:memberOf _:org-adapt-centre-trinity-college-dublin ;
     foaf:name "Arthit Suriyawongkul" .
+
+_:person-christian-draeger a dct:Agent,
+        foaf:Person ;
+    scoro:hasORCID "0000-0001-8835-4548" ;
+    org:memberOf _:org-university-of-leipzig ;
+    foaf:name "Christian Draeger" .
+
+_:person-gabriela-kurteva a dct:Agent,
+        foaf:Person ;
+    org:memberOf _:org-adapt-centre-trinity-college-dublin ;
+    foaf:name "Gabriela Kurteva" .
+
+_:person-marlin-kisia a dct:Agent,
+        foaf:Person ;
+    org:memberOf _:org-idlab-imec-ghent-university ;
+    foaf:name "Marlin Kisia" .
+
+_:person-matthias-lobe a dct:Agent,
+        foaf:Person ;
+    scoro:hasORCID "0000-0002-2344-0426" ;
+    org:memberOf _:org-university-of-leipzig ;
+    foaf:name "Matthias Löbe" .
+
+_:person-julian-flake a dct:Agent,
+        foaf:Person ;
+    scoro:hasORCID "0009-0006-4623-1463" ;
+    org:memberOf _:org-university-of-koblenz ;
+    foaf:name "Julian Flake" .
+
+_:person-delaram-golpayegani a dct:Agent,
+        foaf:Person ;
+    scoro:hasORCID "0000-0002-1208-186X" ;
+    org:memberOf _:org-adapt-centre-trinity-college-dublin ;
+    foaf:name "Delaram Golpayegani" .
 
 _:person-harshvardhan-j-pandit a dct:Agent,
         foaf:Person ;

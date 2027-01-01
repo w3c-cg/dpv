@@ -3545,6 +3545,23 @@ dpv:DataHandlingClause a rdfs:Class,
     skos:inScheme dpv:legal-measures-classes ;
     skos:prefLabel "Data Handling Clause"@en .
 
+dpv:DataHolder a rdfs:Class,
+        skos:Concept ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-georg-p-krog,
+        _:person-harshvardhan-j-pandit,
+        _:person-julian-flake ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source "ISO/IEC 23751:2022"@en ;
+    rdfs:isDefinedBy dpv: ;
+    rdfs:subClassOf dpv:LegalEntity ;
+    sw:term_status "accepted"@en ;
+    skos:broader dpv:LegalEntity ;
+    skos:definition "A 'data holder' is an entity that has legal control to authorise the processing of data by other entities i.e. it can authorise or permit lawful processing by other entities"@en ;
+    skos:inScheme dpv:entities-legalrole-classes ;
+    skos:prefLabel "Data Holder"@en ;
+    skos:scopeNote "In more simplistic terms, a data holder is an entity that can authorise other entities (the data user) to process (personal or non-personal) data in a lawful manner. A data holder can be distinct from the source or originator of data, as well in the case of personal data from the data subject. As such the rights of the data holder can be different from those associated with the originator or data subject. The concept data holder is distinct from other legal roles such as controller and processor, and only expresses the direction of authorisation to process data between entities - similar to a service provider and consumer."@en .
+
 dpv:DataImporter a rdfs:Class,
         skos:Concept ;
     dct:contributor _:person-david-hickey,
@@ -4100,6 +4117,23 @@ dpv:DataTransferRecord a rdfs:Class,
     skos:definition "Record of data transfer activities"@en ;
     skos:inScheme dpv:organisational-measures-classes ;
     skos:prefLabel "Data Transfer Record"@en .
+
+dpv:DataUser a rdfs:Class,
+        skos:Concept ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-georg-p-krog,
+        _:person-harshvardhan-j-pandit,
+        _:person-julian-flake ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source "ISO/IEC 23751:2022"@en ;
+    rdfs:isDefinedBy dpv: ;
+    rdfs:subClassOf dpv:LegalEntity ;
+    sw:term_status "accepted"@en ;
+    skos:broader dpv:LegalEntity ;
+    skos:definition "A 'data user' is an entity that is legally authorised to perform processing of data under the legal control of a data holder"@en ;
+    skos:inScheme dpv:entities-legalrole-classes ;
+    skos:prefLabel "Data User"@en ;
+    skos:scopeNote "In more simplistic terms, a data user is an entity that has been authorised by another entity (the data holder) to process (personal or non-personal) data. The concept data holder is distinct from other legal roles such as controller and processor, which are based on who determines the purpose of processing, and only expresses the direction of authorisation to process data between entities - similar to a service provider and consumer. The data user's authorisation may be independent of the data flows from a data holder, for example when the data user infers new information from existing personal data as a controller with the consent of the data subject as a data user."@en .
 
 dpv:DataVolume a rdfs:Class,
         skos:Concept ;
@@ -13739,6 +13773,23 @@ dpv:hasDataExporter a rdf:Property,
     skos:prefLabel "has data exporter"@en ;
     schema:rangeIncludes dpv:DataExporter .
 
+dpv:hasDataHolder a rdf:Property,
+        skos:Concept ;
+    dcam:rangeIncludes dpv:DataHolder ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-georg-p-krog,
+        _:person-harshvardhan-j-pandit,
+        _:person-julian-flake ;
+    dct:created "2026-12-31"^^xsd:date ;
+    rdfs:isDefinedBy dpv: ;
+    rdfs:subPropertyOf dpv:hasEntity ;
+    sw:term_status "accepted"@en ;
+    skos:broader dpv:hasEntity ;
+    skos:definition "Indicates the entity that acts as the data holder"@en ;
+    skos:inScheme dpv:entities-legalrole-properties ;
+    skos:prefLabel "has data holder"@en ;
+    schema:rangeIncludes dpv:DataHolder .
+
 dpv:hasDataImporter a rdf:Property,
         skos:Concept ;
     dcam:rangeIncludes dpv:DataImporter ;
@@ -13833,6 +13884,23 @@ dpv:hasDataSubjectScale a rdf:Property,
     skos:inScheme dpv:processing-scale-properties ;
     skos:prefLabel "has data subject scale"@en ;
     schema:rangeIncludes dpv:DataSubjectScale .
+
+dpv:hasDataUser a rdf:Property,
+        skos:Concept ;
+    dcam:rangeIncludes dpv:DataUser ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-georg-p-krog,
+        _:person-harshvardhan-j-pandit,
+        _:person-julian-flake ;
+    dct:created "2026-12-31"^^xsd:date ;
+    rdfs:isDefinedBy dpv: ;
+    rdfs:subPropertyOf dpv:hasEntity ;
+    sw:term_status "accepted"@en ;
+    skos:broader dpv:hasEntity ;
+    skos:definition "Indicates the entity that acts as the data user"@en ;
+    skos:inScheme dpv:entities-legalrole-properties ;
+    skos:prefLabel "has data user"@en ;
+    schema:rangeIncludes dpv:DataUser .
 
 dpv:hasDataVolume a rdf:Property,
         skos:Concept ;
@@ -15689,13 +15757,9 @@ dpv:rights-classes a skos:ConceptScheme .
 
 dpv:TOM-properties a skos:ConceptScheme .
 
-dpv:entities-legalrole-classes a skos:ConceptScheme .
-
 dpv:entities-properties a skos:ConceptScheme .
 
 dpv:physical-measures-classes a skos:ConceptScheme .
-
-dpv:entities-legalrole-properties a skos:ConceptScheme .
 
 dpv:hasTechnicalOrganisationalMeasure a rdf:Property,
         skos:Concept ;
@@ -15716,11 +15780,15 @@ dpv:hasTechnicalOrganisationalMeasure a rdf:Property,
 
 dpv:consent-status-classes a skos:ConceptScheme .
 
+dpv:entities-legalrole-classes a skos:ConceptScheme .
+
 dpv:processing-context-properties a skos:ConceptScheme .
 
 dpv:status-properties a skos:ConceptScheme .
 
 dpv:contract-clause-classes a skos:ConceptScheme .
+
+dpv:entities-legalrole-properties a skos:ConceptScheme .
 
 dpv:risk-properties a skos:ConceptScheme .
 
@@ -15763,6 +15831,8 @@ dpv:contract-status-classes a skos:ConceptScheme .
 
 dpv:personal-data-classes a skos:ConceptScheme .
 
+dpv:jurisdiction-classes a skos:ConceptScheme .
+
 dpv:hasEntity a rdf:Property,
         skos:Concept ;
     dcam:rangeIncludes dpv:Entity ;
@@ -15775,8 +15845,6 @@ dpv:hasEntity a rdf:Property,
     skos:prefLabel "has entity"@en ;
     skos:scopeNote "parent property for controller, processor, data subject, authority, etc.?"@en ;
     schema:rangeIncludes dpv:Entity .
-
-dpv:jurisdiction-classes a skos:ConceptScheme .
 
 dpv:processing-classes a skos:ConceptScheme .
 

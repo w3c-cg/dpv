@@ -538,13 +538,19 @@ eu-dga:DataCooperativeService a rdfs:Class,
 
 eu-dga:DataHolder a rdfs:Class,
         skos:Concept ;
-    dct:contributor _:person-beatriz-esteves ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-christian-draeger,
+        _:person-gabriela-kurteva,
+        _:person-julian-flake,
+        _:person-marlin-kisia,
+        _:person-matthias-lobe ;
     dct:created "2024-02-14"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     dct:source "DGA 2.8"@en ;
     rdfs:isDefinedBy eu-dga: ;
-    rdfs:subClassOf dpv:LegalEntity ;
-    sw:term_status "accepted"@en ;
-    skos:broader dpv:LegalEntity ;
+    rdfs:subClassOf dpv:DataHolder ;
+    sw:term_status "modified"@en ;
+    skos:broader dpv:DataHolder ;
     skos:definition "An entity who has the right to grant access to or to share certain personal data or non-personal data"@en ;
     skos:inScheme eu-dga:entities-classes ;
     skos:prefLabel "Data Holder"@en .
@@ -642,13 +648,19 @@ eu-dga:DataReuseRequest a rdfs:Class,
 
 eu-dga:DataUser a rdfs:Class,
         skos:Concept ;
-    dct:contributor _:person-beatriz-esteves ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-christian-draeger,
+        _:person-gabriela-kurteva,
+        _:person-julian-flake,
+        _:person-marlin-kisia,
+        _:person-matthias-lobe ;
     dct:created "2024-02-14"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     dct:source "DGA 2.9"@en ;
     rdfs:isDefinedBy eu-dga: ;
-    rdfs:subClassOf dpv:LegalEntity ;
-    sw:term_status "accepted"@en ;
-    skos:broader dpv:LegalEntity ;
+    rdfs:subClassOf dpv:DataUser ;
+    sw:term_status "modified"@en ;
+    skos:broader dpv:DataUser ;
     skos:definition "An entity who has access and the right to use personal or non-personal data for commercial or non-commercial purposes"@en ;
     skos:inScheme eu-dga:entities-classes ;
     skos:prefLabel "Data User"@en .
@@ -863,8 +875,13 @@ eu-dga:ThirdCountryDataRequestNotice a rdfs:Class,
     dct:conformsTo <http://www.w3.org/2000/01/rdf-schema>,
         <http://www.w3.org/2004/02/skos/core> ;
     dct:contributor _:person-beatriz-esteves,
+        _:person-christian-draeger,
+        _:person-gabriela-kurteva,
         _:person-georg-p-krog,
-        _:person-harshvardhan-j-pandit ;
+        _:person-harshvardhan-j-pandit,
+        _:person-julian-flake,
+        _:person-marlin-kisia,
+        _:person-matthias-lobe ;
     dct:created "2023-09-20"^^xsd:date ;
     dct:creator _:person-beatriz-esteves,
         _:person-georg-p-krog,
@@ -928,12 +945,17 @@ eu-dga:hasDataHolder a rdf:Property,
         skos:Concept ;
     dcam:rangeIncludes eu-dga:DataHolder ;
     dct:contributor _:person-beatriz-esteves,
-        _:person-harshvardhan-j-pandit ;
+        _:person-christian-draeger,
+        _:person-gabriela-kurteva,
+        _:person-julian-flake,
+        _:person-marlin-kisia,
+        _:person-matthias-lobe ;
     dct:created "2024-02-14"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     rdfs:isDefinedBy eu-dga: ;
-    rdfs:subPropertyOf dpv:hasEntity ;
-    sw:term_status "accepted"@en ;
-    skos:broader dpv:hasEntity ;
+    rdfs:subPropertyOf dpv:hasDataHolder ;
+    sw:term_status "modified"@en ;
+    skos:broader dpv:hasDataHolder ;
     skos:definition "Indicates association with data holder"@en ;
     skos:inScheme eu-dga:entities-properties ;
     skos:prefLabel "has data holder"@en ;
@@ -959,12 +981,17 @@ eu-dga:hasDataUser a rdf:Property,
         skos:Concept ;
     dcam:rangeIncludes eu-dga:DataUser ;
     dct:contributor _:person-beatriz-esteves,
-        _:person-harshvardhan-j-pandit ;
+        _:person-christian-draeger,
+        _:person-gabriela-kurteva,
+        _:person-julian-flake,
+        _:person-marlin-kisia,
+        _:person-matthias-lobe ;
     dct:created "2024-02-14"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     rdfs:isDefinedBy eu-dga: ;
-    rdfs:subPropertyOf dpv:hasEntity ;
-    sw:term_status "accepted"@en ;
-    skos:broader dpv:hasEntity ;
+    rdfs:subPropertyOf dpv:hasDataUser ;
+    sw:term_status "modified"@en ;
+    skos:broader dpv:hasDataUser ;
     skos:definition "Indicates association with data user"@en ;
     skos:inScheme eu-dga:entities-properties ;
     skos:prefLabel "has data user"@en ;
@@ -1023,20 +1050,57 @@ eu-dga:toms-classes a skos:ConceptScheme .
 
 eu-dga:entities-classes a skos:ConceptScheme .
 
+_:org-adapt-centre-trinity-college-dublin a foaf:Organization ;
+    foaf:name "ADAPT Centre, Trinity College Dublin" .
+
 _:org-ai-accountability-lab-aial-trinity-college-dublin a foaf:Organization ;
     foaf:name "AI Accountability Lab (AIAL), Trinity College Dublin" .
+
+_:org-signatu-as a foaf:Organization ;
+    foaf:name "Signatu AS" .
+
+_:org-university-of-koblenz a foaf:Organization ;
+    foaf:name "University of Koblenz" .
 
 _:org-idlab-imec-ghent-university a foaf:Organization ;
     foaf:name "IDLab, IMEC, Ghent University" .
 
-_:org-signatu-as a foaf:Organization ;
-    foaf:name "Signatu AS" .
+_:org-university-of-leipzig a foaf:Organization ;
+    foaf:name "University of Leipzig" .
+
+_:person-christian-draeger a dct:Agent,
+        foaf:Person ;
+    scoro:hasORCID "0000-0001-8835-4548" ;
+    org:memberOf _:org-university-of-leipzig ;
+    foaf:name "Christian Draeger" .
+
+_:person-gabriela-kurteva a dct:Agent,
+        foaf:Person ;
+    org:memberOf _:org-adapt-centre-trinity-college-dublin ;
+    foaf:name "Gabriela Kurteva" .
 
 _:person-georg-p-krog a dct:Agent,
         foaf:Person ;
     org:memberOf _:org-signatu-as ;
     foaf:homepage "https://www.linkedin.com/in/georg-philip-krog-a2a278104/" ;
     foaf:name "Georg P. Krog" .
+
+_:person-julian-flake a dct:Agent,
+        foaf:Person ;
+    scoro:hasORCID "0009-0006-4623-1463" ;
+    org:memberOf _:org-university-of-koblenz ;
+    foaf:name "Julian Flake" .
+
+_:person-marlin-kisia a dct:Agent,
+        foaf:Person ;
+    org:memberOf _:org-idlab-imec-ghent-university ;
+    foaf:name "Marlin Kisia" .
+
+_:person-matthias-lobe a dct:Agent,
+        foaf:Person ;
+    scoro:hasORCID "0000-0002-2344-0426" ;
+    org:memberOf _:org-university-of-leipzig ;
+    foaf:name "Matthias Löbe" .
 
 _:person-harshvardhan-j-pandit a dct:Agent,
         foaf:Person ;

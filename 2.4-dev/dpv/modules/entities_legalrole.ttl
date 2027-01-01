@@ -56,6 +56,23 @@ dpv:DataExporter a rdfs:Class,
     skos:prefLabel "Data Exporter"@en ;
     skos:scopeNote "The term 'Data Exporter' is used by the EU-EDPB as the entity that transfer data across borders. While the EDPB refers to the jurisdictional border of EU, the term within DPV can be used to denote any 'export' or transfer or transmission of data and is thus a broader concept than the EDPB's definition."@en .
 
+dpv:DataHolder a rdfs:Class,
+        skos:Concept ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-georg-p-krog,
+        _:person-harshvardhan-j-pandit,
+        _:person-julian-flake ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source "ISO/IEC 23751:2022"@en ;
+    rdfs:isDefinedBy dpv: ;
+    rdfs:subClassOf dpv:LegalEntity ;
+    sw:term_status "accepted"@en ;
+    skos:broader dpv:LegalEntity ;
+    skos:definition "A 'data holder' is an entity that has legal control to authorise the processing of data by other entities i.e. it can authorise or permit lawful processing by other entities"@en ;
+    skos:inScheme dpv:entities-legalrole-classes ;
+    skos:prefLabel "Data Holder"@en ;
+    skos:scopeNote "In more simplistic terms, a data holder is an entity that can authorise other entities (the data user) to process (personal or non-personal) data in a lawful manner. A data holder can be distinct from the source or originator of data, as well in the case of personal data from the data subject. As such the rights of the data holder can be different from those associated with the originator or data subject. The concept data holder is distinct from other legal roles such as controller and processor, and only expresses the direction of authorisation to process data between entities - similar to a service provider and consumer."@en .
+
 dpv:DataImporter a rdfs:Class,
         skos:Concept ;
     dct:contributor _:person-david-hickey,
@@ -119,6 +136,23 @@ dpv:DataSubProcessor a rdfs:Class,
     skos:inScheme dpv:entities-legalrole-classes ;
     skos:prefLabel "Data Sub-Processor"@en ;
     skos:scopeNote "A 'Sub-Processor' is always a 'Processor' with the distinction of not directly being appointed by the 'Controller'"@en .
+
+dpv:DataUser a rdfs:Class,
+        skos:Concept ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-georg-p-krog,
+        _:person-harshvardhan-j-pandit,
+        _:person-julian-flake ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source "ISO/IEC 23751:2022"@en ;
+    rdfs:isDefinedBy dpv: ;
+    rdfs:subClassOf dpv:LegalEntity ;
+    sw:term_status "accepted"@en ;
+    skos:broader dpv:LegalEntity ;
+    skos:definition "A 'data user' is an entity that is legally authorised to perform processing of data under the legal control of a data holder"@en ;
+    skos:inScheme dpv:entities-legalrole-classes ;
+    skos:prefLabel "Data User"@en ;
+    skos:scopeNote "In more simplistic terms, a data user is an entity that has been authorised by another entity (the data holder) to process (personal or non-personal) data. The concept data holder is distinct from other legal roles such as controller and processor, which are based on who determines the purpose of processing, and only expresses the direction of authorisation to process data between entities - similar to a service provider and consumer. The data user's authorisation may be independent of the data flows from a data holder, for example when the data user infers new information from existing personal data as a controller with the consent of the data subject as a data user."@en .
 
 dpv:JointDataControllers a rdfs:Class,
         skos:Concept ;
@@ -201,22 +235,18 @@ dpv:ThirdParty a rdfs:Class,
     dct:conformsTo <http://www.w3.org/2000/01/rdf-schema>,
         <http://www.w3.org/2004/02/skos/core> ;
     dct:contributor _:person-axel-polleres,
+        _:person-beatriz-esteves,
         _:person-bud-bruegger,
         _:person-david-hickey,
         _:person-georg-p-krog,
         _:person-harshvardhan-j-pandit,
         _:person-javier-fernandez,
+        _:person-julian-flake,
         _:person-mark-lizar,
         _:person-paul-ryan,
         _:person-rob-brennan ;
     dct:created "2022-08-18"^^xsd:date ;
-    dct:creator [ a dct:Agent,
-                foaf:Person ;
-            scoro:hasORCID "0000-0003-0259-7560" ;
-            org:memberOf [ a foaf:Organization ;
-                    foaf:name "IDLab, IMEC, Ghent University" ] ;
-            foaf:homepage "https://w3id.org/people/besteves" ;
-            foaf:name "Beatriz Esteves" ],
+    dct:creator _:person-beatriz-esteves,
         [ a dct:Agent,
                 foaf:Person ;
             scoro:hasORCID "0000-0002-1208-186X" ;
@@ -225,12 +255,7 @@ dpv:ThirdParty a rdfs:Class,
             foaf:name "Delaram Golpayegani" ],
         _:person-georg-p-krog,
         _:person-harshvardhan-j-pandit,
-        [ a dct:Agent,
-                foaf:Person ;
-            scoro:hasORCID "0009-0006-4623-1463" ;
-            org:memberOf [ a foaf:Organization ;
-                    foaf:name "University of Koblenz" ] ;
-            foaf:name "Julian Flake" ],
+        _:person-julian-flake,
         _:person-paul-ryan ;
     dct:description "The Data Privacy Vocabulary (DPV) provides terms (classes and properties) to represent information about processing of personal data, for example - purposes, processing operations, personal data, technical and organisational measures."@en ;
     dct:identifier "https://w3id.org/dpv" ;
@@ -271,6 +296,23 @@ dpv:hasDataExporter a rdf:Property,
     skos:inScheme dpv:entities-legalrole-properties ;
     skos:prefLabel "has data exporter"@en ;
     schema:rangeIncludes dpv:DataExporter .
+
+dpv:hasDataHolder a rdf:Property,
+        skos:Concept ;
+    dcam:rangeIncludes dpv:DataHolder ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-georg-p-krog,
+        _:person-harshvardhan-j-pandit,
+        _:person-julian-flake ;
+    dct:created "2026-12-31"^^xsd:date ;
+    rdfs:isDefinedBy dpv: ;
+    rdfs:subPropertyOf dpv:hasEntity ;
+    sw:term_status "accepted"@en ;
+    skos:broader dpv:hasEntity ;
+    skos:definition "Indicates the entity that acts as the data holder"@en ;
+    skos:inScheme dpv:entities-legalrole-properties ;
+    skos:prefLabel "has data holder"@en ;
+    schema:rangeIncludes dpv:DataHolder .
 
 dpv:hasDataImporter a rdf:Property,
         skos:Concept ;
@@ -318,6 +360,23 @@ dpv:hasDataProtectionOfficer a rdf:Property,
     skos:inScheme dpv:entities-legalrole-properties ;
     skos:prefLabel "has data protection officer"@en ;
     schema:rangeIncludes dpv:DataProtectionOfficer .
+
+dpv:hasDataUser a rdf:Property,
+        skos:Concept ;
+    dcam:rangeIncludes dpv:DataUser ;
+    dct:contributor _:person-beatriz-esteves,
+        _:person-georg-p-krog,
+        _:person-harshvardhan-j-pandit,
+        _:person-julian-flake ;
+    dct:created "2026-12-31"^^xsd:date ;
+    rdfs:isDefinedBy dpv: ;
+    rdfs:subPropertyOf dpv:hasEntity ;
+    sw:term_status "accepted"@en ;
+    skos:broader dpv:hasEntity ;
+    skos:definition "Indicates the entity that acts as the data user"@en ;
+    skos:inScheme dpv:entities-legalrole-properties ;
+    skos:prefLabel "has data user"@en ;
+    schema:rangeIncludes dpv:DataUser .
 
 dpv:hasJointDataControllers a rdf:Property,
         skos:Concept ;
@@ -499,6 +558,9 @@ _:org-ai-accountability-lab-aial-trinity-college-dublin a foaf:Organization ;
 _:org-dublin-city-university a foaf:Organization ;
     foaf:name "Dublin City University" .
 
+_:org-idlab-imec-ghent-university a foaf:Organization ;
+    foaf:name "IDLab, IMEC, Ghent University" .
+
 _:org-openconsent-kantara-initiative a foaf:Organization ;
     foaf:name "OpenConsent/Kantara Initiative" .
 
@@ -513,6 +575,9 @@ _:org-uniphar-plc a foaf:Organization ;
 
 _:org-university-college-dublin a foaf:Organization ;
     foaf:name "University College Dublin" .
+
+_:org-university-of-koblenz a foaf:Organization ;
+    foaf:name "University of Koblenz" .
 
 _:b509c5b4d2c0fb8b5bc96fa8a45111e5c a schema:WebPage ;
     schema:name "EDPB Recommendations 01/2020 on Data Transfers" ;
@@ -552,17 +617,30 @@ _:person-javier-fernandez a dct:Agent,
     org:memberOf _:org-vienna-university-of-economics-and-business ;
     foaf:name "Javier Fernández" .
 
-_:person-georg-p-krog a dct:Agent,
+_:person-beatriz-esteves a dct:Agent,
         foaf:Person ;
-    org:memberOf _:org-signatu-as ;
-    foaf:homepage "https://www.linkedin.com/in/georg-philip-krog-a2a278104/" ;
-    foaf:name "Georg P. Krog" .
+    scoro:hasORCID "0000-0003-0259-7560" ;
+    org:memberOf _:org-idlab-imec-ghent-university ;
+    foaf:homepage "https://w3id.org/people/besteves" ;
+    foaf:name "Beatriz Esteves" .
+
+_:person-julian-flake a dct:Agent,
+        foaf:Person ;
+    scoro:hasORCID "0009-0006-4623-1463" ;
+    org:memberOf _:org-university-of-koblenz ;
+    foaf:name "Julian Flake" .
 
 _:person-paul-ryan a dct:Agent,
         foaf:Person ;
     scoro:hasORCID "0000-0003-0770-2737" ;
     org:memberOf _:org-uniphar-plc ;
     foaf:name "Paul Ryan" .
+
+_:person-georg-p-krog a dct:Agent,
+        foaf:Person ;
+    org:memberOf _:org-signatu-as ;
+    foaf:homepage "https://www.linkedin.com/in/georg-philip-krog-a2a278104/" ;
+    foaf:name "Georg P. Krog" .
 
 _:person-harshvardhan-j-pandit a dct:Agent,
         foaf:Person ;
