@@ -510,6 +510,25 @@ ex:AcmeMarketing rdf:type dpv:Purpose ;
     ] .</code></pre>
     </aside>
   </section>
+  <section>
+    <h3>Namespaces</h3>
+    <p>Namespaces and IRIs in DPV always start with <code>https://w3id.org/dpv</code>, where <a href="https://w3id.org/">w3id.org</a> is a permanent URL redirection service, run by the W3C Permanent Identifier Community Group. W3ID redirects the namespace to the current/latest location where DPVCG's outputs are hosted. As these locations may change, such as when moving between projects or institutions or providers, it is important that adopter always <strong>use the correct namespace and IRI i.e. of the form <code>https://w3id.org/dpv...</code></strong> and <strong>do not use other urls e.g. github pages</strong>.</p>
+    <p>DPV and extensions have two namespaces: first the version-less namespace which always points to the latest release, and second the versioned namespace which always points to a specific release. Adopters should thus <strong>assess if using version-less namespacess might create issues for their use-case</strong>. For example, an adopter uses the version-less namespace for DPV vocabularies <code>version N</code>. After 6-12 months, which is the typical update lifecycle for DPVCG, that version-less namespace will not point to <code>version N+1</code>, and the adopter may suddenly find that some concepts may changed or removed. To prevent this, the adopter can use the versioned namespace for <code>version N</code>, which will always point to that specific version, and upgrading to <code>version N+1</code> can be done with a prior assessment and informed decision. Another alternative, if feasible, is to use a local copy of DPV vocabularies and then update it only after checking for changes across versions.</p>
+    <p>Examples:</p>
+    <ul>
+      <li>DPV:<ul>
+        <li>version-less/latest namespace: <u>https://w3id.org/dpv</u></li>
+        <li>versioned namespace: <u>https://w3id.org/dpv/2.3</u></li>
+        <li>versioned namespace: <u>https://w3id.org/dpv/2.2</u></li>
+      </ul></li>
+      <li>EU-GDPR:<ul>
+        <li>version-less/latest namespace: <u>https://w3id.org/dpv/legal/eu/gdpr</u></li>
+        <li>versioned namespace: <u>https://w3id.org/dpv/2.3/legal/eu/gdpr</u></li>
+        <li>versioned namespace: <u>https://w3id.org/dpv/2.2/legal/eu/gdpr</u></li>
+      </ul></li>
+    </ul>
+    <p>On DPVCG's HTML pages for vocabularies, the version-less/latest namespace is shown as <i>Latest published version:</i> in the document metadata at top, while the versioned namespaces are shown under <i>This Release</i> and <i>Previous Release</i> for the current and previous release respectively.</p>
+  </section>
 </section>
 
 <section id="extensions">
@@ -663,7 +682,7 @@ ex:AcmeMarketing rdf:type dpv:Purpose ;
     <p>The STANDARD extensions model specific concepts and processes along with the terminology defined and used within specific standards. The goal of this is to represent concepts and processes defined in standards produced in forums such as ISO, CEN/CENELEC, NIST, and IEEE so that they can be used with DPV. It is not intended to duplicate the existing standards, especially when they are already provided as semantic web representations.</p>
     <p>The following standards are currently provided:</p>
     <ul>
-      <li>[[STANDARD-P7012]] for [[[IEEE-P7012]]]</li>
+      <li>[[STANDARD-IEEE-7012]] for [[[IEEE-7012]]]</li>
     </ul>
   </section>
 </section>
