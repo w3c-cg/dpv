@@ -10,6 +10,7 @@ Generates documentation for DPV
 # Jinja templates - which is essentially HTML with some logic
 # that Jinja uses to populate based on passed data.
 
+from functools import cache
 import json
 from rdflib import Graph, Namespace, BNode, Literal
 from rdflib import RDF, RDFS, OWL, SKOS
@@ -495,7 +496,7 @@ def get_sources(sources:str|list) -> list:
     returnval = []
     for source in sources:
         if type(source) in (str, Literal): 
-            returnval.append([None, source])
+            returnval.append([None, quote_reference(source)])
         elif type(source) is BNode: 
             returnval.append([ # order is x=url, y=label
                 DATA.concepts[source]['schema:url'],
@@ -801,6 +802,33 @@ def filter_dpv_concepts(termlist):
     return [term for term in termlist if term.startswith('https://w3id.org/dpv')]
 
 
+@cache
+def quote_reference(item):
+    '''if a LAW occurs within the item, replace it with [[LAW]]'''
+    if not hasattr(quote_reference, 'data'):
+        with open('jinja2_resources/references.json', 'r') as fd:
+            keys = json.load(fd)
+            data = {} # each k should lead to a v as valid reference
+            # sample = key: { quote: true, alt: ['alt1'] }
+            for k, v in keys.items():
+                if not 'quote' in v: continue
+                data[k] = k
+                if 'alt' in v:
+                    for alt in v['alt']:
+                        data[alt] = k
+            quote_reference.keys = data
+    # DEBUG(item)
+    if "[[" in item or "]]" in item:
+        # law is already referenced
+        return item
+    for key in quote_reference.keys:
+        if key in item:
+            # DEBUG(key)
+            item = item.replace(key, f"[[{quote_reference.keys[key]}]]")
+            return item
+    return item
+
+
 # == HTML Export ==
 
 # === Jinja setup ===
@@ -839,6 +867,7 @@ JINJA2_FILTERS = {
     'is_sunset': is_sunset,
     'check_rdf_type': check_rdf_type,
     'get_document_status': get_document_status,
+    'quote_reference': quote_reference,
 }
 template_env.filters.update(JINJA2_FILTERS)
 
