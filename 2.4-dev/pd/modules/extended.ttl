@@ -285,6 +285,20 @@ pd:BloodType a rdfs:Class,
     skos:inScheme pd:extended-classes ;
     skos:prefLabel "Blood Type"@en .
 
+pd:BluetoothAddress a rdfs:Class,
+        skos:Concept,
+        dpv:PersonalData ;
+    dct:contributor _:person-harshvardhan-j-pandit,
+        _:person-nihad-atakishiyev ;
+    dct:created "2026-12-31"^^xsd:date ;
+    rdfs:isDefinedBy pd: ;
+    sw:term_status "accepted"@en ;
+    skos:broader pd:Identifier,
+        pd:MACAddress ;
+    skos:definition "Information about the Bluetooth address i.e. the MAC address that acts as the hardware or virtual network identifier"@en ;
+    skos:inScheme pd:extended-classes ;
+    skos:prefLabel "Bluetooth Address"@en .
+
 pd:BrowserFingerprint a rdfs:Class,
         skos:Concept,
         dpv:PersonalData ;
@@ -784,6 +798,34 @@ pd:DeviceBased a rdfs:Class,
     skos:prefLabel "Device Based"@en ;
     skos:related svd:Computer .
 
+pd:DeviceIMEI a rdfs:Class,
+        skos:Concept,
+        dpv:PersonalData ;
+    dct:contributor _:person-harshvardhan-j-pandit,
+        _:person-nihad-atakishiyev ;
+    dct:created "2026-12-31"^^xsd:date ;
+    rdfs:isDefinedBy pd: ;
+    sw:term_status "accepted"@en ;
+    skos:broader pd:DeviceBased,
+        pd:Identifier ;
+    skos:definition "Information about the IMEI (identifier or address) associated with the device"@en ;
+    skos:inScheme pd:extended-classes ;
+    skos:prefLabel "Device International Mobile Equipment Identity (IMEI)"@en .
+
+pd:DeviceMEID a rdfs:Class,
+        skos:Concept,
+        dpv:PersonalData ;
+    dct:contributor _:person-harshvardhan-j-pandit,
+        _:person-nihad-atakishiyev ;
+    dct:created "2026-12-31"^^xsd:date ;
+    rdfs:isDefinedBy pd: ;
+    sw:term_status "accepted"@en ;
+    skos:broader pd:DeviceBased,
+        pd:Identifier ;
+    skos:definition "Information about the MEID (identifier or address) associated with the device"@en ;
+    skos:inScheme pd:extended-classes ;
+    skos:prefLabel "Device Mobile Equipment Identifier (MEID)"@en .
+
 pd:DeviceOperatingSystem a rdfs:Class,
         skos:Concept,
         dpv:PersonalData ;
@@ -1035,6 +1077,19 @@ pd:EmailContent a rdfs:Class,
     skos:definition "Information about the contents of emails sent or received"@en ;
     skos:inScheme pd:extended-classes ;
     skos:prefLabel "Email Content"@en .
+
+pd:EmailMetadata a rdfs:Class,
+        skos:Concept,
+        dpv:PersonalData ;
+    dct:contributor _:person-harshvardhan-j-pandit,
+        _:person-nihad-atakishiyev ;
+    dct:created "2026-12-31"^^xsd:date ;
+    rdfs:isDefinedBy pd: ;
+    sw:term_status "accepted"@en ;
+    skos:broader pd:Communication ;
+    skos:definition "Metadata associated with emails, such as its timestamp, domain provider, and spam scores"@en ;
+    skos:inScheme pd:extended-classes ;
+    skos:prefLabel "Email Metadata"@en .
 
 pd:Emotion a rdfs:Class,
         skos:Concept,
@@ -1843,10 +1898,12 @@ pd:MACAddress a rdfs:Class,
         _:person-fajar-ekaputra,
         _:person-harshvardhan-j-pandit ;
     dct:created "2019-06-04"^^xsd:date ;
+    dct:modified "2026-12-31"^^xsd:date ;
     dct:source _:b8f8d6eb3335c473787a3f89f8bd3de15 ;
     rdfs:isDefinedBy pd: ;
-    sw:term_status "accepted"@en ;
-    skos:broader pd:DeviceBased ;
+    sw:term_status "modified"@en ;
+    skos:broader pd:DeviceBased,
+        pd:Identifier ;
     skos:definition "Information about the Media Access Control (MAC) address of a device"@en ;
     skos:inScheme pd:extended-classes ;
     skos:prefLabel "MAC Address"@en .
@@ -2694,6 +2751,33 @@ pd:RoomNumber a rdfs:Class,
     skos:inScheme pd:extended-classes ;
     skos:prefLabel "Room Number"@en .
 
+pd:SIMCard a rdfs:Class,
+        skos:Concept,
+        dpv:PersonalData ;
+    dct:contributor _:person-harshvardhan-j-pandit,
+        _:person-nihad-atakishiyev ;
+    dct:created "2026-12-31"^^xsd:date ;
+    rdfs:isDefinedBy pd: ;
+    sw:term_status "accepted"@en ;
+    skos:broader pd:DeviceBased,
+        pd:Identifier ;
+    skos:definition "Information about the SIM card such as its identifier, number, or data"@en ;
+    skos:inScheme pd:extended-classes ;
+    skos:prefLabel "Subscriber Identity Module (SIM) Card"@en .
+
+pd:SMSData a rdfs:Class,
+        skos:Concept,
+        dpv:PersonalData ;
+    dct:contributor _:person-harshvardhan-j-pandit,
+        _:person-nihad-atakishiyev ;
+    dct:created "2026-12-31"^^xsd:date ;
+    rdfs:isDefinedBy pd: ;
+    sw:term_status "accepted"@en ;
+    skos:broader pd:Communication ;
+    skos:definition "Information about messages received, sent, or used through SMS, such as metadata and content of the messages"@en ;
+    skos:inScheme pd:extended-classes ;
+    skos:prefLabel "Short Message Service (SMS) Data"@en .
+
 pd:Salary a rdfs:Class,
         skos:Concept,
         dpv:PersonalData ;
@@ -3293,6 +3377,7 @@ pd:WorkLocation a rdfs:Class,
         _:person-fajar-ekaputra,
         _:person-georg-p-krog,
         _:person-harshvardhan-j-pandit,
+        _:person-nihad-atakishiyev,
         _:person-paul-ryan,
         _:person-rudy-jacob ;
     dct:created "2022-04-02"^^xsd:date ;
@@ -3372,6 +3457,9 @@ _:org-ai-accountability-lab-aial-trinity-college-dublin a foaf:Organization ;
 _:org-idlab-imec-ghent-university a foaf:Organization ;
     foaf:name "IDLab, IMEC, Ghent University" .
 
+_:org-independent a foaf:Organization ;
+    foaf:name "Independent" .
+
 _:org-proximus a foaf:Organization ;
     foaf:name "Proximus" .
 
@@ -3407,6 +3495,11 @@ _:person-delaram-golpayegani a dct:Agent,
     scoro:hasORCID "0000-0002-1208-186X" ;
     org:memberOf _:org-adapt-centre-trinity-college-dublin ;
     foaf:name "Delaram Golpayegani" .
+
+_:person-nihad-atakishiyev a dct:Agent,
+        foaf:Person ;
+    org:memberOf _:org-independent ;
+    foaf:name "Nihad Atakishiyev" .
 
 _:b7e7d51fbeba97b0dd11b8c1d4bdd2b0a a schema:WebPage ;
     schema:name "DPVCG" ;

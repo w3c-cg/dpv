@@ -643,6 +643,8 @@
   <span><a href="https://harshp.com/"><b>Harshvardhan J. Pandit</b></a>
   </span>
   <small><i>(AI Accountability Lab (AIAL), Trinity College Dublin)</i></small>, 
+  <span><b>Nihad Atakishiyev</b>  </span>
+  <small><i>(Independent)</i></small>, 
   <span><a href="https://orcid.org/0000-0003-0770-2737"><b>Paul Ryan</b></a>
   </span>
   <small><i>(Uniphar PLC)</i></small>, 
@@ -1480,6 +1482,16 @@
       
   </li>
   <li>
+    <strong>pd:EmailMetadata</strong>: Metadata associated with emails, such as its timestamp, domain provider, and spam scores
+      <small><a href="https://w3id.org/dpv/pd#EmailMetadata" class="local-link">go to full definition</a></small>
+      
+  </li>
+  <li>
+    <strong>pd:SMSData</strong>: Information about messages received, sent, or used through SMS, such as metadata and content of the messages
+      <small><a href="https://w3id.org/dpv/pd#SMSData" class="local-link">go to full definition</a></small>
+      
+  </li>
+  <li>
     <strong>pd:SocialMedia</strong>: Information about social media
       <small><a href="https://w3id.org/dpv/pd#SocialMedia" class="local-link">go to full definition</a></small>
       <ul class="concept-list">
@@ -1867,6 +1879,16 @@
       
   </li>
   <li>
+    <strong>pd:DeviceIMEI</strong>: Information about the IMEI (identifier or address) associated with the device
+      <small><a href="https://w3id.org/dpv/pd#DeviceIMEI" class="local-link">go to full definition</a></small>
+      
+  </li>
+  <li>
+    <strong>pd:DeviceMEID</strong>: Information about the MEID (identifier or address) associated with the device
+      <small><a href="https://w3id.org/dpv/pd#DeviceMEID" class="local-link">go to full definition</a></small>
+      
+  </li>
+  <li>
     <strong>pd:DeviceSoftware</strong>: Information about software on or related to a device
       <small><a href="https://w3id.org/dpv/pd#DeviceSoftware" class="local-link">go to full definition</a></small>
       <ul class="concept-list">
@@ -1890,6 +1912,17 @@
   <li>
     <strong>pd:MACAddress</strong>: Information about the Media Access Control (MAC) address of a device
       <small><a href="https://w3id.org/dpv/pd#MACAddress" class="local-link">go to full definition</a></small>
+      <ul class="concept-list">
+  <li>
+    <strong>pd:BluetoothAddress</strong>: Information about the Bluetooth address i.e. the MAC address that acts as the hardware or virtual network identifier
+      <small><a href="https://w3id.org/dpv/pd#BluetoothAddress" class="local-link">go to full definition</a></small>
+      
+  </li>
+</ul>
+  </li>
+  <li>
+    <strong>pd:SIMCard</strong>: Information about the SIM card such as its identifier, number, or data
+      <small><a href="https://w3id.org/dpv/pd#SIMCard" class="local-link">go to full definition</a></small>
       
   </li>
 </ul>
@@ -1902,7 +1935,39 @@
   <li>
     <strong>pd:Identifier</strong>: Information about an identifier or name used for identification
       <small><a href="https://w3id.org/dpv/pd#Identifier" class="local-link">go to full definition</a></small>
+      <ul class="concept-list">
+  <li>
+    <strong>pd:BluetoothAddress</strong>: Information about the Bluetooth address i.e. the MAC address that acts as the hardware or virtual network identifier
+      <small><a href="https://w3id.org/dpv/pd#BluetoothAddress" class="local-link">go to full definition</a></small>
       
+  </li>
+  <li>
+    <strong>pd:DeviceIMEI</strong>: Information about the IMEI (identifier or address) associated with the device
+      <small><a href="https://w3id.org/dpv/pd#DeviceIMEI" class="local-link">go to full definition</a></small>
+      
+  </li>
+  <li>
+    <strong>pd:DeviceMEID</strong>: Information about the MEID (identifier or address) associated with the device
+      <small><a href="https://w3id.org/dpv/pd#DeviceMEID" class="local-link">go to full definition</a></small>
+      
+  </li>
+  <li>
+    <strong>pd:MACAddress</strong>: Information about the Media Access Control (MAC) address of a device
+      <small><a href="https://w3id.org/dpv/pd#MACAddress" class="local-link">go to full definition</a></small>
+      <ul class="concept-list">
+  <li>
+    <strong>pd:BluetoothAddress</strong>: Information about the Bluetooth address i.e. the MAC address that acts as the hardware or virtual network identifier
+      <small><a href="https://w3id.org/dpv/pd#BluetoothAddress" class="local-link">go to full definition</a></small>
+      
+  </li>
+</ul>
+  </li>
+  <li>
+    <strong>pd:SIMCard</strong>: Information about the SIM card such as its identifier, number, or data
+      <small><a href="https://w3id.org/dpv/pd#SIMCard" class="local-link">go to full definition</a></small>
+      
+  </li>
+</ul>
   </li>
   <li>
     <strong>pd:Location</strong>: Information about location
@@ -3832,6 +3897,93 @@
 <tr>
           <th>Contributors</th>
           <td><i>Elmar Kiesling, Fajar Ekaputra, Harshvardhan J. Pandit</i></td>
+        </tr>
+        <tr class="table-separator"></tr>
+       
+        <tr>
+          <th>See More:</th>
+          <td>              section <a href="#vocab-extended"> EXTENDED</a> in <a href="https://w3id.org/dpv/pd#">PD</a>
+                      </td>
+        </tr>
+        </tbody>
+      </table>
+    </section>
+     <section class="term-def" id="BluetoothAddress">
+      <h4>Bluetooth Address</h4>
+      <table class="term-contents">
+      <tbody>
+        <tr>
+          <th>Term</th>
+          <td><dfn>BluetoothAddress</dfn></td>
+          <th>Prefix</th>
+          <td>pd</td>
+        </tr>
+        <tr>
+          <th>Label</th>
+          <td><i>Bluetooth Address</i></td>
+        </tr>
+        <tr class="technical-detail">
+          <th>IRI</th>
+          <td><a href="https://w3id.org/dpv/pd#BluetoothAddress" class="local-link">https://w3id.org/dpv/pd#BluetoothAddress</a></td>
+        </tr>
+        
+        <tr class="table-separator"></tr>
+        
+        <tr class="technical-detail">
+          <th>Type</th>
+          <td><a href="http://www.w3.org/2000/01/rdf-schema#Class" class="local-link">rdfs:Class</a>, <a href="http://www.w3.org/2004/02/skos/core#Concept" class="local-link">skos:Concept</a>, <a href="https://w3id.org/dpv#PersonalData" class="local-link">dpv:PersonalData</a></td>
+        </tr>
+       
+        <tr class="technical-detail">
+          <th>Broader/Parent types</th>
+          <td>            <a href="#MACAddress" class="local-link">pd:MACAddress</a>
+             →             <a href="#DeviceBased" class="local-link">pd:DeviceBased</a>
+             →             <a href="#Tracking" class="local-link">pd:Tracking</a>
+             →             <a href="https://w3id.org/dpv#PersonalData" class="local-link">dpv:PersonalData</a>
+             →             <a href="https://w3id.org/dpv#Data" class="local-link">dpv:Data</a>
+                        </td>        <tr class="technical-detail">
+          <th>Broader/Parent types</th>
+          <td>            <a href="#MACAddress" class="local-link">pd:MACAddress</a>
+             →             <a href="#Identifier" class="local-link">pd:Identifier</a>
+             →             <a href="#Tracking" class="local-link">pd:Tracking</a>
+             →             <a href="https://w3id.org/dpv#PersonalData" class="local-link">dpv:PersonalData</a>
+             →             <a href="https://w3id.org/dpv#Data" class="local-link">dpv:Data</a>
+                        </td>        </tr>      
+      
+       
+<tr>
+          <th>Object of relation</th>
+          <td>            <a href="https://w3id.org/dpv#hasData" class="local-link">dpv:hasData</a>, 
+            <a href="https://w3id.org/dpv#hasPersonalData" class="local-link">dpv:hasPersonalData</a>
+</td>
+        </tr>
+        
+        
+        
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Definition</th>
+          <td><i>Information about the Bluetooth address i.e. the MAC address that acts as the hardware or virtual network identifier</i></td>
+        </tr>        
+       
+       
+
+        <tr class="table-separator"></tr>
+        
+       
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Date Created</th>
+          <td><i>2026-12-31</i></td>
+        </tr>        
+       
+<tr>
+          <th>Contributors</th>
+          <td><i>Harshvardhan J. Pandit, Nihad Atakishiyev</i></td>
         </tr>
         <tr class="table-separator"></tr>
        
@@ -6536,6 +6688,176 @@
         </tbody>
       </table>
     </section>
+     <section class="term-def" id="DeviceIMEI">
+      <h4>Device International Mobile Equipment Identity (IMEI)</h4>
+      <table class="term-contents">
+      <tbody>
+        <tr>
+          <th>Term</th>
+          <td><dfn>DeviceIMEI</dfn></td>
+          <th>Prefix</th>
+          <td>pd</td>
+        </tr>
+        <tr>
+          <th>Label</th>
+          <td><i>Device International Mobile Equipment Identity (IMEI)</i></td>
+        </tr>
+        <tr class="technical-detail">
+          <th>IRI</th>
+          <td><a href="https://w3id.org/dpv/pd#DeviceIMEI" class="local-link">https://w3id.org/dpv/pd#DeviceIMEI</a></td>
+        </tr>
+        
+        <tr class="table-separator"></tr>
+        
+        <tr class="technical-detail">
+          <th>Type</th>
+          <td><a href="http://www.w3.org/2000/01/rdf-schema#Class" class="local-link">rdfs:Class</a>, <a href="http://www.w3.org/2004/02/skos/core#Concept" class="local-link">skos:Concept</a>, <a href="https://w3id.org/dpv#PersonalData" class="local-link">dpv:PersonalData</a></td>
+        </tr>
+       
+        <tr class="technical-detail">
+          <th>Broader/Parent types</th>
+          <td>            <a href="#DeviceBased" class="local-link">pd:DeviceBased</a>
+             →             <a href="#Tracking" class="local-link">pd:Tracking</a>
+             →             <a href="https://w3id.org/dpv#PersonalData" class="local-link">dpv:PersonalData</a>
+             →             <a href="https://w3id.org/dpv#Data" class="local-link">dpv:Data</a>
+                        </td>        <tr class="technical-detail">
+          <th>Broader/Parent types</th>
+          <td>            <a href="#Identifier" class="local-link">pd:Identifier</a>
+             →             <a href="#Tracking" class="local-link">pd:Tracking</a>
+             →             <a href="https://w3id.org/dpv#PersonalData" class="local-link">dpv:PersonalData</a>
+             →             <a href="https://w3id.org/dpv#Data" class="local-link">dpv:Data</a>
+                        </td>        </tr>      
+      
+       
+<tr>
+          <th>Object of relation</th>
+          <td>            <a href="https://w3id.org/dpv#hasData" class="local-link">dpv:hasData</a>, 
+            <a href="https://w3id.org/dpv#hasPersonalData" class="local-link">dpv:hasPersonalData</a>
+</td>
+        </tr>
+        
+        
+        
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Definition</th>
+          <td><i>Information about the IMEI (identifier or address) associated with the device</i></td>
+        </tr>        
+       
+       
+
+        <tr class="table-separator"></tr>
+        
+       
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Date Created</th>
+          <td><i>2026-12-31</i></td>
+        </tr>        
+       
+<tr>
+          <th>Contributors</th>
+          <td><i>Harshvardhan J. Pandit, Nihad Atakishiyev</i></td>
+        </tr>
+        <tr class="table-separator"></tr>
+       
+        <tr>
+          <th>See More:</th>
+          <td>              section <a href="#vocab-extended"> EXTENDED</a> in <a href="https://w3id.org/dpv/pd#">PD</a>
+                      </td>
+        </tr>
+        </tbody>
+      </table>
+    </section>
+     <section class="term-def" id="DeviceMEID">
+      <h4>Device Mobile Equipment Identifier (MEID)</h4>
+      <table class="term-contents">
+      <tbody>
+        <tr>
+          <th>Term</th>
+          <td><dfn>DeviceMEID</dfn></td>
+          <th>Prefix</th>
+          <td>pd</td>
+        </tr>
+        <tr>
+          <th>Label</th>
+          <td><i>Device Mobile Equipment Identifier (MEID)</i></td>
+        </tr>
+        <tr class="technical-detail">
+          <th>IRI</th>
+          <td><a href="https://w3id.org/dpv/pd#DeviceMEID" class="local-link">https://w3id.org/dpv/pd#DeviceMEID</a></td>
+        </tr>
+        
+        <tr class="table-separator"></tr>
+        
+        <tr class="technical-detail">
+          <th>Type</th>
+          <td><a href="http://www.w3.org/2000/01/rdf-schema#Class" class="local-link">rdfs:Class</a>, <a href="http://www.w3.org/2004/02/skos/core#Concept" class="local-link">skos:Concept</a>, <a href="https://w3id.org/dpv#PersonalData" class="local-link">dpv:PersonalData</a></td>
+        </tr>
+       
+        <tr class="technical-detail">
+          <th>Broader/Parent types</th>
+          <td>            <a href="#DeviceBased" class="local-link">pd:DeviceBased</a>
+             →             <a href="#Tracking" class="local-link">pd:Tracking</a>
+             →             <a href="https://w3id.org/dpv#PersonalData" class="local-link">dpv:PersonalData</a>
+             →             <a href="https://w3id.org/dpv#Data" class="local-link">dpv:Data</a>
+                        </td>        <tr class="technical-detail">
+          <th>Broader/Parent types</th>
+          <td>            <a href="#Identifier" class="local-link">pd:Identifier</a>
+             →             <a href="#Tracking" class="local-link">pd:Tracking</a>
+             →             <a href="https://w3id.org/dpv#PersonalData" class="local-link">dpv:PersonalData</a>
+             →             <a href="https://w3id.org/dpv#Data" class="local-link">dpv:Data</a>
+                        </td>        </tr>      
+      
+       
+<tr>
+          <th>Object of relation</th>
+          <td>            <a href="https://w3id.org/dpv#hasData" class="local-link">dpv:hasData</a>, 
+            <a href="https://w3id.org/dpv#hasPersonalData" class="local-link">dpv:hasPersonalData</a>
+</td>
+        </tr>
+        
+        
+        
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Definition</th>
+          <td><i>Information about the MEID (identifier or address) associated with the device</i></td>
+        </tr>        
+       
+       
+
+        <tr class="table-separator"></tr>
+        
+       
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Date Created</th>
+          <td><i>2026-12-31</i></td>
+        </tr>        
+       
+<tr>
+          <th>Contributors</th>
+          <td><i>Harshvardhan J. Pandit, Nihad Atakishiyev</i></td>
+        </tr>
+        <tr class="table-separator"></tr>
+       
+        <tr>
+          <th>See More:</th>
+          <td>              section <a href="#vocab-extended"> EXTENDED</a> in <a href="https://w3id.org/dpv/pd#">PD</a>
+                      </td>
+        </tr>
+        </tbody>
+      </table>
+    </section>
      <section class="term-def" id="DeviceOperatingSystem">
       <h4>Device Operating System</h4>
       <table class="term-contents">
@@ -8121,6 +8443,85 @@
 <tr>
           <th>Contributors</th>
           <td><i>Elmar Kiesling, Fajar Ekaputra, Harshvardhan J. Pandit</i></td>
+        </tr>
+        <tr class="table-separator"></tr>
+       
+        <tr>
+          <th>See More:</th>
+          <td>              section <a href="#vocab-extended"> EXTENDED</a> in <a href="https://w3id.org/dpv/pd#">PD</a>
+                      </td>
+        </tr>
+        </tbody>
+      </table>
+    </section>
+     <section class="term-def" id="EmailMetadata">
+      <h4>Email Metadata</h4>
+      <table class="term-contents">
+      <tbody>
+        <tr>
+          <th>Term</th>
+          <td><dfn>EmailMetadata</dfn></td>
+          <th>Prefix</th>
+          <td>pd</td>
+        </tr>
+        <tr>
+          <th>Label</th>
+          <td><i>Email Metadata</i></td>
+        </tr>
+        <tr class="technical-detail">
+          <th>IRI</th>
+          <td><a href="https://w3id.org/dpv/pd#EmailMetadata" class="local-link">https://w3id.org/dpv/pd#EmailMetadata</a></td>
+        </tr>
+        
+        <tr class="table-separator"></tr>
+        
+        <tr class="technical-detail">
+          <th>Type</th>
+          <td><a href="http://www.w3.org/2000/01/rdf-schema#Class" class="local-link">rdfs:Class</a>, <a href="http://www.w3.org/2004/02/skos/core#Concept" class="local-link">skos:Concept</a>, <a href="https://w3id.org/dpv#PersonalData" class="local-link">dpv:PersonalData</a></td>
+        </tr>
+       
+        <tr class="technical-detail">
+          <th>Broader/Parent types</th>
+          <td>            <a href="#Communication" class="local-link">pd:Communication</a>
+             →             <a href="#Social" class="local-link">pd:Social</a>
+             →             <a href="https://w3id.org/dpv#PersonalData" class="local-link">dpv:PersonalData</a>
+             →             <a href="https://w3id.org/dpv#Data" class="local-link">dpv:Data</a>
+                        </td>        </tr>      
+      
+       
+<tr>
+          <th>Object of relation</th>
+          <td>            <a href="https://w3id.org/dpv#hasData" class="local-link">dpv:hasData</a>, 
+            <a href="https://w3id.org/dpv#hasPersonalData" class="local-link">dpv:hasPersonalData</a>
+</td>
+        </tr>
+        
+        
+        
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Definition</th>
+          <td><i>Metadata associated with emails, such as its timestamp, domain provider, and spam scores</i></td>
+        </tr>        
+       
+       
+
+        <tr class="table-separator"></tr>
+        
+       
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Date Created</th>
+          <td><i>2026-12-31</i></td>
+        </tr>        
+       
+<tr>
+          <th>Contributors</th>
+          <td><i>Harshvardhan J. Pandit, Nihad Atakishiyev</i></td>
         </tr>
         <tr class="table-separator"></tr>
        
@@ -13209,6 +13610,12 @@
              →             <a href="#Tracking" class="local-link">pd:Tracking</a>
              →             <a href="https://w3id.org/dpv#PersonalData" class="local-link">dpv:PersonalData</a>
              →             <a href="https://w3id.org/dpv#Data" class="local-link">dpv:Data</a>
+                        </td>        <tr class="technical-detail">
+          <th>Broader/Parent types</th>
+          <td>            <a href="#Identifier" class="local-link">pd:Identifier</a>
+             →             <a href="#Tracking" class="local-link">pd:Tracking</a>
+             →             <a href="https://w3id.org/dpv#PersonalData" class="local-link">dpv:PersonalData</a>
+             →             <a href="https://w3id.org/dpv#Data" class="local-link">dpv:Data</a>
                         </td>        </tr>      
       
        
@@ -13244,7 +13651,10 @@
           <th>Date Created</th>
           <td><i>2019-06-04</i></td>
         </tr>        
-       
+<tr>
+          <th>Date Modified</th>
+          <td><i>2026-12-31</i></td>
+        </tr>       
 <tr>
           <th>Contributors</th>
           <td><i>Elmar Kiesling, Fajar Ekaputra, Harshvardhan J. Pandit</i></td>
@@ -19037,6 +19447,91 @@
         </tbody>
       </table>
     </section>
+     <section class="term-def" id="SIMCard">
+      <h4>Subscriber Identity Module (SIM) Card</h4>
+      <table class="term-contents">
+      <tbody>
+        <tr>
+          <th>Term</th>
+          <td><dfn>SIMCard</dfn></td>
+          <th>Prefix</th>
+          <td>pd</td>
+        </tr>
+        <tr>
+          <th>Label</th>
+          <td><i>Subscriber Identity Module (SIM) Card</i></td>
+        </tr>
+        <tr class="technical-detail">
+          <th>IRI</th>
+          <td><a href="https://w3id.org/dpv/pd#SIMCard" class="local-link">https://w3id.org/dpv/pd#SIMCard</a></td>
+        </tr>
+        
+        <tr class="table-separator"></tr>
+        
+        <tr class="technical-detail">
+          <th>Type</th>
+          <td><a href="http://www.w3.org/2000/01/rdf-schema#Class" class="local-link">rdfs:Class</a>, <a href="http://www.w3.org/2004/02/skos/core#Concept" class="local-link">skos:Concept</a>, <a href="https://w3id.org/dpv#PersonalData" class="local-link">dpv:PersonalData</a></td>
+        </tr>
+       
+        <tr class="technical-detail">
+          <th>Broader/Parent types</th>
+          <td>            <a href="#DeviceBased" class="local-link">pd:DeviceBased</a>
+             →             <a href="#Tracking" class="local-link">pd:Tracking</a>
+             →             <a href="https://w3id.org/dpv#PersonalData" class="local-link">dpv:PersonalData</a>
+             →             <a href="https://w3id.org/dpv#Data" class="local-link">dpv:Data</a>
+                        </td>        <tr class="technical-detail">
+          <th>Broader/Parent types</th>
+          <td>            <a href="#Identifier" class="local-link">pd:Identifier</a>
+             →             <a href="#Tracking" class="local-link">pd:Tracking</a>
+             →             <a href="https://w3id.org/dpv#PersonalData" class="local-link">dpv:PersonalData</a>
+             →             <a href="https://w3id.org/dpv#Data" class="local-link">dpv:Data</a>
+                        </td>        </tr>      
+      
+       
+<tr>
+          <th>Object of relation</th>
+          <td>            <a href="https://w3id.org/dpv#hasData" class="local-link">dpv:hasData</a>, 
+            <a href="https://w3id.org/dpv#hasPersonalData" class="local-link">dpv:hasPersonalData</a>
+</td>
+        </tr>
+        
+        
+        
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Definition</th>
+          <td><i>Information about the SIM card such as its identifier, number, or data</i></td>
+        </tr>        
+       
+       
+
+        <tr class="table-separator"></tr>
+        
+       
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Date Created</th>
+          <td><i>2026-12-31</i></td>
+        </tr>        
+       
+<tr>
+          <th>Contributors</th>
+          <td><i>Harshvardhan J. Pandit, Nihad Atakishiyev</i></td>
+        </tr>
+        <tr class="table-separator"></tr>
+       
+        <tr>
+          <th>See More:</th>
+          <td>              section <a href="#vocab-extended"> EXTENDED</a> in <a href="https://w3id.org/dpv/pd#">PD</a>
+                      </td>
+        </tr>
+        </tbody>
+      </table>
+    </section>
      <section class="term-def" id="SkinTone">
       <h4>Skin Tone</h4>
       <table class="term-contents">
@@ -19108,6 +19603,85 @@
 <tr>
           <th>Contributors</th>
           <td><i>Elmar Kiesling, Fajar Ekaputra, Harshvardhan J. Pandit</i></td>
+        </tr>
+        <tr class="table-separator"></tr>
+       
+        <tr>
+          <th>See More:</th>
+          <td>              section <a href="#vocab-extended"> EXTENDED</a> in <a href="https://w3id.org/dpv/pd#">PD</a>
+                      </td>
+        </tr>
+        </tbody>
+      </table>
+    </section>
+     <section class="term-def" id="SMSData">
+      <h4>Short Message Service (SMS) Data</h4>
+      <table class="term-contents">
+      <tbody>
+        <tr>
+          <th>Term</th>
+          <td><dfn>SMSData</dfn></td>
+          <th>Prefix</th>
+          <td>pd</td>
+        </tr>
+        <tr>
+          <th>Label</th>
+          <td><i>Short Message Service (SMS) Data</i></td>
+        </tr>
+        <tr class="technical-detail">
+          <th>IRI</th>
+          <td><a href="https://w3id.org/dpv/pd#SMSData" class="local-link">https://w3id.org/dpv/pd#SMSData</a></td>
+        </tr>
+        
+        <tr class="table-separator"></tr>
+        
+        <tr class="technical-detail">
+          <th>Type</th>
+          <td><a href="http://www.w3.org/2000/01/rdf-schema#Class" class="local-link">rdfs:Class</a>, <a href="http://www.w3.org/2004/02/skos/core#Concept" class="local-link">skos:Concept</a>, <a href="https://w3id.org/dpv#PersonalData" class="local-link">dpv:PersonalData</a></td>
+        </tr>
+       
+        <tr class="technical-detail">
+          <th>Broader/Parent types</th>
+          <td>            <a href="#Communication" class="local-link">pd:Communication</a>
+             →             <a href="#Social" class="local-link">pd:Social</a>
+             →             <a href="https://w3id.org/dpv#PersonalData" class="local-link">dpv:PersonalData</a>
+             →             <a href="https://w3id.org/dpv#Data" class="local-link">dpv:Data</a>
+                        </td>        </tr>      
+      
+       
+<tr>
+          <th>Object of relation</th>
+          <td>            <a href="https://w3id.org/dpv#hasData" class="local-link">dpv:hasData</a>, 
+            <a href="https://w3id.org/dpv#hasPersonalData" class="local-link">dpv:hasPersonalData</a>
+</td>
+        </tr>
+        
+        
+        
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Definition</th>
+          <td><i>Information about messages received, sent, or used through SMS, such as metadata and content of the messages</i></td>
+        </tr>        
+       
+       
+
+        <tr class="table-separator"></tr>
+        
+       
+        
+        <tr class="table-separator"></tr>
+
+<tr>
+          <th>Date Created</th>
+          <td><i>2026-12-31</i></td>
+        </tr>        
+       
+<tr>
+          <th>Contributors</th>
+          <td><i>Harshvardhan J. Pandit, Nihad Atakishiyev</i></td>
         </tr>
         <tr class="table-separator"></tr>
        
@@ -21959,7 +22533,7 @@
   </section>
   <section id="external-concepts">
     <p>The following external concepts are re-used within PD:</p>
-    <h3>External</h3>                                                                                                                                                                                                                                                                        
+    <h3>External</h3>                                                                                                                                                                                                                                                                                
   </section>
 </section>
   
