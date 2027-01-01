@@ -200,6 +200,7 @@ DPV_FILES = {
             'ai-lifecycle',
             'ai-risks',
             'ai-development',
+            'ai-documentation',
             ),
     },
     # Sheets for Risk extension

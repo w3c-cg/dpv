@@ -350,6 +350,9 @@ CSVFILES = {
         'development': {
             'taxonomy': f'{IMPORT_CSV_PATH}/ai-development.csv'
         },
+        'documentation': {
+            'taxonomy': f'{IMPORT_CSV_PATH}/ai-documentation.csv'
+        },
     },
     'risk': {
         'risk_management': {
@@ -1082,6 +1085,7 @@ RDF_VOCABS = {
             'data': f'{IMPORT_PATH}/ai/modules/data.ttl',
             'lifecycle': f'{IMPORT_PATH}/ai/modules/lifecycle.ttl',
             'development': f'{IMPORT_PATH}/ai/modules/development.ttl',
+            'documentation': f'{IMPORT_PATH}/ai/modules/documentation.ttl',
         },
         'metadata': {
             "dct:title": "AI Technology Concepts",
