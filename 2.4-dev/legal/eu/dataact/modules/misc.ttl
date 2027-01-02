@@ -1,0 +1,246 @@
+@prefix bibo: <http://purl.org/ontology/bibo/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dpv: <https://w3id.org/dpv#> .
+@prefix eu-dataact: <https://w3id.org/dpv/legal/eu/dataact##> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix org: <http://www.w3.org/ns/org#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix profile: <http://www.w3.org/ns/dx/prof/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix risk: <https://w3id.org/dpv/risk#> .
+@prefix role: <http://www.w3.org/ns/dx/prof/role/> .
+@prefix schema: <https://schema.org/> .
+@prefix scoro: <http://purl.org/spar/scoro/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix sw: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix tech: <https://w3id.org/dpv/tech#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+eu-dataact:CommonSpecifications a rdfs:Class,
+        skos:Concept,
+        tech:Specification ;
+    dct:contributor _:person-fabian-linde,
+        _:person-harshvardhan-j-pandit,
+        _:person-meem-arafat-manab,
+        _:person-sheyla-leyva-sanchez ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source "Data Act Article 2(42)"@en ;
+    rdfs:isDefinedBy eu-dataact: ;
+    sw:term_status "accepted"@en ;
+    skos:broader tech:Specification ;
+    skos:definition "'common specifications' means a document, other than a standard, containing technical solutions providing a means to comply with certain requirements and obligations established under this Regulation;"@en ;
+    skos:inScheme eu-dataact:misc-classes ;
+    skos:prefLabel "Common Specifications"@en ;
+    skos:scopeNote "Note that though a common specification is stated as a kind of standard, this is referring to the common definition of standards which is different from standards as defined in EU law (which is why the definition states \"...other than a standard\")"@en .
+
+eu-dataact:DataEgressCharges a rdfs:Class,
+        skos:Concept ;
+    dct:contributor _:person-fabian-linde,
+        _:person-harshvardhan-j-pandit,
+        _:person-meem-arafat-manab,
+        _:person-sheyla-leyva-sanchez ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source "Data Act Article 2(35)"@en ;
+    rdfs:isDefinedBy eu-dataact: ;
+    sw:term_status "accepted"@en ;
+    skos:definition "'data egress charges' means data transfer fees charged to customers for extracting their data through the network from the ICT infrastructure of a provider of data processing services to the system of a different provider or to on-premises ICT infrastructure;"@en ;
+    skos:inScheme eu-dataact:misc-classes ;
+    skos:prefLabel "Data Egress Charges"@en .
+
+eu-dataact:DigitalAssets a rdfs:Class,
+        skos:Concept ;
+    dct:contributor _:person-fabian-linde,
+        _:person-harshvardhan-j-pandit,
+        _:person-meem-arafat-manab,
+        _:person-sheyla-leyva-sanchez ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source "Data Act Article 2(32)"@en ;
+    rdfs:isDefinedBy eu-dataact: ;
+    sw:term_status "accepted"@en ;
+    skos:definition "'digital assets' means elements in digital form, including applications, for which the customer has the right of use, independently from the contractual relationship with the data processing service it intends to switch from;"@en ;
+    skos:inScheme eu-dataact:misc-classes ;
+    skos:prefLabel "Digital Assets"@en ;
+    skos:scopeNote "Note that though this concept encompasses data, applications, configurations, components, and other 'assets' as stated by the Data Act"@en .
+
+eu-dataact:HarmonisedStandard a rdfs:Class,
+        skos:Concept,
+        dpv:OrganisationalMeasure ;
+    dct:contributor _:person-fabian-linde,
+        _:person-harshvardhan-j-pandit,
+        _:person-meem-arafat-manab,
+        _:person-sheyla-leyva-sanchez ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source "Data Act Article 2(43)"@en ;
+    rdfs:isDefinedBy eu-dataact: ;
+    sw:term_status "accepted"@en ;
+    skos:broader dpv:Standard ;
+    skos:definition "'harmonised standard' means a harmonised standard as defined in Article 2, point (1)(c), of Regulation (EU) No 1025/2012."@en ;
+    skos:inScheme eu-dataact:misc-classes ;
+    skos:prefLabel "Harmonised Standard"@en .
+
+eu-dataact:OpenInteroperabilitySpecification a rdfs:Class,
+        skos:Concept,
+        tech:Specification ;
+    dct:contributor _:person-fabian-linde,
+        _:person-harshvardhan-j-pandit,
+        _:person-meem-arafat-manab,
+        _:person-sheyla-leyva-sanchez ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source "Data Act Article 2(41)"@en ;
+    rdfs:isDefinedBy eu-dataact: ;
+    sw:term_status "accepted"@en ;
+    skos:broader tech:Specification ;
+    skos:definition "'open interoperability specification' means a technical specification in the field of information and communication technologies which is performance oriented towards achieving interoperability between data processing services;"@en ;
+    skos:inScheme eu-dataact:misc-classes ;
+    skos:prefLabel "Open Interoperability Specification"@en .
+
+eu-dataact:PublicEmergency a rdfs:Class,
+        skos:Concept ;
+    dct:contributor _:person-fabian-linde,
+        _:person-harshvardhan-j-pandit,
+        _:person-meem-arafat-manab,
+        _:person-sheyla-leyva-sanchez ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source "Data Act Article 2(29)"@en ;
+    rdfs:isDefinedBy eu-dataact: ;
+    rdfs:subClassOf risk:Incident ;
+    sw:term_status "accepted"@en ;
+    skos:broader risk:Incident ;
+    skos:definition "'public emergency' means an exceptional situation, limited in time, such as a public health emergency, an emergency resulting from natural disasters, a human-induced major disaster, including a major cybersecurity incident, negatively affecting the population of the Union or the whole or part of a Member State, with a risk of serious and lasting repercussions for living conditions or economic stability, financial stability, or the substantial and immediate degradation of economic assets in the Union or the relevant Member State and which is determined or officially declared in accordance with the relevant procedures under Union or national law;"@en ;
+    skos:inScheme eu-dataact:misc-classes ;
+    skos:prefLabel "Public Emergency"@en .
+
+eu-dataact:SmartContract a rdfs:Class,
+        skos:Concept ;
+    dct:contributor _:person-fabian-linde,
+        _:person-harshvardhan-j-pandit,
+        _:person-meem-arafat-manab,
+        _:person-sheyla-leyva-sanchez ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source "Data Act Article 2(39)"@en ;
+    rdfs:isDefinedBy eu-dataact: ;
+    sw:term_status "accepted"@en ;
+    skos:definition "'smart contract' means a computer program used for the automated execution of an agreement or part thereof, using a sequence of electronic data records and ensuring their integrity and the accuracy of their chronological ordering;"@en ;
+    skos:inScheme eu-dataact:misc-classes ;
+    skos:prefLabel "Smart Contract"@en .
+
+eu-dataact:SwitchingCharges a rdfs:Class,
+        skos:Concept ;
+    dct:contributor _:person-fabian-linde,
+        _:person-harshvardhan-j-pandit,
+        _:person-meem-arafat-manab,
+        _:person-sheyla-leyva-sanchez ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source "Data Act Article 2(36)"@en ;
+    rdfs:isDefinedBy eu-dataact: ;
+    sw:term_status "accepted"@en ;
+    skos:definition "'switching charges' means charges, other than standard service fees or early termination penalties, imposed by a provider of data processing services on a customer for the actions mandated by this Regulation for switching to the system of a different provider or to on-premises ICT infrastructure, including data egress charges;"@en ;
+    skos:inScheme eu-dataact:misc-classes ;
+    skos:prefLabel "Switching Charges"@en .
+
+<https://w3id.org/dpv/legal/eu/dataact#> a owl:Ontology,
+        profile:Profile ;
+    rdfs:label "EU-DATAACT"@en ;
+    dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
+    dct:conformsTo <http://www.w3.org/2000/01/rdf-schema>,
+        <http://www.w3.org/2004/02/skos/core> ;
+    dct:contributor _:person-fabian-linde,
+        _:person-harshvardhan-j-pandit,
+        _:person-meem-arafat-manab,
+        _:person-sheyla-leyva-sanchez ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:creator _:person-fabian-linde,
+        _:person-harshvardhan-j-pandit,
+        _:person-meem-arafat-manab,
+        _:person-sheyla-leyva-sanchez ;
+    dct:description "Extension to the Data Privacy Vocabulary (DPV) providing concepts for representing information associated with EU Data Act"@en ;
+    dct:identifier "https://w3id.org/dpv/legal/eu/dataact#" ;
+    dct:issued "2026-12-31"^^xsd:date ;
+    dct:license <https://www.w3.org/copyright/document-license-2023/> ;
+    dct:modified "2026-07-31"^^xsd:date ;
+    dct:publisher <https://www.w3.org/> ;
+    dct:source <https://www.w3.org/groups/cg/dpvcg/> ;
+    dct:title "EU Data Act"@en ;
+    bibo:doi "10.5281/zenodo.12505841" ;
+    bibo:status "http://purl.org/ontology/bibo/status/draft" ;
+    vann:preferredNamespacePrefix "eu-dataact" ;
+    vann:preferredNamespaceUri "https://w3id.org/dpv/legal/eu/dataact##" ;
+    owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/eu/dataact#> ;
+    owl:versionInfo "2.4-dev" ;
+    profile:hasResource <https://w3id.org/dpv/examples>,
+        <https://w3id.org/dpv/guides>,
+        eu-dataact:serialisation-html,
+        eu-dataact:serialisation-ttl,
+        <https://w3id.org/dpv/primer> ;
+    profile:isProfileOf rdfs:,
+        skos:,
+        <https://w3id.org/dpv> ;
+    foaf:logo <https://w3id.org/dpv/media/logo.png> ;
+    schema:version "2.4-dev" .
+
+eu-dataact:serialisation-html a profile:ResourceDescriptor ;
+    dct:conformsTo <https://www.w3.org/TR/html/> ;
+    dct:format <https://www.iana.org/assignments/media-types/text/html> ;
+    dct:title "EU Data Act - HTML serialisation" ;
+    profile:hasArtifact <https://w3id.org/dpv/2.4-dev/legal/eu/dataact#/eu-dataact.html> ;
+    profile:hasRole role:specification .
+
+eu-dataact:serialisation-ttl a profile:ResourceDescriptor ;
+    dct:conformsTo <https://www.w3.org/TR/turtle/> ;
+    dct:format <https://www.iana.org/assignments/media-types/text/turtle> ;
+    dct:title "EU Data Act - Turtle serialisation" ;
+    profile:hasArtifact <https://w3id.org/dpv/2.4-dev/legal/eu/dataact#/eu-dataact.ttl> ;
+    profile:hasRole role:vocabulary .
+
+<https://w3id.org/dpv/examples> a profile:ResourceDescriptor ;
+    dct:conformsTo <https://www.w3.org/TR/html/> ;
+    dct:format <https://www.iana.org/assignments/media-types/text/html> ;
+    dct:title "Examples" ;
+    profile:hasArtifact <https://w3id.org/dpv/examples> ;
+    profile:hasRole role:guidance .
+
+<https://w3id.org/dpv/guides> a profile:ResourceDescriptor ;
+    dct:conformsTo <https://www.w3.org/TR/html/> ;
+    dct:format <https://www.iana.org/assignments/media-types/text/html> ;
+    dct:title "Guides for Data Privacy Vocabulary" ;
+    profile:hasArtifact <https://w3id.org/dpv/guides> ;
+    profile:hasRole role:guidance .
+
+<https://w3id.org/dpv/primer> a profile:ResourceDescriptor ;
+    dct:conformsTo <https://www.w3.org/TR/html/> ;
+    dct:format <https://www.iana.org/assignments/media-types/text/html> ;
+    dct:title "Primer for Data Privacy Vocabulary" ;
+    profile:hasArtifact <https://w3id.org/dpv/primer> ;
+    profile:hasRole role:guidance .
+
+eu-dataact:misc-classes a skos:ConceptScheme .
+
+_:org-ai-accountability-lab-aial-trinity-college-dublin a foaf:Organization ;
+    foaf:name "AI Accountability Lab (AIAL), Trinity College Dublin" .
+
+_:org-universidad-politecnica-de-madrid a foaf:Organization ;
+    foaf:name "Universidad Politécnica de Madrid" .
+
+_:person-fabian-linde a dct:Agent,
+        foaf:Person ;
+    org:memberOf _:org-universidad-politecnica-de-madrid ;
+    foaf:name "Fabian Linde" .
+
+_:person-harshvardhan-j-pandit a dct:Agent,
+        foaf:Person ;
+    scoro:hasORCID "0000-0002-5068-3714" ;
+    org:memberOf _:org-ai-accountability-lab-aial-trinity-college-dublin ;
+    foaf:homepage "https://harshp.com/" ;
+    foaf:name "Harshvardhan J. Pandit" .
+
+_:person-meem-arafat-manab a dct:Agent,
+        foaf:Person ;
+    org:memberOf _:org-universidad-politecnica-de-madrid ;
+    foaf:name "Meem Arafat Manab" .
+
+_:person-sheyla-leyva-sanchez a dct:Agent,
+        foaf:Person ;
+    org:memberOf _:org-universidad-politecnica-de-madrid ;
+    foaf:name "Sheyla Leyva Sánchez" .
+

@@ -845,6 +845,23 @@ CSVFILES = {
         #     'taxonomy': f'{IMPORT_CSV_PATH}/EHDS_Prohibitions.csv',
         # },
     },
+    'eu-dataact': {
+        'data': {
+            'taxonomy': f'{IMPORT_CSV_PATH}/DataAct_data.csv',
+        },
+        'entities': {
+            'taxonomy': f'{IMPORT_CSV_PATH}/DataAct_entities.csv',
+        },
+        'technology': {
+            'taxonomy': f'{IMPORT_CSV_PATH}/DataAct_technology.csv',
+        },
+        'status': {
+            'taxonomy': f'{IMPORT_CSV_PATH}/DataAct_status.csv',
+        },
+        'misc': {
+            'taxonomy': f'{IMPORT_CSV_PATH}/DataAct_misc.csv',
+        },
+    },
     'eu-rights': {
         'fundamental': {
             'taxonomy': f'{IMPORT_CSV_PATH}/EUFundamentalRights.csv',
@@ -2275,6 +2292,28 @@ RDF_VOCABS = {
             "bibo:status": "draft",
         },
     },
+    'eu-dataact': {
+        'vocab': f'{IMPORT_PATH}/legal/eu/dataact/eu-dataact.ttl',
+        'template': 'template_legal_eu_dataact.jinja2',
+        'export': f'{EXPORT_PATH}/legal/eu/dataact',
+        'modules': {
+            'data': f'{IMPORT_PATH}/legal/eu/dataact/modules/data.ttl',
+            'entities': f'{IMPORT_PATH}/legal/eu/dataact/modules/entities.ttl',
+            'technology': f'{IMPORT_PATH}/legal/eu/dataact/modules/technology.ttl',
+            'status': f'{IMPORT_PATH}/legal/eu/dataact/modules/status.ttl',
+            'misc': f'{IMPORT_PATH}/legal/eu/dataact/modules/misc.ttl',
+        },
+        'metadata': {
+            "dct:title": "EU Data Act",
+            "dct:description": "Extension to the Data Privacy Vocabulary (DPV) providing concepts for representing information associated with EU Data Act",
+            "dct:created": "2026-12-31",
+            "dct:modified": DPV_PUBLISH_DATE,
+            "dct:creator": "Sheyla Leyva Sánchez,Fabian Linde,Meem Arafat Manab,Harshvardhan J. Pandit",
+            "schema:version": DPV_VERSION,
+            "profile:isProfileOf": "dpv",
+            "bibo:status": "draft",
+        },
+    },
     'eu-rights': {
         'vocab': f'{IMPORT_PATH}/legal/eu/rights/eu-rights.ttl',
         'template': 'template_legal_eu_rights.jinja2',
@@ -2594,6 +2633,10 @@ RDF_STRUCTURE = {
     'eu-ehds': {
         'main': f'{EXPORT_RDF_PATH}/legal/eu/ehds',
         'modules': f'{EXPORT_RDF_PATH}/legal/eu/ehds/modules',
+    },
+    'eu-dataact': {
+        'main': f'{EXPORT_RDF_PATH}/legal/eu/dataact',
+        'modules': f'{EXPORT_RDF_PATH}/legal/eu/dataact/modules',
     },
     'eu-rights': {
         'main': f'{EXPORT_RDF_PATH}/legal/eu/rights',

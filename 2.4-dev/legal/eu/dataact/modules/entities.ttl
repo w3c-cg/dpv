@@ -1,0 +1,235 @@
+@prefix bibo: <http://purl.org/ontology/bibo/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dpv: <https://w3id.org/dpv#> .
+@prefix eu-dataact: <https://w3id.org/dpv/legal/eu/dataact##> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix org: <http://www.w3.org/ns/org#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix profile: <http://www.w3.org/ns/dx/prof/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix role: <http://www.w3.org/ns/dx/prof/role/> .
+@prefix schema: <https://schema.org/> .
+@prefix scoro: <http://purl.org/spar/scoro/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix sw: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+eu-dataact:DataHolder a rdfs:Class,
+        skos:Concept ;
+    dct:contributor _:person-fabian-linde,
+        _:person-harshvardhan-j-pandit,
+        _:person-meem-arafat-manab,
+        _:person-sheyla-leyva-sanchez ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source "Data Act Article 2(13)"@en ;
+    rdfs:isDefinedBy eu-dataact: ;
+    rdfs:subClassOf dpv:DataHolder ;
+    sw:term_status "accepted"@en ;
+    skos:broader dpv:DataHolder ;
+    skos:definition "data holder' means a natural or legal person that has the right or obligation, in accordance with this Regulation, applicable Union law or national legislation adopted in accordance with Union law, to use and make available data, including, where contractually agreed, product data or related service data which it has retrieved or generated during the provision of a related service;"@en ;
+    skos:inScheme eu-dataact:entities-classes ;
+    skos:prefLabel "Data Holder"@en .
+
+eu-dataact:DataRecipient a rdfs:Class,
+        skos:Concept ;
+    dct:contributor _:person-fabian-linde,
+        _:person-harshvardhan-j-pandit,
+        _:person-meem-arafat-manab,
+        _:person-sheyla-leyva-sanchez ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source "Data Act Article 2(14)"@en ;
+    rdfs:isDefinedBy eu-dataact: ;
+    rdfs:subClassOf dpv:Recipient ;
+    sw:term_status "accepted"@en ;
+    skos:broader dpv:Recipient ;
+    skos:definition "data recipient' means a natural or legal person, acting for purposes which are related to that person's trade, business, craft or profession, other than the user of a connected product or related service, to whom the data holder makes data available, including a third party following a request by the user to the data holder or in accordance with a legal obligation under Union law or national legislation adopted in accordance with Union law;"@en ;
+    skos:inScheme eu-dataact:entities-classes ;
+    skos:prefLabel "Data Recipient"@en .
+
+eu-dataact:Enterprise a rdfs:Class,
+        skos:Concept ;
+    dct:contributor _:person-fabian-linde,
+        _:person-harshvardhan-j-pandit,
+        _:person-meem-arafat-manab,
+        _:person-sheyla-leyva-sanchez ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source "Data Act Article 2(24)"@en ;
+    rdfs:isDefinedBy eu-dataact: ;
+    rdfs:subClassOf dpv:Organisation ;
+    sw:term_status "accepted"@en ;
+    skos:broader dpv:Organisation ;
+    skos:definition "'enterprise' means a natural or legal person that, in relation to contracts and practices covered by this Regulation, is acting for purposes which are related to that person's trade, business, craft or profession;"@en ;
+    skos:inScheme eu-dataact:entities-classes ;
+    skos:prefLabel "Enterprise"@en .
+
+eu-dataact:Microenterprise a rdfs:Class,
+        skos:Concept ;
+    dct:contributor _:person-fabian-linde,
+        _:person-harshvardhan-j-pandit,
+        _:person-meem-arafat-manab,
+        _:person-sheyla-leyva-sanchez ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source "Data Act Article 2(26)"@en ;
+    rdfs:isDefinedBy eu-dataact: ;
+    rdfs:subClassOf eu-dataact:Enterprise ;
+    sw:term_status "accepted"@en ;
+    skos:broader eu-dataact:Enterprise ;
+    skos:definition "'microenterprise' means a microenterprise as defined in Article 2(3) of the Annex to Recommendation 2003/361/EC;"@en ;
+    skos:inScheme eu-dataact:entities-classes ;
+    skos:prefLabel "Microenterprise"@en .
+
+eu-dataact:SmallEnterprise a rdfs:Class,
+        skos:Concept ;
+    dct:contributor _:person-fabian-linde,
+        _:person-harshvardhan-j-pandit,
+        _:person-meem-arafat-manab,
+        _:person-sheyla-leyva-sanchez ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source "Data Act Article 2(25)"@en ;
+    rdfs:isDefinedBy eu-dataact: ;
+    rdfs:subClassOf eu-dataact:Enterprise ;
+    sw:term_status "accepted"@en ;
+    skos:broader eu-dataact:Enterprise ;
+    skos:definition "'small enterprise' means a small enterprise as defined in Article 2(2) of the Annex to Recommendation 2003/361/EC;"@en ;
+    skos:inScheme eu-dataact:entities-classes ;
+    skos:prefLabel "Small Enterprise"@en .
+
+eu-dataact:TradeSecretHolder a rdfs:Class,
+        skos:Concept ;
+    dct:contributor _:person-fabian-linde,
+        _:person-harshvardhan-j-pandit,
+        _:person-meem-arafat-manab,
+        _:person-sheyla-leyva-sanchez ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source "Data Act Article 2(19)"@en ;
+    rdfs:isDefinedBy eu-dataact: ;
+    rdfs:subClassOf dpv:LegalEntity ;
+    sw:term_status "accepted"@en ;
+    skos:broader dpv:LegalEntity ;
+    skos:definition "'trade secret holder' means a trade secret holder as defined in Article 2, point (2), of Directive (EU) 2016/943;"@en ;
+    skos:inScheme eu-dataact:entities-classes ;
+    skos:prefLabel "Trade Secret Holder"@en .
+
+eu-dataact:User a rdfs:Class,
+        skos:Concept ;
+    dct:contributor _:person-fabian-linde,
+        _:person-harshvardhan-j-pandit,
+        _:person-meem-arafat-manab,
+        _:person-sheyla-leyva-sanchez ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source "Data Act Article 2(12)"@en ;
+    rdfs:isDefinedBy eu-dataact: ;
+    rdfs:subClassOf dpv:LegalEntity ;
+    sw:term_status "accepted"@en ;
+    skos:broader dpv:LegalEntity ;
+    skos:definition "user' means a natural or legal person that owns a connected product or to whom temporary rights to use that connected product have been contractually transferred, or that receives related services;"@en ;
+    skos:inScheme eu-dataact:entities-classes ;
+    skos:prefLabel "User"@en ;
+    skos:scopeNote "Note that Data Act's users involve both natural persons (humans) as well as organisations (legal entities). Therefore this concept should not be treated as being equivalent to dpv:User which only refers to humans"@en .
+
+<https://w3id.org/dpv/legal/eu/dataact#> a owl:Ontology,
+        profile:Profile ;
+    rdfs:label "EU-DATAACT"@en ;
+    dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
+    dct:conformsTo <http://www.w3.org/2000/01/rdf-schema>,
+        <http://www.w3.org/2004/02/skos/core> ;
+    dct:contributor _:person-fabian-linde,
+        _:person-harshvardhan-j-pandit,
+        _:person-meem-arafat-manab,
+        _:person-sheyla-leyva-sanchez ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:creator _:person-fabian-linde,
+        _:person-harshvardhan-j-pandit,
+        _:person-meem-arafat-manab,
+        _:person-sheyla-leyva-sanchez ;
+    dct:description "Extension to the Data Privacy Vocabulary (DPV) providing concepts for representing information associated with EU Data Act"@en ;
+    dct:identifier "https://w3id.org/dpv/legal/eu/dataact#" ;
+    dct:issued "2026-12-31"^^xsd:date ;
+    dct:license <https://www.w3.org/copyright/document-license-2023/> ;
+    dct:modified "2026-07-31"^^xsd:date ;
+    dct:publisher <https://www.w3.org/> ;
+    dct:source <https://www.w3.org/groups/cg/dpvcg/> ;
+    dct:title "EU Data Act"@en ;
+    bibo:doi "10.5281/zenodo.12505841" ;
+    bibo:status "http://purl.org/ontology/bibo/status/draft" ;
+    vann:preferredNamespacePrefix "eu-dataact" ;
+    vann:preferredNamespaceUri "https://w3id.org/dpv/legal/eu/dataact##" ;
+    owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/eu/dataact#> ;
+    owl:versionInfo "2.4-dev" ;
+    profile:hasResource <https://w3id.org/dpv/examples>,
+        <https://w3id.org/dpv/guides>,
+        eu-dataact:serialisation-html,
+        eu-dataact:serialisation-ttl,
+        <https://w3id.org/dpv/primer> ;
+    profile:isProfileOf rdfs:,
+        skos:,
+        <https://w3id.org/dpv> ;
+    foaf:logo <https://w3id.org/dpv/media/logo.png> ;
+    schema:version "2.4-dev" .
+
+eu-dataact:serialisation-html a profile:ResourceDescriptor ;
+    dct:conformsTo <https://www.w3.org/TR/html/> ;
+    dct:format <https://www.iana.org/assignments/media-types/text/html> ;
+    dct:title "EU Data Act - HTML serialisation" ;
+    profile:hasArtifact <https://w3id.org/dpv/2.4-dev/legal/eu/dataact#/eu-dataact.html> ;
+    profile:hasRole role:specification .
+
+eu-dataact:serialisation-ttl a profile:ResourceDescriptor ;
+    dct:conformsTo <https://www.w3.org/TR/turtle/> ;
+    dct:format <https://www.iana.org/assignments/media-types/text/turtle> ;
+    dct:title "EU Data Act - Turtle serialisation" ;
+    profile:hasArtifact <https://w3id.org/dpv/2.4-dev/legal/eu/dataact#/eu-dataact.ttl> ;
+    profile:hasRole role:vocabulary .
+
+<https://w3id.org/dpv/examples> a profile:ResourceDescriptor ;
+    dct:conformsTo <https://www.w3.org/TR/html/> ;
+    dct:format <https://www.iana.org/assignments/media-types/text/html> ;
+    dct:title "Examples" ;
+    profile:hasArtifact <https://w3id.org/dpv/examples> ;
+    profile:hasRole role:guidance .
+
+<https://w3id.org/dpv/guides> a profile:ResourceDescriptor ;
+    dct:conformsTo <https://www.w3.org/TR/html/> ;
+    dct:format <https://www.iana.org/assignments/media-types/text/html> ;
+    dct:title "Guides for Data Privacy Vocabulary" ;
+    profile:hasArtifact <https://w3id.org/dpv/guides> ;
+    profile:hasRole role:guidance .
+
+<https://w3id.org/dpv/primer> a profile:ResourceDescriptor ;
+    dct:conformsTo <https://www.w3.org/TR/html/> ;
+    dct:format <https://www.iana.org/assignments/media-types/text/html> ;
+    dct:title "Primer for Data Privacy Vocabulary" ;
+    profile:hasArtifact <https://w3id.org/dpv/primer> ;
+    profile:hasRole role:guidance .
+
+eu-dataact:entities-classes a skos:ConceptScheme .
+
+_:org-ai-accountability-lab-aial-trinity-college-dublin a foaf:Organization ;
+    foaf:name "AI Accountability Lab (AIAL), Trinity College Dublin" .
+
+_:org-universidad-politecnica-de-madrid a foaf:Organization ;
+    foaf:name "Universidad Politécnica de Madrid" .
+
+_:person-fabian-linde a dct:Agent,
+        foaf:Person ;
+    org:memberOf _:org-universidad-politecnica-de-madrid ;
+    foaf:name "Fabian Linde" .
+
+_:person-harshvardhan-j-pandit a dct:Agent,
+        foaf:Person ;
+    scoro:hasORCID "0000-0002-5068-3714" ;
+    org:memberOf _:org-ai-accountability-lab-aial-trinity-college-dublin ;
+    foaf:homepage "https://harshp.com/" ;
+    foaf:name "Harshvardhan J. Pandit" .
+
+_:person-meem-arafat-manab a dct:Agent,
+        foaf:Person ;
+    org:memberOf _:org-universidad-politecnica-de-madrid ;
+    foaf:name "Meem Arafat Manab" .
+
+_:person-sheyla-leyva-sanchez a dct:Agent,
+        foaf:Person ;
+    org:memberOf _:org-universidad-politecnica-de-madrid ;
+    foaf:name "Sheyla Leyva Sánchez" .
+

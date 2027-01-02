@@ -15,6 +15,7 @@ eu-dga,https://w3id.org/dpv/legal/eu/dga#,EU-DGA concepts extended DPV,2024-06-1
 eu-aiact,https://w3id.org/dpv/legal/eu/aiact#,EU-AI Act concepts extended DPV,2024-06-12,approved,,,
 eu-nis2,https://w3id.org/dpv/legal/eu/nis2#,EU-NIS2 concepts extended DPV,2024-06-12,approved,,,
 eu-ehds,https://w3id.org/dpv/legal/eu/ehds#,EU-EHDS concepts extended DPV,2024-12-01,approved,,,
+eu-dataact,https://w3id.org/dpv/legal/eu/dataact##,EU-Data Act concepts extending DPV,2026-07-22,approved,,,
 loc,https://w3id.org/dpv/loc#,Location concepts extended DPV,2024-06-12,approved,,,
 justifications,https://w3id.org/dpv/justifications#,Justifications for use with DPV concepts,2024-06-12,approved,,,
 ai,https://w3id.org/dpv/ai#,AI Technology concepts extending DPV,2024-06-12,approved,,,

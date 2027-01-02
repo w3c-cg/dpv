@@ -1,0 +1,581 @@
+{% from 'macro_term_table.jinja2' import table_classes %}
+{% from 'macro_term_table.jinja2' import table_properties %}
+{% from 'macro_term_table.jinja2' import list_hierarchy, index_concepts, anchor %}
+{% from 'macro_dpv_document_family.jinja2' import dpv_document_family, sotd, funding_acknowledgements, contributors_list, authors_list %}
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>{% block title %}{{data[vocab_name+'-metadata']['dct:title']}}{% endblock title %}</title>
+  <script src="https://www.w3.org/Tools/respec/respec-w3c" class="remove" defer></script>
+  {% block RESPEC %}
+  <script class="remove">
+   // All config options at https://respec.org/docs/ 
+   var respecConfig = {
+    shortName: "eu-dataact",
+    title: "{{data[vocab_name+'-metadata']['dct:title']}} ({{vocab_name|upper}})",
+    subtitle: "version {{data[vocab_name+'-metadata']['schema:version']}}",
+    publishDate: "{{data[vocab_name+'-metadata']['dct:modified']}}",
+    specStatus: "{{vocab_name|get_document_status}}",
+    group: "dpvcg",
+    latestVersion: "https://w3id.org/dpv/legal/eu/dataact",
+    canonicalUri: "https://w3id.org/dpv/legal/eu/dataact",
+    edDraftURI: "https://dev.dpvcg.org/legal/eu/dataact",
+    github: "w3c/dpv",
+    subjectPrefix: "[eu-dataact]",
+    doJsonLd: true,
+    lint: { "no-unused-dfns": false, "local-refs-exist": true },
+    editors: [
+    {
+      name: "Harshvardhan J. Pandit",
+      url: "https://harshp.com",
+      "company": "{{ "Harshvardhan J. Pandit" | generate_author_affiliation }}"
+    }
+    ],
+    authors: {{ authors_list(data, vocab_name) }},
+    otherLinks: [
+      {
+        "key": "This Release",
+        "data": [
+            {
+              "value": "https://w3id.org/dpv/{{DPV_VERSION}}/legal/eu/dataact",
+              "href": "https://w3id.org/dpv/{{DPV_VERSION}}/legal/eu/dataact"
+            }
+        ]
+      },
+      {
+        "key": "Previous Release",
+        "data": [
+            {
+              "value": "none",
+              "href": "https://w3id.org/dpv/{{DPV_PREVIOUS_VERSION}}/legal/eu/"
+            }
+        ]
+      },
+      {
+        "key": "Changelog",
+        "data": [
+            {
+              "value": "Changelog for v{{DPV_VERSION}}",
+              "href": "../../../changelog"
+            }
+        ]
+      },
+      {
+        "key": "Key Publications",
+        "data": [
+            {
+              "value": "Operationalizing the EU Data Act for Automated Compliance (2026)",
+              "href": "https://doi.org/10.47852/bonviewJCLLT620210282"
+            },
+            {
+              "value": "Data Privacy Vocabulary (DPV) -- Version 2.0 (2024)",
+              "href": "https://doi.org/10.1007/978-3-031-77847-6_10"
+            }
+        ]
+      }
+    ],
+    localBiblio: {%  include 'references.json' %}
+  };
+</script>
+{% endblock RESPEC %}
+<link rel="stylesheet" type="text/css" href="../../../diagrams/common.css">
+<link rel="shortcut icon" href="../../../diagrams/favicon-16x16.png" type="image/x-icon" sizes="16x16" />
+  <link rel="shortcut icon" href="../../../diagrams/favicon-32x32.png" type="image/x-icon" sizes="32x32" />
+<link rel="shortcut icon" href="../../../diagrams/favicon-16x16.png" type="image/x-icon" sizes="16x16" />
+  <link rel="shortcut icon" href="../../../diagrams/favicon-32x32.png" type="image/x-icon" sizes="32x32" />
+</head>
+<body>
+  {{ contributors_list(data, vocab_name) }}
+{% block ABSTRACT %}
+  <section id="abstract">
+    <p>This is a draft extension for providing concepts associated with the [[[DataAct]]]</p>
+    <p style="color: red">NOTE: This is a draft vocabulary, and may include major changes to concepts and structure towards finalisation. The DPVCG welcomes participation and contributions for this work.</p>
+  </section>
+    {{ sotd(DPV_VERSION=DPV_VERSION, metadata=data[vocab_name+'-metadata']) }}
+    {{ dpv_document_family(document='eu-dataact-spec') }}
+{% endblock ABSTRACT %}
+{% block INTRODUCTION %}
+  <section id="motivation">
+    <h2>Introduction</h2>
+    <p>The extension supports the implementation of [[DataAct]] by providing concepts based on extending [[DPV]] to represent entities, data categories, technologies, and other relevant information. Currently, it provides the following concepts:</p>
+    <ul>
+      <li><a href="#vocab-entities">Entities defined in the Data Act</a></li>
+      <li><a href="#vocab-data">Data (and metadata) categories defined in the Data Act</a></li>
+      <li><a href="#vocab-technology">Technologies and Services established by the Data Act</a></li>
+      <li><a href="#vocab-status">Statuses representing implementing of the Data Act</a></li>
+      <li><a href="#vocab-misc">Other miscellaneous concepts from the Data Act</a></li>
+    </ul>
+    <p>This work was initiated based on contributions from "<i>DAOnt: EU Data Act Ontology Specification</i>" (<a href="https://oeg-upm.github.io/DAOnt/OnToology/DAOnt.owl/documentation/index-en.html">documentation</a> and <a href="https://doi.org/10.47852/bonviewJCLLT620210282">research paper</a>). The current status of coverage of Data Act is represented in the <a href="#mapping">Mappings section</a>. Additional concepts proposed from DAOnt are listed in the <a href="#future-work">Future Work</a> section.</p>
+  </section>
+{% endblock INTRODUCTION %}
+
+  <section id="mapping">
+    <h2>Mappings to Data Act</h2>
+    <table>
+        <tr>
+            <td>[=Data=]</td>
+            <td>Data Act Article 2(1)</td>
+        </tr>
+        <tr>
+            <td>[=CommonSpecifications=]</td>
+            <td>Data Act Article 2(42)</td>
+        </tr>
+        <tr>
+            <td>[=ConnectedProduct=]</td>
+            <td>Data Act Article 2(5)</td>
+        </tr>
+        <tr>
+            <td>[=DataEgressCharges=]</td>
+            <td>Data Act Article 2(35)</td>
+        </tr>
+        <tr>
+            <td>[=DataHolder=]</td>
+            <td>Data Act Article 2(13)</td>
+        </tr>
+        <tr>
+            <td>[=DataIntermediationService=]</td>
+            <td>Data Act Article 2(10)</td>
+        </tr>
+        <tr>
+            <td>[=DataProcessingService=]</td>
+            <td>Data Act Article 2(8)</td>
+        </tr>
+        <tr>
+            <td>[=DataRecipient=]</td>
+            <td>Data Act Article 2(14)</td>
+        </tr>
+        <tr>
+            <td>[=DigitalAssets=]</td>
+            <td>Data Act Article 2(32)</td>
+        </tr>
+        <tr>
+            <td>[=Enterprise=]</td>
+            <td>Data Act Article 2(24)</td>
+        </tr>
+        <tr>
+            <td>[=ExportableData=]</td>
+            <td>Data Act Article 2(38)</td>
+        </tr>
+        <tr>
+            <td>[=FunctionalEquivalenceStatus=]</td>
+            <td>Data Act Article 2(37)</td>
+        </tr>
+        <tr>
+            <td>[=HarmonisedStandard=]</td>
+            <td>Data Act Article 2(43)</td>
+        </tr>
+        <tr>
+            <td>[=InteroperabilityStatus=]</td>
+            <td>Data Act Article 2(40)</td>
+        </tr>
+        <tr>
+            <td>[=MarketAvailabilityStatus=]</td>
+            <td>Data Act Article 2(21)</td>
+        </tr>
+        <tr>
+            <td>[=MarketPlacementStatus=]</td>
+            <td>Data Act Article 2(22)</td>
+        </tr>
+        <tr>
+            <td>[=Metadata=]</td>
+            <td>Data Act Article 2(2)</td>
+        </tr>
+        <tr>
+            <td>[=Microenterprise=]</td>
+            <td>Data Act Article 2(26)</td>
+        </tr>
+        <tr>
+            <td>[=OnPremiseICTInfrastructure=]</td>
+            <td>Data Act Article 2(33)</td>
+        </tr>
+        <tr>
+            <td>[=OpenInteroperabilitySpecification=]</td>
+            <td>Data Act Article 2(41)</td>
+        </tr>
+        <tr>
+            <td>[=ProductData=]</td>
+            <td>Data Act Article 2(15)</td>
+        </tr>
+        <tr>
+            <td>[=PublicEmergency=]</td>
+            <td>Data Act Article 2(29)</td>
+        </tr>
+        <tr>
+            <td>[=ReadilyAvailableData=]</td>
+            <td>Data Act Article 2(17)</td>
+        </tr>
+        <tr>
+            <td>[=RelatedService=]</td>
+            <td>Data Act Article 2(6)</td>
+        </tr>
+        <tr>
+            <td>[=RelatedServiceData=]</td>
+            <td>Data Act Article 2(16)</td>
+        </tr>
+        <tr>
+            <td>[=SameServiceType=]</td>
+            <td>Data Act Article 2(9)</td>
+        </tr>
+        <tr>
+            <td>[=SmallEnterprise=]</td>
+            <td>Data Act Article 2(25)</td>
+        </tr>
+        <tr>
+            <td>[=SmartContract=]</td>
+            <td>Data Act Article 2(39)</td>
+        </tr>
+        <tr>
+            <td>[=Switching=]</td>
+            <td>Data Act Article 2(34)</td>
+        </tr>
+        <tr>
+            <td>[=SwitchingCharges=]</td>
+            <td>Data Act Article 2(36)</td>
+        </tr>
+        <tr>
+            <td>[=TradeSecret=]</td>
+            <td>Data Act Article 2(18)</td>
+        </tr>
+        <tr>
+            <td>[=TradeSecretHolder=]</td>
+            <td>Data Act Article 2(19)</td>
+        </tr>
+        <tr>
+            <td>[=User=]</td>
+            <td>Data Act Article 2(12)</td>
+        </tr>
+        <tr>
+            <td>[=VirtualAssistants=]</td>
+            <td>Data Act Article 2(31)</td>
+        </tr>
+        <tr>
+            <td>{{anchor('dpv:Consumer')}}</td>
+            <td>Data Act Article 2(23)</td>
+        </tr>
+        <tr>
+            <td>{{anchor('dpv:Customer')}}</td>
+            <td>Data Act Article 2(30)</td>
+        </tr>
+        <tr>
+            <td>{{anchor('dpv:NonPersonalData')}}</td>
+            <td>Data Act Article 2(4)</td>
+        </tr>
+        <tr>
+            <td>{{anchor('dpv:Processing')}}</td>
+            <td>Data Act Article 2(7)</td>
+        </tr>
+        <tr>
+            <td>{{anchor('dpv:PublicSectorBody')}}</td>
+            <td>Data Act Article 2(28)</td>
+        </tr>
+        <tr>
+            <td>{{anchor('eu-gdpr:DataSubject')}}</td>
+            <td>Data Act Article 2(11)</td>
+        </tr>
+        <tr>
+            <td>{{anchor('eu-gdpr:PersonalData')}}</td>
+            <td>Data Act Article 2(3)</td>
+        </tr>
+        <tr>
+            <td>{{anchor('eu-gdpr:Profiling')}}</td>
+            <td>Data Act Article 2(20)</td>
+        </tr>
+        <tr>
+            <td>None</td>
+            <td>Data Act Article 2(27)</td>
+        </tr>
+    </table>
+  </section>
+{% block VOCAB %}
+
+  <section id="vocab-entities">
+    <h2>Entities</h2>
+    {{ list_hierarchy(modules['entities']['classes']) }}
+  </section>
+
+  <section id="vocab-data">
+    <h2>Data Categories</h2>
+    {{ list_hierarchy(modules['data']['classes']) }}
+  </section>
+
+  <section id="vocab-technology">
+    <h2>Technologies and Services</h2>
+    {{ list_hierarchy(modules['technology']['classes']) }}
+  </section>
+
+  <section id="vocab-status">
+    <h2>Statuses</h2>
+    {{ list_hierarchy(modules['status']['classes']) }}
+  </section>
+
+  <section id="vocab-misc">
+    <h2>Miscellaneous</h2>
+    {{ list_hierarchy(modules['misc']['classes']) }}
+  </section>
+
+<section id="vocabulary">
+<h2>Vocabulary Index</h2>
+  <section id="dpv-classes">
+    {{ index_concepts(vocab, vocab_name, filter="classes") }}
+  </section>
+  <section id="dpv-properties">
+    {{ index_concepts(vocab, vocab_name, filter="properties") }}
+  </section>
+  <section id="external-concepts">
+    <p>DPV uses the following terms from [[RDF]] and [[RDFS]] with their defined meanings:</p>
+    <ul>
+      <li id="rdf:type"><dfn>rdf:type</dfn> to denote a concept is an instance of another concept</li>
+      <li id="rdfs:Class"><dfn>rdfs:Class</dfn> to denote a concept is a Class or a category</li>
+      <li id="rdfs:subClassOf"><dfn>rdfs:subClassOf</dfn> to specify the concept is a subclass (subtype, sub-category, subset) of another concept</li>
+      <li id="rdf:Property"><dfn>rdf:Property</dfn> to denote a concept is a property or a relation</li>
+      </ul>
+    <p>The following external concepts are re-used within DPV:</p>
+    {{ index_concepts(vocab, vocab_name, filter="external") }}
+  </section>
+</section>
+{% endblock VOCAB %}
+
+{% block ACKNOWLEDGEMENTS %}
+<section id="funding-acknowledgements" class="notoc">
+  <h2>Funding Acknowledgements</h2>
+
+  <h3>Funding Sponsors</h3>
+  {{ funding_acknowledgements() }}
+
+  <h3>Funding Acknowledgements for Contributors</h3>
+  <p>The contributions of Harshvardhan J. Pandit have been made with the financial support of Science Foundation Ireland under Grant Agreement No. 13/RC/2106_P2 at the ADAPT SFI Research Centre; and the AI Accountability Lab (AIAL) which is supported by grants from following groups: the AI Collaborative, an Initiative of the Omidyar Group; Luminate; the Bestseller Foundation; and the John D. and Catherine T. MacArthur Foundation.</p>
+
+</section>
+{% endblock ACKNOWLEDGEMENTS %}
+
+<section id="future-work" class="appendix">
+  <h2>Future Work</h2>
+  <div class="issue" data-number="481"></div>
+
+  <p>The following are concepts from DAOnt under discussion for inclusion.</p>
+  <table>
+      <tr>
+          <td>Entities</td>
+          <td></td>
+      </tr>
+      <tr>
+          <td>daont:AftermarketServiceProvider</td>
+          <td>daont:ThirdParty</td>
+      </tr>
+      <tr>
+          <td>daont:BusinessDataRecipient</td>
+          <td>daont:DataRecipient</td>
+      </tr>
+      <tr>
+          <td>daont:LargeEnterprise</td>
+          <td>daont:Enterprise</td>
+      </tr>
+      <tr>
+          <td></td>
+          <td></td>
+      </tr>
+      <tr>
+          <td>Data Sharing relationships</td>
+          <td></td>
+      </tr>
+      <tr>
+          <td>daont:B2BDataSharing</td>
+          <td>Governed by Chapter III, Article 8</td>
+      </tr>
+      <tr>
+          <td>daont:B2CDataSharing</td>
+          <td>Governed by Chapter II, Article 4</td>
+      </tr>
+      <tr>
+          <td>daont:B2GDataSharing</td>
+          <td>Governed by Chapter V, Articles 14-22</td>
+      </tr>
+      <tr>
+          <td>daont:DataProcessingService</td>
+          <td>Articles 2(8), 23-32</td>
+      </tr>
+      <tr>
+          <td>daont:DataSpace</td>
+          <td>Article 33 provisions</td>
+      </tr>
+      <tr>
+          <td></td>
+          <td></td>
+      </tr>
+      <tr>
+          <td></td>
+          <td></td>
+      </tr>
+      <tr>
+          <td>Rights and Requests</td>
+          <td></td>
+      </tr>
+      <tr>
+          <td>daont:DataAccessRight</td>
+          <td>Core right in Data Act</td>
+      </tr>
+      <tr>
+          <td>daont:DataRequest</td>
+          <td></td>
+      </tr>
+      <tr>
+          <td>daont:ExceptionalNeed</td>
+          <td>Justification for public sector data requests under Article 15. Required for B2G data sharing under Chapter V (Articles 14-22).</td>
+      </tr>
+      <tr>
+          <td>daont:UserAccessRight</td>
+          <td>DataAccessRight for users under Article 4</td>
+      </tr>
+      <tr>
+          <td></td>
+          <td></td>
+      </tr>
+      <tr>
+          <td>Contractual Terms</td>
+          <td></td>
+      </tr>
+      <tr>
+          <td>daont:FRANDCondition</td>
+          <td>Fair, Reasonable, And Non-Discriminatory conditions mandatory for B2B data sharing agreements (Article 8(1)). Violations render contractual terms unenforceable (Article 13).</td>
+      </tr>
+      <tr>
+          <td>daont:FRANDTerms</td>
+          <td>Contractual terms that meet Fair, Reasonable, And Non-Discriminatory criteria. Required in B2B data sharing agreements (Article 8).</td>
+      </tr>
+      <tr>
+          <td>daont:DataSharingAgreement</td>
+          <td>In B2B context, MUST comply with FRAND conditions (Article 8-12). In B2C context, governed by Chapter II. Subject to unfair terms provisions (Article 13) protecting weaker parties.</td>
+      </tr>
+      <tr>
+          <td>daont:UnfairTerm</td>
+          <td>Contractual term that fails FRAND requirements or imposes unjustified burdens on weaker parties, particularly consumers and SMEs. Not binding under Article 13</td>
+      </tr>
+  </table>
+  <p>The following are properties from DAOnt under discussion for inclusion.</p>
+  <table>
+      <tr>
+          <td>Property</td>
+          <td>Definition</td>
+          <td>Parent</td>
+          <td>Domain</td>
+          <td>Range</td>
+          <td>Source</td>
+      </tr>
+      <tr>
+          <td>daont:actsOnBehalfOf</td>
+          <td>acts on behalf of</td>
+          <td>&lt;None&gt;</td>
+          <td>daont:DataIntermediationService</td>
+          <td>daont:User</td>
+          <td>Recitals 29-33 - Intermediary may exercise user rights</td>
+      </tr>
+      <tr>
+          <td>daont:authorizedBy</td>
+          <td>authorized by</td>
+          <td>&lt;None&gt;</td>
+          <td>daont:DataSharing</td>
+          <td>daont:User</td>
+          <td>Article 8(4) - B2B data sharing must be authorized by the user</td>
+      </tr>
+      <tr>
+          <td>daont:compliesWith</td>
+          <td>complies with</td>
+          <td>daont:DataProcessingService</td>
+          <td>daont:InteroperabilityStandard</td>
+          <td>Article 34-35 - Interoperability compliance</td>
+          <td></td>
+      </tr>
+      <tr>
+          <td>daont:designatesThirdParty</td>
+          <td>designates third party</td>
+          <td>&lt;None&gt;</td>
+          <td>daont:User</td>
+          <td>daont:ThirdParty</td>
+          <td>Article 5(1) - User can designate a third party to receive data</td>
+      </tr>
+      <tr>
+          <td>daont:hasExceptionalNeedFor</td>
+          <td>has exceptional need for</td>
+          <td>&lt;None&gt;</td>
+          <td>daont:PublicSectorBody</td>
+          <td>daont:Data</td>
+          <td>Article 14-15 - B2G request basis</td>
+      </tr>
+      <tr>
+          <td>daont:implementedBy</td>
+          <td>implemented by</td>
+          <td>&lt;None&gt;</td>
+          <td>daont:SmartContract</td>
+          <td>daont:DataProcessingService</td>
+          <td>Article 36 - Smart contract executed by DPS</td>
+      </tr>
+      <tr>
+          <td>daont:owns</td>
+          <td>owns</td>
+          <td>&lt;None&gt;</td>
+          <td>daont:User</td>
+          <td>daont:ConnectedProduct</td>
+          <td>Article 2(12) - Ownership</td>
+      </tr>
+      <tr>
+          <td>daont:participatesIn</td>
+          <td>participates in</td>
+          <td>&lt;None&gt;</td>
+          <td>odrl1:Party</td>
+          <td>daont:DataSpace</td>
+          <td>Article 33 - Participation in data space</td>
+      </tr>
+      <tr>
+          <td>daont:requestsAccessFrom</td>
+          <td>requests access from</td>
+          <td>&lt;None&gt;</td>
+          <td>daont:DataRecipient</td>
+          <td>daont:DataHolder</td>
+          <td>Article 8(1) - Data recipient can request access to data</td>
+      </tr>
+      <tr>
+          <td>daont:requestsAccessTo</td>
+          <td>requests access to</td>
+          <td>&lt;None&gt;</td>
+          <td>daont:User</td>
+          <td>daont:Data</td>
+          <td>Article 4 - User requests access to their data</td>
+      </tr>
+      <tr>
+          <td>daont:subjectToFRAND</td>
+          <td>subject to FRAND</td>
+          <td>&lt;None&gt;</td>
+          <td>odrl1:Agreement</td>
+          <td>daont:FRANDCondition</td>
+          <td>Article 8-12 - FRAND conditions in B2B</td>
+      </tr>
+      <tr>
+          <td>daont:treatsComparably</td>
+          <td>treats comparably</td>
+          <td>&lt;None&gt;</td>
+          <td>daont:DataHolder</td>
+          <td>daont:DataRecipient</td>
+          <td>Article 8(3) - Non-discrimination between comparable recipients</td>
+      </tr>
+  </table>
+</section>
+
+{% block PROPOSED %}
+{% if proposed %}
+<section id="proposed-terms" class="appendix">
+  <h2>Proposed Terms</h2>
+  <p>The following terms have been proposed for inclusion, and are under discussion. They are provided here for illustrative purposes and should not be considered as part of DPV.</p>
+  {% for name, terms in proposed.items() %}
+    <strong>{{name}}</strong>
+    <ul>{% for term in terms %}
+      <li>{{term}}</li>
+    {% endfor %}</ul>
+  {% endfor %}
+</section>
+{% endif %}
+{% endblock PROPOSED %}
+
+<script type="text/javascript" src="../../../diagrams/common.js" defer></script>
+</body>
+</html>

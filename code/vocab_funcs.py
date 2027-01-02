@@ -227,16 +227,20 @@ def construct_range(item, data, namespace, header):
 
 
 def construct_value(item, data, namespace, header):
-    triples = []
-    if not item:
-        return triples
-    term = _term_with_namespace(data['Term'], namespace)
-    item, datatype = item.split(',')
-    datatype_namespace, datatype_type = datatype.split(':')
-    datatype = NAMESPACES[datatype_namespace][datatype_type]
-    # DEBUG(f'{datatype=}')
-    triples.append((term, RDF.value, Literal(item.strip(), datatype=datatype)))
-    # DEBUG(f'{triples=}')
+    try:
+        triples = []
+        if not item:
+            return triples
+        term = _term_with_namespace(data['Term'], namespace)
+        item, datatype = item.split(',')
+        datatype_namespace, datatype_type = datatype.split(':')
+        datatype = NAMESPACES[datatype_namespace][datatype_type]
+        # DEBUG(f'{datatype=}')
+        triples.append((term, RDF.value, Literal(item.strip(), datatype=datatype)))
+        # DEBUG(f'{triples=}')
+    except Exception as E:
+        DEBUG(f"{item=}")
+        raise E
     return triples
 
 

@@ -1,0 +1,233 @@
+@prefix bibo: <http://purl.org/ontology/bibo/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix eu-dataact: <https://w3id.org/dpv/legal/eu/dataact##> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix org: <http://www.w3.org/ns/org#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix profile: <http://www.w3.org/ns/dx/prof/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix role: <http://www.w3.org/ns/dx/prof/role/> .
+@prefix schema: <https://schema.org/> .
+@prefix scoro: <http://purl.org/spar/scoro/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix sw: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+eu-dataact:ConnectedProduct a rdfs:Class,
+        skos:Concept ;
+    dct:contributor _:person-fabian-linde,
+        _:person-harshvardhan-j-pandit,
+        _:person-meem-arafat-manab,
+        _:person-sheyla-leyva-sanchez ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source "Data Act Article 2(5)"@en ;
+    rdfs:isDefinedBy eu-dataact: ;
+    sw:term_status "accepted"@en ;
+    skos:definition "'connected product' means an item that obtains, generates or collects data concerning its use or environment and that is able to communicate product data via an electronic communications service, physical connection or on-device access, and whose primary function is not the storing, processing or transmission of data on behalf of any party other than the user;"@en ;
+    skos:inScheme eu-dataact:technology-classes ;
+    skos:prefLabel "Connected Product"@en .
+
+eu-dataact:DataIntermediationService a rdfs:Class,
+        skos:Concept ;
+    dct:contributor _:person-fabian-linde,
+        _:person-harshvardhan-j-pandit,
+        _:person-meem-arafat-manab,
+        _:person-sheyla-leyva-sanchez ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source "Data Act Article 2(10)"@en ;
+    rdfs:isDefinedBy eu-dataact: ;
+    sw:term_status "accepted"@en ;
+    skos:definition "'data intermediation service' means data intermediation service as defined in Article 2, point (11), of Regulation (EU) 2022/868;"@en ;
+    skos:inScheme eu-dataact:technology-classes ;
+    skos:prefLabel "DataIntermediation Service"@en .
+
+eu-dataact:DataProcessingService a rdfs:Class,
+        skos:Concept ;
+    dct:contributor _:person-fabian-linde,
+        _:person-harshvardhan-j-pandit,
+        _:person-meem-arafat-manab,
+        _:person-sheyla-leyva-sanchez ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source "Data Act Article 2(8)"@en ;
+    rdfs:isDefinedBy eu-dataact: ;
+    sw:term_status "accepted"@en ;
+    skos:definition "'data processing service' means a digital service that is provided to a customer and that enables ubiquitous and on-demand network access to a shared pool of configurable, scalable and elastic computing resources of a centralised, distributed or highly distributed nature that can be rapidly provisioned and released with minimal management effort or service provider interaction;"@en ;
+    skos:inScheme eu-dataact:technology-classes ;
+    skos:prefLabel "DataProcessing Service"@en .
+
+eu-dataact:OnPremiseICTInfrastructure a rdfs:Class,
+        skos:Concept ;
+    dct:contributor _:person-fabian-linde,
+        _:person-harshvardhan-j-pandit,
+        _:person-meem-arafat-manab,
+        _:person-sheyla-leyva-sanchez ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source "Data Act Article 2(33)"@en ;
+    rdfs:isDefinedBy eu-dataact: ;
+    sw:term_status "accepted"@en ;
+    skos:definition "'on-premises ICT infrastructure' means ICT infrastructure and computing resources owned, rented or leased by the customer, located in the data centre of the customer itself and operated by the customer or by a third-party;"@en ;
+    skos:inScheme eu-dataact:technology-classes ;
+    skos:prefLabel "OnPremise ICT Infrastructure"@en .
+
+eu-dataact:RelatedService a rdfs:Class,
+        skos:Concept ;
+    dct:contributor _:person-fabian-linde,
+        _:person-harshvardhan-j-pandit,
+        _:person-meem-arafat-manab,
+        _:person-sheyla-leyva-sanchez ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source "Data Act Article 2(6)"@en ;
+    rdfs:isDefinedBy eu-dataact: ;
+    sw:term_status "accepted"@en ;
+    skos:definition "'related service' means a digital service, other than an electronic communications service, including software, which is connected with the product at the time of the purchase, rent or lease in such a way that its absence would prevent the connected product from performing one or more of its functions, or which is subsequently connected to the product by the manufacturer or a third party to add to, update or adapt the functions of the connected product;"@en ;
+    skos:inScheme eu-dataact:technology-classes ;
+    skos:prefLabel "Related Service"@en .
+
+eu-dataact:SameServiceType a rdfs:Class,
+        skos:Concept ;
+    dct:contributor _:person-fabian-linde,
+        _:person-harshvardhan-j-pandit,
+        _:person-meem-arafat-manab,
+        _:person-sheyla-leyva-sanchez ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source "Data Act Article 2(9)"@en ;
+    rdfs:isDefinedBy eu-dataact: ;
+    sw:term_status "accepted"@en ;
+    skos:definition "'same service type' means a set of data processing services that share the same primary objective, data processing service model and main functionalities;"@en ;
+    skos:inScheme eu-dataact:technology-classes ;
+    skos:prefLabel "Same Service Type"@en .
+
+eu-dataact:Switching a rdfs:Class,
+        skos:Concept ;
+    dct:contributor _:person-fabian-linde,
+        _:person-harshvardhan-j-pandit,
+        _:person-meem-arafat-manab,
+        _:person-sheyla-leyva-sanchez ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source "Data Act Article 2(34)"@en ;
+    rdfs:isDefinedBy eu-dataact: ;
+    sw:term_status "accepted"@en ;
+    skos:definition "'switching' means the process involving a source provider of data processing services, a customer of a data processing service and, where relevant, a destination provider of data processing services, whereby the customer of a data processing service changes from using one data processing service to using another data processing service of the same service type, or other service, offered by a different provider of data processing services, or to an on-premises ICT infrastructure, including through extracting, transforming and uploading the data;"@en ;
+    skos:inScheme eu-dataact:technology-classes ;
+    skos:prefLabel "Switching"@en .
+
+eu-dataact:VirtualAssistants a rdfs:Class,
+        skos:Concept ;
+    dct:contributor _:person-fabian-linde,
+        _:person-harshvardhan-j-pandit,
+        _:person-meem-arafat-manab,
+        _:person-sheyla-leyva-sanchez ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:source "Data Act Article 2(31)"@en ;
+    rdfs:isDefinedBy eu-dataact: ;
+    sw:term_status "accepted"@en ;
+    skos:definition "'virtual assistants' means software that can process demands, tasks or questions including those based on audio, written input, gestures or motions, and that, based on those demands, tasks or questions, provides access to other services or controls the functions of connected products;"@en ;
+    skos:inScheme eu-dataact:technology-classes ;
+    skos:prefLabel "Virtua lAssistants"@en .
+
+<https://w3id.org/dpv/legal/eu/dataact#> a owl:Ontology,
+        profile:Profile ;
+    rdfs:label "EU-DATAACT"@en ;
+    dct:bibliographicCitation "Harshvardhan J. Pandit, Beatriz Esteves, Georg P. Krog, Paul Ryan, Delaram Golpayegani, Julian Flake (2025) Data Privacy Vocabulary (DPV) – Version 2.0. In: Demartini, G., et al. The Semantic Web – ISWC 2024. ISWC 2024. Lecture Notes in Computer Science, vol 15233. Springer, Cham. https://doi.org/10.1007/978-3-031-77847-6_10" ;
+    dct:conformsTo <http://www.w3.org/2000/01/rdf-schema>,
+        <http://www.w3.org/2004/02/skos/core> ;
+    dct:contributor _:person-fabian-linde,
+        _:person-harshvardhan-j-pandit,
+        _:person-meem-arafat-manab,
+        _:person-sheyla-leyva-sanchez ;
+    dct:created "2026-12-31"^^xsd:date ;
+    dct:creator _:person-fabian-linde,
+        _:person-harshvardhan-j-pandit,
+        _:person-meem-arafat-manab,
+        _:person-sheyla-leyva-sanchez ;
+    dct:description "Extension to the Data Privacy Vocabulary (DPV) providing concepts for representing information associated with EU Data Act"@en ;
+    dct:identifier "https://w3id.org/dpv/legal/eu/dataact#" ;
+    dct:issued "2026-12-31"^^xsd:date ;
+    dct:license <https://www.w3.org/copyright/document-license-2023/> ;
+    dct:modified "2026-07-31"^^xsd:date ;
+    dct:publisher <https://www.w3.org/> ;
+    dct:source <https://www.w3.org/groups/cg/dpvcg/> ;
+    dct:title "EU Data Act"@en ;
+    bibo:doi "10.5281/zenodo.12505841" ;
+    bibo:status "http://purl.org/ontology/bibo/status/draft" ;
+    vann:preferredNamespacePrefix "eu-dataact" ;
+    vann:preferredNamespaceUri "https://w3id.org/dpv/legal/eu/dataact##" ;
+    owl:versionIRI <https://w3id.org/dpv/2.4-dev/legal/eu/dataact#> ;
+    owl:versionInfo "2.4-dev" ;
+    profile:hasResource <https://w3id.org/dpv/examples>,
+        <https://w3id.org/dpv/guides>,
+        eu-dataact:serialisation-html,
+        eu-dataact:serialisation-ttl,
+        <https://w3id.org/dpv/primer> ;
+    profile:isProfileOf rdfs:,
+        skos:,
+        <https://w3id.org/dpv> ;
+    foaf:logo <https://w3id.org/dpv/media/logo.png> ;
+    schema:version "2.4-dev" .
+
+eu-dataact:serialisation-html a profile:ResourceDescriptor ;
+    dct:conformsTo <https://www.w3.org/TR/html/> ;
+    dct:format <https://www.iana.org/assignments/media-types/text/html> ;
+    dct:title "EU Data Act - HTML serialisation" ;
+    profile:hasArtifact <https://w3id.org/dpv/2.4-dev/legal/eu/dataact#/eu-dataact.html> ;
+    profile:hasRole role:specification .
+
+eu-dataact:serialisation-ttl a profile:ResourceDescriptor ;
+    dct:conformsTo <https://www.w3.org/TR/turtle/> ;
+    dct:format <https://www.iana.org/assignments/media-types/text/turtle> ;
+    dct:title "EU Data Act - Turtle serialisation" ;
+    profile:hasArtifact <https://w3id.org/dpv/2.4-dev/legal/eu/dataact#/eu-dataact.ttl> ;
+    profile:hasRole role:vocabulary .
+
+<https://w3id.org/dpv/examples> a profile:ResourceDescriptor ;
+    dct:conformsTo <https://www.w3.org/TR/html/> ;
+    dct:format <https://www.iana.org/assignments/media-types/text/html> ;
+    dct:title "Examples" ;
+    profile:hasArtifact <https://w3id.org/dpv/examples> ;
+    profile:hasRole role:guidance .
+
+<https://w3id.org/dpv/guides> a profile:ResourceDescriptor ;
+    dct:conformsTo <https://www.w3.org/TR/html/> ;
+    dct:format <https://www.iana.org/assignments/media-types/text/html> ;
+    dct:title "Guides for Data Privacy Vocabulary" ;
+    profile:hasArtifact <https://w3id.org/dpv/guides> ;
+    profile:hasRole role:guidance .
+
+<https://w3id.org/dpv/primer> a profile:ResourceDescriptor ;
+    dct:conformsTo <https://www.w3.org/TR/html/> ;
+    dct:format <https://www.iana.org/assignments/media-types/text/html> ;
+    dct:title "Primer for Data Privacy Vocabulary" ;
+    profile:hasArtifact <https://w3id.org/dpv/primer> ;
+    profile:hasRole role:guidance .
+
+eu-dataact:technology-classes a skos:ConceptScheme .
+
+_:org-ai-accountability-lab-aial-trinity-college-dublin a foaf:Organization ;
+    foaf:name "AI Accountability Lab (AIAL), Trinity College Dublin" .
+
+_:org-universidad-politecnica-de-madrid a foaf:Organization ;
+    foaf:name "Universidad Politécnica de Madrid" .
+
+_:person-fabian-linde a dct:Agent,
+        foaf:Person ;
+    org:memberOf _:org-universidad-politecnica-de-madrid ;
+    foaf:name "Fabian Linde" .
+
+_:person-harshvardhan-j-pandit a dct:Agent,
+        foaf:Person ;
+    scoro:hasORCID "0000-0002-5068-3714" ;
+    org:memberOf _:org-ai-accountability-lab-aial-trinity-college-dublin ;
+    foaf:homepage "https://harshp.com/" ;
+    foaf:name "Harshvardhan J. Pandit" .
+
+_:person-meem-arafat-manab a dct:Agent,
+        foaf:Person ;
+    org:memberOf _:org-universidad-politecnica-de-madrid ;
+    foaf:name "Meem Arafat Manab" .
+
+_:person-sheyla-leyva-sanchez a dct:Agent,
+        foaf:Person ;
+    org:memberOf _:org-universidad-politecnica-de-madrid ;
+    foaf:name "Sheyla Leyva Sánchez" .
+

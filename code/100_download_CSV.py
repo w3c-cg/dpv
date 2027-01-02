@@ -404,6 +404,17 @@ DPV_FILES = {
             # 'EHDS_Prohibitions',
             ),
     },
+    'eu-dataact': {
+        'name': 'eu-dataact',
+        'doc_id': '1Om-oHY5SDT9EPMv6ovz2DGs-zTEQaodTBsp5yMt8svs',
+        'sheets': {
+            'DataAct_entities',
+            'DataAct_data',
+            'DataAct_misc',
+            'DataAct_technology',
+            'DataAct_status',
+        },
+    },
     'de-gdng': {
         'name': 'de-gdng',
         'doc_id': '1Zx-_YS5i8LSQpMsmxB7zToWqorUBidCz4UTihZ9_UDc',
