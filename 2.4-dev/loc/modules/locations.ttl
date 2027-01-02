@@ -7440,36 +7440,69 @@ loc:BQ a rdfs:Class,
         skos:Concept,
         dpv:Country ;
     dct:contributor _:person-arthit-suriyawongkul,
+        _:person-daham-mustafa,
         _:person-harshvardhan-j-pandit ;
     dct:created "2022-03-30"^^xsd:date ;
-    dct:modified "2025-08-03"^^xsd:date ;
+    dct:modified "2026-12-31"^^xsd:date ;
     rdfs:isDefinedBy loc: ;
     sw:term_status "modified"@en ;
     skos:broader loc:NL ;
     skos:definition "Concept representing Country of Bonaire, Sint Eustatius and Saba"@en ;
-    skos:exactMatch loc:NL-BQ1,
-        loc:NL-BQ2,
-        loc:NL-BQ3,
-        "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/BES"^^xsd:anyURI,
+    skos:exactMatch "https://op.europa.eu/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/country/BES"^^xsd:anyURI,
         "https://www.iso.org/obp/ui/#iso:code:3166:BQ"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
-    skos:narrower loc:BQ-SE ;
+    skos:narrower loc:BQ-BO,
+        loc:BQ-SA,
+        loc:BQ-SE ;
     skos:prefLabel "Bonaire, Sint Eustatius and Saba"@en ;
     loc:iso_alpha2 "BQ" ;
     loc:iso_alpha3 "BES" ;
     loc:iso_numeric "535" ;
     loc:un_m49 "535" .
 
-loc:BQ-SE a rdfs:Class,
+loc:BQ-BO a rdfs:Class,
         skos:Concept,
         dpv:Region ;
-    dct:contributor _:person-harshvardhan-j-pandit ;
-    dct:created "2024-08-03"^^xsd:date ;
+    dct:contributor _:person-daham-mustafa ;
+    dct:created "2026-12-31"^^xsd:date ;
     rdfs:isDefinedBy loc: ;
     sw:term_status "accepted"@en ;
     skos:broader loc:BQ ;
+    skos:definition "Concept representing region Bonaire in country Bonaire, Sint Eustatius and Saba"@en ;
+    skos:exactMatch loc:NL-BQ1,
+        "https://www.iso.org/obp/ui/#iso:code:3166:BQ-BO"^^xsd:anyURI ;
+    skos:inScheme loc:locations-classes ;
+    skos:prefLabel "Bonaire"@en ;
+    loc:iso_alpha2 "BQ-BO" .
+
+loc:BQ-SA a rdfs:Class,
+        skos:Concept,
+        dpv:Region ;
+    dct:contributor _:person-daham-mustafa ;
+    dct:created "2026-12-31"^^xsd:date ;
+    rdfs:isDefinedBy loc: ;
+    sw:term_status "accepted"@en ;
+    skos:broader loc:BQ ;
+    skos:definition "Concept representing region Saba in country Bonaire, Sint Eustatius and Saba"@en ;
+    skos:exactMatch loc:NL-BQ2,
+        "https://www.iso.org/obp/ui/#iso:code:3166:BQ-SA"^^xsd:anyURI ;
+    skos:inScheme loc:locations-classes ;
+    skos:prefLabel "Saba"@en ;
+    loc:iso_alpha2 "BQ-SA" .
+
+loc:BQ-SE a rdfs:Class,
+        skos:Concept,
+        dpv:Region ;
+    dct:contributor _:person-daham-mustafa,
+        _:person-harshvardhan-j-pandit ;
+    dct:created "2024-08-03"^^xsd:date ;
+    dct:modified "2026-12-31"^^xsd:date ;
+    rdfs:isDefinedBy loc: ;
+    sw:term_status "modified"@en ;
+    skos:broader loc:BQ ;
     skos:definition "Concept representing region Sint Eustatius in country Bonaire, Sint Eustatius and Saba"@en ;
-    skos:exactMatch "https://www.iso.org/obp/ui/#iso:code:3166:BQ-SE"^^xsd:anyURI ;
+    skos:exactMatch loc:NL-BQ3,
+        "https://www.iso.org/obp/ui/#iso:code:3166:BQ-SE"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "Sint Eustatius"@en ;
     loc:iso_alpha2 "BQ-SE" .
@@ -14437,8 +14470,7 @@ loc:DK a rdfs:Class,
         loc:DK-82,
         loc:DK-83,
         loc:DK-84,
-        loc:DK-85,
-        loc:DK-GL ;
+        loc:DK-85 ;
     skos:prefLabel "Denmark"@en ;
     loc:iso_alpha2 "DK" ;
     loc:iso_alpha3 "DNK" ;
@@ -14514,20 +14546,6 @@ loc:DK-85 a rdfs:Class,
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "Region Sjælland"@en ;
     loc:iso_alpha2 "DK-85" .
-
-loc:DK-GL a rdfs:Class,
-        skos:Concept,
-        dpv:Region ;
-    dct:contributor _:person-harshvardhan-j-pandit ;
-    dct:created "2024-08-03"^^xsd:date ;
-    rdfs:isDefinedBy loc: ;
-    sw:term_status "accepted"@en ;
-    skos:broader loc:DK ;
-    skos:definition "Concept representing region Greenland in country Denmark"@en ;
-    skos:exactMatch "https://www.iso.org/obp/ui/#iso:code:3166:DK-GL"^^xsd:anyURI ;
-    skos:inScheme loc:locations-classes ;
-    skos:prefLabel "Greenland"@en ;
-    loc:iso_alpha2 "DK-GL" .
 
 loc:DM a rdfs:Class,
         skos:Concept,
@@ -21643,7 +21661,6 @@ loc:GB a rdfs:Class,
         loc:GB-IOW,
         loc:GB-ISL,
         loc:GB-IVC,
-        loc:GB-JSY,
         loc:GB-KEC,
         loc:GB-KEN,
         loc:GB-KHL,
@@ -23322,20 +23339,6 @@ loc:GB-IVC a rdfs:Class,
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "Inverclyde"@en ;
     loc:iso_alpha2 "GB-IVC" .
-
-loc:GB-JSY a rdfs:Class,
-        skos:Concept,
-        dpv:Region ;
-    dct:contributor _:person-harshvardhan-j-pandit ;
-    dct:created "2024-08-03"^^xsd:date ;
-    rdfs:isDefinedBy loc: ;
-    sw:term_status "accepted"@en ;
-    skos:broader loc:GB ;
-    skos:definition "Concept representing region Jersey in country United Kingdom of Great Britain and Northern Ireland"@en ;
-    skos:exactMatch "https://www.iso.org/obp/ui/#iso:code:3166:GB-JSY"^^xsd:anyURI ;
-    skos:inScheme loc:locations-classes ;
-    skos:prefLabel "Jersey"@en ;
-    loc:iso_alpha2 "GB-JSY" .
 
 loc:GB-KEC a rdfs:Class,
         skos:Concept,
@@ -51963,13 +51966,15 @@ loc:NL-AW a rdfs:Class,
 loc:NL-BQ1 a rdfs:Class,
         skos:Concept,
         dpv:Region ;
-    dct:contributor _:person-harshvardhan-j-pandit ;
+    dct:contributor _:person-daham-mustafa,
+        _:person-harshvardhan-j-pandit ;
     dct:created "2024-08-03"^^xsd:date ;
+    dct:modified "2026-12-31"^^xsd:date ;
     rdfs:isDefinedBy loc: ;
-    sw:term_status "accepted"@en ;
+    sw:term_status "modified"@en ;
     skos:broader loc:NL ;
     skos:definition "Concept representing region Bonaire in country Netherlands"@en ;
-    skos:exactMatch loc:BQ,
+    skos:exactMatch loc:BQ-BO,
         "https://www.iso.org/obp/ui/#iso:code:3166:NL-BQ1"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "Bonaire"@en ;
@@ -51978,13 +51983,15 @@ loc:NL-BQ1 a rdfs:Class,
 loc:NL-BQ2 a rdfs:Class,
         skos:Concept,
         dpv:Region ;
-    dct:contributor _:person-harshvardhan-j-pandit ;
+    dct:contributor _:person-daham-mustafa,
+        _:person-harshvardhan-j-pandit ;
     dct:created "2024-08-03"^^xsd:date ;
+    dct:modified "2026-12-31"^^xsd:date ;
     rdfs:isDefinedBy loc: ;
-    sw:term_status "accepted"@en ;
+    sw:term_status "modified"@en ;
     skos:broader loc:NL ;
     skos:definition "Concept representing region Saba in country Netherlands"@en ;
-    skos:exactMatch loc:BQ,
+    skos:exactMatch loc:BQ-SA,
         "https://www.iso.org/obp/ui/#iso:code:3166:NL-BQ2"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "Saba"@en ;
@@ -51993,13 +52000,15 @@ loc:NL-BQ2 a rdfs:Class,
 loc:NL-BQ3 a rdfs:Class,
         skos:Concept,
         dpv:Region ;
-    dct:contributor _:person-harshvardhan-j-pandit ;
+    dct:contributor _:person-daham-mustafa,
+        _:person-harshvardhan-j-pandit ;
     dct:created "2025-08-03"^^xsd:date ;
+    dct:modified "2026-12-31"^^xsd:date ;
     rdfs:isDefinedBy loc: ;
-    sw:term_status "accepted"@en ;
+    sw:term_status "modified"@en ;
     skos:broader loc:NL ;
     skos:definition "Concept representing region Sint Eustatius in country Netherlands"@en ;
-    skos:exactMatch loc:BQ,
+    skos:exactMatch loc:BQ-SE,
         "https://www.iso.org/obp/ui/#iso:code:3166:NL-BQ3"^^xsd:anyURI ;
     skos:inScheme loc:locations-classes ;
     skos:prefLabel "Sint Eustatius"@en ;
@@ -76045,6 +76054,7 @@ loc:ZW-MW a rdfs:Class,
     dct:conformsTo <http://www.w3.org/2000/01/rdf-schema>,
         <http://www.w3.org/2004/02/skos/core> ;
     dct:contributor _:person-arthit-suriyawongkul,
+        _:person-daham-mustafa,
         _:person-harshvardhan-j-pandit ;
     dct:created "2022-04-02"^^xsd:date ;
     dct:creator _:person-harshvardhan-j-pandit ;
@@ -76188,9 +76198,17 @@ _:org-adapt-centre-trinity-college-dublin a foaf:Organization ;
 _:org-ai-accountability-lab-aial-trinity-college-dublin a foaf:Organization ;
     foaf:name "AI Accountability Lab (AIAL), Trinity College Dublin" .
 
+_:org-fraunhofer-institut-fur-angewandte-informationstechnik-fit a foaf:Organization ;
+    foaf:name "Fraunhofer-Institut für Angewandte Informationstechnik (FIT)" .
+
 _:bf73ee14b207fcd96aad0ffabd00ccb89 a schema:WebPage ;
     schema:name "ISO 3166" ;
     schema:url "https://www.iso.org/iso-3166-country-codes.html" .
+
+_:person-daham-mustafa a dct:Agent,
+        foaf:Person ;
+    org:memberOf _:org-fraunhofer-institut-fur-angewandte-informationstechnik-fit ;
+    foaf:name "Daham Mustafa" .
 
 _:person-arthit-suriyawongkul a dct:Agent,
         foaf:Person ;
